@@ -302,6 +302,19 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-04T22:50:16+00:00",
+      "account": "dangerconstruction",
+      "result": "quality_rejected",
+      "pilot_id": "hatteras-lighthouse-choice-20261205",
+      "reason": "Writer did not identify the researched story",
+      "models": [
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -310,10 +323,13 @@
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1796422291.389761,
     "coverededit": 1796422444.14185,
-    "dangerconstruction": 1796422578.457798,
+    "dangerconstruction": 1796424616.4187503,
     "djtransitionsworlds": 1796422760.667756,
     "monstrousmovies": 1796422964.461147,
     "privatehoroscope": 1796423089.6656327,
     "rockclimbermoments": 1796423263.1948805
+  },
+  "directed_attempts": {
+    "hatteras-lighthouse-choice-20261205": "2026-12-04T22:50:16+00:00"
   }
 }
