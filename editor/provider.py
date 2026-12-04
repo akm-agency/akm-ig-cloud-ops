@@ -91,7 +91,7 @@ def schema(stage):
         scores = {k:{"type":"NUMBER"} for k in ("stop","spread","follow","fit")}
         checks = {k:{"type":"BOOLEAN"} for k in ("factual","readable","images_match","story","niche_fit","safe")}
         return obj(parts=obj(**scores), checks=obj(**checks), blocking=array(string), best=string, worst=string,
-                   proofs=array(obj(slide={"type":"INTEGER"},status=string,url=string,quote=string,reason=string)))
+                   proofs=array(obj(slide={"type":"INTEGER"},status=string,evidence_id=string,reason=string)))
     return obj(ok={"type":"BOOLEAN"})
 
 

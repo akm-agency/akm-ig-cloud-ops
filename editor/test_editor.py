@@ -128,6 +128,19 @@ class CloudEditorTests(unittest.TestCase):
             with self.subTest(case=change), self.assertRaises(provider.Rejected):
                 editorial.grade(bad,data,7)
 
+    def test_critic_selects_only_verbatim_passage_from_same_card(self):
+        s=spec()
+        data=[record(row) for row in enumerate(s["cards"])]
+        v=review(s)
+        for p in v["proofs"]:
+            p.pop("quote")
+            p.pop("url")
+            p["evidence_id"]=f"{p['slide']}.0.0"
+        self.assertEqual(editorial.grade(editorial.bind_proofs(v,data),data,7),8)
+        v["proofs"][1]["evidence_id"]="0.0.0"
+        with self.assertRaises(provider.Rejected):
+            editorial.grade(editorial.bind_proofs(v,data),data,7)
+
     def test_provider_clock_survives_runs_and_clears_on_recovery(self):
         with TemporaryDirectory() as tmp, patch.object(provider.Models,"gemini",side_effect=provider.Unavailable("HTTP 429")), \
                 patch.object(provider.Models,"fallback",return_value=("reserve",'{"ok":true}')) as reserve:

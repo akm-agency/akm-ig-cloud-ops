@@ -136,9 +136,11 @@ def prepare(root, account, channel, models, seen, attempt, pending):
         texts=grounded.get("cards")
         if not isinstance(texts,list) or len(texts)!=len(cards):
             raise Rejected("Fact edit changed the card count")
+        if any(not isinstance(t,str) for t in texts) or not isinstance(grounded.get("caption"),str):
+            raise Rejected("Invalid source-checked copy")
+        texts,spec["caption"]=editorial.sentence_case(texts,grounded["caption"],models)
         for c,t in zip(cards,texts):
             c["text"]=t
-        spec["caption"]=grounded.get("caption")
         editorial.validate(spec,refs,seen)
         with ThreadPoolExecutor(max_workers=3) as pool:
             rows=list(pool.map(lambda item:media.photo_candidates(item,workspace),enumerate(cards)))
@@ -173,7 +175,7 @@ def assemble(root, account, channel, models, seen, attempt):
         if len(slides)!=len(spec["cards"])+1 or hashes!=record["slide_sha256"]:
             raise Rejected("Stored slides changed since rendering")
         review=models.ask("critic",editorial.critic_prompt(account,channel,spec,evidence,originals),slides)
-        score=editorial.grade(review,evidence,channel["floor"])
+        score=editorial.grade(editorial.bind_proofs(review,evidence),evidence,channel["floor"])
     except Rejected:
         shutil.rmtree(pending)
         raise
