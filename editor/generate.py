@@ -188,11 +188,48 @@ def prepare(root, account, channel, models, seen, attempt, pending):
         picks=choose_photos(cards,rows,workspace,models)
         originals=[{k:r[k] for k in ("id","title","url","page")} for r in picks]
         slides=media.render(texts,picks,account,channel["display_name"],HERE/"avatars",stage/"slides")
+        (stage/"photos").mkdir()
+        for i,pick in enumerate(picks):
+            shutil.copyfile(pick["path"],stage/"photos"/f"{i:02d}.jpg")
         hashes=[hashlib.sha256(p.read_bytes()).hexdigest() for p in slides]
         save(stage/"editorial.json",{"spec":spec,"sources":evidence,"research":research,"photos":originals,"models":models.used,
                                      "slide_sha256":hashes,"prepared_at":now().isoformat()})
         pending.parent.mkdir(parents=True,exist_ok=True)
         stage.rename(pending)
+
+
+def revise_copy(root,pending,account,channel,models,record,review):
+    """One source-constrained copy edit. A fresh independent review is mandatory afterwards."""
+    spec=record["spec"]
+    original=[r["text"] for r in spec["cards"]]
+    prompt=editorial.grounded_prompt(spec,record["sources"])+f"""
+The first independent mobile reader found these concrete weaknesses: {editorial.compact(review.get("blocking"))},
+{review.get("worst","")}. Rebuild the hook and closing payoff for a specific recipient in @{account}.
+The previous share/follow estimate was {editorial.compact(review.get("parts"))}. Inspect the attached finished cards:
+the photos and their slide numbers are fixed. Do not introduce a claim or a subject unsupported by that row's
+sources and image. The new draft must improve the actual reading experience. Leave the count and order fixed."""
+    old_slides=sorted((pending/"slides").glob("*.jpg"))
+    fixed=models.ask("revision",prompt,old_slides)
+    texts,caption=fixed.get("cards"),fixed.get("caption")
+    if (not isinstance(texts,list) or len(texts)!=len(original) or texts==original
+            or any(not isinstance(t,str) for t in texts) or not isinstance(caption,str)):
+        raise Rejected("Copy revision did not resolve the reader's issues")
+    texts,caption=editorial.sentence_case(texts,caption,models)
+    spec={**spec,"caption":caption,"cards":[{**row,"text":text} for row,text in zip(spec["cards"],texts)]}
+    reference=spec["editorial_test"]["reference_url"]
+    editorial.validate(spec,[reference] if reference else [],[])
+    dest=pending/"revised"
+    with tempfile.TemporaryDirectory(prefix=".cloud-editor-revision-",dir=root) as tmp:
+        revision=Path(tmp)/"version"
+        revision.mkdir()
+        photos=[{"path":p} for p in sorted((pending/"photos").glob("*.jpg"))]
+        slides=media.render(texts,photos,account,channel["display_name"],HERE/"avatars",revision/"slides")
+        hashes=[hashlib.sha256(p.read_bytes()).hexdigest() for p in slides]
+        save(revision/"editorial.json",{**record,"spec":spec,"slide_sha256":hashes,
+                                       "first_review":{"parts":review.get("parts"),"worst":review.get("worst")},
+                                       "models":[*record["models"],models.used[-1]]})
+        revision.rename(dest)
+    return dest
 
 
 def assemble(root, account, channel, models, seen, attempt):
@@ -205,16 +242,26 @@ def assemble(root, account, channel, models, seen, attempt):
     resumed=pending.is_dir()
     if not resumed:
         prepare(root,account,channel,models,seen,attempt,pending)
-    record=read(pending/"editorial.json",{})
-    spec,evidence,originals=record["spec"],record["sources"],record["photos"]
-    slides=sorted((pending/"slides").glob("*.jpg"))
-    hashes=[hashlib.sha256(p.read_bytes()).hexdigest() for p in slides]
-    attempt.update(title=spec["title"],topic=spec["topic"],resumed_qa=resumed)
+    version=pending/"revised" if (pending/"revised/editorial.json").exists() else pending
     try:
-        if len(slides)!=len(spec["cards"])+1 or hashes!=record["slide_sha256"]:
-            raise Rejected("Stored slides changed since rendering")
-        review=models.ask("critic",editorial.critic_prompt(account,channel,spec,evidence,originals),slides)
-        score=editorial.grade(editorial.bind_proofs(review,evidence),evidence,channel["floor"])
+        while True:
+            record=read(version/"editorial.json",{})
+            spec,evidence,originals=record["spec"],record["sources"],record["photos"]
+            slides=sorted((version/"slides").glob("*.jpg"))
+            hashes=[hashlib.sha256(p.read_bytes()).hexdigest() for p in slides]
+            attempt.update(title=spec["title"],topic=spec["topic"],resumed_qa=resumed,copy_revised=version!=pending)
+            if len(slides)!=len(spec["cards"])+1 or hashes!=record["slide_sha256"]:
+                raise Rejected("Stored slides changed since rendering")
+            review=models.ask("critic",editorial.critic_prompt(account,channel,spec,evidence,originals),slides)
+            try:
+                score=editorial.grade(editorial.bind_proofs(review,evidence),evidence,channel["floor"])
+                break
+            except Rejected:
+                checks=review.get("checks") or {}
+                if (version!=pending or not (pending/"photos").is_dir() or
+                        any(checks.get(k) is not True for k in ("safe","images_match","niche_fit","readable"))):
+                    raise
+                version=revise_copy(root,pending,account,channel,models,record,review)
     except Rejected:
         shutil.rmtree(pending)
         raise
@@ -234,11 +281,15 @@ def assemble(root, account, channel, models, seen, attempt):
               "sources":list(dict.fromkeys(p["url"] for p in review["proofs"]))}
     digest=hashlib.sha256(json.dumps([manifest["caption"],images,hashes],ensure_ascii=False,
                                      separators=(",",":")).encode()).hexdigest()
-    save(pending/"critic.json",{**review,"score":score,"raw_score":score,"review_stage":"finished_carousel",
+    save(version/"critic.json",{**review,"score":score,"raw_score":score,"review_stage":"finished_carousel",
                                "verdict":"ready","model":models.used[-1]["model"],"content_sha256":digest})
-    save(pending/"editorial.json",{**record,"models":record["models"]+[models.used[-1]]})
-    save(pending/"publish.json",manifest)
-    pending.rename(folder)
+    save(version/"editorial.json",{**record,"models":record["models"]+[models.used[-1]]})
+    save(version/"publish.json",manifest)
+    if version==pending and (pending/"photos").is_dir():
+        shutil.rmtree(pending/"photos")
+    version.rename(folder)
+    if version!=pending:
+        shutil.rmtree(pending)
     return slug
 
 

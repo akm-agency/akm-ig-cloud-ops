@@ -55,7 +55,7 @@ def object_from(answer):
 def encoded(images, stage):
     result=[]
     for path in images:
-        if stage=="critic":
+        if stage in ("critic","revision"):
             # Each final JPEG is independently visible at typical Instagram phone display width.
             # Sending full 1080px files can exceed forward proxy request limits.
             with Image.open(path) as original:
@@ -85,7 +85,7 @@ def schema(stage):
         return obj(title=string,topic=string,caption=string,
                    editorial_test=obj(reference_url=string,primary_metric=string,recipient=string,payoff=string),
                    cards=array(card,minItems=7,maxItems=7))
-    if stage == "copy_editor":
+    if stage in ("copy_editor","revision"):
         return obj(cards=array(string,maxItems=9),caption=string)
     if stage == "picture_editor":
         return obj(picks=array({"type":"STRING","nullable":True},minItems=7,maxItems=9))

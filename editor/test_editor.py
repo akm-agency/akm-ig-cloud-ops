@@ -90,7 +90,7 @@ class CloudEditorTests(unittest.TestCase):
         channel={"floor":7,"face":{},"formula":{},"examples":{},"playbook":"","display_name":"Survey archive"}
         with TemporaryDirectory() as temp, patch.object(media,"source_evidence",record), patch.object(media,"pitch_evidence",return_value={}), patch.object(media,"photo_candidates",images):
             root=Path(temp)
-            with self.assertRaisesRegex(provider.Rejected,"Visual QA declined"):
+            with self.assertRaisesRegex(provider.Rejected,"Copy revision|Visual QA declined"):
                 generate.assemble(root,"rocksfalls",channel,SmokeModels(True),[],{})
             self.assertEqual(list(root.rglob("publish.json")),[])
             slug=generate.assemble(root,"rocksfalls",channel,SmokeModels(),[],{})
@@ -127,6 +127,34 @@ class CloudEditorTests(unittest.TestCase):
                 bad["parts"].update(stop=1,fit=1)
             with self.subTest(case=change), self.assertRaises(provider.Rejected):
                 editorial.grade(bad,data,7)
+
+    def test_single_revision_requires_a_new_visual_pass(self):
+        class CopyRevision(SmokeModels):
+            def __init__(self):
+                super().__init__()
+                self.checks=0
+            def ask(self,stage,prompt,images=()):
+                if stage=="revision":
+                    self.used.append({"stage":stage,"model":"revision-fixture"})
+                    lines=[c["text"] for c in spec()["cards"]]
+                    lines[0]="A rare stone preserved the history of the frozen lake."
+                    return {"cards":lines,"caption":spec()["caption"]}
+                result=super().ask(stage,prompt,images)
+                if stage=="critic":
+                    self.checks+=1
+                    if self.checks==1:
+                        result["parts"]["spread"]=6
+                return result
+        channel={"floor":7,"face":{},"formula":{},"examples":{},"playbook":"","display_name":"Survey archive"}
+        with TemporaryDirectory() as tmp, patch.object(media,"source_evidence",record), patch.object(media,"pitch_evidence",return_value={}), patch.object(media,"photo_candidates",images):
+            root=Path(tmp)
+            model=CopyRevision()
+            slug=generate.assemble(root,"rocksfalls",channel,model,[],{})
+            folder=root/"cloud_state/posts/rocksfalls"/slug
+            self.assertEqual(model.checks,2)
+            self.assertIn("preserved",provider.read(folder/"publish.json",{})["title"])
+            self.assertFalse((folder/"photos").exists())
+            self.assertFalse((root/"cloud_state/editor/pending/rocksfalls").exists())
 
     def test_critic_selects_only_verbatim_passage_from_same_card(self):
         s=spec()
