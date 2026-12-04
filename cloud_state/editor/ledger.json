@@ -169,6 +169,22 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-04T22:19:20+00:00",
+      "account": "djtransitionsworlds",
+      "result": "quality_rejected",
+      "reason": "Invalid reference/metric",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3-flash-preview"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -177,6 +193,7 @@
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1796422291.389761,
     "coverededit": 1796422444.14185,
-    "dangerconstruction": 1796422578.457798
+    "dangerconstruction": 1796422578.457798,
+    "djtransitionsworlds": 1796422760.667756
   }
 }
