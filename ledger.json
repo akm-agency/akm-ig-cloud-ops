@@ -1,14 +1,12 @@
 {
   "campaign": "ad-reels-20261205",
-  "lease": {
-    "worker": "2face224a607498193847406c00d1f10",
-    "until": "2026-12-05T01:59:55.108481+02:00"
-  },
+  "lease": null,
   "jobs": {
     "americanfootballfights/590739": {
       "status": "pending",
       "account": "americanfootballfights",
-      "message": 590739
+      "message": 590739,
+      "quota": 0
     },
     "americanfootballfights/590740": {
       "status": "pending",
@@ -48,7 +46,8 @@
     "anesthesiareactiontopeople/590739": {
       "status": "pending",
       "account": "anesthesiareactiontopeople",
-      "message": 590739
+      "message": 590739,
+      "quota": 0
     },
     "anesthesiareactiontopeople/590740": {
       "status": "pending",
@@ -88,7 +87,8 @@
     "basketballmomentsus/590739": {
       "status": "pending",
       "account": "basketballmomentsus",
-      "message": 590739
+      "message": 590739,
+      "quota": 0
     },
     "basketballmomentsus/590740": {
       "status": "pending",
@@ -128,7 +128,8 @@
     "cookskillchief/590739": {
       "status": "pending",
       "account": "cookskillchief",
-      "message": 590739
+      "message": 590739,
+      "quota": 0
     },
     "cookskillchief/590740": {
       "status": "pending",
@@ -168,7 +169,8 @@
     "coverededit/590739": {
       "status": "pending",
       "account": "coverededit",
-      "message": 590739
+      "message": 590739,
+      "quota": 0
     },
     "coverededit/590740": {
       "status": "pending",
@@ -208,7 +210,8 @@
     "dangerconstruction/590739": {
       "status": "pending",
       "account": "dangerconstruction",
-      "message": 590739
+      "message": 590739,
+      "quota": 0
     },
     "dangerconstruction/590740": {
       "status": "pending",
@@ -248,7 +251,8 @@
     "djtransitionsworlds/590739": {
       "status": "pending",
       "account": "djtransitionsworlds",
-      "message": 590739
+      "message": 590739,
+      "quota": 0
     },
     "djtransitionsworlds/590740": {
       "status": "pending",
@@ -288,7 +292,8 @@
     "foodservicecrash/590739": {
       "status": "pending",
       "account": "foodservicecrash",
-      "message": 590739
+      "message": 590739,
+      "quota": 0
     },
     "foodservicecrash/590740": {
       "status": "pending",
@@ -328,7 +333,8 @@
     "monstrousmovies/590739": {
       "status": "pending",
       "account": "monstrousmovies",
-      "message": 590739
+      "message": 590739,
+      "quota": 0
     },
     "monstrousmovies/590740": {
       "status": "pending",
@@ -368,7 +374,8 @@
     "privatehoroscope/590739": {
       "status": "pending",
       "account": "privatehoroscope",
-      "message": 590739
+      "message": 590739,
+      "quota": 0
     },
     "privatehoroscope/590740": {
       "status": "pending",
@@ -408,7 +415,8 @@
     "rockclimbermoments/590739": {
       "status": "pending",
       "account": "rockclimbermoments",
-      "message": 590739
+      "message": 590739,
+      "quota": 0
     },
     "rockclimbermoments/590740": {
       "status": "pending",
@@ -448,7 +456,8 @@
     "rocksfalls/590739": {
       "status": "pending",
       "account": "rocksfalls",
-      "message": 590739
+      "message": 590739,
+      "quota": 0
     },
     "rocksfalls/590740": {
       "status": "pending",
@@ -488,7 +497,8 @@
     "womandrivings/590739": {
       "status": "pending",
       "account": "womandrivings",
-      "message": 590739
+      "message": 590739,
+      "quota": 0
     },
     "womandrivings/590740": {
       "status": "pending",
@@ -528,7 +538,8 @@
     "wrestlingmomentsus/590739": {
       "status": "pending",
       "account": "wrestlingmomentsus",
-      "message": 590739
+      "message": 590739,
+      "quota": 0
     },
     "wrestlingmomentsus/590740": {
       "status": "pending",
@@ -566,5 +577,5 @@
       "message": 590758
     }
   },
-  "updated_cairo": "2026-12-05T01:47:55+02:00"
+  "updated_cairo": "2026-12-05T01:48:48+02:00"
 }
