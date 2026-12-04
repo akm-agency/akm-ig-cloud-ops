@@ -315,6 +315,78 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-04T22:56:55+00:00",
+      "account": "dangerconstruction",
+      "result": "quality_rejected",
+      "pilot_id": "hatteras-lighthouse-choice-20261205",
+      "technical_recovery": true,
+      "title": "The Great Lighthouse Move",
+      "topic": "Cape Hatteras Lighthouse Relocation 1999",
+      "resumed_qa": false,
+      "copy_revised": true,
+      "first_review": {
+        "reason": "Visual QA declined: score 7.20, spread 7, follow 6; Slide 1 claim 'tallest brick tower in America' is not established by the provided source text; Slide 4 claims '100-ton' and '4,800-ton' are not established by the provided source text; Caption claim '4,800 tons' is not established by the provided source text",
+        "parts": {
+          "stop": 8,
+          "spread": 7,
+          "follow": 6,
+          "fit": 9
+        },
+        "worst": "Slide 4: This slide introduces multiple specific technical figures (100-ton jacks, 4,800-ton structure) that are not corroborated by the provided verbatim source passages.",
+        "blocking": [
+          "Slide 1 claim 'tallest brick tower in America' is not established by the provided source text",
+          "Slide 4 claims '100-ton' and '4,800-ton' are not established by the provided source text",
+          "Caption claim '4,800 tons' is not established by the provided source text"
+        ],
+        "cover": "Look for the sign that says lighthouses have the right of way.",
+        "payoff": "The tower ended up half a mile from its original home to stay dry."
+      },
+      "revised_review": {
+        "reason": "Visual QA declined: score 7.20, spread 7, follow 6; Slide 0, as the caption 'lighthouses have the right of way' is a playful interpretation of a sign rather than a hard-hat warning.",
+        "parts": {
+          "stop": 8,
+          "spread": 7,
+          "follow": 6,
+          "fit": 9
+        },
+        "worst": "Slide 0, as the caption 'lighthouses have the right of way' is a playful interpretation of a sign rather than a hard-hat warning.",
+        "blocking": [],
+        "cover": "Look for the sign that says lighthouses have the right of way.",
+        "payoff": "The tower traveled 2,900 feet to a new site where it can stay dry for another century."
+      },
+      "reason": "Visual QA declined: score 7.20, spread 7, follow 6; Slide 0, as the caption 'lighthouses have the right of way' is a playful interpretation of a sign rather than a hard-hat warning.",
+      "models": [
+        {
+          "stage": "writer",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "revision",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -323,7 +395,7 @@
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1796422291.389761,
     "coverededit": 1796422444.14185,
-    "dangerconstruction": 1796424616.4187503,
+    "dangerconstruction": 1796425015.68752,
     "djtransitionsworlds": 1796422760.667756,
     "monstrousmovies": 1796422964.461147,
     "privatehoroscope": 1796423089.6656327,
