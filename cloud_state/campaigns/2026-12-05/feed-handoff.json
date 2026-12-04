@@ -1,0 +1,142 @@
+{
+ "as_of": "2026-12-04T23:51:57.505505+00:00",
+ "operator": "Codex, current Dec 5 workspace",
+ "scope": "Two strong editorial feed carousels per account on December 5. The eight advertising Reels are a separate campaign.",
+ "accounts": [
+  "americanfootballfights",
+  "anesthesiareactiontopeople",
+  "basketballmomentsus",
+  "boysmomentsus",
+  "cookskillchief",
+  "coverededit",
+  "dangerconstruction",
+  "djtransitionsworlds",
+  "foodservicecrash",
+  "insectpanic",
+  "monstrousmovies",
+  "privatehoroscope",
+  "rockclimbermoments",
+  "rocksfalls",
+  "spottedhollywood",
+  "womandrivings",
+  "wrestlingmomentsus"
+ ],
+ "owned_accounts": [
+  "americanfootballfights",
+  "anesthesiareactiontopeople",
+  "basketballmomentsus",
+  "cookskillchief",
+  "coverededit",
+  "dangerconstruction",
+  "djtransitionsworlds",
+  "foodservicecrash",
+  "monstrousmovies",
+  "privatehoroscope",
+  "rockclimbermoments",
+  "rocksfalls",
+  "womandrivings",
+  "wrestlingmomentsus"
+ ],
+ "no_publishing_assignment": [
+  "boysmomentsus",
+  "insectpanic",
+  "spottedhollywood"
+ ],
+ "content_rules": "Owner explicitly approved publishing strong reviewed versions today. No new logins. Inspect literal on-image headline, principal numbers, causality and image identity against archival sources. Require total score, follow and spread each >=7, unique supporting photos, review on the final actual JPEGs. Search 30 days in the same IG account and both review inboxes. Do not publish reviewed-but-stale, rejected, previously published or duplicate home/cloud copies. A draft/approval is not a published receipt. Use an already writable account integration and no human-approved credential changes.",
+ "versions": {
+  "coverededit__cloud-stock-fbb9dfef5bf4340b17ef": {
+   "slot": "2026-12-05 03:05",
+   "cloud_version": "02bc63b00656a69de2f7f0de3581d01c1364b1bbd40c092d1f6358452f9ef6a5",
+   "delivery": {
+    "status": "ready"
+   },
+   "folder": "cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef"
+  },
+  "dangerconstruction__cloud-dec05-st-francis-section-v2": {
+   "slot": "2026-12-05 02:55",
+   "cloud_version": "c1ac0d7d28be1893760b3d94fd3e6add5c5b3444118cff338511241e3aed9aca",
+   "delivery": {},
+   "folder": "cloud_state/posts/dangerconstruction/cloud-dec05-st-francis-section-v2"
+  }
+ },
+ "skip_current_versions": {
+  "ig1202g-323": "Old cover inaccurately erased entire California valley; private inbox unapproved. Revised human edit cloud-dec05-st-francis-section-v2 has new version.",
+  "ig1202g-319": "Historic WWE timeline contains false dates and events.",
+  "ig1202g-324": "Recent fast food menu story substantially duplicates the prior rundown. Contains unsupported legal causality.",
+  "ig1202g-176": "Insect story already published: DgF4bDMjROm.",
+  "ig1202g-312": "Smithsonian freezing reference explicitly describes limited archival use; doesn't substantiate routine whole-uniform freezing.",
+  "ig1202g-90": "Scientific extremes including silverfish living months without moisture unsupported.",
+  "dec05-archive-391": "Former version claimed as proven blue dye plus bile mechanism. Needs corrected finished-version review.",
+  "ig1202g-305": "Historical NBA claim about Shaq causing creation of breakaway rims false. Do not revive."
+ },
+ "already_in_graph": [
+  [
+   60,
+   "privatehoroscope",
+   "17987392427906028",
+   "https://www.instagram.com/p/Dgd5_yFjLJ5/"
+  ],
+  [
+   48,
+   "djtransitionsworlds",
+   "17933158482425932",
+   "https://www.instagram.com/p/Dgd-ltHjGzo/"
+  ],
+  [
+   98,
+   "wrestlingmomentsus",
+   "18123848053968358",
+   "https://www.instagram.com/p/Dgd9PD4ijIu/"
+  ],
+  [
+   58,
+   "monstrousmovies",
+   "18129958243898058",
+   "https://www.instagram.com/p/Dgd737xkSsC/"
+  ],
+  [
+   99,
+   "anesthesiareactiontopeople",
+   "17976026721075699",
+   "https://www.instagram.com/p/Dgd4GQ3oeCf/"
+  ],
+  [
+   39,
+   "basketballmomentsus",
+   "17897620689436925",
+   "https://www.instagram.com/p/Dgd2yHDDT-I/"
+  ],
+  [
+   131,
+   "womandrivings",
+   "18123763729995898",
+   "https://www.instagram.com/p/Dgd03rbGyLs/"
+  ],
+  [
+   11,
+   "coverededit",
+   "18021213248745531",
+   "https://www.instagram.com/p/DgdzB4njKF7/"
+  ],
+  [
+   69,
+   "americanfootballfights",
+   "18123014084082274",
+   "https://www.instagram.com/p/Dgdn_WujYM3/"
+  ],
+  [
+   189,
+   "rocksfalls",
+   "17930203152431915",
+   "https://www.instagram.com/p/DgdxF6GD-9X/"
+  ],
+  [
+   52,
+   "rocksfalls",
+   "17954339118057650",
+   "https://www.instagram.com/p/DgeHKMnJYJA/"
+  ]
+ ],
+ "source_accounts_feed_snapshot": "All 14 owned feeds read for last 31 days; all 3 additional public profiles read through Business Discovery.",
+ "notes": "Do not take all prior candidates marked ready at face value. Seven old display_name fields literally contain None; use verified live name or username on images."
+}
