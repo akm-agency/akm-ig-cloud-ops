@@ -70,7 +70,7 @@ def encoded(images, stage):
     return result
 
 
-def schema(stage):
+def schema(stage, image_count=0):
     string = {"type":"STRING"}
     def obj(**fields):
         return {"type":"OBJECT","properties":fields,"required":list(fields)}
@@ -87,7 +87,9 @@ def schema(stage):
                                       primary_metric={"type":"STRING","enum":["shares_per_1000","follows_per_1000"]},
                                       recipient=string,payoff=string),
                    cards=array(card,minItems=7,maxItems=7))
-    if stage in ("copy_editor","revision"):
+    if stage=="revision":
+        return obj(cards=array(string,minItems=image_count,maxItems=image_count),caption=string)
+    if stage=="copy_editor":
         return obj(cards=array(string,maxItems=9),caption=string)
     if stage == "picture_editor":
         return obj(picks=array({"type":"STRING","nullable":True},minItems=7,maxItems=9))
@@ -118,7 +120,7 @@ class Models:
         parts = [{"text":prompt}] + [{"inlineData":{"mimeType":"image/jpeg","data":b}} for b in images]
         body = {"contents":[{"role":"user","parts":parts}],
                 "generationConfig":{"temperature":0.45 if stage == "writer" else 0.12,
-                                    "responseMimeType":"application/json", "responseSchema":schema(stage),
+                                    "responseMimeType":"application/json", "responseSchema":schema(stage,len(images)),
                                     "maxOutputTokens":9000}}
         errors = []
         incomplete = None

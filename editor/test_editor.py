@@ -136,6 +136,8 @@ class CloudEditorTests(unittest.TestCase):
                 self.checks=0
             def ask(self,stage,prompt,images=()):
                 if stage=="revision":
+                    assert len(images)==len(spec()["cards"])
+                    assert provider.schema(stage,len(images))["properties"]["cards"]["maxItems"]==len(images)
                     self.used.append({"stage":stage,"model":"revision-fixture"})
                     lines=[c["text"] for c in spec()["cards"]]
                     lines[0]="A rare stone preserved the history of the frozen lake."

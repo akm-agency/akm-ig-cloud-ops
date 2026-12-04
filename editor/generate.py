@@ -217,13 +217,14 @@ The first independent mobile reader found these concrete weaknesses: {editorial.
 The previous share/follow estimate was {editorial.compact(review.get("parts"))}. Inspect the attached finished cards:
 the photos and their slide numbers are fixed. Do not introduce a claim or a subject unsupported by that row's
 sources and image. The new draft must improve the actual reading experience. Leave the count and order fixed."""
-    old_slides=sorted((pending/"slides").glob("*.jpg"))
+    old_slides=sorted((pending/"slides").glob("*.jpg"))[:-1]
+    prompt+=f" Return precisely {len(original)} editorial sentences, including cover index 0. The automatic FOLLOW page is excluded."
     fixed=models.ask("revision",prompt,old_slides)
     texts,caption=fixed.get("cards"),fixed.get("caption")
     if not isinstance(texts,list) or any(not isinstance(t,str) for t in texts) or not isinstance(caption,str):
         raise Rejected("Copy revision returned invalid text")
     if len(texts)!=len(original):
-        raise Rejected(f"Copy revision supported {len(texts)} of {len(original)} cards")
+        raise Rejected(f"Copy revision returned {len(texts)} cards; expected {len(original)}")
     if texts==original:
         raise Rejected("Copy revision repeated every previously rejected card")
     texts,caption=editorial.sentence_case(texts,caption,models)
