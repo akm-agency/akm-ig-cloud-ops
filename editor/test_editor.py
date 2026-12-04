@@ -141,6 +141,20 @@ class CloudEditorTests(unittest.TestCase):
         with self.assertRaises(provider.Rejected):
             editorial.grade(editorial.bind_proofs(v,data),data,7)
 
+    def test_missing_photo_searches_alternate_for_that_card_only(self):
+        from unittest.mock import Mock
+        rows=[[{"id":"00-00","url":"u0","hash":0}],[{"id":"01-00","url":"u1","hash":1<<62}]]
+        other={"id":"01-20","url":"u2","hash":(1<<64)-1}
+        model=Mock()
+        model.ask.side_effect=[{"picks":["00-00",None]},{"picks":["00-00","01-20"]}]
+        cards=[{"text":"One cover"},{"text":"Next card"}]
+        with TemporaryDirectory() as tmp, patch.object(media,"photo_candidates",return_value=[other]) as retry, \
+                patch.object(media,"contact"),patch.object(editorial,"pick_prompt",return_value="inspect"):
+            chosen=generate.choose_photos(cards,rows,Path(tmp),model)
+        self.assertEqual([r["id"] for r in chosen],["00-00","01-20"])
+        self.assertEqual(retry.call_args.args[0],(1,cards[1]))
+        self.assertTrue(retry.call_args.kwargs["alternate"])
+
     def test_provider_clock_survives_runs_and_clears_on_recovery(self):
         with TemporaryDirectory() as tmp, patch.object(provider.Models,"gemini",side_effect=provider.Unavailable("HTTP 429")), \
                 patch.object(provider.Models,"fallback",return_value=("reserve",'{"ok":true}')) as reserve:

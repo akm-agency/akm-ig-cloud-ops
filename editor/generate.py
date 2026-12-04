@@ -100,19 +100,45 @@ def seen_titles(channel, posts, attempts):
     return list(dict.fromkeys(rows))
 
 
-def selected(rows, picks):
+def selection(rows, picks):
     ids=picks.get("picks")
     if not isinstance(ids,list) or len(ids)!=len(rows):
         raise Rejected("Incomplete visual selection")
     chosen=[]
     for options,key in zip(rows,ids):
         pick=next((r for r in options if r["id"] == key),None)
-        if not pick:
-            raise Rejected("No suitable documentary frame on a card")
-        if any(old["url"]==pick["url"] or (old["hash"]^pick["hash"]).bit_count()<=6 for old in chosen):
-            raise Rejected("Duplicate photo or crop detected")
+        if pick and any(old and (old["url"]==pick["url"] or (old["hash"]^pick["hash"]).bit_count()<=6) for old in chosen):
+            pick=None
         chosen.append(pick)
     return chosen
+
+
+def selected(rows,picks):
+    chosen=selection(rows,picks)
+    if not all(chosen):
+        raise Rejected("Duplicate photo or missing documentary frame")
+    return chosen
+
+
+def choose_photos(cards,rows,workspace,models):
+    contact=workspace/"photos.jpg"
+    media.contact(rows,contact)
+    reply=models.ask("picture_editor",editorial.pick_prompt(cards,rows),[contact])
+    chosen=selection(rows,reply)
+    missing=[i for i,row in enumerate(chosen) if not row]
+    if not missing:
+        return chosen
+    if len(missing)>3:
+        raise Rejected("Too few suitable documentary frames")
+    # Try the writer's alternate documentary subject for the affected rows only.
+    # Preserve the other verified selections. The final critic still sees every rendered card.
+    for i in missing:
+        rows[i]=media.photo_candidates((i,cards[i]),workspace,alternate=True)
+    for i,row in enumerate(chosen):
+        if row:
+            rows[i]=[row]
+    media.contact(rows,contact)
+    return selected(rows,models.ask("picture_editor",editorial.pick_prompt(cards,rows),[contact]))
 
 
 def prepare(root, account, channel, models, seen, attempt, pending):
@@ -144,9 +170,7 @@ def prepare(root, account, channel, models, seen, attempt, pending):
         editorial.validate(spec,refs,seen)
         with ThreadPoolExecutor(max_workers=3) as pool:
             rows=list(pool.map(lambda item:media.photo_candidates(item,workspace),enumerate(cards)))
-        contact=workspace/"photos.jpg"
-        media.contact(rows,contact)
-        picks=selected(rows,models.ask("picture_editor",editorial.pick_prompt(cards,rows),[contact]))
+        picks=choose_photos(cards,rows,workspace,models)
         originals=[{k:r[k] for k in ("id","title","url","page")} for r in picks]
         slides=media.render(texts,picks,account,channel["display_name"],HERE/"avatars",stage/"slides")
         hashes=[hashlib.sha256(p.read_bytes()).hexdigest() for p in slides]

@@ -137,10 +137,11 @@ def candidate(hit, directory, i, j):
     return {"id":path.stem, "url":url, "page":site, "title":title, "hash":fingerprint(im), "path":path}
 
 
-def photo_candidates(item, directory):
+def photo_candidates(item, directory, alternate=False):
     i, card = item
     choices = []
-    for qnum, query in enumerate(card["image_queries"]):
+    queries=card["image_queries"][1:] if alternate else card["image_queries"]
+    for qnum, query in enumerate(queries,start=2 if alternate else 0):
         hits = search(query, "images").get("images",[])[:8]
         with ThreadPoolExecutor(max_workers=4) as pool:
             found = list(pool.map(lambda pair:candidate(pair[1],directory,i,pair[0]+10*qnum),
