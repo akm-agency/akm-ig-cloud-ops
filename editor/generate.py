@@ -211,9 +211,12 @@ sources and image. The new draft must improve the actual reading experience. Lea
     old_slides=sorted((pending/"slides").glob("*.jpg"))
     fixed=models.ask("revision",prompt,old_slides)
     texts,caption=fixed.get("cards"),fixed.get("caption")
-    if (not isinstance(texts,list) or len(texts)!=len(original) or texts==original
-            or any(not isinstance(t,str) for t in texts) or not isinstance(caption,str)):
-        raise Rejected("Copy revision did not resolve the reader's issues")
+    if not isinstance(texts,list) or any(not isinstance(t,str) for t in texts) or not isinstance(caption,str):
+        raise Rejected("Copy revision returned invalid text")
+    if len(texts)!=len(original):
+        raise Rejected(f"Copy revision supported {len(texts)} of {len(original)} cards")
+    if texts==original:
+        raise Rejected("Copy revision repeated every previously rejected card")
     texts,caption=editorial.sentence_case(texts,caption,models)
     spec={**spec,"caption":caption,"cards":[{**row,"text":text} for row,text in zip(spec["cards"],texts)]}
     reference=spec["editorial_test"]["reference_url"]
@@ -256,7 +259,11 @@ def assemble(root, account, channel, models, seen, attempt):
             try:
                 score=editorial.grade(editorial.bind_proofs(review,evidence),evidence,channel["floor"])
                 break
-            except Rejected:
+            except Rejected as failure:
+                attempt["revised_review" if version!=pending else "first_review"]={
+                    "reason":str(failure)[:360],"parts":review.get("parts"),"worst":str(review.get("worst",""))[:280],
+                    "blocking":(review.get("blocking") or [])[:3],"cover":spec["cards"][0]["text"],
+                    "payoff":spec["cards"][-1]["text"]}
                 checks=review.get("checks") or {}
                 if (version!=pending or not (pending/"photos").is_dir() or
                         any(checks.get(k) is not True for k in ("safe","images_match","niche_fit","readable"))):
