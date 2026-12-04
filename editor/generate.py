@@ -14,7 +14,7 @@ import time
 
 from PIL import Image
 
-from . import editorial, media
+from . import directed, editorial, media
 from .provider import Models, Rejected, Unavailable, read, save
 
 
@@ -156,7 +156,7 @@ def choose_photos(cards,rows,workspace,models):
     return selected(rows,models.ask("picture_editor",editorial.pick_prompt(cards,rows),[contact]))
 
 
-def prepare(root, account, channel, models, seen, attempt, pending):
+def research_pitches(account,channel,models,seen):
     pitches=models.ask("research_editor",editorial.pitch_prompt(account,channel,seen)).get("pitches")
     fields=("query","image_query","tension","payoff","cover_photo")
     if (not isinstance(pitches,list) or len(pitches)!=2 or
@@ -167,7 +167,26 @@ def prepare(root, account, channel, models, seen, attempt, pending):
     research=[row for row in research if row["available_photo_subjects"]]
     if not research:
         raise Rejected("Neither pitch has a findable real cover photograph")
+    return research
+
+
+def prepare(root, account, channel, models, seen, attempt, pending):
+    brief=read(HERE/"directed.json",{}) if attempt.get("pilot_id") else {}
+    if brief:
+        if brief.get("account")!=account or brief["id"]!=attempt["pilot_id"]:
+            raise Rejected("The assigned brief changed after reservation")
+        with ThreadPoolExecutor(max_workers=3) as pool:
+            verified=list(pool.map(directed.evidence,enumerate(brief["cards"])))
+        research=[{"slide":0,"editorial_assignment":brief["assignment"],"topic":brief["topic"],
+                   "approved_storyboard":[{"row":i,"editorial_direction":card["direction"],"photo_captions":
+                                          [x["title"] for x in card["photos"]]} for i,card in enumerate(brief["cards"])],
+                   "available_photo_subjects":brief["cards"][0]["photos"],"sources":verified}]
+        channel={**channel,"examples":{"historical_examples":[brief["reference"]]}}
+    else:
+        research=research_pitches(account,channel,models,seen)
     prompt,refs=editorial.writer_prompt(account,channel,seen,research)
+    if brief:
+        prompt+="\nThis is a directed assignment. Cover and six body cards must exactly follow the seven numbered storyboard rows in order. Use the real audience choice and the photographed consequence. Your role is to WRITE the finished English copy."
     spec=editorial.validate(models.ask("writer",prompt),refs,seen)
     picked=next((row for row in research if row["slide"]==spec.get("research_id")),None)
     if not picked:
@@ -180,8 +199,17 @@ def prepare(root, account, channel, models, seen, attempt, pending):
         stage=workspace/"approved_material"
         stage.mkdir()
         cards=spec["cards"]
-        with ThreadPoolExecutor(max_workers=4) as pool:
-            evidence=list(pool.map(media.source_evidence,enumerate(cards)))
+        if brief:
+            if len(cards)!=len(brief["cards"]):
+                raise Rejected("Writer changed the assigned storyboard length")
+            evidence=verified
+            spec["assignment"]=brief["assignment"]
+            for card,direction in zip(cards,brief["cards"]):
+                card["fact_query"]=direction["fact_query"]
+                card["editorial_direction"]=direction["direction"]
+        else:
+            with ThreadPoolExecutor(max_workers=4) as pool:
+                evidence=list(pool.map(media.source_evidence,enumerate(cards)))
         grounded=models.ask("copy_editor",editorial.grounded_prompt(spec,evidence))
         texts=grounded.get("cards")
         if not isinstance(texts,list) or len(texts)!=len(cards):
@@ -193,8 +221,16 @@ def prepare(root, account, channel, models, seen, attempt, pending):
             c["text"]=t
         editorial.validate(spec,refs,seen)
         with ThreadPoolExecutor(max_workers=3) as pool:
-            rows=list(pool.map(lambda item:media.photo_candidates(item,workspace),enumerate(cards)))
-        picks=choose_photos(cards,rows,workspace,models)
+            if brief:
+                rows=list(pool.map(lambda item:directed.photos(item,workspace),enumerate(brief["cards"])))
+            else:
+                rows=list(pool.map(lambda item:media.photo_candidates(item,workspace),enumerate(cards)))
+        if brief:
+            sheet=workspace/"archival-photos.jpg"
+            media.contact(rows,sheet)
+            picks=selected(rows,models.ask("picture_editor",editorial.pick_prompt(cards,rows),[sheet]))
+        else:
+            picks=choose_photos(cards,rows,workspace,models)
         originals=[{k:r[k] for k in ("id","title","url","page")} for r in picks]
         slides=media.render(texts,picks,account,channel["display_name"],HERE/"avatars",stage/"slides")
         (stage/"photos").mkdir()
@@ -202,6 +238,7 @@ def prepare(root, account, channel, models, seen, attempt, pending):
             shutil.copyfile(pick["path"],stage/"photos"/f"{i:02d}.jpg")
         hashes=[hashlib.sha256(p.read_bytes()).hexdigest() for p in slides]
         save(stage/"editorial.json",{"spec":spec,"sources":evidence,"research":research,"photos":originals,"models":models.used,
+                                     "pilot_id":attempt.get("pilot_id"),"pilot_reference":brief.get("reference"),
                                      "slide_sha256":hashes,"prepared_at":now().isoformat()})
         pending.parent.mkdir(parents=True,exist_ok=True)
         stage.rename(pending)
@@ -260,6 +297,8 @@ def assemble(root, account, channel, models, seen, attempt):
         while True:
             record=read(version/"editorial.json",{})
             spec,evidence,originals=record["spec"],record["sources"],record["photos"]
+            if record.get("pilot_reference"):
+                channel={**channel,"examples":{"historical_examples":[record["pilot_reference"]]}}
             slides=sorted((version/"slides").glob("*.jpg"))
             hashes=[hashlib.sha256(p.read_bytes()).hexdigest() for p in slides]
             attempt.update(title=spec["title"],topic=spec["topic"],resumed_qa=resumed,copy_revised=version!=pending)
@@ -342,18 +381,23 @@ def run(args):
             return 0
         completed=0
         measured=read(root/"cloud_state/metrics/checkpoints.json",[])
+        assignment=read(HERE/"directed.json",{})
         for _ in range(args.limit):
             if sum(r["at"].startswith(today) for r in ledger["attempts"])>=args.daily_cap:
                 print("Daily attempt limit reached")
                 break
             pending={a:channels[a] for a in channels if (directory/"pending"/a/"editorial.json").is_file()}
-            account=choose(pending,inventories,ledger,args.target) or choose(channels,inventories,ledger,args.target)
+            use_brief=bool(assignment) and directed.can_assign(assignment,ledger,channels,inventories,args.target,now().isoformat()) and assignment["account"] not in pending
+            account=assignment["account"] if use_brief else (choose(pending,inventories,ledger,args.target) or choose(channels,inventories,ledger,args.target))
             if not account:
                 print("Reviewed stock target reached")
                 break
             prior=[r for r in ledger["attempts"] if r["account"]==account]
             seen=seen_titles(channels[account],inventories[account],prior)
             attempt={"at":now().isoformat(timespec="seconds"),"account":account,"result":"started"}
+            if use_brief:
+                attempt["pilot_id"]=assignment["id"]
+                ledger.setdefault("directed_attempts",{})[assignment["id"]]=attempt["at"]
             ledger["attempts"].append(attempt)
             ledger["last_attempt"][account]=time.time()
             save(path,ledger)

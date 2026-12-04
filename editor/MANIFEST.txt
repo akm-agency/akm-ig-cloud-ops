@@ -1,5 +1,7 @@
 editor/__init__.py
 editor/editorial.py
+editor/directed.py
+editor/directed.json
 editor/generate.py
 editor/media.py
 editor/provider.py

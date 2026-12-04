@@ -11,7 +11,7 @@ from unittest.mock import patch
 
 from PIL import Image
 
-from . import editorial, generate, media, provider
+from . import directed, editorial, generate, media, provider
 
 
 def spec():
@@ -265,6 +265,16 @@ class CloudEditorTests(unittest.TestCase):
         rows=editorial.measured_winners(channel)
         self.assertEqual([r["url"] for r in rows],["c","a"])
         self.assertEqual(rows[0]["follows_per_1000"],30)
+
+    def test_directed_brief_is_reserved_exactly_once_under_normal_stock_limit(self):
+        brief={"id":"archival-test","account":"rocksfalls","expires_at":"2026-12-07T00:00:00+00:00"}
+        channels={"rocksfalls":{}}
+        stocks={"rocksfalls":[]}
+        current="2026-12-04T23:00:00+00:00"
+        self.assertTrue(directed.can_assign(brief,{},channels,stocks,10,current))
+        self.assertFalse(directed.can_assign(brief,{"directed_attempts":{"archival-test":current}},channels,stocks,10,current))
+        self.assertFalse(directed.can_assign(brief,{},channels,{"rocksfalls":[{"status":"ready"}]},1,current))
+        self.assertFalse(directed.can_assign(brief,{},channels,stocks,10,"2026-12-08T00:00:00+00:00"))
 
     def test_measured_feedback_only_for_identified_like_for_like_posts(self):
         channel={"examples":{"historical_examples":[],"recent_tests":[]}}

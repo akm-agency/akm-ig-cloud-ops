@@ -230,6 +230,8 @@ def evidence_passages(evidence):
     passages={}
     for row in evidence:
         for j,result in enumerate(row["results"]):
+            if result.get("contiguous_archive_passage"):
+                passages[f"{row['slide']}.{j}.archive"]={"slide":row["slide"],"url":result["url"],"quote":result["snippet"]}
             segments=re.split(r"(?<=[.!?])\s+(?=[A-Z0-9“\"])|\n+",result["snippet"])
             for k,segment in enumerate(segments):
                 quote=segment.strip()[:650]
