@@ -64,9 +64,9 @@ Do not build the carousel around a single scarce photograph. Plan a cover and si
 story for a newcomer, supply a concrete detail on every card, and earn the reveal before the branded closing page.
 Use no more factual details than independent evidence can support. Caption adds context without unsupported extra claims,
 opens with a strong fresh line, no CTA required. For non-factual niches build around verifiable cultural history.
-Choose a measured reference from {compact(references)} or empty if none. Return:
+Choose a measured reference by integer ID from {compact(dict(enumerate(references,1)))}. Use 0 only if the list is empty. Return:
 {{"title":"short descriptive title","topic":"specific event/subject and date","caption":"English caption",
- "editorial_test":{{"reference_url":"","primary_metric":"shares_per_1000 or follows_per_1000","recipient":"specific person","payoff":"specific visible payoff"}},
+ "editorial_test":{{"reference_id":1,"primary_metric":"shares_per_1000","recipient":"specific person","payoff":"specific visible payoff"}},
  "cards":[{{"text":"20–145 characters, visible cover sentence","fact_query":"short precise Google query for the fact",
  "image_queries":["specific photo keywords","different visual view or documentary source for this card"]}}, ...six body cards]}}"""
     return prompt, references
@@ -113,8 +113,15 @@ def validate(spec, refs, seen):
     test = spec.get("editorial_test")
     if not isinstance(cards,list) or not 7<=len(cards)<=9 or not isinstance(test,dict):
         raise Rejected("Incomplete story or editorial hypothesis")
-    if test.get("reference_url") not in (refs or [""]) or test.get("primary_metric") not in ("shares_per_1000","follows_per_1000"):
-        raise Rejected("Invalid reference/metric")
+    if "reference_id" in test and "reference_url" not in test:
+        idx=test.get("reference_id")
+        if type(idx) is not int or (refs and not 1<=idx<=len(refs)) or (not refs and idx!=0):
+            raise Rejected("Reference ID outside this channel's measured examples")
+        test["reference_url"]=refs[idx-1] if refs else ""
+    if test.get("reference_url") not in (refs or [""]):
+        raise Rejected("Reference is not a measured post on this channel")
+    if test.get("primary_metric") not in ("shares_per_1000","follows_per_1000"):
+        raise Rejected("Unexpected editorial test metric")
     for k in ("recipient","payoff"):
         string(test,k,12,500)
     if re.search(r"subscribe to\s*(?:→|@)|^subscribe\b|(?:#\w+\s*){3}",spec["caption"],re.I):

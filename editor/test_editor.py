@@ -243,6 +243,17 @@ class CloudEditorTests(unittest.TestCase):
         with self.assertRaisesRegex(provider.Rejected,"Duplicate photo"):
             generate.selected([[row],[row]],{"picks":["x","x"]})
 
+    def test_measured_reference_index_binds_exact_channel_url(self):
+        story=spec()
+        story["editorial_test"].pop("reference_url")
+        story["editorial_test"]["reference_id"]=1
+        result=editorial.validate(story,["https://www.instagram.com/p/study/"],[])
+        self.assertEqual(result["editorial_test"]["reference_url"],"https://www.instagram.com/p/study/")
+        result["editorial_test"].pop("reference_url")
+        result["editorial_test"]["reference_id"]=99
+        with self.assertRaises(provider.Rejected):
+            editorial.validate(result,["https://www.instagram.com/p/study/"],[])
+
     def test_measured_feedback_only_for_identified_like_for_like_posts(self):
         channel={"examples":{"historical_examples":[],"recent_tests":[]}}
         posts=[{"title":"A lake left a clue in the rock","permalink":"https://www.instagram.com/p/abcdef/"}]

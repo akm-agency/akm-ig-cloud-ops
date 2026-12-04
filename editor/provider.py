@@ -83,7 +83,9 @@ def schema(stage):
     if stage == "writer":
         card = obj(text=string, fact_query=string, image_queries=array(string,minItems=2,maxItems=2))
         return obj(title=string,topic=string,caption=string,
-                   editorial_test=obj(reference_url=string,primary_metric=string,recipient=string,payoff=string),
+                   editorial_test=obj(reference_id={"type":"INTEGER"},
+                                      primary_metric={"type":"STRING","enum":["shares_per_1000","follows_per_1000"]},
+                                      recipient=string,payoff=string),
                    cards=array(card,minItems=7,maxItems=7))
     if stage in ("copy_editor","revision"):
         return obj(cards=array(string,maxItems=9),caption=string)
