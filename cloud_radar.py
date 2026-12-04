@@ -2,6 +2,7 @@
 import hashlib
 import json
 import os
+import re
 from pathlib import Path
 import subprocess
 import sys
@@ -14,7 +15,7 @@ import requests
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0,str(ROOT / "publisher"))
 import runner
-from transport import Radar
+from transport import Radar, unseal
 
 SITE = "https://akm-cloud-clock.divineguild.chatgpt.site"
 
@@ -74,7 +75,23 @@ class SiteRadar(Radar):
             digest = hashlib.sha256(data).hexdigest()
             if path == "cards.enc":
                 self.request("PUT",f"snapshots/{digest}.enc",data=data).raise_for_status()
-            self.request("PUT",path,data=data).raise_for_status()
+                self.request("PUT",path,data=data).raise_for_status()
+            else:
+                match = re.fullmatch(r"frames/[a-z0-9_.]{1,30}__cloud-[a-z0-9-]{1,96}/([a-f0-9]{64})\.enc",path)
+                if not match or hashlib.sha256(unseal(data,self.key)).hexdigest() != match[1]:
+                    raise ValueError("Reviewed frame does not match its immutable path")
+                saved = self.request("PUT",path,data=data)
+                if saved.status_code == 409 and saved.json().get("error") == "object_conflict":
+                    # An earlier run may have uploaded the identical JPEG with another
+                    # nonce before it could commit the manifest. Keep its ciphertext.
+                    existing = self.request("GET",path)
+                    existing.raise_for_status()
+                    data = existing.content
+                    if hashlib.sha256(unseal(data,self.key)).hexdigest() != match[1]:
+                        raise ValueError("An existing immutable frame has a different plaintext digest")
+                    digest = hashlib.sha256(data).hexdigest()
+                else:
+                    saved.raise_for_status()
             return path,{"path":path,"sha256":digest,"bytes":len(data)}
         with ThreadPoolExecutor(max_workers=5) as pool:
             files = dict(pool.map(send,changes.items()))
