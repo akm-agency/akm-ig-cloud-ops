@@ -28,30 +28,6 @@
 
     chiefchefskills__cloud-stock-eced56f0e8153dac9c6c@928263ae1c2347bca6c0411f7f099148051c7fa4514536c86ad2c7b2d3f00c04.12b23c19caf8993b4d21714e
 
-### @coverededit · THE 1888 DRIVE THAT SAVED MERCEDES-BENZ
-
-Исходный балл критика **8.1** · балл очереди **8.1** · API
-
-[Обложка](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/01.jpg) · [2](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/02.jpg) · [3](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/03.jpg) · [4](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/04.jpg) · [5](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/05.jpg) · [6](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/06.jpg) · [7](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/07.jpg) · [8](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/08.jpg) · [9](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/09.jpg)
-
-**Подпись**
-
-    Karl Benz built the first patented automobile in 1886, yet nobody wanted to buy it.
-    
-    In August 1888, his wife Bertha decided to prove the machine worked. Without telling Karl, she woke her two sons before sunrise, rolled the Benz Patent-Motorwagen Model 3 out of the workshop in Mannheim, and drove 106 kilometers to Pforzheim.
-    
-    There were no gas stations, paved highways, or repair shops. She refueled with cleaning solvent at a town pharmacy, unclogged a fuel pipe with a hatpin, insulated a sparking wire with her garter, and had a local shoemaker nail leather onto the wooden brakes.
-    
-    Her drive turned an ignored invention into a commercial reality.
-    
-    Would you have trusted a brand-new machine on a 100-kilometer trip with zero mechanics around?
-    
-    Follow → @coverededit
-
-**Код версии для формы решения**
-
-    coverededit__cloud-stock-fbb9dfef5bf4340b17ef@02bc63b00656a69de2f7f0de3581d01c1364b1bbd40c092d1f6358452f9ef6a5.07474d06cc03cd7ede2b9a88
-
 ### @dangerworksplanet · 6 CULT HORROR SETS THAT WERE ACTUALLY CURSED
 
 Исходный балл критика **8.0** · балл очереди **8.0** · ручная публикация
@@ -195,6 +171,30 @@
     wrestlingmomentsus__cloud-stock-08d1ff32331b35649e6a@9544daef1e98172735a41fd04c87fe58e27c1bc4baf7d030631a5c245f95fcda.8dad25476b3775e60c0e41f5
 
 ## Одобрены
+
+### @coverededit · THE 1888 DRIVE THAT SAVED MERCEDES-BENZ
+
+Исходный балл критика **8.1** · балл очереди **8.1** · API · 2026-12-05 03:05 МСК
+
+[Обложка](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/01.jpg) · [2](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/02.jpg) · [3](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/03.jpg) · [4](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/04.jpg) · [5](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/05.jpg) · [6](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/06.jpg) · [7](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/07.jpg) · [8](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/08.jpg) · [9](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/09.jpg)
+
+**Подпись**
+
+    Karl Benz built the first patented automobile in 1886, yet nobody wanted to buy it.
+    
+    In August 1888, his wife Bertha decided to prove the machine worked. Without telling Karl, she woke her two sons before sunrise, rolled the Benz Patent-Motorwagen Model 3 out of the workshop in Mannheim, and drove 106 kilometers to Pforzheim.
+    
+    There were no gas stations, paved highways, or repair shops. She refueled with cleaning solvent at a town pharmacy, unclogged a fuel pipe with a hatpin, insulated a sparking wire with her garter, and had a local shoemaker nail leather onto the wooden brakes.
+    
+    Her drive turned an ignored invention into a commercial reality.
+    
+    Would you have trusted a brand-new machine on a 100-kilometer trip with zero mechanics around?
+    
+    Follow → @coverededit
+
+**Код версии для формы решения**
+
+    coverededit__cloud-stock-fbb9dfef5bf4340b17ef@02bc63b00656a69de2f7f0de3581d01c1364b1bbd40c092d1f6358452f9ef6a5.07474d06cc03cd7ede2b9a88
 
 ### @dangerconstruction · 6 DEADLY FLAWS THAT DOOMED ST. FRANCIS DAM
 
