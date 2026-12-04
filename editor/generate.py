@@ -161,7 +161,7 @@ def prepare(root, account, channel, models, seen, attempt, pending):
     if not isinstance(queries,list) or len(queries)!=2 or any(not isinstance(q,str) or not 8<=len(q)<=210 for q in queries):
         raise Rejected("No grounded story pitches")
     with ThreadPoolExecutor(max_workers=2) as pool:
-        research=list(pool.map(media.source_evidence,enumerate({"fact_query":q} for q in queries)))
+        research=list(pool.map(media.pitch_evidence,enumerate(queries)))
     prompt,refs=editorial.writer_prompt(account,channel,seen,research)
     spec=editorial.validate(models.ask("writer",prompt),refs,seen)
     attempt.update(title=spec["title"], topic=spec["topic"])

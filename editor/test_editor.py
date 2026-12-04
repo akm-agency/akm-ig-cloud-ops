@@ -88,7 +88,7 @@ def images(item,directory):
 class CloudEditorTests(unittest.TestCase):
     def test_render_verify_admit_and_reject(self):
         channel={"floor":7,"face":{},"formula":{},"examples":{},"playbook":"","display_name":"Survey archive"}
-        with TemporaryDirectory() as temp, patch.object(media,"source_evidence",record), patch.object(media,"photo_candidates",images):
+        with TemporaryDirectory() as temp, patch.object(media,"source_evidence",record), patch.object(media,"pitch_evidence",return_value={}), patch.object(media,"photo_candidates",images):
             root=Path(temp)
             with self.assertRaisesRegex(provider.Rejected,"Visual QA declined"):
                 generate.assemble(root,"rocksfalls",channel,SmokeModels(True),[],{})
@@ -179,7 +179,7 @@ class CloudEditorTests(unittest.TestCase):
                 if stage=="critic":
                     raise provider.Unavailable("transient vision failure")
                 return super().ask(stage,prompt,images)
-        with TemporaryDirectory() as tmp, patch.object(media,"source_evidence",record), patch.object(media,"photo_candidates",images):
+        with TemporaryDirectory() as tmp, patch.object(media,"source_evidence",record), patch.object(media,"pitch_evidence",return_value={}), patch.object(media,"photo_candidates",images):
             root=Path(tmp)
             with self.assertRaises(provider.Unavailable):
                 generate.assemble(root,"rocksfalls",channel,Outage(),[],{})

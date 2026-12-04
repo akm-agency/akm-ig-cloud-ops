@@ -30,9 +30,10 @@ def context(channel):
 
 def pitch_prompt(account,channel,seen):
     return f"""{RULES}
-Before writing, identify two DIFFERENT real, named, archival stories for @{account} with ample photos.
-Prefer a documented episode, physical artifact, film production, old game, discovery, or cultural practice with
-a surprising ending. A list concept must already be documented by an authoritative compilation. Do not
+Before writing, identify two DIFFERENT real, named, richly photographed stories for @{account}. Prefer
+events since 1995 with multiple openly accessible public or official photographs: a gallery, an investigation,
+a documented film production, sports broadcast, discovery, conservation project, or museum exhibit with a surprising
+ending. Select older stories only where there is a genuinely extensive archive of photographs. A list concept must already be documented by an authoritative compilation. Do not
 invent bans, riots, outcomes or a category to fit a list headline. Each query must identify the real subject,
 institution/person and date where known. Prefer a primary archive or specialist publication.
 Channel promise: {compact(channel["face"])}. Recent subjects to avoid: {compact(seen[-100:])}.
@@ -46,7 +47,9 @@ def writer_prompt(account, channel, seen, research=()):
     prompt = f"""{RULES}
 Create an original, visually reportable carousel for @{account}. Current page context: {compact(context(channel))}
 Avoid these previous stories, including renamed versions of the same incident: {compact(seen[-160:])}
-Choose a story actually substantiated by the following research. Build the hook, progression and payoff out of
+Choose a story actually substantiated by the following research AND its available visual subjects. Use the supplied
+real image results to plan seven different visual subjects that are visibly available on the web; for each card
+record precise Google Images search terms based on the actual photo title, subject, and originating site. Build the hook, progression and payoff out of
 specific documented material in these references. Prefer a photo essay on one unusual episode over a list of largely
 unrelated games/incidents. Do not invent a headline promising bans, suspended games or similar dramatic outcomes;
 every instance of the promised outcome must be explicitly documented. If none can support a factual story return
