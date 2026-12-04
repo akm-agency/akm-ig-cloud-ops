@@ -33,7 +33,10 @@ def pitch_prompt(account,channel,seen):
 Before writing, identify two DIFFERENT real, named, richly photographed stories for @{account}. Prefer
 events since 1995 with multiple openly accessible public or official photographs: a gallery, an investigation,
 a documented film production, sports broadcast, discovery, conservation project, or museum exhibit with a surprising
-ending. Select older stories only where there is a genuinely extensive archive of photographs. A list concept must already be documented by an authoritative compilation. Do not
+ending. Each pitch must identify a documented reversal and its concrete consequence: what the people involved initially
+expected, what actually happened, and why a specific group would tell their friends. Find an incident, intervention,
+mistaken assumption or turned decision with an observed outcome. A general tour or institutional history rarely earns
+shares. Select older stories only where there is a genuinely extensive archive of photographs. A list concept must already be documented by an authoritative compilation. Do not
 invent bans, riots, outcomes or a category to fit a list headline. Each query must identify the real subject,
 institution/person and date where known. Prefer a primary archive or specialist publication.
 Channel promise: {compact(channel["face"])}. Recent subjects to avoid: {compact(seen[-100:])}.
@@ -133,7 +136,11 @@ def validate(spec, refs, seen):
 
 def grounded_prompt(spec,evidence):
     return f"""{RULES}
-You are the copy editor before design. Tighten and fact-check this draft using only independently retrieved source evidence.
+You are the growth and fact editor before design. Tighten and fact-check this draft using only independently retrieved
+source evidence. Find the documented contradiction that makes a specific reader immediately think of someone to send
+this to. Put its concrete stakes in the first sentence. Build to the decisive, source-backed consequence on a later
+card and close the loop on the last card. A chronological museum tour, archive dates and "this changed everything"
+will score below seven. Make the proposed recipient and payoff visible in the actual words.
 Preserve the central theme, narrative payoff, and number/order of cards. Use polished standard US English, sentence
 case, conventional punctuation, and correct capitalization of names, cities, institutions and acronyms. For each card (including cover 0) write one
 verifiable thought supported by a verbatim passage from that numbered card's sources. Simplify or remove details with
