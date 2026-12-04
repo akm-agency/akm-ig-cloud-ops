@@ -1,0 +1,29 @@
+{
+  "account": "dangerconstruction",
+  "id": "cloud-dec05-st-francis-section-v2",
+  "title": "This wall stood after the St. Francis Dam broke. Its flood reached the Pacific.",
+  "topic": "The surviving center section at St. Francis Dam",
+  "caption": "The center section in the first photograph was still standing when the reservoir was gone. A surviving wall can make a dam failure look local. In March 1928, the flood from the St. Francis Dam crossed 54 miles to the Pacific. The drawing shows one detail engineers later revisited: the dam had gained 20 feet of height during construction, with little change to the width of its base. Which would you look at first in the archive: the surviving wall, or the cross-section?",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg"
+  ],
+  "slide_sha256": [
+    "e26e2ff6f044fe63d0723242b12b0de8f8102eba4e316bcdc489223bcd1b13fa",
+    "b5962f9fd1a44641e3dcb0e17d9914ba4d18e2b9ecc92cf368bf823dfc572b1d",
+    "4eec85ea184d871f21bb3072c0138ec05b9d0f0cfb0f4462c20f304639c8dcc3",
+    "a9e002bc2329e94a78ce9fa091b87e77db426037a76cfb89ac10eae871f95938",
+    "2f03195aa1869ef430e447ce68e8281001df1f0ff0a0e6b5e993be3e1e06865b",
+    "3688775b7ba3bceb47433296c53b443e6ae1d1420fdcb94419724524002cc050",
+    "316f26430927ad123a7e81a92f0836bda2263c61776144a5a0129c986d9dcd0e"
+  ],
+  "score": 7.5,
+  "status": "ready",
+  "requires_approval": true,
+  "created_at": "2026-12-04T23:48:18.190571+00:00"
+}

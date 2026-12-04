@@ -1,0 +1,153 @@
+{
+  "spec": {
+    "title": "This wall stood after the St. Francis Dam broke. Its flood reached the Pacific.",
+    "topic": "The surviving center section at St. Francis Dam",
+    "caption": "The center section in the first photograph was still standing when the reservoir was gone. A surviving wall can make a dam failure look local. In March 1928, the flood from the St. Francis Dam crossed 54 miles to the Pacific. The drawing shows one detail engineers later revisited: the dam had gained 20 feet of height during construction, with little change to the width of its base. Which would you look at first in the archive: the surviving wall, or the cross-section?",
+    "cards": [
+      {
+        "text": "This wall stood after the St. Francis Dam broke. Its flood reached the Pacific."
+      },
+      {
+        "text": "William Mulholland had brought water to Los Angeles. Now his department needed somewhere to store it."
+      },
+      {
+        "text": "During construction, the dam grew 20 feet taller. Its base stayed almost the same width."
+      },
+      {
+        "text": "On March 12, 1928, it failed just before midnight. Roughly 12 billion gallons rushed down the canyon."
+      },
+      {
+        "text": "The water traveled 54 miles to the ocean, flooding nearly a dozen towns. More than 400 people died."
+      },
+      {
+        "text": "At the inquest, the Los Angeles Times recorded Mulholland saying, “On an occasion like this I envy the dead.”"
+      }
+    ],
+    "editorial_test": {
+      "recipient": "A civil engineer or local Californian who recognizes the remains, but has never seen the cross-section.",
+      "payoff": "The base width and height changed differently; an intact wall stands above the empty reservoir.",
+      "primary_metric": "shares_per_1000"
+    }
+  },
+  "sources": [
+    {
+      "slide": 0,
+      "results": [
+        {
+          "title": "Santa Clarita Valley Historical Society",
+          "url": "https://scvhistory.com/scvhistory/lw2944.htm",
+          "snippet": "Ruins of St. Francis Dam (Wing Dyke & Tombstone); View Into Reservoir",
+          "contiguous_archive_passage": true
+        },
+        {
+          "title": "Angeles National Forest",
+          "url": "https://www.nfwf.org/sites/default/files/2021-01/ANF_StFrancisInfo_0.pdf",
+          "snippet": "Just before midnight, 12 billion gallons of water burst through the dam and roared down the canyon, flooding nearly a dozen towns as the water made its way 54 miles to the Pacific Ocean.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 1,
+      "results": [
+        {
+          "title": "The Homestead Museum",
+          "url": "https://homesteadmuseum.blog/2021/03/21/the-only-ones-i-envy-are-those-that-are-dead-a-press-photo-of-william-mulholland-at-the-st-francis-dam-disaster-coroners-inquest-21-march-1928/",
+          "snippet": "built in San Francisquito Canyon north of modern Santa Clarita, which was a 205-foot high concrete structure construcuted as part of a plan to impound more water for a burgeoning Los Angeles",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "results": [
+        {
+          "title": "J. David Rogers, engineering reconstruction",
+          "url": "https://web.mst.edu/rogersda/temp/St%20Francis%20Dam%20failure/A%20Man-A%20Dam-A%20Disaster-1995-Rogers.pdf",
+          "snippet": "The dam had now been raised 20 vertical feet, or 11 percent of its original 175 foot height, without any substantive widening of the dam's base width.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "results": [
+        {
+          "title": "US Geological Survey",
+          "url": "https://www.usgs.gov/media/images/st-francis-dam-disaster",
+          "snippet": "The disaster happened when the dam collapsed, sending approximately 12.4 billion gallons of water rushing down the canyon.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "title": "Angeles National Forest",
+          "url": "https://www.nfwf.org/sites/default/files/2021-01/ANF_StFrancisInfo_0.pdf",
+          "snippet": "Just before midnight, 12 billion gallons of water burst through the dam and roared down the canyon, flooding nearly a dozen towns as the water made its way 54 miles to the Pacific Ocean.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "results": [
+        {
+          "title": "US Forest Service, Angeles National Forest",
+          "url": "https://www.nfwf.org/sites/default/files/2021-01/ANF_StFrancisInfo_0.pdf",
+          "snippet": "flooding nearly a dozen towns as the water made its way 54 miles to the Pacific Ocean. The disaster killed more than 400 people.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "results": [
+        {
+          "title": "The Homestead Museum, report from the Los Angeles Times",
+          "url": "https://homesteadmuseum.blog/2021/03/21/the-only-ones-i-envy-are-those-that-are-dead-a-press-photo-of-william-mulholland-at-the-st-francis-dam-disaster-coroners-inquest-21-march-1928/",
+          "snippet": "the Los Angeles Times printed his comment as “on an occasion like this I envy the dead.”",
+          "contiguous_archive_passage": true
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "0",
+      "title": "SCVHistory.com LW2944 | San Francisquito Canyon | Ruins of St. Francis Dam  (Wing Dyke & Tombstone); View Into Reservoir",
+      "page": "https://scvhistory.com/scvhistory/lw2944.htm"
+    },
+    {
+      "id": "2",
+      "title": "Lessons Learned: Mulholland's Fatal Dam | The Huntington",
+      "page": "https://www.huntington.org/watch-read-listen/frontiers/lessons-learned-mulhollands-fatal-dam"
+    },
+    {
+      "id": "3",
+      "title": "Figure 1 from Who Designed the Ill-Fated St. Francis Dam? | Semantic Scholar",
+      "page": "https://www.semanticscholar.org/paper/Who-Designed-the-Ill-Fated-St.-Francis-Dam-Dam-Rogers/00ed2b8233f5db988a7842124512508290131e57/figure/0"
+    },
+    {
+      "id": "1",
+      "title": "St Francis Dam Disaster | U.S. Geological Survey",
+      "page": "https://www.usgs.gov/media/images/st-francis-dam-disaster"
+    },
+    {
+      "id": "5",
+      "title": "Flooded Santa Clara River following the failure of the Saint Francis Dam, Santa  Clara River Valley (Calif.), 1928 — Calisphere",
+      "page": "https://calisphere.org/item/ark:/21198/zz002dcsd9/"
+    },
+    {
+      "id": "6",
+      "title": "“The Only Ones I Envy Are Those That Are Dead”: A Press Photo of William  Mulholland at the St. Francis Dam Disaster Coroner's Inquest, 21 March 1928  -The Homestead Blog",
+      "page": "https://homesteadmuseum.blog/2021/03/21/the-only-ones-i-envy-are-those-that-are-dead-a-press-photo-of-william-mulholland-at-the-st-francis-dam-disaster-coroners-inquest-21-march-1928/"
+    }
+  ],
+  "slide_sha256": [
+    "e26e2ff6f044fe63d0723242b12b0de8f8102eba4e316bcdc489223bcd1b13fa",
+    "b5962f9fd1a44641e3dcb0e17d9914ba4d18e2b9ecc92cf368bf823dfc572b1d",
+    "4eec85ea184d871f21bb3072c0138ec05b9d0f0cfb0f4462c20f304639c8dcc3",
+    "a9e002bc2329e94a78ce9fa091b87e77db426037a76cfb89ac10eae871f95938",
+    "2f03195aa1869ef430e447ce68e8281001df1f0ff0a0e6b5e993be3e1e06865b",
+    "3688775b7ba3bceb47433296c53b443e6ae1d1420fdcb94419724524002cc050",
+    "316f26430927ad123a7e81a92f0836bda2263c61776144a5a0129c986d9dcd0e"
+  ]
+}

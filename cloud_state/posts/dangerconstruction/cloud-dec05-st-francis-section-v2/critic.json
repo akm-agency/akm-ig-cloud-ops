@@ -1,0 +1,74 @@
+{
+  "parts": {
+    "stop": 8,
+    "spread": 7,
+    "follow": 7,
+    "fit": 9
+  },
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true,
+    "safe": true
+  },
+  "blocking": [],
+  "best": "Slide 2, as it provides a clear, technical explanation of the structural failure that aligns perfectly with the channel's 'brutal truths' and 'risky building' pillar.",
+  "worst": "Slide 1, as it is a generic portrait of William Mulholland that lacks the 'wild side' or 'danger' visual impact present in the other slides.",
+  "proofs": [
+    {
+      "slide": 0,
+      "status": "supported",
+      "evidence_id": "0.1.archive",
+      "reason": "The archival source confirms the dam failure, the volume of water, and the distance to the Pacific Ocean.",
+      "url": "https://www.nfwf.org/sites/default/files/2021-01/ANF_StFrancisInfo_0.pdf",
+      "quote": "Just before midnight, 12 billion gallons of water burst through the dam and roared down the canyon, flooding nearly a dozen towns as the water made its way 54 miles to the Pacific Ocean."
+    },
+    {
+      "slide": 1,
+      "status": "supported",
+      "evidence_id": "1.0.archive",
+      "reason": "The source confirms the dam was a 205-foot high concrete structure built in San Francisquito Canyon.",
+      "url": "https://homesteadmuseum.blog/2021/03/21/the-only-ones-i-envy-are-those-that-are-dead-a-press-photo-of-william-mulholland-at-the-st-francis-dam-disaster-coroners-inquest-21-march-1928/",
+      "quote": "built in San Francisquito Canyon north of modern Santa Clarita, which was a 205-foot high concrete structure construcuted as part of a plan to impound more water for a burgeoning Los Angeles"
+    },
+    {
+      "slide": 2,
+      "status": "supported",
+      "evidence_id": "2.0.archive",
+      "reason": "The source explicitly states the dam was raised 20 feet without substantive widening of the base.",
+      "url": "https://web.mst.edu/rogersda/temp/St%20Francis%20Dam%20failure/A%20Man-A%20Dam-A%20Disaster-1995-Rogers.pdf",
+      "quote": "The dam had now been raised 20 vertical feet, or 11 percent of its original 175 foot height, without any substantive widening of the dam's base width."
+    },
+    {
+      "slide": 3,
+      "status": "supported",
+      "evidence_id": "3.0.archive",
+      "reason": "The source confirms the failure date and the approximate volume of water released.",
+      "url": "https://www.usgs.gov/media/images/st-francis-dam-disaster",
+      "quote": "The disaster happened when the dam collapsed, sending approximately 12.4 billion gallons of water rushing down the canyon."
+    },
+    {
+      "slide": 4,
+      "status": "supported",
+      "evidence_id": "4.0.archive",
+      "reason": "The source confirms the flood distance, the number of towns affected, and the death toll.",
+      "url": "https://www.nfwf.org/sites/default/files/2021-01/ANF_StFrancisInfo_0.pdf",
+      "quote": "flooding nearly a dozen towns as the water made its way 54 miles to the Pacific Ocean. The disaster killed more than 400 people."
+    },
+    {
+      "slide": 5,
+      "status": "supported",
+      "evidence_id": "5.0.archive",
+      "reason": "The source verifies the exact quote attributed to Mulholland at the inquest.",
+      "url": "https://homesteadmuseum.blog/2021/03/21/the-only-ones-i-envy-are-those-that-are-dead-a-press-photo-of-william-mulholland-at-the-st-francis-dam-disaster-coroners-inquest-21-march-1928/",
+      "quote": "the Los Angeles Times printed his comment as “on an occasion like this I envy the dead.”"
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "review_stage": "finished_carousel",
+  "score": 7.5,
+  "verdict": "ready",
+  "content_sha256": "2d89678cd40d04b061fddf4088e25a96d01804db31d6bac233aa57c1ad03d547"
+}
