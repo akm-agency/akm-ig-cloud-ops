@@ -48,6 +48,20 @@
 
     dangerconstruction__cloud-stock-cf617b6166a497e2a78c@b5ed46e8314f12c40bd188855667df9077e7ffbbec867634498d3bd1192cef95.100870f3c85aab6115ac0bae
 
+### @dangerconstruction · This wall stood after the St. Francis Dam broke. Its flood reached the Pacific.
+
+Исходный балл критика **7.5** · балл очереди **7.5** · API
+
+[Обложка](../cloud_state/posts/dangerconstruction/cloud-dec05-st-francis-section-v2/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/dangerconstruction/cloud-dec05-st-francis-section-v2/slides/01.jpg) · [2](../cloud_state/posts/dangerconstruction/cloud-dec05-st-francis-section-v2/slides/02.jpg) · [3](../cloud_state/posts/dangerconstruction/cloud-dec05-st-francis-section-v2/slides/03.jpg) · [4](../cloud_state/posts/dangerconstruction/cloud-dec05-st-francis-section-v2/slides/04.jpg) · [5](../cloud_state/posts/dangerconstruction/cloud-dec05-st-francis-section-v2/slides/05.jpg) · [6](../cloud_state/posts/dangerconstruction/cloud-dec05-st-francis-section-v2/slides/06.jpg) · [7](../cloud_state/posts/dangerconstruction/cloud-dec05-st-francis-section-v2/slides/07.jpg)
+
+**Подпись**
+
+    The center section in the first photograph was still standing when the reservoir was gone. A surviving wall can make a dam failure look local. In March 1928, the flood from the St. Francis Dam crossed 54 miles to the Pacific. The drawing shows one detail engineers later revisited: the dam had gained 20 feet of height during construction, with little change to the width of its base. Which would you look at first in the archive: the surviving wall, or the cross-section?
+
+**Код версии для формы решения**
+
+    dangerconstruction__cloud-dec05-st-francis-section-v2@c1ac0d7d28be1893760b3d94fd3e6add5c5b3444118cff338511241e3aed9aca.2b4e749e92d5745049626784
+
 ### @dangerworksplanet · 6 CULT HORROR SETS THAT WERE ACTUALLY CURSED
 
 Исходный балл критика **8.0** · балл очереди **8.0** · ручная публикация
@@ -216,4 +230,4 @@
 
     coverededit__cloud-stock-fbb9dfef5bf4340b17ef@02bc63b00656a69de2f7f0de3581d01c1364b1bbd40c092d1f6358452f9ef6a5.07474d06cc03cd7ede2b9a88
 
-<!-- posts-tree aebe366a89e94ea45dc06f34d9cee3da507f2e56 -->
+<!-- posts-tree 123688d22f78ddeac52af13230eec6e51d3d2cd8 -->
