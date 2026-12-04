@@ -100,7 +100,24 @@ def asset(token,revision,r):
     try:
         doc=github("GET",f"{GH}/contents/{r['file']}",token,params={"ref":revision})
     except RuntimeError:
-        doc=github("GET",f"{GH}/contents/{r['file']}",token,params={"ref":"ad-verified-20261205-"+str(r["message"])})
+        ready_ref="ad-verified-20261205-"+str(r["message"])
+        try:
+            doc=github("GET",f"{GH}/contents/{r['file']}",token,params={"ref":ready_ref})
+        except RuntimeError:
+            if not os.environ.get("GITHUB_ACTIONS"):raise
+            parts=github("GET",GH+"/git/trees/ad-parts-20261205-"+str(r["message"]),token)["tree"]
+            def part(p):
+                return base64.b64decode(github("GET",GH+"/git/blobs/"+p["sha"],token)["content"])
+            with ThreadPoolExecutor(max_workers=4) as pool:
+                raw=b"".join(pool.map(part,sorted(parts,key=lambda p:p["path"])))
+            blob=hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()
+            if blob!=r["compact_blob"]:raise RuntimeError("Assembled source hash differs")
+            assert github("POST",GH+"/git/blobs",token,json={"encoding":"base64","content":base64.b64encode(raw).decode()})["sha"]==blob
+            tree=github("POST",GH+"/git/trees",token,json={"tree":[{"type":"blob","mode":"100644","path":r["file"],"sha":blob}]})["sha"]
+            commit=github("POST",GH+"/git/commits",token,json={"tree":tree,"message":"Рекламный ролик "+str(r["message"]),"parents":[]})["sha"]
+            try:github("POST",GH+"/git/refs",token,json={"ref":"refs/heads/"+ready_ref,"sha":commit})
+            except RuntimeError:pass
+            doc=github("GET",f"{GH}/contents/{r['file']}",token,params={"ref":ready_ref})
     url=doc["download_url"]
     if (not url.startswith(f"https://raw.githubusercontent.com/{REPO}/") or "?" not in url or
         not doc["size"] or doc["name"]!=r["file"] or doc["sha"] not in {r["git_blob"],r.get("compact_blob")}):
