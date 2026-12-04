@@ -121,6 +121,8 @@ def selected(rows,picks):
 
 
 def choose_photos(cards,rows,workspace,models):
+    if sum(not row for row in rows)>3:
+        raise Rejected("Too few cards have a documentary photo")
     contact=workspace/"photos.jpg"
     media.contact(rows,contact)
     reply=models.ask("picture_editor",editorial.pick_prompt(cards,rows),[contact])
@@ -132,8 +134,21 @@ def choose_photos(cards,rows,workspace,models):
         raise Rejected("Too few suitable documentary frames")
     # Try the writer's alternate documentary subject for the affected rows only.
     # Preserve the other verified selections. The final critic still sees every rendered card.
+    rejected=[{"slide":i,"text":cards[i]["text"],"already_tried":cards[i].get("image_queries",[])} for i in missing]
+    repl=models.ask("photo_search","Find one new concrete Google Images search for each failed row. Select a distinct"
+                    " documentary photograph central to that sentence (an identified person, original archival"
+                    " record, actual venue or public collection), readily available from an official public source."
+                    " No stock, AI, generic reenactments or invented URLs. Return JSON searches:[{slide,query}]. Rows: "+
+                    editorial.compact(rejected)).get("searches")
+    if not isinstance(repl,list):
+        raise Rejected("Incomplete alternate documentary searches")
+    queries={r["slide"]:r.get("query") for r in repl if isinstance(r,dict) and type(r.get("slide")) is int}
     for i in missing:
-        rows[i]=media.photo_candidates((i,cards[i]),workspace,alternate=True)
+        query=queries.get(i)
+        if not isinstance(query,str) or not 5<=len(query)<=210:
+            raise Rejected("Missing alternate documentary query")
+        replacement={**cards[i],"image_queries":[cards[i].get("image_queries",[""])[0],query]}
+        rows[i]=media.photo_candidates((i,replacement),workspace,alternate=True)
     for i,row in enumerate(chosen):
         if row:
             rows[i]=[row]

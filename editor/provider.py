@@ -78,6 +78,8 @@ def schema(stage):
         return {"type":"ARRAY","items":item,**bounds}
     if stage == "research_editor":
         return obj(queries=array(string,minItems=2,maxItems=2))
+    if stage == "photo_search":
+        return obj(searches=array(obj(slide={"type":"INTEGER"},query=string),maxItems=3))
     if stage == "writer":
         card = obj(text=string, fact_query=string, image_queries=array(string,minItems=2,maxItems=2))
         return obj(title=string,topic=string,caption=string,
@@ -146,7 +148,7 @@ class Models:
             name, url, key = "openrouter", "https://openrouter.ai/api/v1/chat/completions", os.environ["OPENROUTER_API_KEY"]
         else:
             raise Unavailable("No configured reserve provider")
-        model = "z-ai/glm-5.3" if stage in ("writer","copy_editor","research_editor") else "anthropic/claude-haiku-5.5"
+        model = "z-ai/glm-5.3" if stage in ("writer","copy_editor","research_editor","photo_search") else "anthropic/claude-haiku-5.5"
         parts = [{"type":"text","text":prompt}]
         parts.extend({"type":"image_url","image_url":{"url":"data:image/jpeg;base64,"+img}} for img in images)
         body = {"model":model, "messages":[{"role":"user","content":parts}], "max_tokens":6500, "temperature":0.2}
