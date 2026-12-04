@@ -39,8 +39,6 @@ jobs:
           AKM_SITE_PIN: ${{ secrets.AKM_SITE_PIN }}
           GITHUB_TOKEN: ${{ github.token }}
           RADAR_CONTENTS_TOKEN: ${{ secrets.RADAR_CONTENTS_TOKEN }}
-          SITE_URL: ${{ vars.SITE_URL }}
-          SITE_BEARER: ${{ secrets.SITE_BEARER }}
         run: |
           git config --global user.name "AKM hosted production"
           git config --global user.email "akm-production@users.noreply.github.com"
