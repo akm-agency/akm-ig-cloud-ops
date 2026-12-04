@@ -21,9 +21,32 @@
           "model": "gemini-3.6-flash"
         }
       ]
+    },
+    {
+      "at": "2026-12-04T22:07:40+00:00",
+      "account": "anesthesiareactiontopeople",
+      "result": "quality_rejected",
+      "title": "The 1898 Spinal Anesthesia Experiment",
+      "topic": "August Bier and August Hildebrandt self-experimentation on spinal anesthesia in 1898",
+      "reason": "Fact edit changed the card count",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1796421294.248951
+    "americanfootballfights": 1796421294.248951,
+    "anesthesiareactiontopeople": 1796422060.5295026
   }
 }
