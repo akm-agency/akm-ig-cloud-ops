@@ -72,6 +72,9 @@ Borrow ONE reason to send or follow from those actual posts and apply it to a ne
 When there are no measured winners, mark your audience motivation as a hypothesis. A general historical milestone is
 insufficient. For each pitch name a single specific, findable photo showing the disputed moment, consequence or clue.
 The photo itself must entice a newcomer to look harder. Give separate text and image searches.
+For a horoscope page, choose an actual named sign/month and a recognizable relationship or self-image tension.
+Make the interpretive reading visibly playful astrology/folklore and source the underlying zodiac convention.
+Astronomy history by itself does not meet a horoscope reader's expectation.
 Channel promise: {compact(channel["face"])}. Recent subjects to avoid: {compact(seen[-100:])}.
 Return {{"pitches":[{{"query":"named incident research search","image_query":"exact credited cover photograph search",
 "tension":"specific audience concern or curiosity","payoff":"specific documented revelation","cover_photo":"what a viewer sees"}}]}}
@@ -256,6 +259,9 @@ def critic_prompt(account, channel, spec, evidence, origins):
 in numerical order, including the closing FOLLOW photograph, plus this actual caption. Images are the finished pixels the audience sees.
 Reject any factual, safety, typography, weak narrative, image attribution/subject mismatch, watermark, suspected AI,
 or duplicate-photo problem; the final branded page intentionally reuses the cover photo. White cards and sentence case are intended.
+The branded closing page must have ONLY FOLLOW / TO LEARN MORE and the cover photograph, even when older channel
+notes request a custom teaser, sign, question or other CTA. Evaluate the editorial payoff on the preceding card.
+Do not count the mandatory closing page as either evidence of a reason to follow or a design violation.
 A generic image must not imply it documents the exact incident. Verify every material claim on the cover, body AND caption.
 Each numbered factual card, cover = 0, must have a proof identifying ONE exact passage from its OWN independent
 source results below. Select its ID only if that specific passage establishes the claim. Reject numbers, locations, causation, identities, and logical implications not established
