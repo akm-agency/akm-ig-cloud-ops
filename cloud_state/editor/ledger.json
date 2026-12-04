@@ -69,11 +69,38 @@
           "model": "gemini-3.6-flash"
         }
       ]
+    },
+    {
+      "at": "2026-12-04T22:11:31+00:00",
+      "account": "cookskillchief",
+      "result": "quality_rejected",
+      "title": "When Politicians Made Margarine Pink",
+      "topic": "1880s US Pink Margarine Laws",
+      "reason": "Too few suitable documentary frames",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash"
+        }
+      ]
     }
   ],
   "last_attempt": {
     "americanfootballfights": 1796421294.248951,
     "anesthesiareactiontopeople": 1796422060.5295026,
-    "basketballmomentsus": 1796422157.3847315
+    "basketballmomentsus": 1796422157.3847315,
+    "cookskillchief": 1796422291.389761
   }
 }
