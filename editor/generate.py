@@ -188,7 +188,11 @@ def prepare(root, account, channel, models, seen, attempt, pending):
     if brief:
         prompt+="\nThis is a directed assignment. Cover and six body cards must exactly follow the seven numbered storyboard rows in order. Use the real audience choice and the photographed consequence. Your role is to WRITE the finished English copy."
     spec=editorial.validate(models.ask("writer",prompt),refs,seen)
-    picked=next((row for row in research if row["slide"]==spec.get("research_id")),None)
+    picked=research[0] if brief else next((row for row in research if row["slide"]==spec.get("research_id")),None)
+    if brief:
+        visible=" ".join([spec["topic"],spec["title"],*[card["text"] for card in spec["cards"]]]).casefold()
+        if any(term.casefold() not in visible for term in brief.get("required_terms",[])):
+            raise Rejected("Copy did not cover the named editorial assignment")
     if not picked:
         raise Rejected("Writer did not identify the researched story")
     spec["cards"][0]["seed_photos"]=picked["available_photo_subjects"]
@@ -397,7 +401,10 @@ def run(args):
             attempt={"at":now().isoformat(timespec="seconds"),"account":account,"result":"started"}
             if use_brief:
                 attempt["pilot_id"]=assignment["id"]
-                ledger.setdefault("directed_attempts",{})[assignment["id"]]=attempt["at"]
+                reservations=ledger.setdefault("directed_attempts",{})
+                if assignment["id"] in reservations:
+                    attempt["technical_recovery"]=True
+                reservations.setdefault(assignment["id"],attempt["at"])
             ledger["attempts"].append(attempt)
             ledger["last_attempt"][account]=time.time()
             save(path,ledger)

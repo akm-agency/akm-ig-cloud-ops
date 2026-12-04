@@ -67,6 +67,12 @@ def photos(item,directory):
 
 def can_assign(brief, ledger, channels, inventories, limit, current):
     account=brief.get("account")
-    return (account in channels and brief["id"] not in ledger.get("directed_attempts",{})
+    consumed=brief["id"] in ledger.get("directed_attempts",{})
+    prior=[r for r in ledger.get("attempts",[]) if r.get("pilot_id")==brief["id"]]
+    # The first deployed version incorrectly required a choice between topics for a fixed assignment.
+    # One technical continuation is eligible only for that error, before any visual or quality review.
+    recover=(len(prior)==1 and prior[0].get("reason")=="Writer did not identify the researched story"
+             and not prior[0].get("first_review") and not prior[0].get("technical_recovery"))
+    return (account in channels and (not consumed or recover)
             and current<brief["expires_at"]
             and sum(p.get("status") in ("ready","approved","scheduled","publishing") for p in inventories[account])<limit)

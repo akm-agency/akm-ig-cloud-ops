@@ -1,6 +1,7 @@
 {
   "id": "hatteras-lighthouse-choice-20261205",
   "account": "dangerconstruction",
+  "required_terms": ["Hatteras", "lighthouse"],
   "expires_at": "2026-12-07T00:00:00+00:00",
   "topic": "The 1999 relocation of the Cape Hatteras Lighthouse in North Carolina",
   "reference": {

@@ -275,6 +275,11 @@ class CloudEditorTests(unittest.TestCase):
         self.assertFalse(directed.can_assign(brief,{"directed_attempts":{"archival-test":current}},channels,stocks,10,current))
         self.assertFalse(directed.can_assign(brief,{},channels,{"rocksfalls":[{"status":"ready"}]},1,current))
         self.assertFalse(directed.can_assign(brief,{},channels,stocks,10,"2026-12-08T00:00:00+00:00"))
+        reserved={"directed_attempts":{"archival-test":current},"attempts":[{"pilot_id":"archival-test",
+                  "reason":"Writer did not identify the researched story"}]}
+        self.assertTrue(directed.can_assign(brief,reserved,channels,stocks,10,current))
+        reserved["attempts"].append({"pilot_id":"archival-test","technical_recovery":True})
+        self.assertFalse(directed.can_assign(brief,reserved,channels,stocks,10,current))
 
     def test_measured_feedback_only_for_identified_like_for_like_posts(self):
         channel={"examples":{"historical_examples":[],"recent_tests":[]}}
