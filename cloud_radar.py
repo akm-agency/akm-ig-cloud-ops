@@ -3,6 +3,7 @@ import hashlib
 import json
 import os
 import re
+import shlex
 from pathlib import Path
 import subprocess
 import sys
@@ -15,9 +16,26 @@ import requests
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0,str(ROOT / "publisher"))
 import runner
-from transport import Radar, unseal
+from transport import Radar, git, unseal
 
 SITE = "https://akm-cloud-clock.divineguild.chatgpt.site"
+PUBLIC_REPO = "https://github.com/akm-agency/akm-ig-radar.git"
+
+
+def direct_radar(repo,key,token):
+    repo = Path(repo).resolve()
+    helper = ROOT / "publisher/radar_credential.py"
+    command = "!" + shlex.quote(Path(sys.executable).as_posix()) + " " + shlex.quote(helper.as_posix())
+    git(repo,"remote","add","origin",PUBLIC_REPO)
+    # Clear inherited helpers. Git passes the exact host and repository path to our
+    # helper on its credential protocol stdin; no secret is written to git config.
+    git(repo,"config","--local","credential.helper","")
+    git(repo,"config","--local","--add","credential.helper",command)
+    git(repo,"config","--local","credential.useHttpPath","true")
+    git(repo,"config","--local","http.followRedirects","false")
+    git(repo,"config","--local","remote.origin.promisor","true")
+    git(repo,"config","--local","remote.origin.partialclonefilter","blob:none")
+    return Radar(repo,key,git_env={"AKM_RADAR_REPO_CREDENTIAL":token})
 
 
 class SiteRadar(Radar):
@@ -103,8 +121,15 @@ class SiteRadar(Radar):
 
 
 if __name__ == "__main__":
+    token = os.environ.pop("RADAR_CONTENTS_TOKEN",None)
     with tempfile.TemporaryDirectory() as scratch:
         subprocess.run(["git","init","--quiet",scratch],check=True)
-        os.environ["RADAR_INBOX_REMOTE"]="https://github.com/akm-agency/akm-ig-radar.git"
         sys.argv.extend(["--radar",scratch])
-        runner.main(radar_factory=SiteRadar,ensure_ui=lambda _: None)
+        if token:
+            print("Radar transport: repository-scoped Git",flush=True)
+            os.environ["RADAR_INBOX_REMOTE"]="origin"
+            runner.main(radar_factory=lambda repo,key: direct_radar(repo,key,token))
+        else:
+            print("Radar transport: encrypted Site mailbox",flush=True)
+            os.environ["RADAR_INBOX_REMOTE"]=PUBLIC_REPO
+            runner.main(radar_factory=SiteRadar,ensure_ui=lambda _: None)

@@ -29,6 +29,7 @@ def save_state(clock, task):
 
 def main():
     os.chdir(ROOT)
+    radar_credential = os.environ.pop("RADAR_CONTENTS_TOKEN",None)
     STATE.mkdir(exist_ok=True)
     clock = json.loads(CLOCK.read_text(encoding="utf8")) if CLOCK.exists() else {}
     mode = os.getenv("JOB", "auto")
@@ -54,7 +55,8 @@ def main():
             issues.append(task)
             continue
         try:
-            code = subprocess.run(cmd,timeout={"publisher":500,"metrics":500,"editor":680}[task]).returncode
+            child_env = {**os.environ,"RADAR_CONTENTS_TOKEN":radar_credential} if task == "publisher" and radar_credential else None
+            code = subprocess.run(cmd,env=child_env,timeout={"publisher":500,"metrics":500,"editor":680}[task]).returncode
         except subprocess.TimeoutExpired:
             code = 124
         end = datetime.now(timezone.utc)

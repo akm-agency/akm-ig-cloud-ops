@@ -4,6 +4,7 @@
     "meta.py",
     "pult.py",
     "transport.py",
+    "radar_credential.py",
     "daily_limits.json"
   ],
   "public_radar_loader": [

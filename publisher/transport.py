@@ -55,34 +55,39 @@ def git(repo, *args, data=None, env=None):
 
 
 class Radar:
-    def __init__(self, repo, key):
+    def __init__(self, repo, key, git_env=None):
         self.repo = Path(repo).resolve()
         self.key = key
+        self.git_env = git_env or {}
         self.inbox_sha = None
         self.maps = None
+
+    def git(self, *args, data=None, env=None):
+        return git(self.repo,*args,data=data,env={**self.git_env,**(env or {})})
 
     def ref(self, branch, optional=False):
         ref = f"refs/heads/{branch}"
         remote = os.environ.get("RADAR_INBOX_REMOTE", "origin") if branch == "pulse-inbox" else "origin"
-        value = git(self.repo, "ls-remote", remote, ref).split()
+        value = self.git("ls-remote", remote, ref).split()
         if not value:
             if optional:
                 return None
             raise ValueError(f"Missing Radar branch {branch}")
         sha = value[0].decode()
         if subprocess.run(["git", "-C", str(self.repo), "cat-file", "-e", sha + "^{tree}"],
+                          env={**os.environ, **self.git_env, "GIT_NO_LAZY_FETCH":"1", "GIT_TERMINAL_PROMPT":"0"},
                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode:
             # Inbox snapshots are small and may come directly from GitHub while
             # the regular origin is a relay mirror. Fetch the actual blobs here.
             sparse = [] if branch == "pulse-inbox" else ["--filter=blob:none"]
-            git(self.repo, "fetch", "--no-tags", "--depth=1", *sparse, remote, sha)
+            self.git("fetch", "--no-tags", "--depth=1", *sparse, remote, sha)
         return sha
 
     def blob(self, sha, path):
-        return git(self.repo, "show", f"{sha}:{path}")
+        return self.git("show", f"{sha}:{path}")
 
     def files(self, sha):
-        return set(git(self.repo, "ls-tree", "-r", "-z", "--name-only", sha).decode().split("\0")) if sha else set()
+        return set(self.git("ls-tree", "-r", "-z", "--name-only", sha).decode().split("\0")) if sha else set()
 
     def inbox(self):
         sha = self.ref("pulse-inbox")
@@ -100,17 +105,17 @@ class Radar:
             return base
         with tempfile.TemporaryDirectory() as directory:
             env = {"GIT_INDEX_FILE": str(Path(directory) / "index")}
-            git(self.repo, "read-tree", base or "--empty", env=env)
+            self.git("read-tree", base or "--empty", env=env)
             for path, data in changes.items():
-                oid = git(self.repo, "hash-object", "-w", "--stdin", data=data).decode().strip()
-                git(self.repo, "update-index", "--add", "--cacheinfo", f"100644,{oid},{path}", env=env)
-            tree = git(self.repo, "write-tree", env=env).decode().strip()
-            if base and tree == git(self.repo, "rev-parse", base + "^{tree}").decode().strip():
+                oid = self.git("hash-object", "-w", "--stdin", data=data).decode().strip()
+                self.git("update-index", "--add", "--cacheinfo", f"100644,{oid},{path}", env=env)
+            tree = self.git("write-tree", env=env).decode().strip()
+            if base and tree == self.git("rev-parse", base + "^{tree}").decode().strip():
                 return base
-            commit = git(self.repo, "commit-tree", tree, *(["-p", base] if base else []),
+            commit = self.git("commit-tree", tree, *(["-p", base] if base else []),
                          "-m", "Обновление облачной очереди IG").decode().strip()
             ref = f"refs/heads/{branch}"
-            git(self.repo, "push", "--quiet", f"--force-with-lease={ref}:{base or ''}", "origin", f"{commit}:{ref}")
+            self.git("push", "--quiet", f"--force-with-lease={ref}:{base or ''}", "origin", f"{commit}:{ref}")
             return commit
 
 
