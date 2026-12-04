@@ -221,6 +221,38 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-04T22:24:49+00:00",
+      "account": "privatehoroscope",
+      "result": "quality_rejected",
+      "title": "Voyager 1 Deep Space Journey",
+      "topic": "Voyager 1 interstellar journey milestone",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "reason": "Visual QA declined: score 3.10, spread 3, follow 2; Cover violates playbook: lacks a named sign/month and a sassy line.; Content violates niche: generic space history with no zodiac or horoscope hook.; Slide 7 violates playbook: uses a generic 'Follow' CTA instead of a specific teaser or question.",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3-flash-preview"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -231,6 +263,7 @@
     "coverededit": 1796422444.14185,
     "dangerconstruction": 1796422578.457798,
     "djtransitionsworlds": 1796422760.667756,
-    "monstrousmovies": 1796422964.461147
+    "monstrousmovies": 1796422964.461147,
+    "privatehoroscope": 1796423089.6656327
   }
 }
