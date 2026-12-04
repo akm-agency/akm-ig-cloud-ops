@@ -253,6 +253,55 @@
           "model": "gemini-3-flash-preview"
         }
       ]
+    },
+    {
+      "at": "2026-12-04T22:27:43+00:00",
+      "account": "rockclimbermoments",
+      "result": "quality_rejected",
+      "title": "The Science of Vertigo",
+      "topic": "University of Reims postural sway study 2011",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 7.30, spread 8, follow 4; The closing follow slide relies on a generic 'Follow to learn more' prompt instead of an engaging body-science teaser or open question.",
+        "parts": {
+          "stop": 9,
+          "spread": 8,
+          "follow": 4,
+          "fit": 10
+        },
+        "worst": "The closing follow slide relies on a generic 'Follow to learn more' prompt instead of an engaging body-science teaser or open question.",
+        "blocking": [],
+        "cover": "Your brain makes you feel sick at the edge of a cliff because it thinks your eyes are lying.",
+        "payoff": "This biological override allows professionals to sleep on a 3,000-foot wall while a casual observer feels dizzy on a step stool."
+      },
+      "reason": "Copy revision supported 8 of 7 cards",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -264,6 +313,7 @@
     "dangerconstruction": 1796422578.457798,
     "djtransitionsworlds": 1796422760.667756,
     "monstrousmovies": 1796422964.461147,
-    "privatehoroscope": 1796423089.6656327
+    "privatehoroscope": 1796423089.6656327,
+    "rockclimbermoments": 1796423263.1948805
   }
 }
