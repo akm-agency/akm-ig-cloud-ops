@@ -43,10 +43,37 @@
           "model": "gemini-3.5-flash"
         }
       ]
+    },
+    {
+      "at": "2026-12-04T22:09:17+00:00",
+      "account": "basketballmomentsus",
+      "result": "quality_rejected",
+      "title": "The Game That Built Modern Basketball TV",
+      "topic": "1979 NCAA Championship Game (Michigan State vs Indiana State)",
+      "reason": "No distinct real photo candidates for slide 2",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.6-flash"
+        }
+      ]
     }
   ],
   "last_attempt": {
     "americanfootballfights": 1796421294.248951,
-    "anesthesiareactiontopeople": 1796422060.5295026
+    "anesthesiareactiontopeople": 1796422060.5295026,
+    "basketballmomentsus": 1796422157.3847315
   }
 }
