@@ -1,0 +1,31 @@
+{
+  "score": 8.4,
+  "parts": {
+    "stop": 8,
+    "spread": 9,
+    "follow": 8,
+    "fit": 9
+  },
+  "best": "Отличная подборка легендарных провалов фастфуда с сильными архивными иллюстрациями.",
+  "worst": "Слайд 3 называет бургер с ананасом 'grilled pineapple slice', хотя это был целый сэндвич Хьюла Бургер.",
+  "fixes": [
+    {
+      "slide": "03",
+      "type": "text",
+      "photo_query": "ray kroc portrait vintage",
+      "photo_need": "keep existing photo",
+      "new_text": "Hula Burger — Ray Kroc's grilled pineapple sandwich failed to feed Catholics on meatless Fridays."
+    }
+  ],
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true
+  },
+  "verdict": "ready",
+  "by": "gemini-api",
+  "review_stage": "finished_carousel",
+  "review_digest": "dc695eb623b3c44069473a95da14f61bf6e91b3c93c10754cc6aae5869585614"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "cloud-stock-fbb9dfef5bf4340b17ef",
+  "account": "coverededit",
+  "status": "ready",
+  "requires_approval": true,
+  "title": "THE 1888 DRIVE THAT SAVED MERCEDES-BENZ",
+  "caption": "Karl Benz built the first patented automobile in 1886, yet nobody wanted to buy it.\n\nIn August 1888, his wife Bertha decided to prove the machine worked. Without telling Karl, she woke her two sons before sunrise, rolled the Benz Patent-Motorwagen Model 3 out of the workshop in Mannheim, and drove 106 kilometers to Pforzheim.\n\nThere were no gas stations, paved highways, or repair shops. She refueled with cleaning solvent at a town pharmacy, unclogged a fuel pipe with a hatpin, insulated a sparking wire with her garter, and had a local shoemaker nail leather onto the wooden brakes.\n\nHer drive turned an ignored invention into a commercial reality.\n\nWould you have trusted a brand-new machine on a 100-kilometer trip with zero mechanics around?\n\nFollow → @coverededit",
+  "score": 8.1,
+  "created_at": "2026-12-04T02:22:20",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg",
+    "slides/08.jpg",
+    "slides/09.jpg"
+  ],
+  "slide_sha256": [
+    "890bb7e1ef2db0008126a405e31abf428061e355abb9404072546155232f1212",
+    "b7e68775e11777d38137e5d21867203f978f1e4035c0e8f8a821bf7c0e0a44bf",
+    "83417290c8d54d9315543a89dd78529ee12aee4d83ab77e5e5573ba460752ac9",
+    "52f8b07ec9617b8d29ab405002eb77af3299def6f25172514a216e340ed5613d",
+    "d7c76b41917f589ec270741c703263f48922b8425ab83d02dbe6492c5c1c7af5",
+    "46bcf938b0fe6d0f749d83839bc46cfb87fef34c389bbe40399baa6de6d10e2e",
+    "3e14fbd3d57df43ad87649dd8c893c17da44650508ec740d8deed811ef491041",
+    "f311b6ee2fa7f22b49f915d36519aa1139e3284b7d7cada46b28f74601677884",
+    "ec86cbda9fa781f2f9045b287775eb94892ed8e66e67640e073ef8d373341923"
+  ],
+  "origin_digest": "fbb9dfef5bf4340b17efdac39ad3561c707359b59cd09c5cb899da5f9180f292"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "cloud-stock-7b5a304a67071a8781ae",
+  "account": "icehockeyfights",
+  "status": "ready",
+  "requires_approval": true,
+  "title": "6 NHL BRAWLS THAT TRIGGERED POLICE INVESTIGATIONS",
+  "caption": "The code of the ice was supposed to stay on the ice. But these three enforcers crossed the line into actual criminal acts, facing police cuffs and judges instead of just a penalty box.\n\nWhen does a hockey fight stop being a sport and turn into a crime scene?\n\nDrop the gloves in the comments if you think the law belongs on the rink.\n\nFollow → @icehockeyfights",
+  "score": 8.5,
+  "created_at": "2026-12-04T02:10:58",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg",
+    "slides/08.jpg"
+  ],
+  "slide_sha256": [
+    "2a8abf2281b37482c746dfecfb8b967f465bad354e021a9e366880605a80c0f8",
+    "6205b92acc4038c2f7afa45a80e14730ef967d84056939949150a0facfe4d8a7",
+    "b38175fc514f306607d8fdd8dd2f0844b6b00e3cc892e140fca56b1d364784cf",
+    "bb5e74301c63e807dbcd997902c68d34b59561f55f6274c1121197763f883e9f",
+    "c68a03cbe6170493d2d658c30fdf9c782a340d9a1a600fee2043a5c0b5e90bbd",
+    "3f811cf600269541f0df2e8404a82e803b0a441b0c5583b792914a44e3312995",
+    "c632852747b589d9e848d0e732fa8b6d72bc883b820f1797ad84ee0bc03d9c03",
+    "0d39a762e7f5cc8e5c282cf1133d6f5e043c0747202908d8a70c496ae682cc3d"
+  ],
+  "origin_digest": "7b5a304a67071a8781aeeed734dcbc0a9fca6ee28c36afa40785801989836af4"
+}

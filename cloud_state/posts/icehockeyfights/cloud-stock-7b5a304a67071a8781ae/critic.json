@@ -1,0 +1,23 @@
+{
+  "score": 8.5,
+  "parts": {
+    "stop": 9,
+    "spread": 8,
+    "follow": 8,
+    "fit": 10
+  },
+  "best": "Отличный подбор реальных юридических последствий знаменитых хоккейных драк.",
+  "worst": "Использование цензуры в тексте (v*olent, w*apon) на карточках портит эстетику.",
+  "fixes": [],
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true
+  },
+  "verdict": "ready",
+  "by": "gemini-api",
+  "review_stage": "finished_carousel",
+  "review_digest": "7b5a304a67071a8781aeeed734dcbc0a9fca6ee28c36afa40785801989836af4"
+}

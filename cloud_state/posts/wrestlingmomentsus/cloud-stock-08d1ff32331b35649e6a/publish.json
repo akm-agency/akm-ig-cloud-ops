@@ -1,0 +1,31 @@
+{
+  "id": "cloud-stock-08d1ff32331b35649e6a",
+  "account": "wrestlingmomentsus",
+  "status": "ready",
+  "requires_approval": true,
+  "title": "6 REAL BACKSTAGE FIGHTS THAT WOULD NEVER FLY TODAY",
+  "caption": "Locker rooms were wilder than the scripts.\n\nBackstage heat in professional wrestling often turned physical when pride took over. From real punches thrown in WCW to unsanctioned bar brawls in the 90s, the testosterone behind the curtain was entirely unscripted.\n\nWhich of these real locker room clashes shocks you the most?\n\nFollow → @wrestlingmomentsus",
+  "score": 8.0,
+  "created_at": "2026-12-04T01:32:39",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg",
+    "slides/08.jpg"
+  ],
+  "slide_sha256": [
+    "493a409b7d06c7277fd5a2bf3177061bcf3cc89f701dee557c5c03d70af72d0c",
+    "1b2fe4ad11e8c3de1ebc869e3a000d5c41e8929faba3f2f78db3284197a7dc5a",
+    "f70b955c75b97a1e6cbc898d6cc194621828ae95c10505d03f59910833900d65",
+    "a244b31d260577e5520493461540c4852add44a4b49ac35a69d2ac901ede1c32",
+    "354e966a025b0dccc6f682400ae5cd4d11f19b4b19a47e038d22a3218407c1be",
+    "dec4d86fe2a5167b3826b8fad4e26701b6ec7ad48acda37fc46ea493d8a87350",
+    "54bafa33d0f0c0121a2d3d8f7f8b873a54cdc3a067d042702fe9986f06b7f26f",
+    "8c18f04a16e47f0c3f30691ea811ecc049e20a60e41b19749b068e030c663f4a"
+  ],
+  "origin_digest": "08d1ff32331b35649e6a07870a5ce9d098bc02dbc22e69a02e15901df63402cc"
+}

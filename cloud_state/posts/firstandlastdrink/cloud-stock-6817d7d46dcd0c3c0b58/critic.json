@@ -1,0 +1,31 @@
+{
+  "score": 8.4,
+  "parts": {
+    "stop": 9,
+    "spread": 8,
+    "follow": 8,
+    "fit": 9
+  },
+  "best": "Отличная подача реальной истории про алкоголь и кофеин через четкие исторические факты.",
+  "worst": "Иллюстрация на пятом слайде с бутылками Кока-Колы не соответствует производителю Four Loko.",
+  "fixes": [
+    {
+      "slide": "05",
+      "type": "photo",
+      "photo_query": "factory manufacturing canned alcoholic beverage production line",
+      "photo_need": "Generic canning factory line instead of Coca-Cola branded bottles",
+      "new_text": ""
+    }
+  ],
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true
+  },
+  "verdict": "ready",
+  "by": "gemini-api",
+  "review_stage": "finished_carousel",
+  "review_digest": "6817d7d46dcd0c3c0b583e2a200af86aa22e3d64100b49168d1d9601bca39d1b"
+}

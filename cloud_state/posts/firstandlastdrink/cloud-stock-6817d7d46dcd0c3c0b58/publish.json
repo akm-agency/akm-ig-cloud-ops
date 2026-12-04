@@ -1,0 +1,31 @@
+{
+  "id": "cloud-stock-6817d7d46dcd0c3c0b58",
+  "account": "firstandlastdrink",
+  "status": "ready",
+  "requires_approval": true,
+  "title": "CAFFEINATED ALCOHOL HIT HARDER THAN EXPECTED",
+  "caption": "Sweet cans that felt like soda tricked plenty of people on a night out.\n\nWhen caffeine masks how tired you feel, it is easy to lose track of how fast alcohol is actually hitting.\n\nHave you ever had a drink where the caffeine fooled you into staying out way too late, or do you stick to plain mixers?\n\nFollow → @firstandlastdrink",
+  "score": 8.4,
+  "created_at": "2026-12-04T02:02:52",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg",
+    "slides/08.jpg"
+  ],
+  "slide_sha256": [
+    "ff35b9cbf6caaffc294557b0c2c0435b24873a16cd744fa3ea4e45667174b284",
+    "acccdee4ce7761bb1b223e9da16b66316780a9cdc5204a64fb7ff06fd8cd1089",
+    "6aec3b00a377dd3d2f019747fc758d745c2a693a203f690fc4845f79a27a44e7",
+    "8b112f4d241b9677f51bf87d9733587c7ddfaa33d1933b356c69e392dc37320c",
+    "7350ab13b552b92b5ca3b6b10c6cf8c18ac4f42c93517d26100b99843702bf4e",
+    "ae3e42f055efd7d976c9c1688a6efa5d0a3ce69dffa3bcb115c48dcb03aac9bc",
+    "077d266039f857931a1e4f44ab54cbdc040b7adeac7629e534072e895bd91ada",
+    "60129dc9b4be3ba5897f012275a21fef5d0cdb9ac10d10dd011b950a43ae70b1"
+  ],
+  "origin_digest": "6817d7d46dcd0c3c0b583e2a200af86aa22e3d64100b49168d1d9601bca39d1b"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "cloud-stock-aa68b40cd7a0840c03c4",
+  "account": "nightcreepyvideo",
+  "status": "ready",
+  "requires_approval": true,
+  "title": "6 UNEXPLAINED DETAILS FROM THE DYATLOV PASS FILE",
+  "caption": "In February 1959, nine experienced Soviet ski hikers died under unexplained circumstances in the Ural Mountains. Their tent was slashed from within, and bodies were scattered across freezing slopes with injuries that defy conventional explanations.\n\nDecades later, neither weather nor military testing fully accounts for what forced them out into the dark night.\n\nWhich detail from the 1959 official file disturbs you the most?\n\nFollow → @nightcreepyvideo",
+  "score": 8.8,
+  "created_at": "2026-12-04T01:37:10",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg",
+    "slides/08.jpg"
+  ],
+  "slide_sha256": [
+    "453196425c0e8aeca2397e93b1725ffbe7af4a96aa2ae994434bd8fd14787f49",
+    "5d692e326379f3be9765370750cb0fa2fb298455e123a1b905031da522c5879f",
+    "910d7a79373965539b2399fd241ab73e795b2f39884c76aba58ac602d3b65ccf",
+    "d61f75807d95268d01ddf2b83c18b4a05d9c9a5dcb82085f0292a841da5933e5",
+    "a032019ce274592fe2ad0a2becdec7eb96784c795492922973db123476c9017f",
+    "ef8a4d8415086024a3b5afae152febe0de5516809f5e874ec74ffeae66429614",
+    "1a2233194f8acc996c52f30fdd631954db3f726640e7c8a81cfe06fa25a2d6f8",
+    "dd0688ad1e0b6137e5b7ef717c11c6a075423b3ea1f654fedea02ae5efe7844a"
+  ],
+  "origin_digest": "aa68b40cd7a0840c03c439ff3ffeb36c2263f67727b4e639da29e4778c17977a"
+}

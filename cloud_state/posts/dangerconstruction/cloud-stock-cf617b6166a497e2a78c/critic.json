@@ -1,0 +1,23 @@
+{
+  "score": 8.0,
+  "parts": {
+    "stop": 8,
+    "spread": 8,
+    "follow": 8,
+    "fit": 8
+  },
+  "best": "Отличный выбор исторической инженерной катастрофы, идеально попадающий в нишу опасных строек.",
+  "worst": "На слайде 04 используется иллюстративное, а не аутентичное историческое фото утечки на дамбе.",
+  "fixes": [],
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true
+  },
+  "verdict": "ready",
+  "by": "gemini-api",
+  "review_stage": "finished_carousel",
+  "review_digest": "cf617b6166a497e2a78c9a0615ac98eff772fa9897fdf20abfc2b8550096779f"
+}

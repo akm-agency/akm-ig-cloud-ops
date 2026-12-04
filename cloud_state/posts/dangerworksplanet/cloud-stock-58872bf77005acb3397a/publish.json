@@ -1,0 +1,31 @@
+{
+  "id": "cloud-stock-58872bf77005acb3397a",
+  "account": "dangerworksplanet",
+  "status": "ready",
+  "requires_approval": true,
+  "title": "6 CULT HORROR SETS THAT WERE ACTUALLY CURSED",
+  "caption": "The screen didn't just capture horror; sometimes the production itself crossed a dark line.\n\nFrom unexplained fires on soundstages to equipment failures that cost lives, Hollywood history holds secrets that studio executives tried to quiet down immediately.\n\nWhich of these legendary productions had the most disturbing behind-the-scenes reality?\n\nFollow → @dangerworksplanet",
+  "score": 8.0,
+  "created_at": "2026-12-04T02:27:06",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg",
+    "slides/08.jpg"
+  ],
+  "slide_sha256": [
+    "c507efbaf0bf9a69964881ae495a2d447d8279abff5dcd52ad8616a8325dd67d",
+    "e8c06814bc36673229ce3d93e02e22af801260e2ef224f16d12d78a978aadaf0",
+    "fda2e8e889539be916f1b15012ce2248ebd97b8162a51f7b2c9b473c911cc97a",
+    "f96ea1d4f1b695794c5459b19d8e6f29e229663916277a7c2db4e390028aa618",
+    "e732db58a91e3f2ca46b1b5db6acb975abff62a3e9ebd3fa1a436a118241adbe",
+    "7f76755bb971a0f534d8c31a9b98de9f349aa6986a605fed94a61cdf89eaaa6a",
+    "2523e480294b4ef73c7dc0c2906996940cd99784b97678fcebfa75de913bce66",
+    "2430e5aa9c267afd1e9d8c79504d8e58fc5c2511dd860caa28b471c78e7c3683"
+  ],
+  "origin_digest": "58872bf77005acb3397a0466ed94328b35b62356aee6800b1735cd53f50e76ef"
+}

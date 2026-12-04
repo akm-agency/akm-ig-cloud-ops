@@ -1,0 +1,33 @@
+{
+  "id": "cloud-stock-7805685c39f2a4c4b722",
+  "account": "scaryridesus",
+  "status": "ready",
+  "requires_approval": true,
+  "title": "THE WOODEN COASTER THAT HAD ITS LOOP CUT OFF",
+  "caption": "In 2000, Kings Island in Ohio opened Son of Beast—a 218-foot wooden giant with a vertical loop.\n\nBefore opening day, OSHA fined the park $110,000 over 18 safety violations. Riders complained of brutal roughness from day one, and on July 9, 2006, a cracked wooden support post jolted a train so hard that 27 people went to the hospital.\n\nKings Island cut out the famous vertical loop in December 2006 to run lighter trains, hoping to save the ride. It didn't last. After another injury claim in June 2009, the coaster never ran again and was demolished in 2012. Today, a memorial tombstone in the Banshee queue marks where it stood.\n\nWould you have ridden Son of Beast when it still had its loop?\n\nFollow → @scaryridesus",
+  "score": 7.9,
+  "created_at": "2026-12-04T01:40:18",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg",
+    "slides/08.jpg",
+    "slides/09.jpg"
+  ],
+  "slide_sha256": [
+    "6a6704eb57e46250aee0e52572d0936fb8aae5151154bd3b4322ceea378f5c7e",
+    "77e8fdfa48b1e783e829424c6a418638c17a48e1d84c2aaf2eaceed8a7db0eee",
+    "fbb6c6c1db269a087525f28e42de750f66914f8da3b92db728cfeed1b80cf81f",
+    "534c8d112fe6e6107b387f17dae8662c1cd55772267bbcb519bfbe38024ed927",
+    "9a24fdc83d92a000d988ba6a57bf3c4a4faeed462f9b092956144db4bdfb178c",
+    "3443146badcad79c6695dec025cf5d234f6906146dadb4fd237f341ef0111c1c",
+    "d05774a01edc2f88633c3b0e2e3c941529d5d458b4b7cacd90866e03ee9a7acb",
+    "899fd5b7c9558f47f2b3348a400e5fa2dbaa6e481f7284c35a42a2652a636266",
+    "f3762c0936c3942a67507efb8561f544459d51eb9da2bb1369461c1b73543d9b"
+  ],
+  "origin_digest": "7805685c39f2a4c4b7222fc93bc3a9cff73330216fcb26551bf645cb4a16cea6"
+}

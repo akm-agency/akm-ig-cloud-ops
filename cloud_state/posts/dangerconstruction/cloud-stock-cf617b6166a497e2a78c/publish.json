@@ -1,0 +1,31 @@
+{
+  "id": "cloud-stock-cf617b6166a497e2a78c",
+  "account": "dangerconstruction",
+  "status": "ready",
+  "requires_approval": true,
+  "title": "6 DEADLY FLAWS THAT DOOMED ST. FRANCIS DAM",
+  "caption": "Heads up: ignoring geology on a massive build always ends in a body count.\n\nIn March 1928, the St. Francis Dam collapsed just hours after inspection, obliterating towns in Santa Clara River Valley and killing over 400 people.\n\nWould you trust an engineer who built without steel?\n\nFollow → @dangerconstruction",
+  "score": 8.0,
+  "created_at": "2026-12-04T01:37:56",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg",
+    "slides/08.jpg"
+  ],
+  "slide_sha256": [
+    "798d751fcc6040576884cb7d4fa433225331d69ac1e50f340a907367c37cefd5",
+    "76c42546a5245c6b453291cdae4ec951eba57e9f506b27496c39d0b629a2aff3",
+    "c515504e45101281dae9067a54e16d4f837383916aeda223c6164b574a233dba",
+    "6c7a9868e2d2b5dbc60a33fb9f4c16e673855ce1e35438520245a37d0e590c3d",
+    "3a899a0730d1636b7d4edcd38ebf9baaee5f0891ebcaff5cfdcda4b6bfda457a",
+    "7e9aeb38fd73e103adda54c10531128b13906b68bfcc8931714452e31df2c5f7",
+    "e3c91d36501c8dcfe481a17fbeed7aa3b717875bc7c1bda214a9cf1cc40732a2",
+    "4e4f9e7e81c0fb02be038e4e5a8fc66bbde9e89fba03671c9b600acb04d5d250"
+  ],
+  "origin_digest": "cf617b6166a497e2a78c9a0615ac98eff772fa9897fdf20abfc2b8550096779f"
+}

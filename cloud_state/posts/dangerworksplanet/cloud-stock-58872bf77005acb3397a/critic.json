@@ -1,0 +1,23 @@
+{
+  "score": 8.0,
+  "parts": {
+    "stop": 8,
+    "spread": 8,
+    "follow": 8,
+    "fit": 8
+  },
+  "best": "Отличная подборка культовых хорроров с реальными загадочными происшествиями на съёмках.",
+  "worst": "Слайд 5 смешивает два разных фильма (Rosemary's Baby и проклятия других картин), что нарушает фокус.",
+  "fixes": [],
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true
+  },
+  "verdict": "ready",
+  "by": "gemini-api",
+  "review_stage": "finished_carousel",
+  "review_digest": "58872bf77005acb3397a0466ed94328b35b62356aee6800b1735cd53f50e76ef"
+}

@@ -1,0 +1,23 @@
+{
+  "score": 8.1,
+  "parts": {
+    "stop": 8,
+    "spread": 8,
+    "follow": 8,
+    "fit": 9
+  },
+  "best": "Отличный выбор исторического факта о Берте Бенц и её уникальной поездке, которая изменила историю автопрома.",
+  "worst": "Изображение булавки на третьем слайде выглядит слишком изолированно на черном фоне и выбивается из общего стиля карт.",
+  "fixes": [],
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true
+  },
+  "verdict": "ready",
+  "by": "gemini-api",
+  "review_stage": "finished_carousel",
+  "review_digest": "fbb9dfef5bf4340b17efdac39ad3561c707359b59cd09c5cb899da5f9180f292"
+}

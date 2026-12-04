@@ -1,0 +1,31 @@
+{
+  "id": "cloud-stock-eced56f0e8153dac9c6c",
+  "account": "chiefchefskills",
+  "status": "ready",
+  "requires_approval": true,
+  "title": "SOME EVERYDAY BREAKFASTS SPIKE BLOOD SUGAR QUICKLY.",
+  "caption": "Most people think they are eating clean in the morning, but certain breakfast habits quietly wreck metabolic health before noon.\n\nProcessed grains and hidden syrups cause sudden energy crashes that make afternoon cravings unstoppable.\n\nWhich of these morning foods is currently in your kitchen?\n\nFollow → @chiefchefskills",
+  "score": 8.8,
+  "created_at": "2026-12-04T02:07:07",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg",
+    "slides/08.jpg"
+  ],
+  "slide_sha256": [
+    "cb1e3e4b84bb0a9344d15c94a4b4f74f56550625416850e79132cb190fa4b950",
+    "ece420c75025b98de1ccfb99e58ab9f1fdc46fda22e0bb26147d5109173d430a",
+    "1d458a3caacdc0c6276d72ad8bcdb3d86f2bedeb9ec2a27d6d8b4f90958b8e68",
+    "ab184f1fa9d71ce85bc1293658073f6620a6a97839f0955949946aeabc664ab4",
+    "1b40d09744708ad8c84458790c66cd6ede82e59a3b6f42a729c51783d4c02113",
+    "28a6c2a4bf9cbe0cccba823a70b069b77c0d4e555c97686261325bd8f4a803c3",
+    "852952928947832e2bd853999c6f8cc1ecad4a4b10420afb8e904dd233e53533",
+    "69bc072707c022804acef6f0f9b81d938e129056eaafae72ab95d06fc13a9483"
+  ],
+  "origin_digest": "eced56f0e8153dac9c6c715a1143c5e056972bdf214c656534cad05390aa771d"
+}

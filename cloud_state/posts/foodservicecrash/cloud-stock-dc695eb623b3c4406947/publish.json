@@ -1,0 +1,31 @@
+{
+  "id": "cloud-stock-dc695eb623b3c4406947",
+  "account": "foodservicecrash",
+  "status": "ready",
+  "requires_approval": true,
+  "title": "SIX FAST FOOD DISASTERS THAT WOULD NEVER FLY TODAY",
+  "caption": "Some corporate menu experiments are so chaotic they deserve a spot on the kitchen floor.\n\nFrom hundred-million-dollar flops to drive-thru disasters, fast food history is full of items that never should have left the test kitchen.\n\nWould you have ordered the Arch Deluxe?\n\nFollow → @foodservicecrash",
+  "score": 8.4,
+  "created_at": "2026-12-04T01:37:28",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg",
+    "slides/08.jpg"
+  ],
+  "slide_sha256": [
+    "c4ed31a6c18d28c4abb08adb91770a48d4d220b61ff6b9ca4ef344f646af3f93",
+    "410befe44451265b6316b3d1f59010ac9e3a572b5f29f42ab936f9daad26fb26",
+    "9262a423de0fa4203fb0b02e8c110c7cf49e296d4512a2bdb926d7c862233e91",
+    "abb680faab3df97d271c66e70f0c2cfd29905c0c20724be81b4abb6b7b751cc0",
+    "a2df89240b786426d0f55c9d0c21275543d8a32532f80ae4a3602f78db0ee783",
+    "e7476a64daad0670e86b3f8f50b4c90d2fbed53feb6156fa02e32cb0d48d8aec",
+    "863d2cd707a3197fee39d5dd010fda2d3f452e1a2130194fafdaff47a0c138bf",
+    "b83e28ddacac966d89117365eaefcb51cb0a4690a2862550969d01c3d5018cdf"
+  ],
+  "origin_digest": "dc695eb623b3c44069473a95da14f61bf6e91b3c93c10754cc6aae5869585614"
+}

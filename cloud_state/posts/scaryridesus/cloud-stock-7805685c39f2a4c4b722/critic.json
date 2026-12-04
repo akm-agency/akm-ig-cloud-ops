@@ -1,0 +1,31 @@
+{
+  "score": 7.9,
+  "parts": {
+    "stop": 8,
+    "spread": 8,
+    "follow": 8,
+    "fit": 7
+  },
+  "best": "Отличная визуализация истории проблемного деревянного аттракциона.",
+  "worst": "Текст на слайде 04 содержит опечатку в слове violently (v*olently).",
+  "fixes": [
+    {
+      "slide": "04",
+      "type": "text",
+      "photo_query": "",
+      "photo_need": "",
+      "new_text": "On July 9, 2006, a cracked vertical post in the rosebowl section violently jolted a train, sending 27 riders to hospitals."
+    }
+  ],
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true
+  },
+  "verdict": "ready",
+  "by": "gemini-api",
+  "review_stage": "finished_carousel",
+  "review_digest": "7805685c39f2a4c4b7222fc93bc3a9cff73330216fcb26551bf645cb4a16cea6"
+}

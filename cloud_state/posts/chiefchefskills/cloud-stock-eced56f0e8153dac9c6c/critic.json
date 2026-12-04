@@ -1,0 +1,23 @@
+{
+  "score": 8.8,
+  "parts": {
+    "stop": 9,
+    "spread": 8,
+    "follow": 9,
+    "fit": 10
+  },
+  "best": "Отличный подбор фактов о скрытом сахаре и гликемическом индексе утренних блюд.",
+  "worst": "Слайд 07 использует небрендированную плашку для FOLLOW вместо стандартной редакционной карточки.",
+  "fixes": [],
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true
+  },
+  "verdict": "ready",
+  "by": "gemini-api",
+  "review_stage": "finished_carousel",
+  "review_digest": "eced56f0e8153dac9c6c715a1143c5e056972bdf214c656534cad05390aa771d"
+}

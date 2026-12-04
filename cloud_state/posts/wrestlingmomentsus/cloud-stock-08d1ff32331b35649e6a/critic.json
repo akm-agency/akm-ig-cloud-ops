@@ -1,0 +1,31 @@
+{
+  "score": 8.0,
+  "parts": {
+    "stop": 8,
+    "spread": 8,
+    "follow": 8,
+    "fit": 8
+  },
+  "best": "Отличный выбор архивных тем о реальных закулисных драках в реслинге.",
+  "worst": "Дата на слайде 2 указана как 1990 год вместо 1995 года.",
+  "fixes": [
+    {
+      "slide": "02",
+      "type": "text",
+      "photo_query": "",
+      "photo_need": "",
+      "new_text": "In 1995, a heated WCW locker room fight ended with Paul Orndorff pinning Vader."
+    }
+  ],
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true
+  },
+  "verdict": "ready",
+  "by": "gemini-api",
+  "review_stage": "finished_carousel",
+  "review_digest": "08d1ff32331b35649e6a07870a5ce9d098bc02dbc22e69a02e15901df63402cc"
+}
