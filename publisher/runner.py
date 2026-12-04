@@ -250,7 +250,7 @@ def tick_job(job, radar, accounts, at, peer_jobs=(), maps=None):
     reconcile(job, meta)
 
 
-def main(radar_factory=Radar, ensure_ui=install_ui):
+def main(radar_factory=Radar, ensure_ui=install_ui, update_panel=supplement):
     parser = argparse.ArgumentParser()
     parser.add_argument("--radar", type=Path, required=True)
     parser.add_argument("--root", type=Path, default=Path.cwd())
@@ -281,7 +281,7 @@ def main(radar_factory=Radar, ensure_ui=install_ui):
             except Failure as exc:
                 errors += 1
                 print(f"{job.key}: {exc}", file=sys.stderr)
-    supplement(radar, jobs, accounts)
+    update_panel(radar, jobs, accounts)
     ensure_ui(radar)
     if errors:
         raise SystemExit(1)

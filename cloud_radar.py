@@ -121,15 +121,22 @@ class SiteRadar(Radar):
 
 
 if __name__ == "__main__":
+    from review.inbox import ReviewInbox
     token = os.environ.pop("RADAR_CONTENTS_TOKEN",None)
     with tempfile.TemporaryDirectory() as scratch:
         subprocess.run(["git","init","--quiet",scratch],check=True)
         sys.argv.extend(["--radar",scratch])
-        if token:
-            print("Radar transport: repository-scoped Git",flush=True)
-            os.environ["RADAR_INBOX_REMOTE"]="origin"
-            runner.main(radar_factory=lambda repo,key: direct_radar(repo,key,token))
-        else:
-            print("Radar transport: encrypted Site mailbox",flush=True)
+        if "--export-mailbox" in sys.argv:
+            sys.argv.remove("--export-mailbox")
+            sys.argv.append("--panel-only")
             os.environ["RADAR_INBOX_REMOTE"]=PUBLIC_REPO
             runner.main(radar_factory=SiteRadar,ensure_ui=lambda _: None)
+        elif token:
+            print("Radar transport: repository-scoped Git",flush=True)
+            os.environ["RADAR_INBOX_REMOTE"]="origin"
+            runner.main(radar_factory=lambda repo,key: ReviewInbox(ROOT,direct_radar(repo,key,token)))
+        else:
+            print("Private review desk; reading public and private editor decisions",flush=True)
+            os.environ["RADAR_INBOX_REMOTE"]=PUBLIC_REPO
+            runner.main(radar_factory=lambda repo,key: ReviewInbox(ROOT,Radar(repo,key)),
+                        ensure_ui=lambda _: None,update_panel=lambda *_: None)
