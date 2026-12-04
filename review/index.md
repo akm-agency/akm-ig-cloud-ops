@@ -216,18 +216,4 @@
 
     coverededit__cloud-stock-fbb9dfef5bf4340b17ef@02bc63b00656a69de2f7f0de3581d01c1364b1bbd40c092d1f6358452f9ef6a5.07474d06cc03cd7ede2b9a88
 
-### @dangerconstruction · This wall stood after the St. Francis Dam broke. Its flood reached the Pacific.
-
-Исходный балл критика **7.5** · балл очереди **7.5** · API · 2026-12-05 02:55 МСК
-
-[Обложка](../cloud_state/posts/dangerconstruction/cloud-dec05-st-francis-section-v2/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/dangerconstruction/cloud-dec05-st-francis-section-v2/slides/01.jpg) · [2](../cloud_state/posts/dangerconstruction/cloud-dec05-st-francis-section-v2/slides/02.jpg) · [3](../cloud_state/posts/dangerconstruction/cloud-dec05-st-francis-section-v2/slides/03.jpg) · [4](../cloud_state/posts/dangerconstruction/cloud-dec05-st-francis-section-v2/slides/04.jpg) · [5](../cloud_state/posts/dangerconstruction/cloud-dec05-st-francis-section-v2/slides/05.jpg) · [6](../cloud_state/posts/dangerconstruction/cloud-dec05-st-francis-section-v2/slides/06.jpg) · [7](../cloud_state/posts/dangerconstruction/cloud-dec05-st-francis-section-v2/slides/07.jpg)
-
-**Подпись**
-
-    The center section in the first photograph was still standing when the reservoir was gone. A surviving wall can make a dam failure look local. In March 1928, the flood from the St. Francis Dam crossed 54 miles to the Pacific. The drawing shows one detail engineers later revisited: the dam had gained 20 feet of height during construction, with little change to the width of its base. Which would you look at first in the archive: the surviving wall, or the cross-section?
-
-**Код версии для формы решения**
-
-    dangerconstruction__cloud-dec05-st-francis-section-v2@c1ac0d7d28be1893760b3d94fd3e6add5c5b3444118cff338511241e3aed9aca.2b4e749e92d5745049626784
-
-<!-- posts-tree 123688d22f78ddeac52af13230eec6e51d3d2cd8 -->
+<!-- posts-tree 73e2810713665db288118311e7be71e694468dae -->
