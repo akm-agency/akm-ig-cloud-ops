@@ -1,0 +1,23 @@
+{
+  "private_runtime": [
+    "runner.py",
+    "meta.py",
+    "pult.py",
+    "transport.py",
+    "daily_limits.json"
+  ],
+  "public_radar_loader": [
+    "pult.py",
+    "transport.py"
+  ],
+  "local_transfer": ["import_stock.py"],
+  "verification": ["test_publisher.py", "verify_ui.py"],
+  "public_supplement": {
+    "branch": "pulse-cloud",
+    "paths": [
+      "cards.enc",
+      "frames/<account>__cloud-<slug>/<sha256-of-review-jpeg>.enc"
+    ],
+    "format": "AKM1"
+  }
+}

@@ -43,7 +43,7 @@ def review(s):
 
 def record(item):
     i,card=item
-    return {"slide":i,"results":[{"url":f"https://example.org/survey/{i}","title":"Archive record","snippet":card["text"]}]}
+    return {"slide":i,"results":[{"url":f"https://example.org/survey/{i}","title":"Archive record","snippet":card.get("text",card["fact_query"])}]}
 
 
 class SmokeModels:
@@ -66,7 +66,9 @@ class SmokeModels:
         if stage=="picture_editor":
             assert len(images)==1
             return {"picks":[f"{n:02d}-00" for n in range(7)]}
-        if len(self.used)==1:
+        if stage=="research_editor":
+            return {"queries":["Contemporary lake deposit survey archive","Historic geological archive second survey"]}
+        if stage=="writer":
             return s
         return {"cards":[c["text"] for c in s["cards"]],"caption":s["caption"]}
 
@@ -141,6 +143,27 @@ class CloudEditorTests(unittest.TestCase):
             self.assertNotIn("unavailable_since",provider.read(d/"gemini_health.json",{}))
             reserve.assert_called_once()
 
+    def test_unavailable_visual_reviewer_resumes_same_images(self):
+        channel={"floor":7,"face":{},"formula":{},"examples":{},"playbook":"","display_name":"Survey archive"}
+        class Outage(SmokeModels):
+            def ask(self,stage,prompt,images=()):
+                if stage=="critic":
+                    raise provider.Unavailable("transient vision failure")
+                return super().ask(stage,prompt,images)
+        with TemporaryDirectory() as tmp, patch.object(media,"source_evidence",record), patch.object(media,"photo_candidates",images):
+            root=Path(tmp)
+            with self.assertRaises(provider.Unavailable):
+                generate.assemble(root,"rocksfalls",channel,Outage(),[],{})
+            self.assertFalse(list(root.rglob("publish.json")))
+            pending=root/"cloud_state/editor/pending/rocksfalls"
+            self.assertTrue((pending/"editorial.json").is_file())
+            initial=provider.read(pending/"editorial.json",{})["slide_sha256"]
+            model=SmokeModels()
+            slug=generate.assemble(root,"rocksfalls",channel,model,[],{})
+            self.assertEqual([r["stage"] for r in model.used],["critic"])
+            self.assertFalse(pending.exists())
+            self.assertEqual(initial,provider.read(root/"cloud_state/posts/rocksfalls"/slug/"publish.json",{})["slide_sha256"])
+
     def test_no_fallback_to_evade_content_rejection(self):
         with TemporaryDirectory() as tmp, patch.object(provider.Models,"gemini",side_effect=provider.Rejected("incomplete")), \
                 patch.object(provider.Models,"fallback") as fallback:
@@ -162,6 +185,17 @@ class CloudEditorTests(unittest.TestCase):
         row={"id":"x","url":"https://example.org/x","hash":145}
         with self.assertRaisesRegex(provider.Rejected,"Duplicate photo"):
             generate.selected([[row],[row]],{"picks":["x","x"]})
+
+    def test_measured_feedback_only_for_identified_like_for_like_posts(self):
+        channel={"examples":{"historical_examples":[],"recent_tests":[]}}
+        posts=[{"title":"A lake left a clue in the rock","permalink":"https://www.instagram.com/p/abcdef/"}]
+        measured={"code":"abcdef","account":"rocksfalls","format":"CAROUSEL_ALBUM","product":"FEED",
+                  "age_hours":24.3,"shares":11,"follows":None,"benchmarks":{"shares_per_1000":{"n":8,"value":3.1}}}
+        rows=[measured,dict(measured,account="other"),dict(measured,code="unknown"),dict(measured,format="VIDEO")]
+        ctx=generate.current_context(channel,"rocksfalls",posts,rows)["examples"]["cloud_measured_24_72_hours"]
+        self.assertEqual(len(ctx),1)
+        self.assertIsNone(ctx[0]["follows"])
+        self.assertEqual(ctx[0]["benchmarks"]["shares_per_1000"]["n"],8)
 
 
 if __name__=="__main__":

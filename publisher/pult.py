@@ -1,5 +1,6 @@
 """Small additive patch for the production pult and an encrypted cloud supplement."""
 import json
+import sys
 
 from transport import BRANCH, RAW, seal, unseal
 
@@ -93,3 +94,10 @@ def supplement(radar, jobs, accounts):
     if "cards.enc" not in existing or unseal(radar.blob(sha, "cards.enc"), radar.key) != payload:
         changes["cards.enc"] = seal(payload, radar.key)
     return radar.update(BRANCH, sha, changes)
+
+
+if __name__ == "__main__":
+    from transport import Radar
+    if len(sys.argv) != 3 or sys.argv[1] != "--install-ui":
+        raise SystemExit("Usage: python pult.py --install-ui <Radar checkout>")
+    print("Pult frontend", install_ui(Radar(sys.argv[2], key=None)))

@@ -2,10 +2,12 @@
 import base64
 import json
 import os
+from io import BytesIO
 from pathlib import Path
 import time
 
 import requests
+from PIL import Image
 
 
 class Rejected(ValueError):
@@ -50,8 +52,22 @@ def object_from(answer):
     return result
 
 
-def encoded(images):
-    return [base64.b64encode(Path(path).read_bytes()).decode("ascii") for path in images]
+def encoded(images, stage):
+    result=[]
+    for path in images:
+        if stage=="critic":
+            # Each final JPEG is independently visible at typical Instagram phone display width.
+            # Sending full 1080px files can exceed forward proxy request limits.
+            with Image.open(path) as original:
+                reduced=original.convert("RGB")
+                reduced.thumbnail((448,560),Image.Resampling.LANCZOS)
+                buf=BytesIO()
+                reduced.save(buf,"JPEG",quality=80,optimize=True)
+                data=buf.getvalue()
+        else:
+            data=Path(path).read_bytes()
+        result.append(base64.b64encode(data).decode("ascii"))
+    return result
 
 
 def schema(stage):
@@ -60,13 +76,15 @@ def schema(stage):
         return {"type":"OBJECT","properties":fields,"required":list(fields)}
     def array(item, **bounds):
         return {"type":"ARRAY","items":item,**bounds}
+    if stage == "research_editor":
+        return obj(queries=array(string,minItems=2,maxItems=2))
     if stage == "writer":
         card = obj(text=string, fact_query=string, image_queries=array(string,minItems=2,maxItems=2))
         return obj(title=string,topic=string,caption=string,
                    editorial_test=obj(reference_url=string,primary_metric=string,recipient=string,payoff=string),
                    cards=array(card,minItems=7,maxItems=7))
     if stage == "copy_editor":
-        return obj(cards=array(string,minItems=7,maxItems=9),caption=string)
+        return obj(cards=array(string,maxItems=9),caption=string)
     if stage == "picture_editor":
         return obj(picks=array({"type":"STRING","nullable":True},minItems=7,maxItems=9))
     if stage == "critic":
@@ -81,31 +99,44 @@ class Models:
     def __init__(self, state_dir):
         self.path = state_dir / "gemini_health.json"
         self.used = []
+        self.last_model = None
 
     def gemini(self, stage, prompt, images):
         key = os.environ.get("GEMINI_API_KEY")
         if not key:
             raise Unavailable("GEMINI_API_KEY missing")
-        # The same Flash families used by work/ig_1202_batch/gemini_api.py.
-        names = ("gemini-3.6-flash","gemini-3.5-flash","gemini-3.5-flash-lite")
+        # First the production batch's models, then two additional multimodal models
+        # verified using the same Google project. Keep a successful model for this one post.
+        names = ("gemini-3.6-flash","gemini-3.5-flash","gemini-3.5-flash-lite",
+                 "gemini-3-flash-preview","gemini-3.1-flash-lite")
+        if self.last_model:
+            names = (self.last_model,) + tuple(m for m in names if m != self.last_model)
         parts = [{"text":prompt}] + [{"inlineData":{"mimeType":"image/jpeg","data":b}} for b in images]
         body = {"contents":[{"role":"user","parts":parts}],
                 "generationConfig":{"temperature":0.45 if stage == "writer" else 0.12,
                                     "responseMimeType":"application/json", "responseSchema":schema(stage),
                                     "maxOutputTokens":9000}}
         errors = []
+        incomplete = None
         for model in names:
             try:
                 data = api(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                           body, {"x-goog-api-key":key})
+                           body, {"x-goog-api-key":key}, timeout=75 if stage=="critic" else 55)
             except Unavailable as err:
                 errors.append(f"{model} {err}")
                 continue
             candidates = data.get("candidates") or []
-            if not candidates or candidates[0].get("finishReason") != "STOP":
-                raise Rejected("Gemini returned no completed editorial response")
+            reason = candidates[0].get("finishReason") if candidates else (data.get("promptFeedback") or {}).get("blockReason")
+            if reason in ("MAX_TOKENS","OTHER"):
+                incomplete = f"{model} returned {reason}"
+                continue
+            if reason != "STOP":
+                raise Rejected(f"Gemini did not finish the editorial response ({str(reason)[:55]})")
             answer = "".join(p.get("text", "") for p in candidates[0].get("content",{}).get("parts",[]) if not p.get("thought"))
+            self.last_model = model
             return model, answer
+        if incomplete:
+            raise Rejected(incomplete)
         raise Unavailable(", ".join(errors))
 
     def fallback(self, stage, prompt, images):
@@ -115,7 +146,7 @@ class Models:
             name, url, key = "openrouter", "https://openrouter.ai/api/v1/chat/completions", os.environ["OPENROUTER_API_KEY"]
         else:
             raise Unavailable("No configured reserve provider")
-        model = "z-ai/glm-5.3" if stage in ("writer","copy_editor") else "anthropic/claude-haiku-5.5"
+        model = "z-ai/glm-5.3" if stage in ("writer","copy_editor","research_editor") else "anthropic/claude-haiku-5.5"
         parts = [{"type":"text","text":prompt}]
         parts.extend({"type":"image_url","image_url":{"url":"data:image/jpeg;base64,"+img}} for img in images)
         body = {"model":model, "messages":[{"role":"user","content":parts}], "max_tokens":6500, "temperature":0.2}
@@ -126,7 +157,7 @@ class Models:
         return name+"/"+model, choices[0].get("message",{}).get("content")
 
     def ask(self, stage, prompt, images=()):
-        payload = encoded(images)
+        payload = encoded(images,stage)
         health = read(self.path, {})
         try:
             model, answer = self.gemini(stage, prompt, payload)

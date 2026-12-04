@@ -1,0 +1,93 @@
+"""Host the private publisher and send only encrypted review assets to the Radar mailbox."""
+import hashlib
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+from concurrent.futures import ThreadPoolExecutor
+from urllib.parse import quote
+
+import requests
+
+ROOT = Path(__file__).resolve().parent
+sys.path.insert(0,str(ROOT / "publisher"))
+import runner
+from transport import Radar
+
+SITE = "https://akm-cloud-clock.divineguild.chatgpt.site"
+
+
+class SiteRadar(Radar):
+    def __init__(self, repo, key):
+        super().__init__(repo,key)
+        if os.environ.get("SITE_URL","").rstrip("/") != SITE:
+            raise RuntimeError("Unexpected private Site origin")
+        self.headers = {"OAI-Sites-Authorization":"Bearer " + os.environ["SITE_BEARER"]}
+        self.entries = {}
+
+    def request(self, method, path, **kw):
+        url = SITE + "/api/export/" + quote(path, safe="/")
+        result = requests.request(method,url,headers=self.headers,timeout=40,allow_redirects=False,**kw)
+        if 300 <= result.status_code < 400:
+            raise RuntimeError("Private Site unexpectedly redirected the API")
+        return result
+
+    def ref(self, branch, optional=False):
+        if branch != "pulse-cloud":
+            return super().ref(branch,optional)
+        r = self.request("GET","manifest.json")
+        if r.status_code == 404 and optional:
+            self.entries = {}
+            return None
+        r.raise_for_status()
+        manifest = r.json()
+        self.entries = {f["path"]:f for f in manifest["files"]}
+        return "site-catalog"
+
+    def files(self, ref):
+        if ref == "site-catalog":
+            return set(self.entries)
+        return super().files(ref)
+
+    def blob(self, ref, path):
+        if ref != "site-catalog":
+            return super().blob(ref,path)
+        record = self.entries[path]
+        route = f"snapshots/{record['sha256']}.enc" if path == "cards.enc" else path
+        r = self.request("GET", route)
+        r.raise_for_status()
+        if hashlib.sha256(r.content).hexdigest() != record["sha256"]:
+            raise RuntimeError("Wrong encrypted revision from Site")
+        return r.content
+
+    def update(self, branch, base, changes):
+        if branch != "pulse-cloud":
+            raise ValueError("Unexpected public branch update")
+        if not changes:
+            return base
+        def send(item):
+            path, data = item
+            if not data.startswith(b"AKM1"):
+                raise ValueError("Only sealed review files may leave the private checkout")
+            digest = hashlib.sha256(data).hexdigest()
+            if path == "cards.enc":
+                self.request("PUT",f"snapshots/{digest}.enc",data=data).raise_for_status()
+            self.request("PUT",path,data=data).raise_for_status()
+            return path,{"path":path,"sha256":digest,"bytes":len(data)}
+        with ThreadPoolExecutor(max_workers=5) as pool:
+            files = dict(pool.map(send,changes.items()))
+        self.entries.update(files)
+        manifest = {"version":1,"files":[self.entries[k] for k in sorted(self.entries)]}
+        self.request("PUT","manifest.json",json=manifest).raise_for_status()
+        print(f"Encrypted review mailbox verified: {len(self.entries)} files",flush=True)
+        return "site-catalog"
+
+
+if __name__ == "__main__":
+    with tempfile.TemporaryDirectory() as scratch:
+        subprocess.run(["git","init","--quiet",scratch],check=True)
+        os.environ["RADAR_INBOX_REMOTE"]="https://github.com/akm-agency/akm-ig-radar.git"
+        sys.argv.extend(["--radar",scratch])
+        runner.main(radar_factory=SiteRadar,ensure_ui=lambda _: None)

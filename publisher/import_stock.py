@@ -1,5 +1,6 @@
 """Reserve never-transferred, critic-passed local work for the cloud approval queue."""
 import argparse
+from contextlib import nullcontext
 import hashlib
 import json
 import shutil
@@ -81,7 +82,7 @@ def main():
     import batch
     if args.reserve and not (root / ".git").exists():
         raise ValueError("Private operations checkout required")
-    with batch.runner_lock():
+    with (batch.runner_lock() if args.reserve else nullcontext()):
         book = batch.read(batch.LEDGER)
         count = 0
         for row in book["attempts"]:

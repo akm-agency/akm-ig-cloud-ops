@@ -28,12 +28,29 @@ def context(channel):
     return {k:channel[k] for k in ("face","playbook","formula","examples")}
 
 
-def writer_prompt(account, channel, seen):
-    historical = channel["examples"].get("historical_examples") or channel["examples"].get("recent_tests") or []
-    references = [r.get("url") or r.get("link") for r in historical if r.get("url") or r.get("link")]
+def pitch_prompt(account,channel,seen):
+    return f"""{RULES}
+Before writing, identify two DIFFERENT real, named, archival stories for @{account} with ample photos.
+Prefer a documented episode, physical artifact, film production, old game, discovery, or cultural practice with
+a surprising ending. A list concept must already be documented by an authoritative compilation. Do not
+invent bans, riots, outcomes or a category to fit a list headline. Each query must identify the real subject,
+institution/person and date where known. Prefer a primary archive or specialist publication.
+Channel promise: {compact(channel["face"])}. Recent subjects to avoid: {compact(seen[-100:])}.
+Return {{"queries":["first named subject search","second named subject search"]}}."""
+
+
+def writer_prompt(account, channel, seen, research=()):
+    historical = [*channel["examples"].get("cloud_measured_24_72_hours",[]),
+                  *(channel["examples"].get("historical_examples") or channel["examples"].get("recent_tests") or [])]
+    references = list(dict.fromkeys(r.get("url") or r.get("link") for r in historical if r.get("url") or r.get("link")))
     prompt = f"""{RULES}
 Create an original, visually reportable carousel for @{account}. Current page context: {compact(context(channel))}
 Avoid these previous stories, including renamed versions of the same incident: {compact(seen[-160:])}
+Choose a story actually substantiated by the following research. Build the hook, progression and payoff out of
+specific documented material in these references. Prefer a photo essay on one unusual episode over a list of largely
+unrelated games/incidents. Do not invent a headline promising bans, suspended games or similar dramatic outcomes;
+every instance of the promised outcome must be explicitly documented. If none can support a factual story return
+an empty specification. Independently retrieved sources: {compact(research)}.
 Prefer one specific event or documented object that has a rich, readily searchable public photo archive (official
 institutions, government, clubs, official film stills, museums, established publications). Photos must depict the identified
 subjects accurately, each frame distinct: different subjects, settings, historical images, maps or documents.
@@ -114,9 +131,11 @@ def validate(spec, refs, seen):
 def grounded_prompt(spec,evidence):
     return f"""{RULES}
 You are the copy editor before design. Tighten and fact-check this draft using only independently retrieved source evidence.
-Preserve the central theme, narrative payoff, and number/order of cards. For each card (including cover 0) write one
+Preserve the central theme, narrative payoff, and number/order of cards. Use polished standard US English, sentence
+case, conventional punctuation, and correct capitalization of names, cities, institutions and acronyms. For each card (including cover 0) write one
 verifiable thought supported by a verbatim passage from that numbered card's sources. Simplify or remove details with
-weak evidence. Prefer precise accounts in primary or authoritative sources. A source about a related but different case
+weak evidence. If a generic detail such as two teams merely meeting replaces the promised outcome, reject the story
+by returning an empty list of cards rather than presenting that detail as the payoff. Prefer precise accounts in primary or authoritative sources. A source about a related but different case
 does not verify a claim. Keep cover 20–145 chars, body 20–155. Caption must be backed by the same evidence.
 Return {{"cards":["final visible cover", ...body sentences],"caption":"final caption"}}.
 Draft: {compact(spec)}. Independent evidence: {compact(evidence)}."""

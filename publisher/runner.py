@@ -98,7 +98,8 @@ def decision(job, maps):
         valid = (bool(str(d.get("by") or "").strip()) and d["by"] != "auto"
                  and d.get("cloud_version") == job.version
                  and 0 < len(caption.strip()) <= 2200
-                 and (not edit or edit.get("by") and d.get("cloud_edit_at") == edit.get("at"))
+                 and (not edit or edit.get("by") and d.get("cloud_edit_at") == edit.get("at")
+                      and timestamp(edit["at"]) <= timestamp(d["at"]))
                  and re.fullmatch(r"\d{4}-\d\d-\d\d \d\d:\d\d", slot))
         if (not valid or timestamp(d["at"]) < timestamp(job.doc["created_at"]) or
                 timestamp(d["at"]) > timestamp(slot) + timedelta(minutes=1)):
@@ -134,10 +135,13 @@ def reconcile(job, meta):
         job.save({**state, "status":"published", "notice":None,
                   "permalink":row["permalink"], "published_at":row["timestamp"]})
         return
-    status = meta.status(cid)
+    try:
+        status = meta.status(cid)
+    except Failure:
+        status = None
     rows = matches(meta.recent(), attempt["caption"])
     found = [row for row in rows if timestamp(row["timestamp"]) >= timestamp(attempt["at"]) - timedelta(minutes=2)]
-    if status == "PUBLISHED":
+    if status == "PUBLISHED" or len(found) == 1:
         state.update(status="published", notice=None)
         row = found[0] if len(found) == 1 else {}
         state.update(media_id=row.get("id") or state.get("media_id"),
@@ -145,8 +149,10 @@ def reconcile(job, meta):
                      published_at=row.get("timestamp") or state.get("published_at") or attempt["at"])
         job.save(state)
         return
-    # A lost response may mean the platform accepted the write. Never allocate a new
-    # container or issue a second media_publish while an earlier outcome is uncertain.
+    # A lost response may mean the platform accepted the write. PUBLISHED or an
+    # unambiguous matching feed item closes the intent without another write.
+    if status is None:
+        raise Failure("Container status unavailable; no verified matching feed publication")
     notice = UNRESOLVED if status not in {"ERROR", "EXPIRED"} else "Контейнер Meta истёк или отклонён. Нужна сверка"
     job.save({**state, "notice": notice})
     return status if not rows else None
@@ -197,16 +203,26 @@ def tick_job(job, radar, accounts, at, peer_jobs=(), maps=None):
     job.save(state)
     if at < slot:
         return
+    defaults = read(Path(__file__).with_name("daily_limits.json"))
+    override = (maps.get("slotcfg", {}).get(name) or {}).get("max_per_day")
+    limit = override if type(override) is int and override > 0 else defaults.get(name, 2)
+    publications = 0
     for peer in peer_jobs:
         if peer.key == job.key or peer.doc["account"] != name:
             continue
-        if peer.state.get("attempt") and not peer.state.get("published_at"):
+        attempt = peer.state.get("attempt") or {}
+        recent = peer.state.get("published_at")
+        if attempt and not recent and abs(at - timestamp(attempt["at"])) < timedelta(hours=3):
             job.save({**job.state, "notice": "Ожидается подтверждение предыдущей отправки этого аккаунта"})
             return
-        recent = peer.state.get("published_at")
         if recent and abs(at - timestamp(recent)) < timedelta(hours=3):
             job.save({**job.state, "notice": "С момента предыдущей публикации ещё не прошло три часа"})
             return
+        if recent and timestamp(recent).astimezone(MSK).date() == at.astimezone(MSK).date():
+            publications += 1
+    if publications >= limit:
+        job.save({**job.state, "notice":"Достигнут суточный лимит публикаций аккаунта"})
+        return
     meta = Meta(accounts[name])
     meta.verify_account()
     if matches(meta.recent(), state["caption"]):
@@ -234,7 +250,7 @@ def tick_job(job, radar, accounts, at, peer_jobs=(), maps=None):
     reconcile(job, meta)
 
 
-def main():
+def main(radar_factory=Radar, ensure_ui=install_ui):
     parser = argparse.ArgumentParser()
     parser.add_argument("--radar", type=Path, required=True)
     parser.add_argument("--root", type=Path, default=Path.cwd())
@@ -243,11 +259,11 @@ def main():
     parser.add_argument("--panel-only", action="store_true", help="Refresh the encrypted review panel only")
     args = parser.parse_args()
     root = args.root.resolve()
-    radar = Radar(args.radar, get_key())
+    radar = radar_factory(args.radar, None if args.install_ui else get_key())
     if args.install_ui:
         if args.check_only:
             raise ValueError("Choose either --install-ui or --check-only")
-        install_ui(radar)
+        ensure_ui(radar)
         print("Cloud panel loader installed/verified")
         return
     raw = json.loads(os.environ["META_ACCOUNTS_JSON"])
@@ -266,7 +282,7 @@ def main():
                 errors += 1
                 print(f"{job.key}: {exc}", file=sys.stderr)
     supplement(radar, jobs, accounts)
-    install_ui(radar)
+    ensure_ui(radar)
     if errors:
         raise SystemExit(1)
 

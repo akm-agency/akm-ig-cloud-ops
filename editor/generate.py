@@ -8,6 +8,7 @@ import json
 import os
 from pathlib import Path
 import re
+import shutil
 import tempfile
 import time
 
@@ -51,8 +52,33 @@ def inventory(root, account):
     for path in sorted((root/"cloud_state/posts"/account).glob("*/publish.json")):
         manifest=read(path,{})
         delivery=read(path.parent/"delivery.json",{})
-        posts.append({**manifest,"status":delivery.get("status") or manifest.get("status")})
+        posts.append({**manifest,"status":delivery.get("status") or manifest.get("status"),
+                      "permalink":delivery.get("permalink")})
     return posts
+
+
+def current_context(channel, account, posts, results):
+    """Attach actual like-for-like cloud outcomes when a measured post can be identified."""
+    indexed={}
+    examples=channel["examples"]
+    for row in [*examples.get("historical_examples",[]),*examples.get("recent_tests",[]),*posts]:
+        url=row.get("permalink") or row.get("url") or row.get("link") or ""
+        found=re.search(r"/p/([A-Za-z0-9_-]+)/?",url)
+        title=row.get("title") or row.get("headline") or row.get("caption_excerpt")
+        if found and title:
+            indexed[found[1]]=title
+    matched=[]
+    for result in results:
+        if result.get("account")!=account or result.get("product")!="FEED" or result.get("format")!="CAROUSEL_ALBUM":
+            continue
+        code=result.get("code")
+        if code not in indexed:
+            continue
+        bench=result.get("benchmarks") or {}
+        matched.append({"url":f"https://www.instagram.com/p/{code}/","headline":indexed[code],
+                        "age_hours":result.get("age_hours"),"shares":result.get("shares"),"follows":result.get("follows"),
+                        "benchmarks":{k:bench[k] for k in ("reach","shares_per_1000","follows_per_1000") if k in bench}})
+    return {**channel,"examples":{**examples,"cloud_measured_24_72_hours":matched[-24:]}}
 
 
 def choose(channels, inventories, ledger, target):
@@ -89,12 +115,15 @@ def selected(rows, picks):
     return chosen
 
 
-def assemble(root, account, channel, models, seen, attempt):
-    prompt,refs=editorial.writer_prompt(account,channel,seen)
+def prepare(root, account, channel, models, seen, attempt, pending):
+    queries=models.ask("research_editor",editorial.pitch_prompt(account,channel,seen)).get("queries")
+    if not isinstance(queries,list) or len(queries)!=2 or any(not isinstance(q,str) or not 8<=len(q)<=210 for q in queries):
+        raise Rejected("No grounded story pitches")
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        research=list(pool.map(media.source_evidence,enumerate({"fact_query":q} for q in queries)))
+    prompt,refs=editorial.writer_prompt(account,channel,seen,research)
     spec=editorial.validate(models.ask("writer",prompt),refs,seen)
     attempt.update(title=spec["title"], topic=spec["topic"])
-    parent = root/"cloud_state/posts"/account
-    parent.mkdir(parents=True,exist_ok=True)
     # Outside the git-persisted queue. Even SIGKILL during rendering cannot commit rejected material.
     with tempfile.TemporaryDirectory(prefix=".cloud-editor-draft-", dir=root) as tmp:
         workspace=Path(tmp)
@@ -118,27 +147,58 @@ def assemble(root, account, channel, models, seen, attempt):
         picks=selected(rows,models.ask("picture_editor",editorial.pick_prompt(cards,rows),[contact]))
         originals=[{k:r[k] for k in ("id","title","url","page")} for r in picks]
         slides=media.render(texts,picks,account,channel["display_name"],HERE/"avatars",stage/"slides")
+        hashes=[hashlib.sha256(p.read_bytes()).hexdigest() for p in slides]
+        save(stage/"editorial.json",{"spec":spec,"sources":evidence,"research":research,"photos":originals,"models":models.used,
+                                     "slide_sha256":hashes,"prepared_at":now().isoformat()})
+        pending.parent.mkdir(parents=True,exist_ok=True)
+        stage.rename(pending)
+
+
+def assemble(root, account, channel, models, seen, attempt):
+    if not re.fullmatch(r"[a-z0-9_.]+",account) or account in (".",".."):
+        raise ValueError("Invalid channel")
+    pending_root=(root/"cloud_state/editor/pending").resolve()
+    pending=pending_root/account
+    if pending.resolve().parent!=pending_root or pending.is_symlink():
+        raise ValueError("Invalid pending review directory")
+    resumed=pending.is_dir()
+    if not resumed:
+        prepare(root,account,channel,models,seen,attempt,pending)
+    record=read(pending/"editorial.json",{})
+    spec,evidence,originals=record["spec"],record["sources"],record["photos"]
+    slides=sorted((pending/"slides").glob("*.jpg"))
+    hashes=[hashlib.sha256(p.read_bytes()).hexdigest() for p in slides]
+    attempt.update(title=spec["title"],topic=spec["topic"],resumed_qa=resumed)
+    try:
+        if len(slides)!=len(spec["cards"])+1 or hashes!=record["slide_sha256"]:
+            raise Rejected("Stored slides changed since rendering")
         review=models.ask("critic",editorial.critic_prompt(account,channel,spec,evidence,originals),slides)
         score=editorial.grade(review,evidence,channel["floor"])
-        stamp=now()
-        short=hashlib.sha256((account+"|"+editorial.words(spec["topic"])).encode()).hexdigest()[:12]
-        slug=f"cloud-{stamp:%Y%m%d}-{short}"
-        folder=parent/slug
-        if folder.exists():
-            raise Rejected("Post already exists")
-        images=[f"slides/{p.name}" for p in slides]
-        hashes=[hashlib.sha256(p.read_bytes()).hexdigest() for p in slides]
-        manifest={"id":slug, "account":account, "title":texts[0], "cover":texts[0], "topic":spec["topic"],
-                  "created_at":stamp.isoformat(timespec="seconds"), "caption":spec["caption"],"slides":images,
-                  "slide_sha256":hashes, "score":score, "status":"ready","requires_approval":True}
-        digest=hashlib.sha256(json.dumps([manifest["caption"],images,hashes],ensure_ascii=False,
-                                         separators=(",",":")).encode()).hexdigest()
-        save(stage/"critic.json",{**review,"score":score,"raw_score":score,"review_stage":"finished_carousel",
-                                  "verdict":"ready","model":models.used[-1]["model"],"content_sha256":digest})
-        save(stage/"editorial.json",{"spec":spec,"sources":evidence,"photos":originals,"models":models.used})
-        save(stage/"publish.json",manifest)
-        stage.rename(folder)
-        return slug
+    except Rejected:
+        shutil.rmtree(pending)
+        raise
+    stamp=now()
+    short=hashlib.sha256((account+"|"+editorial.words(spec["topic"])).encode()).hexdigest()[:12]
+    slug=f"cloud-{stamp:%Y%m%d}-{short}"
+    parent=root/"cloud_state/posts"/account
+    parent.mkdir(parents=True,exist_ok=True)
+    folder=parent/slug
+    if folder.exists():
+        raise Rejected("Post already exists")
+    images=[f"slides/{p.name}" for p in slides]
+    cover=spec["cards"][0]["text"]
+    manifest={"id":slug,"account":account,"title":cover,"cover":cover,"topic":spec["topic"],
+              "created_at":stamp.isoformat(timespec="seconds"),"caption":spec["caption"],"slides":images,
+              "slide_sha256":hashes,"score":score,"status":"ready","requires_approval":True,
+              "sources":list(dict.fromkeys(p["url"] for p in review["proofs"]))}
+    digest=hashlib.sha256(json.dumps([manifest["caption"],images,hashes],ensure_ascii=False,
+                                     separators=(",",":")).encode()).hexdigest()
+    save(pending/"critic.json",{**review,"score":score,"raw_score":score,"review_stage":"finished_carousel",
+                               "verdict":"ready","model":models.used[-1]["model"],"content_sha256":digest})
+    save(pending/"editorial.json",{**record,"models":record["models"]+[models.used[-1]]})
+    save(pending/"publish.json",manifest)
+    pending.rename(folder)
+    return slug
 
 
 def run(args):
@@ -172,11 +232,13 @@ def run(args):
             print(json.dumps({k:sum(r.get("status") in ACTIVE for r in rows) for k,rows in inventories.items()}))
             return 0
         completed=0
+        measured=read(root/"cloud_state/metrics/checkpoints.json",[])
         for _ in range(args.limit):
             if sum(r["at"].startswith(today) for r in ledger["attempts"])>=args.daily_cap:
                 print("Daily attempt limit reached")
                 break
-            account=choose(channels,inventories,ledger,args.target)
+            pending={a:channels[a] for a in channels if (directory/"pending"/a/"editorial.json").is_file()}
+            account=choose(pending,inventories,ledger,args.target) or choose(channels,inventories,ledger,args.target)
             if not account:
                 print("Reviewed stock target reached")
                 break
@@ -188,7 +250,8 @@ def run(args):
             save(path,ledger)
             models=Models(directory)
             try:
-                slug=assemble(root,account,channels[account],models,seen,attempt)
+                enriched=current_context(channels[account],account,inventories[account],measured)
+                slug=assemble(root,account,enriched,models,seen,attempt)
             except Rejected as err:
                 attempt.update(result="quality_rejected",reason=str(err)[:420])
             except Unavailable as err:

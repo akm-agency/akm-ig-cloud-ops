@@ -89,7 +89,7 @@ class Radar:
         if sha != self.inbox_sha:
             paths = self.files(sha)
             maps = {}
-            for name in ("decisions", "edits"):
+            for name in ("decisions", "edits", "slotcfg"):
                 path = f"pulse/inbox/{name}.enc"
                 maps[name] = json.loads(unseal(self.blob(sha, path), self.key)) if path in paths else {}
             self.inbox_sha, self.maps = sha, maps
