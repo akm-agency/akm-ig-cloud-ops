@@ -1,0 +1,221 @@
+# Карусели на проверку
+
+[Открыть форму решения в GitHub Actions](https://github.com/akm-agency/akm-ig-cloud-ops/actions/workflows/review.yml)
+
+На телефоне откройте форму в браузере, нажмите **Run workflow**, выберите ветку **main** и действие. Скопируйте код версии из карточки. Для одобрения укажите будущий слот в формате **ГГГГ-ММ-ДД ЧЧ:ММ** по Москве (UTC+3).
+
+Для снятия со слота выберите **unapprove**, для возврата автору — **rework**, для отклонения — **reject**. Публикация в Instagram возможна на подключённых API-аккаунтах после дополнительных проверок издателя.
+
+## Ожидают решения
+
+### @chiefchefskills · SOME EVERYDAY BREAKFASTS SPIKE BLOOD SUGAR QUICKLY.
+
+Исходный балл критика **8.8** · балл очереди **8.8** · ручная публикация
+
+[Обложка](../cloud_state/posts/chiefchefskills/cloud-stock-eced56f0e8153dac9c6c/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/chiefchefskills/cloud-stock-eced56f0e8153dac9c6c/slides/01.jpg) · [2](../cloud_state/posts/chiefchefskills/cloud-stock-eced56f0e8153dac9c6c/slides/02.jpg) · [3](../cloud_state/posts/chiefchefskills/cloud-stock-eced56f0e8153dac9c6c/slides/03.jpg) · [4](../cloud_state/posts/chiefchefskills/cloud-stock-eced56f0e8153dac9c6c/slides/04.jpg) · [5](../cloud_state/posts/chiefchefskills/cloud-stock-eced56f0e8153dac9c6c/slides/05.jpg) · [6](../cloud_state/posts/chiefchefskills/cloud-stock-eced56f0e8153dac9c6c/slides/06.jpg) · [7](../cloud_state/posts/chiefchefskills/cloud-stock-eced56f0e8153dac9c6c/slides/07.jpg) · [8](../cloud_state/posts/chiefchefskills/cloud-stock-eced56f0e8153dac9c6c/slides/08.jpg)
+
+**Подпись**
+
+    Most people think they are eating clean in the morning, but certain breakfast habits quietly wreck metabolic health before noon.
+    
+    Processed grains and hidden syrups cause sudden energy crashes that make afternoon cravings unstoppable.
+    
+    Which of these morning foods is currently in your kitchen?
+    
+    Follow → @chiefchefskills
+
+**Код версии для формы решения**
+
+    chiefchefskills__cloud-stock-eced56f0e8153dac9c6c@928263ae1c2347bca6c0411f7f099148051c7fa4514536c86ad2c7b2d3f00c04.12b23c19caf8993b4d21714e
+
+### @coverededit · THE 1888 DRIVE THAT SAVED MERCEDES-BENZ
+
+Исходный балл критика **8.1** · балл очереди **8.1** · API
+
+[Обложка](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/01.jpg) · [2](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/02.jpg) · [3](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/03.jpg) · [4](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/04.jpg) · [5](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/05.jpg) · [6](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/06.jpg) · [7](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/07.jpg) · [8](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/08.jpg) · [9](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/09.jpg)
+
+**Подпись**
+
+    Karl Benz built the first patented automobile in 1886, yet nobody wanted to buy it.
+    
+    In August 1888, his wife Bertha decided to prove the machine worked. Without telling Karl, she woke her two sons before sunrise, rolled the Benz Patent-Motorwagen Model 3 out of the workshop in Mannheim, and drove 106 kilometers to Pforzheim.
+    
+    There were no gas stations, paved highways, or repair shops. She refueled with cleaning solvent at a town pharmacy, unclogged a fuel pipe with a hatpin, insulated a sparking wire with her garter, and had a local shoemaker nail leather onto the wooden brakes.
+    
+    Her drive turned an ignored invention into a commercial reality.
+    
+    Would you have trusted a brand-new machine on a 100-kilometer trip with zero mechanics around?
+    
+    Follow → @coverededit
+
+**Код версии для формы решения**
+
+    coverededit__cloud-stock-fbb9dfef5bf4340b17ef@02bc63b00656a69de2f7f0de3581d01c1364b1bbd40c092d1f6358452f9ef6a5.07474d06cc03cd7ede2b9a88
+
+### @dangerconstruction · 6 DEADLY FLAWS THAT DOOMED ST. FRANCIS DAM
+
+Исходный балл критика **8.0** · балл очереди **8.0** · API
+
+[Обложка](../cloud_state/posts/dangerconstruction/cloud-stock-cf617b6166a497e2a78c/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/dangerconstruction/cloud-stock-cf617b6166a497e2a78c/slides/01.jpg) · [2](../cloud_state/posts/dangerconstruction/cloud-stock-cf617b6166a497e2a78c/slides/02.jpg) · [3](../cloud_state/posts/dangerconstruction/cloud-stock-cf617b6166a497e2a78c/slides/03.jpg) · [4](../cloud_state/posts/dangerconstruction/cloud-stock-cf617b6166a497e2a78c/slides/04.jpg) · [5](../cloud_state/posts/dangerconstruction/cloud-stock-cf617b6166a497e2a78c/slides/05.jpg) · [6](../cloud_state/posts/dangerconstruction/cloud-stock-cf617b6166a497e2a78c/slides/06.jpg) · [7](../cloud_state/posts/dangerconstruction/cloud-stock-cf617b6166a497e2a78c/slides/07.jpg) · [8](../cloud_state/posts/dangerconstruction/cloud-stock-cf617b6166a497e2a78c/slides/08.jpg)
+
+**Подпись**
+
+    Heads up: ignoring geology on a massive build always ends in a body count.
+    
+    In March 1928, the St. Francis Dam collapsed just hours after inspection, obliterating towns in Santa Clara River Valley and killing over 400 people.
+    
+    Would you trust an engineer who built without steel?
+    
+    Follow → @dangerconstruction
+
+**Код версии для формы решения**
+
+    dangerconstruction__cloud-stock-cf617b6166a497e2a78c@b5ed46e8314f12c40bd188855667df9077e7ffbbec867634498d3bd1192cef95.100870f3c85aab6115ac0bae
+
+### @dangerworksplanet · 6 CULT HORROR SETS THAT WERE ACTUALLY CURSED
+
+Исходный балл критика **8.0** · балл очереди **8.0** · ручная публикация
+
+[Обложка](../cloud_state/posts/dangerworksplanet/cloud-stock-58872bf77005acb3397a/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/dangerworksplanet/cloud-stock-58872bf77005acb3397a/slides/01.jpg) · [2](../cloud_state/posts/dangerworksplanet/cloud-stock-58872bf77005acb3397a/slides/02.jpg) · [3](../cloud_state/posts/dangerworksplanet/cloud-stock-58872bf77005acb3397a/slides/03.jpg) · [4](../cloud_state/posts/dangerworksplanet/cloud-stock-58872bf77005acb3397a/slides/04.jpg) · [5](../cloud_state/posts/dangerworksplanet/cloud-stock-58872bf77005acb3397a/slides/05.jpg) · [6](../cloud_state/posts/dangerworksplanet/cloud-stock-58872bf77005acb3397a/slides/06.jpg) · [7](../cloud_state/posts/dangerworksplanet/cloud-stock-58872bf77005acb3397a/slides/07.jpg) · [8](../cloud_state/posts/dangerworksplanet/cloud-stock-58872bf77005acb3397a/slides/08.jpg)
+
+**Подпись**
+
+    The screen didn't just capture horror; sometimes the production itself crossed a dark line.
+    
+    From unexplained fires on soundstages to equipment failures that cost lives, Hollywood history holds secrets that studio executives tried to quiet down immediately.
+    
+    Which of these legendary productions had the most disturbing behind-the-scenes reality?
+    
+    Follow → @dangerworksplanet
+
+**Код версии для формы решения**
+
+    dangerworksplanet__cloud-stock-58872bf77005acb3397a@47d30731e0ef782c4f7a02cbff7e667df3111fd93ab0e361a5f814c94f549931.1362d6dec653ead328ca3eb8
+
+### @firstandlastdrink · CAFFEINATED ALCOHOL HIT HARDER THAN EXPECTED
+
+Исходный балл критика **8.4** · балл очереди **8.4** · ручная публикация
+
+[Обложка](../cloud_state/posts/firstandlastdrink/cloud-stock-6817d7d46dcd0c3c0b58/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/firstandlastdrink/cloud-stock-6817d7d46dcd0c3c0b58/slides/01.jpg) · [2](../cloud_state/posts/firstandlastdrink/cloud-stock-6817d7d46dcd0c3c0b58/slides/02.jpg) · [3](../cloud_state/posts/firstandlastdrink/cloud-stock-6817d7d46dcd0c3c0b58/slides/03.jpg) · [4](../cloud_state/posts/firstandlastdrink/cloud-stock-6817d7d46dcd0c3c0b58/slides/04.jpg) · [5](../cloud_state/posts/firstandlastdrink/cloud-stock-6817d7d46dcd0c3c0b58/slides/05.jpg) · [6](../cloud_state/posts/firstandlastdrink/cloud-stock-6817d7d46dcd0c3c0b58/slides/06.jpg) · [7](../cloud_state/posts/firstandlastdrink/cloud-stock-6817d7d46dcd0c3c0b58/slides/07.jpg) · [8](../cloud_state/posts/firstandlastdrink/cloud-stock-6817d7d46dcd0c3c0b58/slides/08.jpg)
+
+**Подпись**
+
+    Sweet cans that felt like soda tricked plenty of people on a night out.
+    
+    When caffeine masks how tired you feel, it is easy to lose track of how fast alcohol is actually hitting.
+    
+    Have you ever had a drink where the caffeine fooled you into staying out way too late, or do you stick to plain mixers?
+    
+    Follow → @firstandlastdrink
+
+**Код версии для формы решения**
+
+    firstandlastdrink__cloud-stock-6817d7d46dcd0c3c0b58@1ff22ae7750f0afb103382698adfd5fffdcca000dc1c235a325fa053e5f2b3f6.87693906f86955aae380d454
+
+### @foodservicecrash · SIX FAST FOOD DISASTERS THAT WOULD NEVER FLY TODAY
+
+Исходный балл критика **8.4** · балл очереди **8.4** · API
+
+[Обложка](../cloud_state/posts/foodservicecrash/cloud-stock-dc695eb623b3c4406947/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/foodservicecrash/cloud-stock-dc695eb623b3c4406947/slides/01.jpg) · [2](../cloud_state/posts/foodservicecrash/cloud-stock-dc695eb623b3c4406947/slides/02.jpg) · [3](../cloud_state/posts/foodservicecrash/cloud-stock-dc695eb623b3c4406947/slides/03.jpg) · [4](../cloud_state/posts/foodservicecrash/cloud-stock-dc695eb623b3c4406947/slides/04.jpg) · [5](../cloud_state/posts/foodservicecrash/cloud-stock-dc695eb623b3c4406947/slides/05.jpg) · [6](../cloud_state/posts/foodservicecrash/cloud-stock-dc695eb623b3c4406947/slides/06.jpg) · [7](../cloud_state/posts/foodservicecrash/cloud-stock-dc695eb623b3c4406947/slides/07.jpg) · [8](../cloud_state/posts/foodservicecrash/cloud-stock-dc695eb623b3c4406947/slides/08.jpg)
+
+**Подпись**
+
+    Some corporate menu experiments are so chaotic they deserve a spot on the kitchen floor.
+    
+    From hundred-million-dollar flops to drive-thru disasters, fast food history is full of items that never should have left the test kitchen.
+    
+    Would you have ordered the Arch Deluxe?
+    
+    Follow → @foodservicecrash
+
+**Код версии для формы решения**
+
+    foodservicecrash__cloud-stock-dc695eb623b3c4406947@396e03310e52c5d28b898314cfa799d3a53c45258f4dcf77cfe7d83b131d78d4.1f7b9c12a7be84dd234c5fc9
+
+### @icehockeyfights · 6 NHL BRAWLS THAT TRIGGERED POLICE INVESTIGATIONS
+
+Исходный балл критика **8.5** · балл очереди **8.5** · ручная публикация
+
+[Обложка](../cloud_state/posts/icehockeyfights/cloud-stock-7b5a304a67071a8781ae/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/icehockeyfights/cloud-stock-7b5a304a67071a8781ae/slides/01.jpg) · [2](../cloud_state/posts/icehockeyfights/cloud-stock-7b5a304a67071a8781ae/slides/02.jpg) · [3](../cloud_state/posts/icehockeyfights/cloud-stock-7b5a304a67071a8781ae/slides/03.jpg) · [4](../cloud_state/posts/icehockeyfights/cloud-stock-7b5a304a67071a8781ae/slides/04.jpg) · [5](../cloud_state/posts/icehockeyfights/cloud-stock-7b5a304a67071a8781ae/slides/05.jpg) · [6](../cloud_state/posts/icehockeyfights/cloud-stock-7b5a304a67071a8781ae/slides/06.jpg) · [7](../cloud_state/posts/icehockeyfights/cloud-stock-7b5a304a67071a8781ae/slides/07.jpg) · [8](../cloud_state/posts/icehockeyfights/cloud-stock-7b5a304a67071a8781ae/slides/08.jpg)
+
+**Подпись**
+
+    The code of the ice was supposed to stay on the ice. But these three enforcers crossed the line into actual criminal acts, facing police cuffs and judges instead of just a penalty box.
+    
+    When does a hockey fight stop being a sport and turn into a crime scene?
+    
+    Drop the gloves in the comments if you think the law belongs on the rink.
+    
+    Follow → @icehockeyfights
+
+**Код версии для формы решения**
+
+    icehockeyfights__cloud-stock-7b5a304a67071a8781ae@2566e9a18fd5e4cad16822c6a9086504094c78d9d0c7a74f00afe86a517fb96e.0b1d7f77d33a03e910c3fc76
+
+### @nightcreepyvideo · 6 UNEXPLAINED DETAILS FROM THE DYATLOV PASS FILE
+
+Исходный балл критика **8.8** · балл очереди **8.8** · ручная публикация
+
+[Обложка](../cloud_state/posts/nightcreepyvideo/cloud-stock-aa68b40cd7a0840c03c4/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/nightcreepyvideo/cloud-stock-aa68b40cd7a0840c03c4/slides/01.jpg) · [2](../cloud_state/posts/nightcreepyvideo/cloud-stock-aa68b40cd7a0840c03c4/slides/02.jpg) · [3](../cloud_state/posts/nightcreepyvideo/cloud-stock-aa68b40cd7a0840c03c4/slides/03.jpg) · [4](../cloud_state/posts/nightcreepyvideo/cloud-stock-aa68b40cd7a0840c03c4/slides/04.jpg) · [5](../cloud_state/posts/nightcreepyvideo/cloud-stock-aa68b40cd7a0840c03c4/slides/05.jpg) · [6](../cloud_state/posts/nightcreepyvideo/cloud-stock-aa68b40cd7a0840c03c4/slides/06.jpg) · [7](../cloud_state/posts/nightcreepyvideo/cloud-stock-aa68b40cd7a0840c03c4/slides/07.jpg) · [8](../cloud_state/posts/nightcreepyvideo/cloud-stock-aa68b40cd7a0840c03c4/slides/08.jpg)
+
+**Подпись**
+
+    In February 1959, nine experienced Soviet ski hikers died under unexplained circumstances in the Ural Mountains. Their tent was slashed from within, and bodies were scattered across freezing slopes with injuries that defy conventional explanations.
+    
+    Decades later, neither weather nor military testing fully accounts for what forced them out into the dark night.
+    
+    Which detail from the 1959 official file disturbs you the most?
+    
+    Follow → @nightcreepyvideo
+
+**Код версии для формы решения**
+
+    nightcreepyvideo__cloud-stock-aa68b40cd7a0840c03c4@97781a020640500161ef147d04d63ca9d00437b4cceb7c1c6df6f3e547286e79.fbd18da162c0b97623ca962a
+
+### @scaryridesus · THE WOODEN COASTER THAT HAD ITS LOOP CUT OFF
+
+Исходный балл критика **7.9** · балл очереди **7.9** · ручная публикация
+
+[Обложка](../cloud_state/posts/scaryridesus/cloud-stock-7805685c39f2a4c4b722/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/scaryridesus/cloud-stock-7805685c39f2a4c4b722/slides/01.jpg) · [2](../cloud_state/posts/scaryridesus/cloud-stock-7805685c39f2a4c4b722/slides/02.jpg) · [3](../cloud_state/posts/scaryridesus/cloud-stock-7805685c39f2a4c4b722/slides/03.jpg) · [4](../cloud_state/posts/scaryridesus/cloud-stock-7805685c39f2a4c4b722/slides/04.jpg) · [5](../cloud_state/posts/scaryridesus/cloud-stock-7805685c39f2a4c4b722/slides/05.jpg) · [6](../cloud_state/posts/scaryridesus/cloud-stock-7805685c39f2a4c4b722/slides/06.jpg) · [7](../cloud_state/posts/scaryridesus/cloud-stock-7805685c39f2a4c4b722/slides/07.jpg) · [8](../cloud_state/posts/scaryridesus/cloud-stock-7805685c39f2a4c4b722/slides/08.jpg) · [9](../cloud_state/posts/scaryridesus/cloud-stock-7805685c39f2a4c4b722/slides/09.jpg)
+
+**Подпись**
+
+    In 2000, Kings Island in Ohio opened Son of Beast—a 218-foot wooden giant with a vertical loop.
+    
+    Before opening day, OSHA fined the park $110,000 over 18 safety violations. Riders complained of brutal roughness from day one, and on July 9, 2006, a cracked wooden support post jolted a train so hard that 27 people went to the hospital.
+    
+    Kings Island cut out the famous vertical loop in December 2006 to run lighter trains, hoping to save the ride. It didn't last. After another injury claim in June 2009, the coaster never ran again and was demolished in 2012. Today, a memorial tombstone in the Banshee queue marks where it stood.
+    
+    Would you have ridden Son of Beast when it still had its loop?
+    
+    Follow → @scaryridesus
+
+**Код версии для формы решения**
+
+    scaryridesus__cloud-stock-7805685c39f2a4c4b722@15da51756e945b27702fd3b14bc9be8b4d4a3cbd986417b99cd956fd58a0e122.94453339afa5eb014b7c6ad8
+
+### @wrestlingmomentsus · 6 REAL BACKSTAGE FIGHTS THAT WOULD NEVER FLY TODAY
+
+Исходный балл критика **8.0** · балл очереди **8.0** · API
+
+[Обложка](../cloud_state/posts/wrestlingmomentsus/cloud-stock-08d1ff32331b35649e6a/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/wrestlingmomentsus/cloud-stock-08d1ff32331b35649e6a/slides/01.jpg) · [2](../cloud_state/posts/wrestlingmomentsus/cloud-stock-08d1ff32331b35649e6a/slides/02.jpg) · [3](../cloud_state/posts/wrestlingmomentsus/cloud-stock-08d1ff32331b35649e6a/slides/03.jpg) · [4](../cloud_state/posts/wrestlingmomentsus/cloud-stock-08d1ff32331b35649e6a/slides/04.jpg) · [5](../cloud_state/posts/wrestlingmomentsus/cloud-stock-08d1ff32331b35649e6a/slides/05.jpg) · [6](../cloud_state/posts/wrestlingmomentsus/cloud-stock-08d1ff32331b35649e6a/slides/06.jpg) · [7](../cloud_state/posts/wrestlingmomentsus/cloud-stock-08d1ff32331b35649e6a/slides/07.jpg) · [8](../cloud_state/posts/wrestlingmomentsus/cloud-stock-08d1ff32331b35649e6a/slides/08.jpg)
+
+**Подпись**
+
+    Locker rooms were wilder than the scripts.
+    
+    Backstage heat in professional wrestling often turned physical when pride took over. From real punches thrown in WCW to unsanctioned bar brawls in the 90s, the testosterone behind the curtain was entirely unscripted.
+    
+    Which of these real locker room clashes shocks you the most?
+    
+    Follow → @wrestlingmomentsus
+
+**Код версии для формы решения**
+
+    wrestlingmomentsus__cloud-stock-08d1ff32331b35649e6a@9544daef1e98172735a41fd04c87fe58e27c1bc4baf7d030631a5c245f95fcda.8dad25476b3775e60c0e41f5
+
+## Одобрены
+
+Пока пусто.
+
+<!-- posts-tree aebe366a89e94ea45dc06f34d9cee3da507f2e56 -->
