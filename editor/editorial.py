@@ -243,7 +243,8 @@ def grade(review,evidence,floor):
         raise Rejected("Missing editorial analysis")
     score = sum(v*parts[k] for k,v in WEIGHTS.items())
     if blocks or not all(checks[k] for k in CHECKS) or score+1e-9 < max(7,floor) or min(parts["spread"],parts["follow"])<7:
-        raise Rejected(f"Visual QA declined: score {score:.2f}, spread {parts['spread']}, follow {parts['follow']}; "+str(blocks)[:280])
+        detail="; ".join(blocks) if blocks else review["worst"]
+        raise Rejected(f"Visual QA declined: score {score:.2f}, spread {parts['spread']}, follow {parts['follow']}; "+detail[:300])
     proofs = review.get("proofs")
     if not isinstance(proofs,list) or len(proofs)!=len(evidence):
         raise Rejected("Missing cover or body proof")
