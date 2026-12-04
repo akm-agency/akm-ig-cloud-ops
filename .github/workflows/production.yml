@@ -1,7 +1,8 @@
 name: AKM production
 on:
   schedule:
-    - cron: '5,33 * * * *'
+    - cron: '5 * * * *'
+    - cron: '33 * * * *'
   workflow_dispatch:
     inputs:
       job:
@@ -16,7 +17,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   cycle:
-    runs-on: ubuntu-24.04
+    # The second check normally only processes publisher decisions. The primary run retains the full worker.
+    runs-on: ${{ (github.event.schedule == '33 * * * *' || inputs.job == 'publisher' || inputs.job == 'metrics') && 'ubuntu-slim' || 'ubuntu-24.04' }}
     timeout-minutes: 28
     steps:
       - uses: actions/checkout@v4
