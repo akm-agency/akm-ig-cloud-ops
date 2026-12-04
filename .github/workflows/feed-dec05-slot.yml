@@ -1,0 +1,36 @@
+name: AKM Dec 5 editorial slot
+on:
+  workflow_dispatch:
+    inputs:
+      utc:
+        description: "UTC ISO time for the already approved editorial queue"
+        required: true
+        type: string
+permissions:
+  actions: write
+jobs:
+  dispatch:
+    if: github.repository == 'akm-agency/akm-ig-cloud-ops' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-slim
+    timeout-minutes: 14
+    steps:
+      - name: Start the existing publisher at the selected time
+        env:
+          WANTED: ${{ inputs.utc }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          from datetime import datetime, timezone, timedelta
+          import json, os, time, urllib.request
+          goal=datetime.fromisoformat(os.environ["WANTED"].replace("Z","+00:00"))
+          if not goal.tzinfo or goal.astimezone(timezone(timedelta(hours=3))).date().isoformat()!="2026-12-05":
+              raise ValueError("Outside the authorized Moscow date")
+          wait=(goal-datetime.now(timezone.utc)).total_seconds()
+          if wait>720 or wait< -1500:
+              raise ValueError("Outside the short dispatch window")
+          if wait>0: time.sleep(wait)
+          url="https://api.github.com/repos/akm-agency/akm-ig-cloud-ops/actions/workflows/production.yml/dispatches"
+          request=urllib.request.Request(url,method="POST",data=json.dumps({"ref":"main","inputs":{"job":"publisher"}}).encode(),headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Content-Type":"application/json","Accept":"application/vnd.github+json"})
+          with urllib.request.urlopen(request,timeout=30) as response:
+              print("Publisher dispatch",response.status)
+          PY
