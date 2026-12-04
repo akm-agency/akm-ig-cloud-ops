@@ -1,0 +1,11 @@
+editor/__init__.py
+editor/editorial.py
+editor/generate.py
+editor/media.py
+editor/provider.py
+editor/test_editor.py
+editor/requirements.txt
+editor/channels.json
+editor/avatars/*.jpg
+editor/MANIFEST.txt
+editor/README.md

@@ -1,0 +1,228 @@
+"""python -m editor.generate --root . --limit 1"""
+import argparse
+from concurrent.futures import ThreadPoolExecutor
+from contextlib import contextmanager
+from datetime import datetime, timedelta, timezone
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import tempfile
+import time
+
+from PIL import Image
+
+from . import editorial, media
+from .provider import Models, Rejected, Unavailable, read, save
+
+
+HERE = Path(__file__).resolve().parent
+DAILY_ATTEMPT_CAP = 40
+ACTIVE = {"ready","approved","scheduled","publishing"}
+
+
+def now():
+    return datetime.now(timezone.utc)
+
+
+@contextmanager
+def lock(path):
+    # Hosted workflows must also share their git-state commit concurrency group.
+    handle = path.open("a+b")
+    try:
+        if os.name == "nt":
+            import msvcrt
+            if not path.stat().st_size:
+                handle.write(b"0")
+                handle.flush()
+            handle.seek(0)
+            msvcrt.locking(handle.fileno(),msvcrt.LK_NBLCK,1)
+        else:
+            import fcntl
+            fcntl.flock(handle,fcntl.LOCK_EX|fcntl.LOCK_NB)
+        yield
+    finally:
+        handle.close()
+
+
+def inventory(root, account):
+    posts=[]
+    for path in sorted((root/"cloud_state/posts"/account).glob("*/publish.json")):
+        manifest=read(path,{})
+        delivery=read(path.parent/"delivery.json",{})
+        posts.append({**manifest,"status":delivery.get("status") or manifest.get("status")})
+    return posts
+
+
+def choose(channels, inventories, ledger, target):
+    options = []
+    for account in channels:
+        stock = sum(p.get("status") in ACTIVE for p in inventories[account])
+        if stock < target:
+            options.append((stock,ledger.get("last_attempt",{}).get(account,0),account))
+    return min(options)[-1] if options else None
+
+
+def seen_titles(channel, posts, attempts):
+    cutoff = (now()-timedelta(days=30)).date().isoformat()
+    rows = [entry["title"] for entry in sorted(channel["headlines"],key=lambda r:r["date"]) if entry["date"]>=cutoff]
+    rows.extend(r["title"] for r in attempts if r.get("title") and r["at"][:10]>=cutoff)
+    for p in posts:
+        if str(p.get("created_at",""))[:10]>=cutoff:
+            rows.extend(x for x in (p.get("title"),p.get("topic")) if isinstance(x,str))
+    return list(dict.fromkeys(rows))
+
+
+def selected(rows, picks):
+    ids=picks.get("picks")
+    if not isinstance(ids,list) or len(ids)!=len(rows):
+        raise Rejected("Incomplete visual selection")
+    chosen=[]
+    for options,key in zip(rows,ids):
+        pick=next((r for r in options if r["id"] == key),None)
+        if not pick:
+            raise Rejected("No suitable documentary frame on a card")
+        if any(old["url"]==pick["url"] or (old["hash"]^pick["hash"]).bit_count()<=6 for old in chosen):
+            raise Rejected("Duplicate photo or crop detected")
+        chosen.append(pick)
+    return chosen
+
+
+def assemble(root, account, channel, models, seen, attempt):
+    prompt,refs=editorial.writer_prompt(account,channel,seen)
+    spec=editorial.validate(models.ask("writer",prompt),refs,seen)
+    attempt.update(title=spec["title"], topic=spec["topic"])
+    parent = root/"cloud_state/posts"/account
+    parent.mkdir(parents=True,exist_ok=True)
+    # Outside the git-persisted queue. Even SIGKILL during rendering cannot commit rejected material.
+    with tempfile.TemporaryDirectory(prefix=".cloud-editor-draft-", dir=root) as tmp:
+        workspace=Path(tmp)
+        stage=workspace/"approved_material"
+        stage.mkdir()
+        cards=spec["cards"]
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            evidence=list(pool.map(media.source_evidence,enumerate(cards)))
+        grounded=models.ask("copy_editor",editorial.grounded_prompt(spec,evidence))
+        texts=grounded.get("cards")
+        if not isinstance(texts,list) or len(texts)!=len(cards):
+            raise Rejected("Fact edit changed the card count")
+        for c,t in zip(cards,texts):
+            c["text"]=t
+        spec["caption"]=grounded.get("caption")
+        editorial.validate(spec,refs,seen)
+        with ThreadPoolExecutor(max_workers=3) as pool:
+            rows=list(pool.map(lambda item:media.photo_candidates(item,workspace),enumerate(cards)))
+        contact=workspace/"photos.jpg"
+        media.contact(rows,contact)
+        picks=selected(rows,models.ask("picture_editor",editorial.pick_prompt(cards,rows),[contact]))
+        originals=[{k:r[k] for k in ("id","title","url","page")} for r in picks]
+        slides=media.render(texts,picks,account,channel["display_name"],HERE/"avatars",stage/"slides")
+        review=models.ask("critic",editorial.critic_prompt(account,channel,spec,evidence,originals),slides)
+        score=editorial.grade(review,evidence,channel["floor"])
+        stamp=now()
+        short=hashlib.sha256((account+"|"+editorial.words(spec["topic"])).encode()).hexdigest()[:12]
+        slug=f"cloud-{stamp:%Y%m%d}-{short}"
+        folder=parent/slug
+        if folder.exists():
+            raise Rejected("Post already exists")
+        images=[f"slides/{p.name}" for p in slides]
+        hashes=[hashlib.sha256(p.read_bytes()).hexdigest() for p in slides]
+        manifest={"id":slug, "account":account, "title":texts[0], "cover":texts[0], "topic":spec["topic"],
+                  "created_at":stamp.isoformat(timespec="seconds"), "caption":spec["caption"],"slides":images,
+                  "slide_sha256":hashes, "score":score, "status":"ready","requires_approval":True}
+        digest=hashlib.sha256(json.dumps([manifest["caption"],images,hashes],ensure_ascii=False,
+                                         separators=(",",":")).encode()).hexdigest()
+        save(stage/"critic.json",{**review,"score":score,"raw_score":score,"review_stage":"finished_carousel",
+                                  "verdict":"ready","model":models.used[-1]["model"],"content_sha256":digest})
+        save(stage/"editorial.json",{"spec":spec,"sources":evidence,"photos":originals,"models":models.used})
+        save(stage/"publish.json",manifest)
+        stage.rename(folder)
+        return slug
+
+
+def run(args):
+    root=args.root.resolve()
+    directory=root/"cloud_state/editor"
+    directory.mkdir(parents=True,exist_ok=True)
+    path=directory/"ledger.json"
+    channels=read(HERE/"channels.json",{})
+    if args.account:
+        if args.account not in channels:
+            raise SystemExit("Unknown channel")
+        channels={args.account:channels[args.account]}
+    else:
+        channels={k:v for k,v in channels.items() if v["auto"]}
+    with lock(root/".cloud-editor.lock"):
+        if args.probe:
+            model=Models(directory)
+            reply=model.ask("probe",'Return JSON {"ok":true}.')
+            if reply.get("ok") is not True:
+                raise Rejected("Model probe failed")
+            results=media.search("NASA Apollo 11 lunar module archive","search").get("organic",[])
+            if not results:
+                raise Unavailable("Search probe returned no organic result")
+            print(json.dumps({"model":model.used[-1]["model"],"search_results":len(results)}))
+            return 0
+        ledger=read(path,{"attempts":[],"last_attempt":{}})
+        today=now().date().isoformat()
+        ledger["attempts"]=[r for r in ledger["attempts"] if r["at"][:10]>=(now()-timedelta(days=31)).date().isoformat()]
+        inventories={k:inventory(root,k) for k in channels}
+        if args.status:
+            print(json.dumps({k:sum(r.get("status") in ACTIVE for r in rows) for k,rows in inventories.items()}))
+            return 0
+        completed=0
+        for _ in range(args.limit):
+            if sum(r["at"].startswith(today) for r in ledger["attempts"])>=args.daily_cap:
+                print("Daily attempt limit reached")
+                break
+            account=choose(channels,inventories,ledger,args.target)
+            if not account:
+                print("Reviewed stock target reached")
+                break
+            prior=[r for r in ledger["attempts"] if r["account"]==account]
+            seen=seen_titles(channels[account],inventories[account],prior)
+            attempt={"at":now().isoformat(timespec="seconds"),"account":account,"result":"started"}
+            ledger["attempts"].append(attempt)
+            ledger["last_attempt"][account]=time.time()
+            save(path,ledger)
+            models=Models(directory)
+            try:
+                slug=assemble(root,account,channels[account],models,seen,attempt)
+            except Rejected as err:
+                attempt.update(result="quality_rejected",reason=str(err)[:420])
+            except Unavailable as err:
+                attempt.update(result="provider_unavailable",reason=str(err)[:420])
+            else:
+                attempt.update(result="ready",slug=slug)
+                inventories[account]=inventory(root,account)
+                completed+=1
+            finally:
+                attempt["models"]=models.used
+                save(path,ledger)
+            print(json.dumps(attempt,ensure_ascii=True),flush=True)
+            if attempt["result"]=="provider_unavailable":
+                return 30
+        print(json.dumps({"ready_this_run":completed}))
+        return 0
+
+
+def main():
+    cli=argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--root",type=Path,default=Path("."))
+    cli.add_argument("--account")
+    cli.add_argument("--limit",type=int,choices=range(1,15),default=1)
+    cli.add_argument("--daily-cap",type=int,choices=range(1,41),default=DAILY_ATTEMPT_CAP)
+    cli.add_argument("--target",type=int,choices=range(1,11),default=10)
+    group=cli.add_mutually_exclusive_group()
+    group.add_argument("--probe",action="store_true")
+    group.add_argument("--status",action="store_true")
+    try:
+        return run(cli.parse_args())
+    except Unavailable as err:
+        print("Provider unavailable: "+str(err))
+        return 30
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

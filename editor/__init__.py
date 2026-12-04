@@ -1,0 +1,1 @@
+"""AKM cloud editorial worker."""

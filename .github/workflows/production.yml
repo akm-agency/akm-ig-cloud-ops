@@ -1,0 +1,44 @@
+name: AKM production
+on:
+  schedule:
+    - cron: '5,33 * * * *'
+  workflow_dispatch:
+    inputs:
+      job:
+        type: choice
+        options: [auto, metrics, editor, publisher, probe]
+        default: auto
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: akm-production-state
+  cancel-in-progress: false
+jobs:
+  cycle:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 28
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install editorial tools
+        run: python -m pip install -q -r editor/requirements.txt
+      - name: Run due tasks and checkpoint results
+        env:
+          JOB: ${{ inputs.job || 'auto' }}
+          META_ACCOUNTS_JSON: ${{ secrets.META_ACCOUNTS_JSON }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
+          ROUTERAI_API_KEY: ${{ secrets.ROUTERAI_API_KEY }}
+          AKM_SITE_PIN: ${{ secrets.AKM_SITE_PIN }}
+          GITHUB_TOKEN: ${{ github.token }}
+          SITE_URL: ${{ vars.SITE_URL }}
+          SITE_BEARER: ${{ secrets.SITE_BEARER }}
+        run: |
+          git config --global user.name "AKM hosted production"
+          git config --global user.email "akm-production@users.noreply.github.com"
+          python ops_cycle.py
