@@ -126,6 +126,49 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-04T22:16:18+00:00",
+      "account": "dangerconstruction",
+      "result": "quality_rejected",
+      "title": "The Quebec Bridge Disaster of 1907",
+      "topic": "The catastrophic structural failure of the Quebec Bridge during construction in 1907",
+      "resumed_qa": false,
+      "reason": "Visual QA declined: score 6.20, spread 6, follow 5; []",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "photo_search",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -133,6 +176,7 @@
     "anesthesiareactiontopeople": 1796422060.5295026,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1796422291.389761,
-    "coverededit": 1796422444.14185
+    "coverededit": 1796422444.14185,
+    "dangerconstruction": 1796422578.457798
   }
 }
