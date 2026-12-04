@@ -1,0 +1,31 @@
+{
+  "id": "cloud-stock-d16723ad8f14f3a7bc76",
+  "account": "privatehoroscope",
+  "status": "ready",
+  "requires_approval": true,
+  "title": "ZODIAC SIGNS AS YOUR UNHINGED COFFEE ORDER",
+  "caption": "Tag your favorite caffeinated menace in the comments.\n\nSome signs are trying to function on pure spite and ice, while others treat a simple morning latte like an emotional trial.\n\nWhich order matches your current survival strategy?\n\nFollow → @privatehoroscope",
+  "score": 9.1,
+  "created_at": "2026-12-05T00:47:38",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg",
+    "slides/08.jpg"
+  ],
+  "slide_sha256": [
+    "dbb3590d04c75596e4f9d59dc881102fd7524fd7484dc5fab203493aa414a202",
+    "faf909b2837c3d1fb85e968a1401a251f431360d44f097d75533772e85bfcab4",
+    "0209857a4e488460a352f83f05c5214da76136ff1ac2bdf012ad9327e587e32d",
+    "f3bf8e81b073bf9107b4cc464ef662fdef835f8aaa7263a00404b789030e1ea7",
+    "ee4b9a4cf5baeba48d53c1346063aa7877ffa14977fa15feb9885441dc5df63f",
+    "1a78905dbb9686a9924eea6c8892e81923799e4ec60f2f1446bda3eb4f38aa80",
+    "0a792e8fc0537f934791816cbe7620a07983d01c479d3f0f8dc34aa484865850",
+    "c26ede6b2e936f290222aef9b29080e5f5ce6c03b57039a8e783c0b4ac208920"
+  ],
+  "origin_digest": "d16723ad8f14f3a7bc765bb4ed9e5ab7b65aac8fc8f3f7a77735555e526254c5"
+}
