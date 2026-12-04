@@ -1,0 +1,43 @@
+name: "AKM · Решение редактора"
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "Действие: refresh обновляет список, approve одобряет, reject отклоняет, rework возвращает автору, unapprove снимает со слота"
+        type: choice
+        options: [refresh, approve, reject, rework, unapprove]
+        required: true
+        default: refresh
+      post_version:
+        description: "Код версии из приватной карточки"
+        type: string
+        required: false
+      slot_msk:
+        description: "Для approve — будущий слот в Москве, ГГГГ-ММ-ДД ЧЧ:ММ"
+        type: string
+        required: false
+      comment:
+        description: "Комментарий редактора"
+        type: string
+        required: false
+permissions:
+  actions: read
+  contents: write
+jobs:
+  review:
+    if: github.repository == 'akm-agency/akm-ig-cloud-ops' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-slim
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Проверить версию и обновить приватный список
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          AKM_SITE_PIN: ${{ secrets.AKM_SITE_PIN }}
+        run: |
+          git config user.name "AKM editorial review"
+          git config user.email "editorial-review@users.noreply.github.com"
+          python -m review.cli

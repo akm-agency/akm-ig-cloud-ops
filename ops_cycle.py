@@ -67,6 +67,13 @@ def main():
         print(f"{task}: exit {code}", flush=True)
         if code not in (0,):
             issues.append(task)
+    if mode in {"auto","editor","publisher"} and (STATE / "posts").is_dir():
+        tree = subprocess.check_output(["git","rev-parse","HEAD:cloud_state/posts"],text=True).strip()
+        index = ROOT / "review/index.md"
+        if not index.is_file() or "<!-- posts-tree " + tree + " -->" not in index.read_text(encoding="utf8"):
+            refresh = subprocess.run([sys.executable,"-m","review.cli","--refresh-production"],timeout=160)
+            if refresh.returncode:
+                issues.append("review index")
     return int(bool(issues))
 
 

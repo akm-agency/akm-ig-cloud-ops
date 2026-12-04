@@ -22,6 +22,8 @@ def merged_maps(public, private):
         if not web:
             decisions[key] = own
             continue
+        if web.get("decision")=="uploaded":
+            continue
         # Refuse to authorize an ambiguous order, including malformed timestamps.
         try:
             a, b = instant(own["at"]), instant(web["at"])
