@@ -36,7 +36,10 @@ def main():
              "editor": ([sys.executable,"-m","editor.generate","--root",".","--limit","1"],3600),
              "publisher": ([sys.executable,"cloud_radar.py"],0)}
     if mode == "probe":
-        return subprocess.run([sys.executable,"-m","editor.generate","--root",".","--probe"]).returncode
+        try:
+            return subprocess.run([sys.executable,"-m","editor.generate","--root",".","--probe"], timeout=450).returncode
+        finally:
+            save_state(clock, "probe")
     issues = []
     for task in ("publisher","metrics","editor"):
         if mode not in ("auto",task):
