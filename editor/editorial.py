@@ -28,6 +28,33 @@ def context(channel):
     return {k:channel[k] for k in ("face","playbook","formula","examples")}
 
 
+def measured_winners(channel):
+    examples=channel["examples"]
+    rows=[]
+    for source in ("historical_examples","cloud_measured_24_72_hours","recent_tests"):
+        for row in examples.get(source,[]):
+            reach=row.get("reach")
+            result={"url":row.get("url") or row.get("link"),"headline":row.get("headline") or row.get("caption_excerpt"),
+                    "reach":reach,"shares":row.get("shares"),"follows":row.get("follows"),"source":source}
+            if not result["url"] or not result["headline"]:
+                continue
+            for metric in ("follows","shares"):
+                rate=metric+"_per_1000"
+                value=row.get(rate)
+                if value is None:
+                    value=(row.get("benchmarks",{}).get(rate) or {}).get("value")
+                if value is None and reach and row.get(metric) is not None:
+                    value=1000*row[metric]/reach
+                result[rate]=round(value,2) if value is not None else None
+            if result["follows"] or result["shares"]:
+                rows.append(result)
+    rows.sort(key=lambda r:(r["follows_per_1000"] or 0,r["shares_per_1000"] or 0,r["shares"] or 0),reverse=True)
+    winners={}
+    for r in rows:
+        winners.setdefault(r["url"],r)
+    return list(winners.values())[:5]
+
+
 def pitch_prompt(account,channel,seen):
     return f"""{RULES}
 Before writing, identify two DIFFERENT real, named, richly photographed stories for @{account}. Prefer
@@ -39,8 +66,16 @@ mistaken assumption or turned decision with an observed outcome. A general tour 
 shares. Select older stories only where there is a genuinely extensive archive of photographs. A list concept must already be documented by an authoritative compilation. Do not
 invent bans, riots, outcomes or a category to fit a list headline. Each query must identify the real subject,
 institution/person and date where known. Prefer a primary archive or specialist publication.
+Look at this page's own measured shares/follows: {compact(measured_winners(channel))}. Identify the specific reader
+frustration, uncomfortable question, or curiosity those people acted on and the recurring payoff this page can deliver.
+Borrow ONE reason to send or follow from those actual posts and apply it to a new story inside the current niche.
+When there are no measured winners, mark your audience motivation as a hypothesis. A general historical milestone is
+insufficient. For each pitch name a single specific, findable photo showing the disputed moment, consequence or clue.
+The photo itself must entice a newcomer to look harder. Give separate text and image searches.
 Channel promise: {compact(channel["face"])}. Recent subjects to avoid: {compact(seen[-100:])}.
-Return {{"queries":["first named subject search","second named subject search"]}}."""
+Return {{"pitches":[{{"query":"named incident research search","image_query":"exact credited cover photograph search",
+"tension":"specific audience concern or curiosity","payoff":"specific documented revelation","cover_photo":"what a viewer sees"}}]}}
+with exactly two different pitches."""
 
 
 def writer_prompt(account, channel, seen, research=()):
@@ -50,7 +85,9 @@ def writer_prompt(account, channel, seen, research=()):
     prompt = f"""{RULES}
 Create an original, visually reportable carousel for @{account}. Current page context: {compact(context(channel))}
 Avoid these previous stories, including renamed versions of the same incident: {compact(seen[-160:])}
-Choose a story actually substantiated by the following research AND its available visual subjects. Use the supplied
+Choose a story actually substantiated by the following research AND its available visual subjects. Return its integer
+research_id using the numbered research rows. Use the supplied audience tension and cover photograph as the explicit
+reason a reader stops. Do not switch to an unrelated episode. Use the supplied
 real image results to plan seven different visual subjects that are visibly available on the web; for each card
 record precise Google Images search terms based on the actual photo title, subject, and originating site. Build the hook, progression and payoff out of
 specific documented material in these references. Prefer a photo essay on one unusual episode over a list of largely
@@ -65,7 +102,7 @@ story for a newcomer, supply a concrete detail on every card, and earn the revea
 Use no more factual details than independent evidence can support. Caption adds context without unsupported extra claims,
 opens with a strong fresh line, no CTA required. For non-factual niches build around verifiable cultural history.
 Choose a measured reference by integer ID from {compact(dict(enumerate(references,1)))}. Use 0 only if the list is empty. Return:
-{{"title":"short descriptive title","topic":"specific event/subject and date","caption":"English caption",
+{{"research_id":0,"title":"short descriptive title","topic":"specific event/subject and date","caption":"English caption",
  "editorial_test":{{"reference_id":1,"primary_metric":"shares_per_1000","recipient":"specific person","payoff":"specific visible payoff"}},
  "cards":[{{"text":"20–145 characters, visible cover sentence","fact_query":"short precise Google query for the fact",
  "image_queries":["specific photo keywords","different visual view or documentary source for this card"]}}, ...six body cards]}}"""

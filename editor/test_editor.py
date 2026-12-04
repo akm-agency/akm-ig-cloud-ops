@@ -22,7 +22,7 @@ def spec():
             "Fine layers mark separate periods when the water was calm.",
             "The brown stripe corresponds to sediment carried by an ancient river.",
             "A surviving shoreline was still visible above the modern forest."]
-    return {"title":"A lake hidden in the rock layers","topic":"Test lake core survey, 1972",
+    return {"research_id":0,"title":"A lake hidden in the rock layers","topic":"Test lake core survey, 1972",
             "caption":"A lake left evidence seldom seen from the forest floor.",
             "editorial_test":{"reference_url":"","primary_metric":"shares_per_1000",
                               "recipient":"Someone interested in the geology of lakes",
@@ -67,7 +67,8 @@ class SmokeModels:
             assert len(images)==1
             return {"picks":[f"{n:02d}-00" for n in range(7)]}
         if stage=="research_editor":
-            return {"queries":["Contemporary lake deposit survey archive","Historic geological archive second survey"]}
+            return {"pitches":[dict.fromkeys(("query","image_query","tension","payoff","cover_photo"),value) for value in
+                                ("Contemporary lake deposit survey archive","Historic geological archive second survey")]}
         if stage=="writer":
             return s
         return {"cards":[c["text"] for c in s["cards"]],"caption":s["caption"]}
@@ -88,7 +89,7 @@ def images(item,directory):
 class CloudEditorTests(unittest.TestCase):
     def test_render_verify_admit_and_reject(self):
         channel={"floor":7,"face":{},"formula":{},"examples":{},"playbook":"","display_name":"Survey archive"}
-        with TemporaryDirectory() as temp, patch.object(media,"source_evidence",record), patch.object(media,"pitch_evidence",return_value={}), patch.object(media,"photo_candidates",images):
+        with TemporaryDirectory() as temp, patch.object(media,"source_evidence",record), patch.object(media,"pitch_evidence",return_value={"slide":0,"available_photo_subjects":[{}]}), patch.object(media,"photo_candidates",images):
             root=Path(temp)
             with self.assertRaisesRegex(provider.Rejected,"Copy revision|Visual QA declined"):
                 generate.assemble(root,"rocksfalls",channel,SmokeModels(True),[],{})
@@ -146,7 +147,7 @@ class CloudEditorTests(unittest.TestCase):
                         result["parts"]["spread"]=6
                 return result
         channel={"floor":7,"face":{},"formula":{},"examples":{},"playbook":"","display_name":"Survey archive"}
-        with TemporaryDirectory() as tmp, patch.object(media,"source_evidence",record), patch.object(media,"pitch_evidence",return_value={}), patch.object(media,"photo_candidates",images):
+        with TemporaryDirectory() as tmp, patch.object(media,"source_evidence",record), patch.object(media,"pitch_evidence",return_value={"slide":0,"available_photo_subjects":[{}]}), patch.object(media,"photo_candidates",images):
             root=Path(tmp)
             model=CopyRevision()
             slug=generate.assemble(root,"rocksfalls",channel,model,[],{})
@@ -207,7 +208,7 @@ class CloudEditorTests(unittest.TestCase):
                 if stage=="critic":
                     raise provider.Unavailable("transient vision failure")
                 return super().ask(stage,prompt,images)
-        with TemporaryDirectory() as tmp, patch.object(media,"source_evidence",record), patch.object(media,"pitch_evidence",return_value={}), patch.object(media,"photo_candidates",images):
+        with TemporaryDirectory() as tmp, patch.object(media,"source_evidence",record), patch.object(media,"pitch_evidence",return_value={"slide":0,"available_photo_subjects":[{}]}), patch.object(media,"photo_candidates",images):
             root=Path(tmp)
             with self.assertRaises(provider.Unavailable):
                 generate.assemble(root,"rocksfalls",channel,Outage(),[],{})
@@ -253,6 +254,15 @@ class CloudEditorTests(unittest.TestCase):
         result["editorial_test"]["reference_id"]=99
         with self.assertRaises(provider.Rejected):
             editorial.validate(result,["https://www.instagram.com/p/study/"],[])
+
+    def test_pitch_uses_actions_from_the_same_account_not_likes(self):
+        channel={"examples":{"recent_tests":[
+            {"link":"a","headline":"Thin ice","reach":2000,"shares":10,"follows":2},
+            {"link":"b","headline":"Broad curiosity","reach":500,"shares":0,"follows":0,"likes":99999},
+            {"link":"c","headline":"Hidden fault","reach":100,"shares":9,"follows":3}]}}
+        rows=editorial.measured_winners(channel)
+        self.assertEqual([r["url"] for r in rows],["c","a"])
+        self.assertEqual(rows[0]["follows_per_1000"],30)
 
     def test_measured_feedback_only_for_identified_like_for_like_posts(self):
         channel={"examples":{"historical_examples":[],"recent_tests":[]}}

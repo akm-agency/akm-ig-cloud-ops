@@ -77,12 +77,12 @@ def schema(stage):
     def array(item, **bounds):
         return {"type":"ARRAY","items":item,**bounds}
     if stage == "research_editor":
-        return obj(queries=array(string,minItems=2,maxItems=2))
+        return obj(pitches=array(obj(query=string,image_query=string,tension=string,payoff=string,cover_photo=string),minItems=2,maxItems=2))
     if stage == "photo_search":
         return obj(searches=array(obj(slide={"type":"INTEGER"},query=string),maxItems=3))
     if stage == "writer":
         card = obj(text=string, fact_query=string, image_queries=array(string,minItems=2,maxItems=2))
-        return obj(title=string,topic=string,caption=string,
+        return obj(research_id={"type":"INTEGER"},title=string,topic=string,caption=string,
                    editorial_test=obj(reference_id={"type":"INTEGER"},
                                       primary_metric={"type":"STRING","enum":["shares_per_1000","follows_per_1000"]},
                                       recipient=string,payoff=string),

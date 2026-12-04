@@ -157,13 +157,22 @@ def choose_photos(cards,rows,workspace,models):
 
 
 def prepare(root, account, channel, models, seen, attempt, pending):
-    queries=models.ask("research_editor",editorial.pitch_prompt(account,channel,seen)).get("queries")
-    if not isinstance(queries,list) or len(queries)!=2 or any(not isinstance(q,str) or not 8<=len(q)<=210 for q in queries):
+    pitches=models.ask("research_editor",editorial.pitch_prompt(account,channel,seen)).get("pitches")
+    fields=("query","image_query","tension","payoff","cover_photo")
+    if (not isinstance(pitches,list) or len(pitches)!=2 or
+            any(not isinstance(p,dict) or any(not isinstance(p.get(k),str) or len(p[k].strip())<8 for k in fields) for p in pitches)):
         raise Rejected("No grounded story pitches")
     with ThreadPoolExecutor(max_workers=2) as pool:
-        research=list(pool.map(media.pitch_evidence,enumerate(queries)))
+        research=list(pool.map(media.pitch_evidence,enumerate(pitches)))
+    research=[row for row in research if row["available_photo_subjects"]]
+    if not research:
+        raise Rejected("Neither pitch has a findable real cover photograph")
     prompt,refs=editorial.writer_prompt(account,channel,seen,research)
     spec=editorial.validate(models.ask("writer",prompt),refs,seen)
+    picked=next((row for row in research if row["slide"]==spec.get("research_id")),None)
+    if not picked:
+        raise Rejected("Writer did not identify the researched story")
+    spec["cards"][0]["seed_photos"]=picked["available_photo_subjects"]
     attempt.update(title=spec["title"], topic=spec["topic"])
     # Outside the git-persisted queue. Even SIGKILL during rendering cannot commit rejected material.
     with tempfile.TemporaryDirectory(prefix=".cloud-editor-draft-", dir=root) as tmp:

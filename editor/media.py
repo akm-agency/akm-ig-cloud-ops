@@ -108,11 +108,12 @@ def source_evidence(item):
 
 
 def pitch_evidence(item):
-    i,query=item
-    found=source_evidence((i,{"fact_query":query}))
-    photos=search(query,"images").get("images",[])[:10]
-    found["available_photo_subjects"]=[{"title":p.get("title",""),"source":p.get("link","")}
-                                       for p in photos if p.get("imageUrl") and not blocked_stock(p)]
+    i,pitch=item
+    found=source_evidence((i,{"fact_query":pitch["query"]}))
+    photos=search(pitch["image_query"],"images").get("images",[])[:10]
+    found["pitch"]=pitch
+    found["available_photo_subjects"]=[{k:p.get(k,"") for k in ("title","imageUrl","link")}
+                                       for p in photos if p.get("imageUrl") and p.get("link") and not blocked_stock(p)]
     return found
 
 
@@ -157,6 +158,12 @@ def photo_candidates(item, directory, alternate=False):
     i, card = item
     choices = []
     queries=card["image_queries"][1:] if alternate else card["image_queries"]
+    if i==0 and not alternate and card.get("seed_photos"):
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            pool_hits=list(pool.map(lambda pair:candidate(pair[1],directory,i,40+pair[0]),enumerate(card["seed_photos"][:5])))
+        for row in pool_hits:
+            if row and all((row["hash"] ^ old["hash"]).bit_count()>6 for old in choices):
+                choices.append(row)
     for qnum, query in enumerate(queries,start=2 if alternate else 0):
         hits = search(query, "images").get("images",[])[:8]
         with ThreadPoolExecutor(max_workers=4) as pool:
