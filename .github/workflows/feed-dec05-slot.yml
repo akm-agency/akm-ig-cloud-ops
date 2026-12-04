@@ -11,8 +11,8 @@ permissions:
 jobs:
   dispatch:
     if: github.repository == 'akm-agency/akm-ig-cloud-ops' && github.ref == 'refs/heads/main'
-    runs-on: ubuntu-slim
-    timeout-minutes: 14
+    runs-on: ubuntu-24.04
+    timeout-minutes: 52
     steps:
       - name: Start the existing publisher at the selected time
         env:
@@ -26,7 +26,7 @@ jobs:
           if not goal.tzinfo or goal.astimezone(timezone(timedelta(hours=3))).date().isoformat()!="2026-12-05":
               raise ValueError("Outside the authorized Moscow date")
           wait=(goal-datetime.now(timezone.utc)).total_seconds()
-          if wait>720 or wait< -1500:
+          if wait>3000 or wait< -1500:
               raise ValueError("Outside the short dispatch window")
           if wait>0: time.sleep(wait)
           url="https://api.github.com/repos/akm-agency/akm-ig-cloud-ops/actions/workflows/production.yml/dispatches"
