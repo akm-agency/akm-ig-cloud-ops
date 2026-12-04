@@ -1,0 +1,30 @@
+name: Рекламные Reels 5 декабря
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '3,18,33,48 0-11 5 12 *'
+    - cron: '48 23 4 12 *'
+permissions:
+  contents: write
+concurrency:
+  group: ad-reels-20261205
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-slim
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: bb5503f9f22381b9a928fcf02633ba1a7abe81bb
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Выпустить только наступивший слот и подтвердить ссылки Meta
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          META_ACCOUNTS_JSON: ${{ secrets.META_ACCOUNTS_JSON }}
+        run: |
+          python -m pip -q install requests
+          python release.py
