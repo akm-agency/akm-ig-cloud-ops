@@ -1,9 +1,17 @@
 {
   "status": "approved",
   "caption": "When a landslide dammed the valley at Thistle, roofs floated off and came to rest along the former shoreline. The Utah Geological Survey photographed them there. A rail tunnel in a later survey photo marks another trace of the 1983 slide.",
-  "updated": "2026-12-05T00:35:49.506543+00:00",
+  "updated": "2026-12-05T00:36:31.765263+00:00",
   "decision_at": "2026-12-05T03:34:06.868946+03:00",
   "comment": "Owner authorized the Dec 5 campaign in Codex. Exact rendered version passed the independent editorial and fact checks, live history comparison and two-per-account limit.",
   "by": "AKM Dec 5 editorial campaign (owner instruction in Codex)",
-  "slot": "2026-12-05 03:35"
+  "slot": "2026-12-05 03:35",
+  "attempt": {
+    "container": "17955045603344963",
+    "at": "2026-12-05T00:36:31.765252+00:00",
+    "caption": "When a landslide dammed the valley at Thistle, roofs floated off and came to rest along the former shoreline. The Utah Geological Survey photographed them there. A rail tunnel in a later survey photo marks another trace of the 1983 slide.",
+    "decision_at": "2026-12-05T03:34:06.868946+03:00",
+    "version": "30dc7fca480534dba235f39dce1e76fe4fcfecfecb9a02b91b125e649aeb8eab"
+  },
+  "notice": "Meta проверяет отправку. Повторная публикация заблокирована"
 }
