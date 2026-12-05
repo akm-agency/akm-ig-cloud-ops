@@ -41,6 +41,9 @@ def verified_receipt(meta, account, doc, delivery):
 
 
 def run():
+    now = dt.datetime.now(MSK)
+    if not dt.date.fromisoformat(DATE) <= now.date() <= dt.date.fromisoformat(DATE) + dt.timedelta(days=1):
+        return
     ledger = read(ROOT / "cloud_state/review_inbox/decisions.json")
     report_path = ROOT / "cloud_state/campaigns/2026-12-05/feed-handoff.json"
     report = read(report_path)
