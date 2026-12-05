@@ -1,0 +1,17 @@
+{
+  "boysmomentsus-1901.zip": {
+    "account": "boysmomentsus",
+    "slug": "cloud-dec05-verified-1901",
+    "archive_sha256": "c409a00ad34ade771f8b05f2661696c293e9fa2050a4b4955ddcbcfe7b7a90fc"
+  },
+  "boysmomentsus-1902.zip": {
+    "account": "boysmomentsus",
+    "slug": "cloud-dec05-verified-1902",
+    "archive_sha256": "6fcf0935a5824e7c89ef5aab899d120aaaadc938eb3852b773a6d6f3b321135b"
+  },
+  "insectpanic-352.zip": {
+    "account": "insectpanic",
+    "slug": "cloud-dec05-verified-352",
+    "archive_sha256": "654b05c0cde08e15dd46c0b4ebe8a01119aa0b33a3cb8a41beed9fedcb4a7ddf"
+  }
+}

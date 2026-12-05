@@ -27,6 +27,7 @@ MSK=timezone(timedelta(hours=3))
 
 def archive_manual(account,slug,folder):
     if account not in MANUAL:return
+    if account+'__'+slug in read(STATE/'editor_holds.json',{}):return
     dest=HERE/'manual-zips'/f"{account}-{slug.rsplit('-',1)[-1]}.zip"
     dest.parent.mkdir(exist_ok=True)
     doc=read(folder/'publish.json',{});crit=read(folder/'critic.json',{})
@@ -67,9 +68,10 @@ def counted(account,decisions,live_ids):
         if action in {'rework','reject','unapprove','uploaded'} or key in held:continue
         if action=='approved' and str(decision.get('slot','')).startswith(DATE):pending.add(key)
         elif (STATE/'admitted'/(key+'.json')).is_file() and action in (None,'approved'):pending.add(key)
-    if account=='boysmomentsus':
-        for n in (1901,1902):
-            if (HERE/'manual-zips'/f'boysmomentsus-{n}.zip').is_file():pending.add(f'archive-{n}')
+    for filename,known in read(STATE/'known_manual.json',{}).items():
+        key=account+'__'+known['slug'];archive=HERE/'manual-zips'/filename
+        if known['account']!=account or key in held or not archive.is_file():continue
+        if hashlib.sha256(archive.read_bytes()).hexdigest()==known['archive_sha256']:pending.add(key)
     return len(published)+len(pending)
 
 def today_graph(account,accounts):
