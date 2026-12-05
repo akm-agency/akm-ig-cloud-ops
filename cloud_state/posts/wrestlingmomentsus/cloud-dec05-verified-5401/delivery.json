@@ -5,5 +5,13 @@
   "comment": "Owner authorized the Dec 5 campaign in Codex. Exact rendered version passed the independent editorial and fact checks, live history comparison and two-per-account limit.",
   "by": "AKM Dec 5 editorial campaign (owner instruction in Codex)",
   "slot": "2026-12-05 04:00",
-  "updated": "2026-12-05T01:00:39.590509+00:00"
+  "updated": "2026-12-05T01:01:36.631858+00:00",
+  "attempt": {
+    "container": "17973812667194454",
+    "at": "2026-12-05T01:01:36.631847+00:00",
+    "caption": "Which champion did Becky Lynch actually pin to win two belts? Ronda Rousey had the Raw title. Charlotte Flair had the SmackDown title. When Lynch pinned Rousey at WrestleMania 35, both championships changed hands.",
+    "decision_at": "2026-12-05T03:59:52.397360+03:00",
+    "version": "e8c95d1fca3211196219f907899486e556ae253b76a4dba7d8ef282d417a3b0a"
+  },
+  "notice": "Meta проверяет отправку. Повторная публикация заблокирована"
 }
