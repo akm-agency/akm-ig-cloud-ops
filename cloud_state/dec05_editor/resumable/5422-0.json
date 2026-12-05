@@ -14,5 +14,21 @@
       ],
       "caption": "Dorothy Levitt’s 1909 handbook, informed by six years of daily driving, advocated for practical material culture. She suggested carrying a hand mirror to monitor traffic and using hairpins for mechanical tasks like clearing carburettor jets. The selected images illustrate her driving attire, the car's storage, and maintenance, though no surviving photograph depicts her holding the mirror."
     }
+  },
+  "76b89c4ed22b89ea4438c6062482de0ddf73241f70994461d0f47adf71624c71": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "Dorothy Levitt’s 1909 guide drew on six years of daily driving experience.",
+        "She recommended a linen overall to protect clothes from grease during repairs.",
+        "Her car featured a secret drawer stocked with essentials like hairpins and a mirror.",
+        "An ordinary hairpin could clear obstacles from a carburetter jet.",
+        "She suggested holding a hand mirror to see behind without turning around."
+      ],
+      "caption": "Dorothy Levitt’s 1909 book offered practical advice based on her six years of daily driving. She suggested keeping a hand mirror and hairpins in a car drawer for utility, noting that a mirror could help a driver see behind without turning."
+    }
   }
 }
