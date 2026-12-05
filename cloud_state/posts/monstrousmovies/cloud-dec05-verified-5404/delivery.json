@@ -1,11 +1,11 @@
 {
-  "status": "approved",
+  "status": "published",
   "caption": "Greg Nicotero was 13 when he posed beside the fiberglass shark at Universal Studios. Decades later, when that shark was headed for the Academy Museum, he volunteered to restore it. The mouth in the last photo was rebuilt by a team led by the kid in the first one.",
   "decision_at": "2026-12-05T04:18:36.182169+03:00",
   "comment": "Owner authorized the Dec 5 campaign in Codex. Exact rendered version passed the independent editorial and fact checks, live history comparison and two-per-account limit.",
   "by": "AKM Dec 5 editorial campaign (owner instruction in Codex)",
   "slot": "2026-12-05 04:19",
-  "updated": "2026-12-05T01:21:15.800494+00:00",
+  "updated": "2026-12-05T01:21:25.595677+00:00",
   "attempt": {
     "container": "17974876257193079",
     "at": "2026-12-05T01:21:15.800473+00:00",
@@ -13,5 +13,7 @@
     "decision_at": "2026-12-05T04:18:36.182169+03:00",
     "version": "13be969350c077bb33934d5f2713e0df19c2bbf1d0b9feaeb6e2bf8608e6bd89"
   },
-  "notice": "Meta проверяет отправку. Повторная публикация заблокирована"
+  "notice": null,
+  "media_id": "18273600844307335",
+  "published_at": "2026-12-05T01:21:25.595651+00:00"
 }
