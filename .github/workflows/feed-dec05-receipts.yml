@@ -1,6 +1,8 @@
 name: AKM Dec 5 confirmed feed links
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "2,17,32,47 * 5 12 *"
   workflow_run:
     workflows: ["AKM production"]
     types: [completed]
@@ -14,7 +16,7 @@ jobs:
   verify:
     if: >-
       github.repository == 'akm-agency/akm-ig-cloud-ops' &&
-      (github.event_name == 'workflow_dispatch' || startsWith(github.event.workflow_run.created_at, '2026-12-05') || startsWith(github.event.workflow_run.created_at, '2026-12-04'))
+      (github.event_name != 'workflow_run' || startsWith(github.event.workflow_run.created_at, '2026-12-05') || startsWith(github.event.workflow_run.created_at, '2026-12-04'))
     runs-on: ubuntu-24.04
     timeout-minutes: 8
     steps:
