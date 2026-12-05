@@ -15,6 +15,31 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "time": "2026-12-05T08:34:05+00:00",
+      "account": "cookskillchief",
+      "state": "declined",
+      "reason": "Visual QA declined: score 5.80, spread 5, follow 4; Slide 6 shows an unrelated selfie of a customer inside a restaurant rather than official corporate documentation of the apology or return announcement.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "420": [
@@ -154,6 +179,14 @@
       "state": "declined",
       "reason": "Fewer than five independently documented photo rows",
       "models": []
+    },
+    {
+      "time": "2026-12-05T08:34:21+00:00",
+      "account": "djtransitionsworlds",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": [],
+      "picture_selection": "by_image_id"
     }
   ],
   "369": [
@@ -168,6 +201,31 @@
           "model": "gemini-3.6-flash"
         }
       ]
+    },
+    {
+      "time": "2026-12-05T08:35:02+00:00",
+      "account": "anesthesiareactiontopeople",
+      "state": "declined",
+      "reason": "Visual QA declined: score 6.20, spread 5, follow 5; Slide 3 uses a stock hospital photo rather than historical imagery of Patient H.M.'s actual tests.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "1951": [
@@ -836,6 +894,19 @@
       "state": "declined",
       "reason": "Fewer than five independently documented photo rows",
       "models": []
+    },
+    {
+      "time": "2026-12-05T08:32:32+00:00",
+      "account": "womandrivings",
+      "state": "declined",
+      "reason": "Picture editor selected more than one image from the same row",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "2241": [
@@ -858,6 +929,14 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "time": "2026-12-05T08:32:53+00:00",
+      "account": "womandrivings",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": [],
+      "picture_selection": "by_image_id"
     }
   ],
   "2242": [
@@ -867,6 +946,14 @@
       "state": "declined",
       "reason": "Fewer than five independently documented photo rows",
       "models": []
+    },
+    {
+      "time": "2026-12-05T08:33:23+00:00",
+      "account": "womandrivings",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": [],
+      "picture_selection": "by_image_id"
     }
   ],
   "2250": [
@@ -1426,6 +1513,39 @@
         {
           "stage": "probe",
           "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T08:32:03+00:00",
+      "account": "dangerconstruction",
+      "state": "declined",
+      "reason": "Independent post-critic fact check declined: The principal keeper's quarters moved ahead of the Cape Hatteras Lighthouse to a new site. Sea water previously washed around the base of the structure during strong storms. Foundation stones now remain next to the original location.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
         }
       ],
       "picture_selection": "by_image_id"
@@ -2731,6 +2851,31 @@
         {
           "stage": "copy_editor",
           "model": "gemini-3.5-flash"
+        }
+      ],
+      "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T08:31:09+00:00",
+      "account": "americanfootballfights",
+      "state": "declined",
+      "reason": "Visual QA declined: score 6.80, spread 6, follow 5; Slide 5 misspells Lombardi as 'Lombo' in the caption/text card.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
         }
       ],
       "picture_selection": "by_image_id"

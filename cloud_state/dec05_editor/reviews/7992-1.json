@@ -1,0 +1,129 @@
+{
+  "time": "2026-12-05T08:31:09+00:00",
+  "critic": {
+    "parts": {
+      "stop": 9,
+      "spread": 6,
+      "follow": 5,
+      "fit": 8
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 3 effectively captures the exact moment of the absurd bunt inside the left-field tent, perfectly matching the narrative.",
+    "worst": "Slide 5 misspells Lombardi as 'Lombo' in the caption/text card.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.1.0",
+        "reason": "Verified by the source text confirming the dent on the backside of the silver football.",
+        "url": "https://www.patriots.com/news/the-story-behind-the-dent-in-the-super-bowl-liii-lombardi-trophy",
+        "quote": "On the backside of the silver football, what was once a smooth, shiny surface now has a baseball-sized crater."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.3.0",
+        "reason": "Directly supported by Matthew Slater's quote about being under the impression they were replica trophies.",
+        "url": "https://www.patriots.com/news/the-story-behind-the-dent-in-the-super-bowl-liii-lombardi-trophy",
+        "quote": "Slater: Now, we're all under the impression these are replica trophies, then we learned that indeed these were not replicas."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.2.0",
+        "reason": "Verified by the account of the Patriots being moved to a tent in the corner of left field.",
+        "url": "https://www.patriots.com/news/the-story-behind-the-dent-in-the-super-bowl-liii-lombardi-trophy",
+        "quote": "The Patriots were moved to a tent in the corner of left field, hidden from sight during the Red Sox World Series ring ceremony."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.0",
+        "reason": "Supported by Brian Hoyer's quote regarding Rob being the hitter while Julian practiced pitching.",
+        "url": "https://www.patriots.com/news/the-story-behind-the-dent-in-the-super-bowl-liii-lombardi-trophy",
+        "quote": "Hoyer: Somebody had the bright idea to have Rob go be the hitter while Julian was practicing pitching."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.2.0",
+        "reason": "Verified by Crossen's account of being introduced on the field and holding the dented trophy up.",
+        "url": "https://www.patriots.com/news/the-story-behind-the-dent-in-the-super-bowl-liii-lombardi-trophy",
+        "quote": "Crossen: We had even more fun when they introduced us on the field and we held that dented trophy up."
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "5.2.0",
+        "reason": "Confirmed by the NFL report detailing that the team didn't fix the Lombardi Trophy dent put on by Rob Gronkowski.",
+        "url": "https://www.nfl.com/news/patriots-didn-t-fix-dent-gronk-put-on-lombardi-trophy-0ap3000001033053",
+        "quote": "One revelation from the event: The team didn't fix the Lombardi Trophy that newly retired tight end Rob Gronkowski dented by attempting to bunt with it before the Boston Red Sox's Opening Day festivities earlier this spring."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "photos": [
+    {
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/patriots/n6gucxrfzwuf1pnrpbuh.jpg",
+      "page": "https://www.patriots.com/news/the-story-behind-the-dent-in-the-super-bowl-liii-lombardi-trophy",
+      "title": "Dwight Darian’s close-up of the actual round dent in the back of the football on the silver Super Bowl LIII trophy.",
+      "photo_sha256": "113be8baf65049103ff2b49bb7656c310a3ce5568c61dce7b9445e230ac80347",
+      "id": "0-0"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=anTA8JlJZkc&t=74s",
+      "page": "https://www.patriots.com/video/how-gronk-dented-the-super-bowl-53-trophy",
+      "title": "The team film shows its lined-up trophies. There were six at Fenway, and teammate Matthew Slater said he initially thought they were replicas. The featured newest one was the real Super Bowl LIII award.",
+      "photo_sha256": "6d4fcfe5b206293200dc04df0fb07221a833f15d2a2b047cd96abdad809fa4d4",
+      "id": "1-0"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=anTA8JlJZkc&t=18s",
+      "page": "https://www.patriots.com/video/how-gronk-dented-the-super-bowl-53-trophy",
+      "title": "Original team footage inside the left-field tent. Julian Edelman and other Patriots waited for the Red Sox ceremony. Edelman wanted to warm up for his ceremonial first pitch.",
+      "photo_sha256": "3e73491cc5583db102ab820fac0a9507c84bfcea877d2f41fdcb01091c691926",
+      "id": "2-0"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=anTA8JlJZkc&t=93s",
+      "page": "https://www.patriots.com/video/how-gronk-dented-the-super-bowl-53-trophy",
+      "title": "Original color action footage of Gronk using the trophy to bunt the warm-up pitch Julian Edelman threw in the tent.",
+      "photo_sha256": "0f0cfa52a70d1c4ef5ff709a7ec010503b7d34d568c180a16c5e8079ac009a26",
+      "id": "3-0"
+    },
+    {
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/patriots/yvt4dpdfkowudoohdo6l.jpg",
+      "page": "https://www.patriots.com/news/the-story-behind-the-dent-in-the-super-bowl-liii-lombardi-trophy",
+      "title": "Eric Adler’s photograph of Gronkowski lifting a Lombardi on the field at Fenway. The Patriots still brought the dented trophy in front of the crowd.",
+      "photo_sha256": "4fc547fb203ffc8f354893ba81517649f48418ed2426c730a40537f3392c663e",
+      "id": "4-0"
+    },
+    {
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/patriots/xgjoxhje1z8yxop8ckrp.jpg",
+      "page": "https://www.patriots.com/photos/best-images-from-the-patriots-super-bowl-liii-ring-ceremony-presented-by-encore",
+      "title": "The Patriots identify Rob Gronkowski in the June 6 ring ceremony photograph. The dent was still present at that ceremony, when Brady asked whether this was the one Gronk dented. This portrait shows Gronk, not Brady speaking.",
+      "photo_sha256": "959b3627845fb18c3fcd0b096fb83d0eb15654ba78503dd0fef68233ee37e65c",
+      "id": "5-0"
+    }
+  ],
+  "text": [
+    "On the backside of the silver football, what was once a smooth, shiny surface now has a baseball-sized crater.",
+    "Matthew Slater suggested that the team was initially under the impression these were replica trophies.",
+    "The Patriots were moved to a tent in the corner of left field while waiting for the ceremonies.",
+    "Someone had the bright idea to have Rob go be the hitter while Julian was practicing pitching.",
+    "The team introduced them on the field and they held that dented trophy up in front of the crowd.",
+    "The team reported that they didn't fix the Lombo trophy dent put on by Rob Gronkowski."
+  ],
+  "caption": "The Patriots brought out their Lombardi trophies before discovering they were real sterling silver. In a left-field tent, Rob Gronkowski used the newest award to bunt a warm-up pitch. The team reported that the silver dent was never repaired."
+}

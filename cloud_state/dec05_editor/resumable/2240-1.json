@@ -1,0 +1,19 @@
+{
+  "7f01db2cd674ca4b99500511cd5f7072ace17d7b1820fca9f436229a4b187332": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "0-0",
+        "0-1",
+        "2-3",
+        "3-3",
+        "4-3",
+        "5-0"
+      ],
+      "caption": "The selected carousel chronicles Michèle Mouton and her Audi Sport quattro at Pikes Peak. Certain alternative images showing unverified modern retreads, incorrect branding, and redundant duplicates were omitted to maintain historical accuracy and a strict chronological sequence."
+    }
+  }
+}

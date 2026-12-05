@@ -238,5 +238,15 @@
     "time": "2026-12-05T08:25:26+00:00",
     "id": null,
     "model": []
+  },
+  "americanfootballfights|Jason Kelce parade Mummers outfit costume photographs": {
+    "time": "2026-12-05T08:30:45+00:00",
+    "id": null,
+    "model": [
+      {
+        "stage": "copy_editor",
+        "model": "gemini-3.5-flash"
+      }
+    ]
   }
 }

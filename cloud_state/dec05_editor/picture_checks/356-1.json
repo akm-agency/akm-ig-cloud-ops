@@ -1,0 +1,203 @@
+{
+  "time": "2026-12-05T08:33:56+00:00",
+  "model": "gemini-3.6-flash",
+  "decision": {
+    "cards": [
+      "0-3",
+      "1-1",
+      "2-0",
+      "3-0",
+      "4-0",
+      "5-0",
+      "6-1"
+    ],
+    "caption": "Selections trace the Szechuan sauce phenomenon chronologically using authentic period items: the 2017 sauce packet, the original 1998 Mulan Happy Meal store display, retro McNuggets packaging, the Rick and Morty episode broadcast, the custom Dimension C-1998M Pelican case, verified crowd queues on October 7, 2017, and an authentic customer photo inside a store. Watermarked publisher logos (6-0), duplicate animation stills (6-2, 6-3), and generic stock imagery were excluded."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "RARE HTF SEALED LIMITED EDITION 2017 RICK & MORTY MCDONALDS SZECHUAN SAUCE!!  | eBay",
+        "page": "https://www.ebay.com/itm/187232088119"
+      },
+      {
+        "id": "0-1",
+        "title": "McDonald's Rick and Morty Szechuan Sauce (2017 Edition) *EXTREMELY RARE  ITEM*",
+        "page": "https://www.ebay.com/itm/277872961960"
+      },
+      {
+        "id": "0-2",
+        "title": "Rick and Morty McDonald's Szechuan Sauce 2017 Pack Rare Collectable Item |  eBay",
+        "page": "https://www.ebay.com/itm/187556609395"
+      },
+      {
+        "id": "0-3",
+        "title": "McDonalds Szechuan Sauce 3 packets UNOPENED/SEALED Rick and Morty | eBay",
+        "page": "https://www.ebay.com/itm/324085599307"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "McDonalds Happy Meal Mulan Store Display Crew Promo Informational Poster  1998 | eBay",
+        "page": "https://www.ebay.com/itm/156223360437"
+      },
+      {
+        "id": "1-1",
+        "title": "Very Rare 1998 McDonald's Mulan Happy Meal Store Display",
+        "page": "https://www.ebay.com/itm/374528951965"
+      },
+      {
+        "id": "1-2",
+        "title": "McDonalds Happy Meal Mulan Store Display Crew Promo Informational Poster  1998 | eBay",
+        "page": "https://www.ebay.com/itm/156223360437"
+      },
+      {
+        "id": "1-3",
+        "title": "Very Rare 1998 McDonald's Mulan Happy Meal Store Display",
+        "page": "https://www.ebay.com/itm/374528951965"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "New throwback sauces and nugget packaging from Mcdees : r/doughboys",
+        "page": "https://www.reddit.com/r/doughboys/comments/1dpc8rs/new_throwback_sauces_and_nugget_packaging_from/"
+      },
+      {
+        "id": "2-1",
+        "title": "I was something of a heatseeker today : r/doughboys",
+        "page": "https://www.reddit.com/r/doughboys/comments/1wkvdww/i_was_something_of_a_heatseeker_today/"
+      },
+      {
+        "id": "2-2",
+        "title": "OK, what do you all think about this? : r/doughboys",
+        "page": "https://www.reddit.com/r/doughboys/comments/1yberyq/ok_what_do_you_all_think_about_this/"
+      },
+      {
+        "id": "2-3",
+        "title": "McNugget Lovers: Dip into Three Flavours of McDonald's Nostalgia with the new  Throwback Sauces",
+        "page": "https://www.mcdonalds.com/ca/en-ca/newsroom/article/McNugget-Lovers--Dip-into-Three-Flavours-of-McDonald-s-Nostalgia---with-the-new-Throwback-Sauces.html"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Rick and Morty Season 3 Szechuan Sauce Day and How To Get More",
+        "page": "https://www.youtube.com/watch?v=84bYBx2QMiU"
+      },
+      {
+        "id": "3-1",
+        "title": "Rick and Morty Season 3 Szechuan Sauce Day and How To Get More - YouTube",
+        "page": "https://www.youtube.com/watch?v=84bYBx2QMiU"
+      },
+      {
+        "id": "3-2",
+        "title": "McDonald's Is Bringing Back the 'Rick and Morty' Szechuan Sauce, God Help  Us All",
+        "page": "https://www.themarysue.com/mcdonalds-bringing-back-szechuan-sauce/"
+      },
+      {
+        "id": "3-3",
+        "title": "Rick and Morty Did It: McDonald's Is Bringing Back Szechuan Sauce For One  Day Only",
+        "page": "https://www.pastemagazine.com/comedy/rick-and-morty/mcdonalds-szechuan-sauce-rick-and-morty"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "McDonald's Mulan Szechuan Sauce 64 Oz. Bottle + Rick and Morty Pelican Case-  NEW | eBay",
+        "page": "https://www.ebay.com/itm/McDonalds-Mulan-Szechuan-Sauce-64-Oz-Bottle-Rick-and-Morty-Pelican-Case-NEW-/263127382560?_ul=BR"
+      },
+      {
+        "id": "4-1",
+        "title": "McDonalds Szechuan Sauce Rick and Morty LIMITED EDITION 1 Packet",
+        "page": "https://www.ebay.com/itm/255577026870"
+      },
+      {
+        "id": "4-2",
+        "title": "Rick and Morty' Fan Pays $15,000 for McDonald's Szechuan Sauce",
+        "page": "https://www.inverse.com/article/35413-rick-and-morty-season-3-mcdonalds-mulan-szechuan-sauce-ebay-justin-roiland"
+      },
+      {
+        "id": "4-3",
+        "title": "McDonald's Rick and Morty Szechuan Sauce (2017 Edition) *EXTREMELY RARE  ITEM*",
+        "page": "https://www.ebay.com/itm/277872961960"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "People came from all over to get McDonald's limited Szechuan sauce |  9news.com",
+        "page": "https://www.9news.com/article/features/people-came-from-all-over-to-get-mcdonalds-limited-szechuan-sauce/73-481677527"
+      },
+      {
+        "id": "5-1",
+        "title": "How McDonald's Szechuan Sauce went from a \"just fine\" '90s relic to a  riot-causing cult condiment - Salon.com",
+        "page": "https://www.salon.com/2021/01/24/how-mcdonalds-szechuan-sauce-went-from-a-just-fine-90s-relic-to-a-riot-causing-cult-condiment/"
+      },
+      {
+        "id": "5-2",
+        "title": "McDonald's announces surprise return of Szechuan Sauce | Fox Business",
+        "page": "https://www.foxbusiness.com/lifestyle/mcdonalds-announces-return-szechuan-sauce"
+      },
+      {
+        "id": "5-3",
+        "title": "How Rick and Morty fans helped McDonald's SzeChuan sauce scarcity marketing  - Abishek Muthian",
+        "page": "https://abishekmuthian.com/how-rick-and-morty-fans-helped-mcdonalds-szechuan-sauce-scarcity-marketing/"
+      }
+    ],
+    [
+      {
+        "id": "6-0",
+        "title": "We want sauce': police called over McDonald's Rick and Morty promotion |  McDonald's | The Guardian",
+        "page": "https://www.theguardian.com/business/2017/oct/08/police-called-after-mcdonalds-rick-and-morty-promotion-heats-up"
+      },
+      {
+        "id": "6-1",
+        "title": "We want sauce': police called over McDonald's Rick and Morty promotion |  McDonald's | The Guardian",
+        "page": "https://www.theguardian.com/business/2017/oct/08/police-called-after-mcdonalds-rick-and-morty-promotion-heats-up"
+      },
+      {
+        "id": "6-2",
+        "title": "How a Rick and Morty joke led to a McDonald's Szechuan sauce controversy",
+        "page": "https://www.polygon.com/2017/10/12/16464374/rick-and-morty-mcdonalds-szechuan-sauce/"
+      },
+      {
+        "id": "6-3",
+        "title": "Why 'Rick and Morty' Fans Attacked McDonald's Over Sauce",
+        "page": "https://nymag.com/intelligencer/2017/10/why-rick-and-morty-fans-attacked-mcdonalds-over-sauce.html"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "19b19a73d06196b2ef7a7df090884069ee10d9061c721a694202ea237aee4e9b",
+    "0-1": "7cc084f5489bea863e4e95ca19af916577024d7daaad36eb0d7f1b04b8dcd915",
+    "0-2": "e0b15a6392c5fa42331e114bcc97fd2be2e44d7424ef6d187169f2f22e6dc06b",
+    "0-3": "647a43fe5869ae21b1ff67124f3c058965864b9785938917127634698578e809",
+    "1-0": "374cc2c7010b4b1eb8c676633fd9a7de26463046ecd749f9c7b80aae64ba97e2",
+    "1-1": "5b3b7895bcc2fd29bdc24afed9eb69e71ce03931bd30202e6a46a4ca87b07cd1",
+    "1-2": "16f90bf972191f41497a16fb7b5b99c81d7f8dabd5a2da06c845a19d47a714ec",
+    "1-3": "1c4e5dd6ec8f40ff68a1a122ec4af81b58f24cc6db4b7cea88e5a30305fde982",
+    "2-0": "c728457d8e604a94f83912de55abde7e51e2009cb252463e9480ad846bdfc35b",
+    "2-1": "79f6ad8d6f0de432061ef888816ba917b839a40f8b58cc9805034d8079862b13",
+    "2-2": "171b029a47702efd1b4cc4980477844af922b9243a681a084c1486505febd763",
+    "2-3": "629e9fc0e758fae32afc5f523a141bf9ab4acc11d6f95048ae32ab4510750b67",
+    "3-0": "c086cd7a8981c73bb4aa8b7cf52e18118fd5974c123b7c1c76f52288b0592070",
+    "3-1": "4889cc7be54312dd5cdfaf91bd0236a3e1ef974e6fcd9f1b73f15775444752d6",
+    "3-2": "ba1a06e0a97c13f0ed7250d1e69175adbab7c262d1538d74c9ba2a332701cf03",
+    "3-3": "3a857c44a4ba740bdf3b0b4e0c965ba2c7be581880712cbce6257525f341908b",
+    "4-0": "f874a2ec97f1a53d125a98ec41d8486cfb24357f982bb3b537c257a482d8fc6f",
+    "4-1": "761ee1cca638f4bb0d4f5aebf8d7ca07d384f193fa0ccbac8a670f639f6fa580",
+    "4-2": "4ce2350cb648cabbeba3ae946ac4edb4d8046f6413a66d7bcb10cbd651b3bfb2",
+    "4-3": "7cc084f5489bea863e4e95ca19af916577024d7daaad36eb0d7f1b04b8dcd915",
+    "5-0": "eadb36235f64aeaa711c7c453db6e25981a4c4919441503ae40fd1c0e6ac21bc",
+    "5-1": "b2d720a6d879cc251991eb5edafdc53b79874a740ed03983fdc4a3bcbf2249fb",
+    "5-2": "bb2fb0696aada2286854e8d1b5b43cb555ec96727d318e59cd1523177156ddde",
+    "5-3": "b2f4025139c6499080e4e410e4f1a559a44374b07654e977592733fa6054486a",
+    "6-0": "4c24aa16d00fdf1ee064eefa8688af32acba64c92cfc85b44579c3a24c4f1c3f",
+    "6-1": "d39ce1e8b639c1f21ad8082b11a98f4a240696adf4f1afdf9c727c629f64c9e5",
+    "6-2": "bcd51f9e813fe088727269254a9604aa7f2fb944f0f01a05e0619f9e5c67f506",
+    "6-3": "ceb54b84600956ca2fa3bb44256c0e84d96978cb8ea8923046e4378f62433d5f"
+  },
+  "replayed_exact_photo_selection": null
+}

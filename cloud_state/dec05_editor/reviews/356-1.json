@@ -1,0 +1,90 @@
+{
+  "time": "2026-12-05T08:34:05+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 5,
+      "follow": 4,
+      "fit": 7
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 5 captures the real queue outside a McDonald's restaurant during the actual Szechuan sauce shortage event.",
+    "worst": "Slide 6 shows an unrelated selfie of a customer inside a restaurant rather than official corporate documentation of the apology or return announcement.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.0",
+        "reason": "The corporate statement directly confirms cross-state travel and memes following the limited release.",
+        "url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/szechuan_letter.html",
+        "quote": "Between the costumes, the memes and the cross-state travel, you, the fans, showed us what you got."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "photos": [
+    {
+      "title": "McDonalds Szechuan Sauce 3 packets UNOPENED/SEALED Rick and Morty | eBay",
+      "url": "https://i.ebayimg.com/images/g/8AwAAOSwPa9dyfOB/s-l400.jpg",
+      "page": "https://www.ebay.com/itm/324085599307",
+      "id": "0-3"
+    },
+    {
+      "title": "Very Rare 1998 McDonald's Mulan Happy Meal Store Display",
+      "url": "https://i.ebayimg.com/images/g/nCoAAOSwXsZkdjSv/s-l1200.png",
+      "page": "https://www.ebay.com/itm/374528951965",
+      "id": "1-1"
+    },
+    {
+      "title": "New throwback sauces and nugget packaging from Mcdees : r/doughboys",
+      "url": "https://preview.redd.it/new-throwback-sauces-and-nugget-packaging-from-mcdees-v0-3u9wiikiyz8d1.jpeg?auto=webp&s=634a43f15ab01630d45eb5523858b099b4007519",
+      "page": "https://www.reddit.com/r/doughboys/comments/1dpc8rs/new_throwback_sauces_and_nugget_packaging_from/",
+      "id": "2-0"
+    },
+    {
+      "title": "Rick and Morty Season 3 Szechuan Sauce Day and How To Get More",
+      "url": "https://i.ytimg.com/vi/84bYBx2QMiU/maxresdefault.jpg",
+      "page": "https://www.youtube.com/watch?v=84bYBx2QMiU",
+      "id": "3-0"
+    },
+    {
+      "title": "McDonald's Mulan Szechuan Sauce 64 Oz. Bottle + Rick and Morty Pelican Case-  NEW | eBay",
+      "url": "https://i.ebayimg.com/images/g/X0AAAOSw5j9ZhkM-/s-l1200.jpg",
+      "page": "https://www.ebay.com/itm/McDonalds-Mulan-Szechuan-Sauce-64-Oz-Bottle-Rick-and-Morty-Pelican-Case-NEW-/263127382560?_ul=BR",
+      "id": "4-0"
+    },
+    {
+      "title": "People came from all over to get McDonald's limited Szechuan sauce |  9news.com",
+      "url": "http://content.9news.com/photo/2017/10/07/McDickey%27s%20line_1507435946881_11332663_ver1.0.jpg",
+      "page": "https://www.9news.com/article/features/people-came-from-all-over-to-get-mcdonalds-limited-szechuan-sauce/73-481677527",
+      "id": "5-0"
+    },
+    {
+      "title": "We want sauce': police called over McDonald's Rick and Morty promotion |  McDonald's | The Guardian",
+      "url": "https://i.ytimg.com/vi/uNV7L__5ZEA/maxresdefault.jpg",
+      "page": "https://www.theguardian.com/business/2017/oct/08/police-called-after-mcdonalds-rick-and-morty-promotion-heats-up",
+      "id": "6-1"
+    }
+  ],
+  "text": [
+    "Cross-state travel and memes followed a very limited fast-food batch",
+    "Promotional items originally tied to a film release sparked intense interest",
+    "New throwback packaging accompanied the limited-run sauces",
+    "Animation tie-ins brought renewed attention to the condiment",
+    "Special cases held rare collectible quantities",
+    "Fans formed long queues outside participating restaurants",
+    "The company admitted the batch was too small and announced a wider return"
+  ],
+  "caption": "Fans engaged in cross-state travel for a super-limited batch of dipping sauce. The company admitted the batch was not near enough to meet demand. A wider return was announced."
+}

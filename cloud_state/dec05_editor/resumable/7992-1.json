@@ -1,0 +1,116 @@
+{
+  "144d671697502bfeb107bfb070727f6ca81a0a6f1cb721b1e89af44b776ac3df": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.6-flash"
+    },
+    "answer": {
+      "cards": [
+        "0-0",
+        "1-0",
+        "2-0",
+        "3-0",
+        "4-0",
+        "5-0"
+      ],
+      "caption": "All six options from the official Patriots archival documentation were selected in perfect chronological sequence without omissions."
+    }
+  },
+  "eb552e2c8895aa66b9a61a5616b69d2100e2b096bc17b74aa7e87b58acbd0c78": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "on the backside of the silver football, what was once a smooth, shiny surface now has a baseball-sized crater.",
+        "matthew slater suggested that the team was initially under the impression these were replica trophies.",
+        "the patriots were moved to a tent in the corner of left field while waiting for the ceremonies.",
+        "someone had the bright idea to have rob go be the hitter while julian was practicing pitching.",
+        "the team introduced them on the field and they held that dented trophy up in front of the crowd.",
+        "the team reported that they didn't fix the lombo trophy dent put on by rob gronkowski."
+      ],
+      "caption": "the patriots brought out their lombardi trophies before discovering they were real sterling silver. in a left-field tent, rob gronkowski used the newest award to bunt a warm-up pitch. the team reported that the silver dent was never repaired."
+    }
+  },
+  "2d96049c9bc82a149ff46f35ac39aab555327c5f47f6b6db0261a51b95bfac99": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "On the backside of the silver football, what was once a smooth, shiny surface now has a baseball-sized crater.",
+        "Matthew Slater suggested that the team was initially under the impression these were replica trophies.",
+        "The Patriots were moved to a tent in the corner of left field while waiting for the ceremonies.",
+        "Someone had the bright idea to have Rob go be the hitter while Julian was practicing pitching.",
+        "The team introduced them on the field and they held that dented trophy up in front of the crowd.",
+        "The team reported that they didn't fix the Lombo trophy dent put on by Rob Gronkowski."
+      ],
+      "caption": "The Patriots brought out their Lombardi trophies before discovering they were real sterling silver. In a left-field tent, Rob Gronkowski used the newest award to bunt a warm-up pitch. The team reported that the silver dent was never repaired."
+    }
+  },
+  "61485b9f80b19a1975660bcc3e9a041d71058d158f7578ab8e7f875be9b2178a": {
+    "provider": {
+      "stage": "critic",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "parts": {
+        "stop": 9,
+        "spread": 6,
+        "follow": 5,
+        "fit": 8
+      },
+      "checks": {
+        "factual": true,
+        "readable": true,
+        "images_match": true,
+        "story": true,
+        "niche_fit": true,
+        "safe": true
+      },
+      "blocking": [],
+      "best": "Slide 3 effectively captures the exact moment of the absurd bunt inside the left-field tent, perfectly matching the narrative.",
+      "worst": "Slide 5 misspells Lombardi as 'Lombo' in the caption/text card.",
+      "proofs": [
+        {
+          "slide": 0,
+          "status": "supported",
+          "evidence_id": "0.1.0",
+          "reason": "Verified by the source text confirming the dent on the backside of the silver football."
+        },
+        {
+          "slide": 1,
+          "status": "supported",
+          "evidence_id": "1.3.0",
+          "reason": "Directly supported by Matthew Slater's quote about being under the impression they were replica trophies."
+        },
+        {
+          "slide": 2,
+          "status": "supported",
+          "evidence_id": "2.2.0",
+          "reason": "Verified by the account of the Patriots being moved to a tent in the corner of left field."
+        },
+        {
+          "slide": 3,
+          "status": "supported",
+          "evidence_id": "3.0.0",
+          "reason": "Supported by Brian Hoyer's quote regarding Rob being the hitter while Julian practiced pitching."
+        },
+        {
+          "slide": 4,
+          "status": "supported",
+          "evidence_id": "4.2.0",
+          "reason": "Verified by Crossen's account of being introduced on the field and holding the dented trophy up."
+        },
+        {
+          "slide": 5,
+          "status": "supported",
+          "evidence_id": "5.2.0",
+          "reason": "Confirmed by the NFL report detailing that the team didn't fix the Lombardi Trophy dent put on by Rob Gronkowski."
+        }
+      ]
+    }
+  }
+}

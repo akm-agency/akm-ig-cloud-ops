@@ -1,6 +1,6 @@
 {
-  "time": "2026-12-05T02:14:01+00:00",
-  "model": "gemini-3.5-flash",
+  "time": "2026-12-05T08:31:13+00:00",
+  "model": "gemini-3.5-flash-lite",
   "decision": {
     "cards": [
       "0-0",
@@ -10,7 +10,7 @@
       "4-0",
       "5-0"
     ],
-    "caption": "This carousel documents the 1999 relocation of the Cape Hatteras Lighthouse to protect it from coastal erosion, alongside the creation of the Keepers' Amphitheater at its original site. Featured images provided by the National Park Service show the Principal Keeper's Quarters moving along the prepared track ahead of the lighthouse, aerial overviews of the 2,900-foot move path cut through the vegetation, views of severe shoreline encroachment prior to the move, and the remaining granite foundation stones left behind to mark the historic location."
+    "caption": "How moving Cape Hatteras Lighthouse left a second site. This sequence tracks the relocation process of the Cape Hatteras Lighthouse, showing the preparatory moves of the principal keeper's quarters, the environmental conditions prompting the 1999 relocation, aerial overviews of the 2,900-foot path, and the original foundation stones remaining at the historic site."
   },
   "labels": [
     [

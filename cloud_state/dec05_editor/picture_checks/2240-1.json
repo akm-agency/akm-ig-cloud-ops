@@ -1,0 +1,176 @@
+{
+  "time": "2026-12-05T08:32:32+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "0-1",
+      "2-3",
+      "3-3",
+      "4-3",
+      "5-0"
+    ],
+    "caption": "The selected carousel chronicles Michèle Mouton and her Audi Sport quattro at Pikes Peak. Certain alternative images showing unverified modern retreads, incorrect branding, and redundant duplicates were omitted to maintain historical accuracy and a strict chronological sequence."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Shattering the Glass Ceiling at 14,119 Feet: Michèle Mouton & Her Record  Run at Pike's Peak 35 Years On - Audi Club North America",
+        "page": "https://audiclubna.org/shattering-the-glass-ceiling-at-14119-feet-michele-mouton-her-record-run-at-pikes-peak-35-years-on/"
+      },
+      {
+        "id": "0-1",
+        "title": "Shattering the Glass Ceiling at 14,119 Feet: Michèle Mouton & Her Record  Run at Pike's Peak 35 Years On - Audi Club North America",
+        "page": "https://audiclubna.org/shattering-the-glass-ceiling-at-14119-feet-michele-mouton-her-record-run-at-pikes-peak-35-years-on/"
+      },
+      {
+        "id": "0-2",
+        "title": "Michèle Mouton Took on the World and Won - Hagerty Media",
+        "page": "https://www.hagerty.com/media/motorsports/michele-mouton-took-on-the-world-and-won/"
+      },
+      {
+        "id": "0-3",
+        "title": "Rally with Audi 1984 and 1985",
+        "page": "https://www.historyracingpedia.com/drivers/michele-mouton/rallying-for-audi-1984-and-1985-mouton-audi-quattro.html"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Shattering the Glass Ceiling at 14,119 Feet: Michèle Mouton & Her Record  Run at Pike's Peak 35 Years On - Audi Club North America",
+        "page": "https://audiclubna.org/shattering-the-glass-ceiling-at-14119-feet-michele-mouton-her-record-run-at-pikes-peak-35-years-on/"
+      },
+      {
+        "id": "1-1",
+        "title": "Shattering the Glass Ceiling at 14,119 Feet: Michèle Mouton & Her Record  Run at Pike's Peak 35 Years On - Audi Club North America",
+        "page": "https://audiclubna.org/shattering-the-glass-ceiling-at-14119-feet-michele-mouton-her-record-run-at-pikes-peak-35-years-on/"
+      },
+      {
+        "id": "1-2",
+        "title": "Audi Sport Quattro - Michele Mouton - Pikes Peak International Hill Climb",
+        "page": "https://ppihc.org/amelia-concours-ppihc-class/mouton-audi/"
+      },
+      {
+        "id": "1-3",
+        "title": "PPIHC - Michèle Mouton's Audi Quattro – Leen Customs",
+        "page": "https://leencustoms.com/products/ppihc-michele-moutons-audi-quattro"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Shattering the Glass Ceiling at 14,119 Feet: Michèle Mouton & Her Record  Run at Pike's Peak 35 Years On - Audi Club North America",
+        "page": "https://audiclubna.org/shattering-the-glass-ceiling-at-14119-feet-michele-mouton-her-record-run-at-pikes-peak-35-years-on/"
+      },
+      {
+        "id": "2-1",
+        "title": "Michèle Mouton Returns to Pikes Peak - Pikes Peak International Hill Climb",
+        "page": "https://ppihc.org/michele-mouton-returns-to-pikes-peak/"
+      },
+      {
+        "id": "2-2",
+        "title": "The Pikes Peak 1985 Climb to the Clouds. Don't mess with Mouton",
+        "page": "https://www.historyracingpedia.com/stories/nl/the-pikes-peak-1985-climb-to-the-clouds-michele-mouton-audi.html"
+      },
+      {
+        "id": "2-3",
+        "title": "The Pikes Peak 1985 Climb to the Clouds. Don't mess with Mouton",
+        "page": "https://www.historyracingpedia.com/stories/nl/the-pikes-peak-1985-climb-to-the-clouds-michele-mouton-audi.html"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Shattering the Glass Ceiling at 14,119 Feet: Michèle Mouton & Her Record  Run at Pike's Peak 35 Years On - Audi Club North America",
+        "page": "https://audiclubna.org/shattering-the-glass-ceiling-at-14119-feet-michele-mouton-her-record-run-at-pikes-peak-35-years-on/"
+      },
+      {
+        "id": "3-1",
+        "title": "The Pikes Peak 1985 Climb to the Clouds. Don't mess with Mouton",
+        "page": "https://www.historyracingpedia.com/stories/nl/the-pikes-peak-1985-climb-to-the-clouds-michele-mouton-audi.html"
+      },
+      {
+        "id": "3-2",
+        "title": "Shattering the Glass Ceiling at 14,119 Feet: Michèle Mouton & Her Record  Run at Pike's Peak 35 Years On - Audi Club North America",
+        "page": "https://audiclubna.org/shattering-the-glass-ceiling-at-14119-feet-michele-mouton-her-record-run-at-pikes-peak-35-years-on/"
+      },
+      {
+        "id": "3-3",
+        "title": "Mouton Newest Inductee to Pikes Peak Hill Climb Hall of Fame - Pikes Peak  International Hill Climb",
+        "page": "https://ppihc.org/mouton-newest-inductee-to-pikes-peak-hill-climb-hall-of-fame/"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Shattering the Glass Ceiling at 14,119 Feet: Michèle Mouton & Her Record  Run at Pike's Peak 35 Years On - Audi Club North America",
+        "page": "https://audiclubna.org/shattering-the-glass-ceiling-at-14119-feet-michele-mouton-her-record-run-at-pikes-peak-35-years-on/"
+      },
+      {
+        "id": "4-1",
+        "title": "Shattering the Glass Ceiling at 14,119 Feet: Michèle Mouton & Her Record  Run at Pike's Peak 35 Years On - Audi Club North America",
+        "page": "https://audiclubna.org/shattering-the-glass-ceiling-at-14119-feet-michele-mouton-her-record-run-at-pikes-peak-35-years-on/"
+      },
+      {
+        "id": "4-2",
+        "title": "The Pikes Peak 1985 Climb to the Clouds. Don't mess with Mouton",
+        "page": "https://www.historyracingpedia.com/stories/nl/the-pikes-peak-1985-climb-to-the-clouds-michele-mouton-audi.html"
+      },
+      {
+        "id": "4-3",
+        "title": "Performance Runs in the Family: Michèle Mouton Returns to Pikes Peak - Audi  Club North America",
+        "page": "https://audiclubna.org/performance-runs-in-the-family-michele-mouton-returns-to-pikes-peak/"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "When Michèle Mouton conquered Pikes Peak | GRR",
+        "page": "https://www.goodwood.com/grr/race/historic/when-michele-mouton-conquered-the-clouds/"
+      },
+      {
+        "id": "5-1",
+        "title": "When Michèle Mouton conquered Pikes Peak | GRR",
+        "page": "https://www.goodwood.com/grr/race/historic/when-michele-mouton-conquered-the-clouds/"
+      },
+      {
+        "id": "5-2",
+        "title": "When Michèle Mouton conquered Pikes Peak | GRR",
+        "page": "https://www.goodwood.com/grr/race/historic/when-michele-mouton-conquered-the-clouds/"
+      },
+      {
+        "id": "5-3",
+        "title": "Michèle Mouton Driving an Original Sport quattro S1 Up Pikes Peak Is the  Ultimate Tribute to Audi Heritage | The Online Automotive Marketplace |  Hemmings, The World's Largest Collector Car Marketplace",
+        "page": "https://www.hemmings.com/stories/michele-mouton-driving-an-original-sport-quattro-s1-up-pikes-peak-is-the-ultimate-tribute-to-audi-heritage/"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "672c40b25262fe138c7d05e7d5cbac4ef2b1ddd6953078daa3cdd224b76bdc94",
+    "0-1": "3fc2458ce37fa0c7c2dbd4e414b8a7cdd57fc779eb85c3544da24610aaf0b386",
+    "0-2": "51c78d8423c6c9493aa2a223a250aaffcf945dfcc7066fb8b9020662cce5d999",
+    "0-3": "a2725d5753dfcb0d648f9f45e8595d2e5574211d1aa8c6b2fd000f7175254a49",
+    "1-0": "672c40b25262fe138c7d05e7d5cbac4ef2b1ddd6953078daa3cdd224b76bdc94",
+    "1-1": "3fc2458ce37fa0c7c2dbd4e414b8a7cdd57fc779eb85c3544da24610aaf0b386",
+    "1-2": "cfa6ab880b47bed1af55bcb2c15a21098b4d08f55b1d003da5827bec24dbbb7b",
+    "1-3": "9ec8571cbcb428ee3d9cbc986e8327a75ca0c91c89cc661e0a618047cb0e7945",
+    "2-0": "672c40b25262fe138c7d05e7d5cbac4ef2b1ddd6953078daa3cdd224b76bdc94",
+    "2-1": "5dd1c1992b40d68a20a2df2e238540addd86b3f778ed7c076729e7000ed9ecdc",
+    "2-2": "a2725d5753dfcb0d648f9f45e8595d2e5574211d1aa8c6b2fd000f7175254a49",
+    "2-3": "589ebcbfbf103d05b368ecd0fea7b1d85c3c05b06bc5997dc92573e024e87506",
+    "3-0": "672c40b25262fe138c7d05e7d5cbac4ef2b1ddd6953078daa3cdd224b76bdc94",
+    "3-1": "a2725d5753dfcb0d648f9f45e8595d2e5574211d1aa8c6b2fd000f7175254a49",
+    "3-2": "3fc2458ce37fa0c7c2dbd4e414b8a7cdd57fc779eb85c3544da24610aaf0b386",
+    "3-3": "9b100a9def9ec8cb0402ae9b00d8c11a30457d05cc9b6f7d7a470459315a58cd",
+    "4-0": "672c40b25262fe138c7d05e7d5cbac4ef2b1ddd6953078daa3cdd224b76bdc94",
+    "4-1": "3fc2458ce37fa0c7c2dbd4e414b8a7cdd57fc779eb85c3544da24610aaf0b386",
+    "4-2": "a2725d5753dfcb0d648f9f45e8595d2e5574211d1aa8c6b2fd000f7175254a49",
+    "4-3": "5ae62084aaf0c9b5d983d293d9d48d2585b7dd692d878895430edd5011ae8be6",
+    "5-0": "6e5b9d68b5f057c68a81a1b40c8a8ad46dc7dc505706efc26909a90f455f04e2",
+    "5-1": "3427073daaba8441083765b5c35b0e613ceb3c9a393dc8253bb30c6a9165f1b0",
+    "5-2": "2bc944578ff7eac17413f56a08d321991204013fd9b013a2100082790674aace",
+    "5-3": "bd338d77884bd2e7129aba743778e4a022513ab1da904f1d4b0a7e0b305c1c0d"
+  },
+  "replayed_exact_photo_selection": null
+}

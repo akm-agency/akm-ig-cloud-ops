@@ -1,0 +1,116 @@
+{
+  "7984a4ae0e70a1c72822f7ddfb2f56d1371f34e208fb4c8a6d3c3c93e3b161b2": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "0-0",
+        "1-0",
+        "2-0",
+        "3-3",
+        "4-0",
+        "5-0"
+      ],
+      "caption": "The selected carousel documents the landmark case of Patient H.M. (Henry Molaison), detailing his youth, the 1953 neurosurgical intervention by William Beecher Scoville, postoperative behavioral observations, and long-term scientific legacy. Unselected images were omitted due to duplicate subjects across rows, modern stock photography, or diagrams lacking chronological provenance."
+    }
+  },
+  "26f0c8f8de178e7a26128c2bd6099e86e127466134a74baac2425ee4ccd7bba1": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "an unexpected form of amnesia ensued after a surgical ablation of medial temporal lobe structures.",
+        "scientific experiments advanced understanding of how memory functions are organized in the human brain.",
+        "the neuroanatomical extent of the operation could not be assessed definitively during the patient's life.",
+        "researchers conducted detailed measurements and reconstructed a microscopic anatomical model.",
+        "participants took part in scientific tests involving tasks such as mirror tracing.",
+        "postmortem examination revealed that a significant portion of the hippocampus survived."
+      ],
+      "caption": "Modern scientific knowledge of human memory originated from patient h.m. following surgery for epilepsy in nineteen fifty-three. Researchers reported that a significant portion of the hippocampus survived the operation."
+    }
+  },
+  "3c1ae006293b61bae586f024908700858c60ed711f5220f3f50fbf88400ec7ea": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "An unexpected form of amnesia ensued after a surgical ablation of medial temporal lobe structures.",
+        "Scientific experiments advanced understanding of how memory functions are organized in the human brain.",
+        "The neuroanatomical extent of the operation could not be assessed definitively during the patient's life.",
+        "Researchers conducted detailed measurements and reconstructed a microscopic anatomical model.",
+        "Participants took part in scientific tests involving tasks such as mirror tracing.",
+        "Postmortem examination revealed that a significant portion of the hippocampus survived."
+      ],
+      "caption": "Modern scientific knowledge of human memory originated from Patient H.M. following surgery for epilepsy in Nineteen Fifty-Three. Researchers reported that a significant portion of the hippocampus survived the operation."
+    }
+  },
+  "0241ae54030e70041cccd3cfe50b266bc4146e108f8a2ac6bde7d5681c3e5279": {
+    "provider": {
+      "stage": "critic",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "parts": {
+        "stop": 8,
+        "spread": 5,
+        "follow": 5,
+        "fit": 8
+      },
+      "checks": {
+        "factual": true,
+        "readable": true,
+        "images_match": true,
+        "story": true,
+        "niche_fit": true,
+        "safe": true
+      },
+      "blocking": [],
+      "best": "Slide 0 features a strong hook with archival portrait imagery establishing Patient H.M.'s story.",
+      "worst": "Slide 3 uses a stock hospital photo rather than historical imagery of Patient H.M.'s actual tests.",
+      "proofs": [
+        {
+          "slide": 0,
+          "status": "supported",
+          "evidence_id": "0.1.2",
+          "reason": "Explicitly verifies unexpected amnesia following bilateral surgical ablation of medial temporal lobe structures including the hippocampus."
+        },
+        {
+          "slide": 1,
+          "status": "supported",
+          "evidence_id": "1.0.8",
+          "reason": "Confirms participation in scientific experiments that advanced understanding of how memory works."
+        },
+        {
+          "slide": 2,
+          "status": "supported",
+          "evidence_id": "0.1.3",
+          "reason": "Establishes that the neuroanatomical extent of the 1953 operation could not be assessed definitively during life."
+        },
+        {
+          "slide": 3,
+          "status": "supported",
+          "evidence_id": "0.1.4",
+          "reason": "Verifies researchers conducted detailed measurements and reconstructed a microscopic anatomical model."
+        },
+        {
+          "slide": 4,
+          "status": "supported",
+          "evidence_id": "5.1.2",
+          "reason": "Confirms participation in testing including tasks associated with his extensive case study."
+        },
+        {
+          "slide": 5,
+          "status": "supported",
+          "evidence_id": "2.0.5",
+          "reason": "Establishes postmortem examination findings showing a significant portion of the hippocampus was preserved."
+        }
+      ]
+    }
+  }
+}

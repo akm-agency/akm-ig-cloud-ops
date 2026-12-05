@@ -1,0 +1,89 @@
+{
+  "fc86baf5cb81983258024a96b3283f7817b62f65b5e6c52d659a5449b06aa828": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.6-flash"
+    },
+    "answer": {
+      "cards": [
+        "0-3",
+        "1-1",
+        "2-0",
+        "3-0",
+        "4-0",
+        "5-0",
+        "6-1"
+      ],
+      "caption": "Selections trace the Szechuan sauce phenomenon chronologically using authentic period items: the 2017 sauce packet, the original 1998 Mulan Happy Meal store display, retro McNuggets packaging, the Rick and Morty episode broadcast, the custom Dimension C-1998M Pelican case, verified crowd queues on October 7, 2017, and an authentic customer photo inside a store. Watermarked publisher logos (6-0), duplicate animation stills (6-2, 6-3), and generic stock imagery were excluded."
+    }
+  },
+  "863aa8e07705940f643a49e6c3d2fefee6a265473a204ccea066d31447e2ecd4": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "cross-state travel and memes followed a very limited fast-food batch",
+        "promotional items originally tied to a film release sparked intense interest",
+        "new throwback packaging accompanied the limited-run sauces",
+        "animation tie-ins brought renewed attention to the condiment",
+        "special cases held rare collectible quantities",
+        "fans formed long queues outside participating restaurants",
+        "the company admitted the batch was too small and announced a wider return"
+      ],
+      "caption": "fans engaged in cross-state travel for a super-limited batch of dipping sauce. the company admitted the batch was not near enough to meet demand. a wider return was announced."
+    }
+  },
+  "ac9ce023974ccd780087e0b379fed75333e9ec10d510d705478695aa67d89686": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "Cross-state travel and memes followed a very limited fast-food batch",
+        "Promotional items originally tied to a film release sparked intense interest",
+        "New throwback packaging accompanied the limited-run sauces",
+        "Animation tie-ins brought renewed attention to the condiment",
+        "Special cases held rare collectible quantities",
+        "Fans formed long queues outside participating restaurants",
+        "The company admitted the batch was too small and announced a wider return"
+      ],
+      "caption": "Fans engaged in cross-state travel for a super-limited batch of dipping sauce. The company admitted the batch was not near enough to meet demand. A wider return was announced."
+    }
+  },
+  "02f0f05f34a2c15e24b79e71d0cd812f40268912108623b8585a1452497c2449": {
+    "provider": {
+      "stage": "critic",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "parts": {
+        "stop": 8,
+        "spread": 5,
+        "follow": 4,
+        "fit": 7
+      },
+      "checks": {
+        "factual": true,
+        "readable": true,
+        "images_match": true,
+        "story": true,
+        "niche_fit": true,
+        "safe": true
+      },
+      "blocking": [],
+      "best": "Slide 5 captures the real queue outside a McDonald's restaurant during the actual Szechuan sauce shortage event.",
+      "worst": "Slide 6 shows an unrelated selfie of a customer inside a restaurant rather than official corporate documentation of the apology or return announcement.",
+      "proofs": [
+        {
+          "slide": 0,
+          "status": "supported",
+          "evidence_id": "0.0.0",
+          "reason": "The corporate statement directly confirms cross-state travel and memes following the limited release."
+        }
+      ]
+    }
+  }
+}

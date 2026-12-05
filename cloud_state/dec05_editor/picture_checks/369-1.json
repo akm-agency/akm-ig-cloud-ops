@@ -1,0 +1,158 @@
+{
+  "time": "2026-12-05T08:34:53+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "3-3",
+      "4-0",
+      "5-0"
+    ],
+    "caption": "The selected carousel documents the landmark case of Patient H.M. (Henry Molaison), detailing his youth, the 1953 neurosurgical intervention by William Beecher Scoville, postoperative behavioral observations, and long-term scientific legacy. Unselected images were omitted due to duplicate subjects across rows, modern stock photography, or diagrams lacking chronological provenance."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "After Brain Surgery, H.M. Solved Crossword Puzzles Without a Memory - The New  York Times",
+        "page": "https://www.nytimes.com/2010/12/07/science/07memory.html"
+      },
+      {
+        "id": "0-1",
+        "title": "The Brain That Couldn't Remember - The New York Times",
+        "page": "https://www.nytimes.com/2016/08/07/magazine/the-brain-that-couldnt-remember.html"
+      },
+      {
+        "id": "0-2",
+        "title": "Has Trey been in the NYT crossword puzzle before? : r/phish",
+        "page": "https://www.reddit.com/r/phish/comments/1fcq896/has_trey_been_in_the_nyt_crossword_puzzle_before/"
+      },
+      {
+        "id": "0-3",
+        "title": "The New York Times Simply Easy Crossword Puzzles",
+        "page": "https://us.macmillan.com/books/9781250781741/thenewyorktimessimplyeasycrosswordpuzzles/"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Brain Machines: EEG technologies in movies | National Science and Media  Museum",
+        "page": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/brain-machines-eeg-technologies-movies"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "The Amnesiac, the Surgeon, and Me - by William Gadea",
+        "page": "https://open.substack.com/pub/williamgadea/p/the-lobotomist-i-owe-my-life-to?r=9d4a1"
+      },
+      {
+        "id": "2-1",
+        "title": "William Gadea (@willgadea) / X",
+        "page": "https://x.com/willgadea"
+      },
+      {
+        "id": "2-2",
+        "title": "What Is Mind? with William Gadea | Listen to the Podcast on Spotify",
+        "page": "https://open.spotify.com/show/39eXDWGPfNfJfL6OvUdT8m"
+      },
+      {
+        "id": "2-3",
+        "title": "The Evidence for Modularity of Mind - by William Gadea",
+        "page": "https://williamgadea.substack.com/p/the-evidence-for-modularity-of-mind?selection=baf4335a-158d-433f-8cba-85b5e212311c"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "What Is A Post-Anesthesia Care Unit Nurse (PACU Nurse) in The USA? |  Shiftmed Blog",
+        "page": "https://www.shiftmed.com/professionals/blog/what-is-a-pacu-nurse/"
+      },
+      {
+        "id": "3-1",
+        "title": "Pediatric Epilepsy Surgery: When Is It Considered?",
+        "page": "https://acibademinternational.com/blog/when-is-surgery-considered-in-pediatric-epilepsy-treatment-the-pathway-teams-follow/"
+      },
+      {
+        "id": "3-2",
+        "title": "Helping Someone During a Seizure: A Family Caregiver Guide",
+        "page": "https://acibademinternational.com/blog/how-can-family-help-during-and-after-a-seizure-a-caregivers-guide-to-epilepsy-care/"
+      },
+      {
+        "id": "3-3",
+        "title": "The Medical Minute: Latest treatment options offer relief from seizures for  people with epilepsy - Penn State Health News",
+        "page": "https://pennstatehealthnews.org/2025/11/the-medical-minute-latest-treatment-options-offer-relief-from-seizures-for-people-with-epilepsy/"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Unwrapping the mirror tracing task - PMC",
+        "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12963139/"
+      },
+      {
+        "id": "4-1",
+        "title": "Unwrapping the mirror tracing task - PMC",
+        "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12963139/"
+      },
+      {
+        "id": "4-2",
+        "title": "Unwrapping the mirror tracing task - PMC",
+        "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12963139/"
+      },
+      {
+        "id": "4-3",
+        "title": "Unwrapping the mirror tracing task - PMC",
+        "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12963139/"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "Henry Molaison: the amnesiac we'll never forget | Memory | The Guardian",
+        "page": "https://www.theguardian.com/science/2013/may/05/henry-molaison-amnesiac-corkin-book-feature"
+      },
+      {
+        "id": "5-1",
+        "title": "Patient HM review – a botched lobotomy that changed science | Science and  nature books | The Guardian",
+        "page": "https://www.theguardian.com/books/2016/aug/25/patient-hm-by-luke-dittrich-review"
+      },
+      {
+        "id": "5-2",
+        "title": "The Curious Case of Patient H.M.",
+        "page": "https://www.sfn.org/sitecore/content/home/brainfacts2/in-the-lab/tools-and-techniques/2018/the-curious-case-of-patient-hm-082818"
+      },
+      {
+        "id": "5-3",
+        "title": "Patient H.M. Case Study In Psychology: Henry Gustav Molaison",
+        "page": "https://www.simplypsychology.org/henry-molaison-patient-hm.html"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "6fca7db0a0e7356afab13a5baf42b69d544ca7f2411a499213b5d3baeb4b95a4",
+    "0-1": "20abd19359fa0c9dd5dda4b229dabad382380cb6a1d7be43f4798c2c695e464b",
+    "0-2": "8e8691294bee932a2281a7f920d316701430a65ff3603e4c436e3c87fab12393",
+    "0-3": "8dbbc08ad75f0f06558b2ee415d6a59ad93086c69c94e25f1b66c32a6654217a",
+    "1-0": "b6e6062fa4fdb8679064287989e61863d475cbc56aba05ef0e01710f774a59b2",
+    "2-0": "08930b9d4faaff19cc49f29da0a348af3f413d8a174366ac2c6559b832260071",
+    "2-1": "aa799c00e014aac1ca756b80e0d2d26de5a87f3344cb43fdc55b2422643fa4d0",
+    "2-2": "a4cfab89f726852e4a2718581c9c8910843606e78873c60b080b4fefa871bb69",
+    "2-3": "e4b16fe4fd8cd06e08cb8b9b7a959d869c61f3a2974199e9c883b64db87e1a79",
+    "3-0": "b3790404036159952d6a08ccfa44386c2532bda4c78fcd14dd1f3896fdb08176",
+    "3-1": "0c2ff4d879a393634b66afc4d2442e09e20fc52de21c05972ddc4d7d09cfabac",
+    "3-2": "eef71cb2741b75278274f3dd86d93cc9351abb185d29248581f2c4b7167b0508",
+    "3-3": "7521fa5298cbff930da4f107f0c505f563d39c1010258aadd5d57513bef584be",
+    "4-0": "2b18bec5e3b28a23bd1a46ceca45c5c238f0333de0a175c3df3019983cf13ca7",
+    "4-1": "3f1fa24b6f4f2db8b220db5afa33abdf7237b7d60bb47f98bf466917b938e5e1",
+    "4-2": "f0d5f326837335ce41bb8aff67fb77a3897f6ebcf19dbd2ffa89bca68b94c1ec",
+    "4-3": "5eabdb3152cb14f6eaeb88a193a8398f64b5d8e8074958e800a3d5aae3ce59c9",
+    "5-0": "9f7ddd74d0fd90aa959c9c0581930c2344f4a221337a0b297e87d7416e6f5872",
+    "5-1": "8d5890e4c001743573253b5cf5f7262118d6938bce5e8eaeea612a0180ea4827",
+    "5-2": "8d67d8aaf7e4fe6e6be2a50d9be3e6e24f06c269dc93fba919d872f8084ed162",
+    "5-3": "c9c350e93d76f22e26c5a3c89add24b2812b08da9e7fa5958426fefbd7515797"
+  },
+  "replayed_exact_photo_selection": null
+}

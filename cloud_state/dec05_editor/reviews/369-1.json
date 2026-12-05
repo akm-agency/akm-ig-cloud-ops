@@ -1,0 +1,123 @@
+{
+  "time": "2026-12-05T08:35:02+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 5,
+      "follow": 5,
+      "fit": 8
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 0 features a strong hook with archival portrait imagery establishing Patient H.M.'s story.",
+    "worst": "Slide 3 uses a stock hospital photo rather than historical imagery of Patient H.M.'s actual tests.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.1.2",
+        "reason": "Explicitly verifies unexpected amnesia following bilateral surgical ablation of medial temporal lobe structures including the hippocampus.",
+        "url": "https://www.nature.com/articles/ncomms4122",
+        "quote": "Molaison (H.M.), an epileptic patient whose amnesia ensued unexpectedly following a bilateral surgical ablation of medial temporal lobe structures, including the hippocampus."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.8",
+        "reason": "Confirms participation in scientific experiments that advanced understanding of how memory works.",
+        "url": "https://www.thebrainobservatory.org/research",
+        "quote": "That is when Henry became Patient H.M., who would, for the rest of his life, take part in scientific experiments that fundamentally advanced our understanding of how memory works."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "0.1.3",
+        "reason": "Establishes that the neuroanatomical extent of the 1953 operation could not be assessed definitively during life.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "0.1.4",
+        "reason": "Verifies researchers conducted detailed measurements and reconstructed a microscopic anatomical model.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "5.1.2",
+        "reason": "Confirms participation in testing including tasks associated with his extensive case study.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "2.0.5",
+        "reason": "Establishes postmortem examination findings showing a significant portion of the hippocampus was preserved.",
+        "url": "",
+        "quote": ""
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "photos": [
+    {
+      "title": "After Brain Surgery, H.M. Solved Crossword Puzzles Without a Memory - The New  York Times",
+      "url": "https://static01.nyt.com/images/2010/12/07/science/07memo/07memo-jumbo.jpg?quality=75&auto=avif&disable=upscale",
+      "page": "https://www.nytimes.com/2010/12/07/science/07memory.html",
+      "id": "0-0"
+    },
+    {
+      "id": "1-0",
+      "url": "https://www.scienceandmediamuseum.org.uk/sites/default/files/styles/embedded_image/public/2023-04/brain-machine-eeg.jpg?itok=wnOL6cli",
+      "title": "Brain Machines: EEG technologies in movies | National Science and Media  Museum",
+      "page": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/brain-machines-eeg-technologies-movies"
+    },
+    {
+      "title": "The Amnesiac, the Surgeon, and Me - by William Gadea",
+      "url": "https://substackcdn.com/image/fetch/$s_!ISTC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F165da7ad-3584-495e-adeb-f7fc5315d0d9_1440x1080.jpeg",
+      "page": "https://open.substack.com/pub/williamgadea/p/the-lobotomist-i-owe-my-life-to?r=9d4a1",
+      "id": "2-0"
+    },
+    {
+      "title": "The Medical Minute: Latest treatment options offer relief from seizures for  people with epilepsy - Penn State Health News",
+      "url": "https://pennstatehealthnews.org/wp-content/uploads/2025/11/epilepsy-1_1200x800.jpg",
+      "page": "https://pennstatehealthnews.org/2025/11/the-medical-minute-latest-treatment-options-offer-relief-from-seizures-for-people-with-epilepsy/",
+      "id": "3-3"
+    },
+    {
+      "title": "Unwrapping the mirror tracing task - PMC",
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/87b9/12963139/165948447d7e/13428_2025_2845_Fig7_HTML.jpg",
+      "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12963139/",
+      "id": "4-0"
+    },
+    {
+      "title": "Henry Molaison: the amnesiac we'll never forget | Memory | The Guardian",
+      "url": "https://i.guim.co.uk/img/static/sys-images/Observer/Pix/pictures/2013/5/2/1367488982101/Henry-Molaison-memory-tes-010.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdG8tYWdlLTIwMTMucG5n&enable=upscale&s=3a57a112060722ffe307501db8af4fc0",
+      "page": "https://www.theguardian.com/science/2013/may/05/henry-molaison-amnesiac-corkin-book-feature",
+      "id": "5-0"
+    }
+  ],
+  "text": [
+    "An unexpected form of amnesia ensued after a surgical ablation of medial temporal lobe structures.",
+    "Scientific experiments advanced understanding of how memory functions are organized in the human brain.",
+    "The neuroanatomical extent of the operation could not be assessed definitively during the patient's life.",
+    "Researchers conducted detailed measurements and reconstructed a microscopic anatomical model.",
+    "Participants took part in scientific tests involving tasks such as mirror tracing.",
+    "Postmortem examination revealed that a significant portion of the hippocampus survived."
+  ],
+  "caption": "Modern scientific knowledge of human memory originated from Patient H.M. following surgery for epilepsy in Nineteen Fifty-Three. Researchers reported that a significant portion of the hippocampus survived the operation."
+}

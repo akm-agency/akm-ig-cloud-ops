@@ -1,7 +1,14 @@
 {
-  "time": "2026-12-05T02:14:16+00:00",
+  "time": "2026-12-05T08:32:03+00:00",
   "decision": {
-    "ok": true
+    "ok": false
   },
-  "model": "gemini-3.1-flash-lite"
+  "findings": {
+    "cards": [
+      "The publication claims ocean water encroached on the base of the structure during storms, but primary text 3 specifies that sea water washed around the base of the structure during strong storms.",
+      "The publication claims foundation stones now remain at the original location, but primary text 5 states foundation stones remain next to the original location as part of the amphitheater."
+    ],
+    "caption": "The principal keeper's quarters moved ahead of the Cape Hatteras Lighthouse to a new site. Sea water previously washed around the base of the structure during strong storms. Foundation stones now remain next to the original location."
+  },
+  "model": "gemini-3.5-flash-lite"
 }
