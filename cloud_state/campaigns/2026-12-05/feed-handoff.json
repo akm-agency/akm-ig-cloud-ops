@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-05T01:06:21.123385+00:00",
+ "as_of": "2026-12-05T01:22:51.419739+00:00",
  "operator": "Codex, current Dec 5 workspace",
  "scope": "Two strong editorial feed carousels per account on December 5. The eight advertising Reels are a separate campaign.",
  "accounts": [
@@ -120,6 +120,17 @@
     "published_at": "2026-12-05T01:04:26+0000"
    },
    "folder": "cloud_state/posts/rockclimbermoments/cloud-dec05-verified-4965"
+  },
+  "monstrousmovies__cloud-dec05-verified-5404": {
+   "slot": "2026-12-05 04:19",
+   "cloud_version": "13be969350c077bb33934d5f2713e0df19c2bbf1d0b9feaeb6e2bf8608e6bd89",
+   "delivery": {
+    "status": "published",
+    "media_id": "18273600844307335",
+    "permalink": "https://www.instagram.com/p/DgjFiCIGitg/",
+    "published_at": "2026-12-05T01:21:20+0000"
+   },
+   "folder": "cloud_state/posts/monstrousmovies/cloud-dec05-verified-5404"
   }
  },
  "cloud_workflows": {
