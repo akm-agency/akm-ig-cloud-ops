@@ -1,7 +1,10 @@
 {
-  "time": "2026-12-05T03:40:18+00:00",
+  "time": "2026-12-05T03:58:38+00:00",
   "decision": {
-    "ok": true
+    "ok": false
+  },
+  "findings": {
+    "caption": "Specific source attribution declined: 0|FAIL|0.1.3|Challenge involves keeping tray intact and not running, but no mention of 1 hand or 1 step."
   },
   "model": "gemini-3.1-flash-lite"
 }

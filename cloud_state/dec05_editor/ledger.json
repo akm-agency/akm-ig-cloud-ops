@@ -2703,6 +2703,29 @@
         }
       ],
       "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T03:58:43+00:00",
+      "account": "rockclimbermoments",
+      "state": "provider_unavailable",
+      "reason": "Gemini unavailable, reserve gate closed: gemini-3.1-flash-lite HTTP 429, gemini-3.6-flash HTTP 429, gemini-3.5-flash HTTP 429, gemini-3.5-flash-lite HTTP 429, gemini-3-flash-preview HTTP 429",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite",
+          "replayed_exact_input": "589d09c21ebe1671b107b62caec381757a476be2a0907ac980e86b1dd9cdfe26"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite",
+          "replayed_exact_input": "8b61b9b4a702484e50e410c16bd67e2cfdc51c68d25e8e088ce15484f006f219"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "7997": [
@@ -2779,6 +2802,44 @@
         {
           "stage": "probe",
           "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T03:58:38+00:00",
+      "account": "foodservicecrash",
+      "state": "declined",
+      "reason": "Specific source attribution declined: 0|FAIL|0.1.3|Challenge involves keeping tray intact and not running, but no mention of 1 hand or 1 step.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite",
+          "replayed_exact_input": "72646e001fc5584fc6d69b08dcba681b0e1ff6dd58ed6a59d49f2f1614a7f71d"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite",
+          "replayed_exact_input": "1b91ac87927fad4c0258f1d1acbd9626d2123c77bdf66d83ead6fc91a906d8e9"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite",
+          "replayed_exact_input": "c70ab5475a49548b5274ad2f5a088dba3529ed4a31e16b2d0a41e6b88a484d71"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite",
+          "replayed_exact_input": "c49f2319b3e1fd2bed0cb8c8395b5614c11b8a361f1d4647020fcdd57ff4f919"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3.1-flash-lite",
+          "replayed_exact_input": "d353d8b91d9fb73b6d8cf93b68ff4cc4f42e672c0dbdbab3b3269a3b47bc77ab"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3-flash-preview"
         }
       ],
       "picture_selection": "by_image_id"

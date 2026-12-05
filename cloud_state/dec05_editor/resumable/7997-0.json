@@ -133,5 +133,22 @@
     "answer": {
       "ok": true
     }
+  },
+  "c396569935afdb9cf9a91a4ba97b2f7c8929c77465e6ca777d316325525ba58c": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3-flash-preview"
+    },
+    "answer": {
+      "cards": [
+        "0|FAIL|0.1.3|Challenge involves keeping tray intact and not running, but no mention of 1 hand or 1 step.",
+        "1|PASS|1.1.1, 1.2.0, 1.1.2|20 apprentices started with 1 croissant, 1 cup, and 1 glass for a 2 km loop.",
+        "2|PASS|2.1.0|2 hands on tray results in disqualification for participants.",
+        "3|PASS|3.0.0|30 seconds added by jury for water level below 10 cm mark.",
+        "4|FAIL|4.1.1, 4.0.0|Winners decorated and arrived first, but no explicit mention of a medal.",
+        "5|PASS|5.1.2|Winners receive 1 ticket each to the opening ceremony."
+      ],
+      "caption": "caption|FAIL|4.2.0, 0.0.1|Winners earned 1 ticket each and participants used 2 hands, but Joséphine Brueder is not mentioned in the text."
+    }
   }
 }
