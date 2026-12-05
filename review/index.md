@@ -142,6 +142,20 @@
 
     icehockeyfights__cloud-stock-7b5a304a67071a8781ae@2566e9a18fd5e4cad16822c6a9086504094c78d9d0c7a74f00afe86a517fb96e.0b1d7f77d33a03e910c3fc76
 
+### @insectpanic · The red-banded hairstreak uses tail-like appendages to mimic antennae on its rear, confusing predators.
+
+Исходный балл критика **7.5** · балл очереди **7.5** · ручная публикация
+
+[Обложка](../cloud_state/posts/insectpanic/cloud-dec05-verified-2962/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/insectpanic/cloud-dec05-verified-2962/slides/01.jpg) · [2](../cloud_state/posts/insectpanic/cloud-dec05-verified-2962/slides/02.jpg) · [3](../cloud_state/posts/insectpanic/cloud-dec05-verified-2962/slides/03.jpg) · [4](../cloud_state/posts/insectpanic/cloud-dec05-verified-2962/slides/04.jpg) · [5](../cloud_state/posts/insectpanic/cloud-dec05-verified-2962/slides/05.jpg) · [6](../cloud_state/posts/insectpanic/cloud-dec05-verified-2962/slides/06.jpg) · [7](../cloud_state/posts/insectpanic/cloud-dec05-verified-2962/slides/07.jpg)
+
+**Подпись**
+
+    Insects use deceptive markings to survive. Researchers hypothesize that these eyespots and false antennae may intimidate predators or distract them from vital areas. These strategies remain subjects of ongoing scientific study.
+
+**Код версии для формы решения**
+
+    insectpanic__cloud-dec05-verified-2962@f849f4d0f9b4453f9de36672367490dbe9ff94f6848cc9348202ac03aab2e5b9.474a989ad531efacc8cebccb
+
 ### @nightcreepyvideo · 6 UNEXPLAINED DETAILS FROM THE DYATLOV PASS FILE
 
 Исходный балл критика **8.8** · балл очереди **8.8** · ручная публикация
@@ -161,6 +175,20 @@
 **Код версии для формы решения**
 
     nightcreepyvideo__cloud-stock-aa68b40cd7a0840c03c4@97781a020640500161ef147d04d63ca9d00437b4cceb7c1c6df6f3e547286e79.fbd18da162c0b97623ca962a
+
+### @rockclimbermoments · One climber is missing from this 1953 Everest summit photo. Edmund Hillary took it.
+
+Исходный балл критика **7.4** · балл очереди **7.4** · API
+
+[Обложка](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-4965/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-4965/slides/01.jpg) · [2](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-4965/slides/02.jpg) · [3](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-4965/slides/03.jpg) · [4](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-4965/slides/04.jpg) · [5](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-4965/slides/05.jpg) · [6](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-4965/slides/06.jpg)
+
+**Подпись**
+
+    Edmund Hillary photographed Tenzing Norgay at the summit of Everest on May 29, 1953. Alfred Gregory photographed the pair on the South-East Ridge the day before and together after their return.
+
+**Код версии для формы решения**
+
+    rockclimbermoments__cloud-dec05-verified-4965@cead72009355bd6bbf47c1087e15cf61a0d59361c7bb6d4e059998be603d541a.70191e54b5b008579f2f0e94
 
 ### @scaryridesus · THE WOODEN COASTER THAT HAD ITS LOOP CUT OFF
 
@@ -183,6 +211,48 @@
 **Код версии для формы решения**
 
     scaryridesus__cloud-stock-7805685c39f2a4c4b722@15da51756e945b27702fd3b14bc9be8b4d4a3cbd986417b99cd956fd58a0e122.94453339afa5eb014b7c6ad8
+
+### @spottedhollywood · The future of Los Angeles was built by hand in New Zealand.
+
+Исходный балл критика **8.4** · балл очереди **8.4** · ручная публикация
+
+[Обложка](../cloud_state/posts/spottedhollywood/cloud-dec05-verified-2961/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/spottedhollywood/cloud-dec05-verified-2961/slides/01.jpg) · [2](../cloud_state/posts/spottedhollywood/cloud-dec05-verified-2961/slides/02.jpg) · [3](../cloud_state/posts/spottedhollywood/cloud-dec05-verified-2961/slides/03.jpg) · [4](../cloud_state/posts/spottedhollywood/cloud-dec05-verified-2961/slides/04.jpg) · [5](../cloud_state/posts/spottedhollywood/cloud-dec05-verified-2961/slides/05.jpg) · [6](../cloud_state/posts/spottedhollywood/cloud-dec05-verified-2961/slides/06.jpg) · [7](../cloud_state/posts/spottedhollywood/cloud-dec05-verified-2961/slides/07.jpg)
+
+**Подпись**
+
+    Blade Runner 2049 featured monumental physical miniatures built by Wētā Workshop. These structures were filmed in New Zealand while the main production occurred in Hungary. Only portions of the film utilized these physical models.
+
+**Код версии для формы решения**
+
+    spottedhollywood__cloud-dec05-verified-2961@b979b499c67e465df42c4c13e9d3b6d7a2571332db1bfafa80bb2aaa3d65610c.86cb9e38f81366dbdd29996d
+
+### @spottedhollywood · The tiny Los Angeles in Blade Runner 2049 was built by hand in New Zealand.
+
+Исходный балл критика **7.5** · балл очереди **7.5** · ручная публикация
+
+[Обложка](../cloud_state/posts/spottedhollywood/cloud-dec05-verified-3961/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/spottedhollywood/cloud-dec05-verified-3961/slides/01.jpg) · [2](../cloud_state/posts/spottedhollywood/cloud-dec05-verified-3961/slides/02.jpg) · [3](../cloud_state/posts/spottedhollywood/cloud-dec05-verified-3961/slides/03.jpg) · [4](../cloud_state/posts/spottedhollywood/cloud-dec05-verified-3961/slides/04.jpg) · [5](../cloud_state/posts/spottedhollywood/cloud-dec05-verified-3961/slides/05.jpg) · [6](../cloud_state/posts/spottedhollywood/cloud-dec05-verified-3961/slides/06.jpg) · [7](../cloud_state/posts/spottedhollywood/cloud-dec05-verified-3961/slides/07.jpg)
+
+**Подпись**
+
+    Blade Runner 2049 featured monumental physical miniatures built by Wētā Workshop. These structures were filmed in New Zealand while the main production occurred in Hungary. Only portions of the film utilized these physical models.
+
+**Код версии для формы решения**
+
+    spottedhollywood__cloud-dec05-verified-3961@9262b934d222ea78a695c36844cf0eaf01ba0c478472d0d404bf6aacb47889dc.86cb9e38f81366dbdd29996d
+
+### @spottedhollywood · Each of these stolen Wizard of Oz slippers had a matching shoe at the Smithsonian.
+
+Исходный балл критика **7.4** · балл очереди **7.4** · ручная публикация
+
+[Обложка](../cloud_state/posts/spottedhollywood/cloud-dec05-verified-3963/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/spottedhollywood/cloud-dec05-verified-3963/slides/01.jpg) · [2](../cloud_state/posts/spottedhollywood/cloud-dec05-verified-3963/slides/02.jpg) · [3](../cloud_state/posts/spottedhollywood/cloud-dec05-verified-3963/slides/03.jpg) · [4](../cloud_state/posts/spottedhollywood/cloud-dec05-verified-3963/slides/04.jpg) · [5](../cloud_state/posts/spottedhollywood/cloud-dec05-verified-3963/slides/05.jpg) · [6](../cloud_state/posts/spottedhollywood/cloud-dec05-verified-3963/slides/06.jpg) · [7](../cloud_state/posts/spottedhollywood/cloud-dec05-verified-3963/slides/07.jpg)
+
+**Подпись**
+
+    When police recovered Judy Garland’s stolen ruby slippers in 2018, the Smithsonian compared them with its own. Each left shoe matched the other set’s right. In 2024 the recovered shoes went back to their owner, Michael Shaw.
+
+**Код версии для формы решения**
+
+    spottedhollywood__cloud-dec05-verified-3963@20d660e0ba42c9ed8bf60f6c533c1778cb7aa04abdaccfd177a8df9630c94f03.6819c4fbf7e116db7da42754
 
 ### @wrestlingmomentsus · 6 REAL BACKSTAGE FIGHTS THAT WOULD NEVER FLY TODAY
 
@@ -208,4 +278,4 @@
 
 Пока пусто.
 
-<!-- posts-tree 7074719406b69388838a28fc313230ebbba1c868 -->
+<!-- posts-tree b429ab79bbba36c17403c74b31b7e98c9ace7cde -->
