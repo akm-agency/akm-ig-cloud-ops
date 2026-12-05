@@ -1104,6 +1104,18 @@
       "state": "declined",
       "reason": "Fewer than five independently documented photo rows",
       "models": []
+    },
+    {
+      "time": "2026-12-05T01:51:20+00:00",
+      "account": "privatehoroscope",
+      "state": "declined",
+      "reason": "Picture editor found fewer than five distinct, relevant real photos",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
     }
   ],
   "2261": [
@@ -1118,11 +1130,25 @@
           "model": "gemini-3.5-flash"
         }
       ]
+    },
+    {
+      "time": "2026-12-05T01:51:41+00:00",
+      "account": "privatehoroscope",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
     }
   ],
   "2262": [
     {
       "time": "2026-12-05T01:21:31+00:00",
+      "account": "privatehoroscope",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
+    },
+    {
+      "time": "2026-12-05T01:52:18+00:00",
       "account": "privatehoroscope",
       "state": "declined",
       "reason": "Fewer than five independently documented photo rows",
@@ -1141,6 +1167,13 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "time": "2026-12-05T01:52:40+00:00",
+      "account": "wrestlingmomentsus",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
     }
   ],
   "2271": [
@@ -1150,6 +1183,30 @@
       "state": "declined",
       "reason": "Fewer than five independently documented photo rows",
       "models": []
+    },
+    {
+      "time": "2026-12-05T01:53:26+00:00",
+      "account": "wrestlingmomentsus",
+      "state": "declined",
+      "reason": "Visual QA declined: score 4.10, spread 3, follow 4; Slide 3 uses a 1987 Kiel Auditorium event poster for a 12-man rumble, which is not the 1988 inaugural 20-man Royal Rumble event.; Slide 4 uses a generic image of a later Royal Rumble (2009) rather than the 1988 event.; Slide 5 uses a 1991 event poster, which is not the 1988 inaugural event.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
     }
   ],
   "2272": [
@@ -1159,11 +1216,30 @@
       "state": "declined",
       "reason": "Fewer than five independently documented photo rows",
       "models": []
+    },
+    {
+      "time": "2026-12-05T01:54:08+00:00",
+      "account": "wrestlingmomentsus",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
     }
   ],
   "2280": [
     {
       "time": "2026-12-05T01:23:36+00:00",
+      "account": "dangerconstruction",
+      "state": "declined",
+      "reason": "Picture editor found fewer than five distinct, relevant real photos",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-05T01:54:16+00:00",
       "account": "dangerconstruction",
       "state": "declined",
       "reason": "Picture editor found fewer than five distinct, relevant real photos",
@@ -1192,6 +1268,34 @@
         },
         {
           "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-05T01:55:15+00:00",
+      "account": "dangerconstruction",
+      "state": "declined",
+      "reason": "Independent post-critic fact check declined: Tower Bridge was originally operated by a steam-hydraulic system to lift its bascules. Preserved Victorian engines and machinery remain on display, though the bridge now operates via electro-hydraulic power.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
           "model": "gemini-3.1-flash-lite"
         }
       ]

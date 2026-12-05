@@ -1,0 +1,81 @@
+{
+  "time": "2026-12-05T01:54:43+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "3-0",
+      "4-2"
+    ],
+    "caption": "How did Victorian engineering enable the bascules of Tower Bridge to rise? This sequence explores the bridge from its 1890s construction to the preserved machinery and massive accumulators that powered its movement, omitting duplicate engine room shots and dark chamber views."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Historic photograph of Tower Bridge under construction in London, showing incomplete steel framework, cranes, and boats on the River Thames.",
+        "page": "https://www.towerbridge.org.uk/stories/timeline-the-construction-of-tower-bridge"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "A brightly painted Victorian-era steam engine inside the Tower Bridge Engine Rooms in London.",
+        "page": "https://www.towerbridge.org.uk/stories/how-did-the-engine-rooms-work"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Close-up of steam engine components in the Engine Rooms at Tower Bridge. Brass-coloured machinery is illuminated in green.",
+        "page": "https://www.towerbridge.org.uk/stories/how-did-the-engine-rooms-work"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "The raising of Tower Bridge — one of London's magic tricks",
+        "page": "https://www.thetimes.com/uk/london/article/tower-bridge-history-risings-private-tour-london-uk-5v2z3qzb8"
+      },
+      {
+        "id": "3-1",
+        "title": "A Look Inside The Bascule Chamber Of Tower Bridge - Living London History",
+        "page": "https://livinglondonhistory.com/a-look-inside-the-bascule-chamber-of-tower-bridge/"
+      },
+      {
+        "id": "3-2",
+        "title": "Behind-The-Scenes Tours Of Tower Bridge | Londonist",
+        "page": "https://londonist.com/london/things-to-do/behind-the-scenes-tours-tower-bridge-bascules-2023"
+      },
+      {
+        "id": "3-3",
+        "title": "Amazing Hydraulics: The Tower Bridge Story, London",
+        "page": "https://hydraulicsonline.com/about-us/highlights/amazing-hydraulics-the-story-of-tower-bridge-london/"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "The Tower Bridge Part 3: The Inner Workings – Phoebe Darqueling",
+        "page": "https://phoebedarqueling.com/2015/01/07/the-tower-bridge-part-3-the-inner-workings/"
+      },
+      {
+        "id": "4-1",
+        "title": "How does Tower Bridge work? - Tower Bridge",
+        "page": "https://www.towerbridge.org.uk/stories/how-does-tower-bridge-work"
+      },
+      {
+        "id": "4-2",
+        "title": "How did the Engine Rooms work? - Tower Bridge",
+        "page": "https://www.towerbridge.org.uk/stories/how-did-the-engine-rooms-work"
+      },
+      {
+        "id": "4-3",
+        "title": "How did the Engine Rooms work? - Tower Bridge",
+        "page": "https://www.towerbridge.org.uk/stories/how-did-the-engine-rooms-work"
+      }
+    ]
+  ]
+}

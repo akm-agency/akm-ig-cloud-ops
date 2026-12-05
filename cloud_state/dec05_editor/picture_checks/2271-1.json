@@ -1,0 +1,144 @@
+{
+  "time": "2026-12-05T01:53:18+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "0-3",
+      "1-0",
+      "2-1",
+      "3-1",
+      "4-1",
+      "5-3"
+    ],
+    "caption": "The inaugural 1988 Royal Rumble, held at the Copps Coliseum, featured a distinct, experimental layout compared to modern stadium spectacles. Omissions include non-event imagery, modern era posters, and unrelated historical archives. The selected sequence documents the arena atmosphere, the original event flyer, the winner's celebration, and the match's foundational structure."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Match Times: The 1988 Royal Rumble | Cageside Seats",
+        "page": "https://www.cagesideseats.com/2014/1/21/5329040/match-times-the-1988-royal-rumble"
+      },
+      {
+        "id": "0-1",
+        "title": "I always wanted to do something that's never been done': The story behind the  Royal Rumble Match | WWE",
+        "page": "https://www.wwe.com/shows/royalrumble/story-behind-royal-rumble-match"
+      },
+      {
+        "id": "0-2",
+        "title": "Royal Rumble (1988-2022) logo collection : r/SquaredCircle",
+        "page": "https://www.reddit.com/r/SquaredCircle/comments/sgnjxf/royal_rumble_19882022_logo_collection/"
+      },
+      {
+        "id": "0-3",
+        "title": "1989 Royal Rumble - Wots The Verdict",
+        "page": "https://wotstheverdict.com/1989-royal-rumble/"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Royal Rumble 2000 had one of my favorite stage designs of all time :  r/SquaredCircle",
+        "page": "https://www.reddit.com/r/SquaredCircle/comments/g3qo6f/royal_rumble_2000_had_one_of_my_favorite_stage/"
+      },
+      {
+        "id": "1-1",
+        "title": "Thegnly buildings before the Norman Conquest",
+        "page": "https://seaxeducation.substack.com/p/thegnly-buildings-before-the-norman"
+      },
+      {
+        "id": "1-2",
+        "title": "Royal Rumble spoilers] Entries in 2022 Men's Rumble : r/SquaredCircle",
+        "page": "https://www.reddit.com/r/SquaredCircle/comments/sg8whw/royal_rumble_spoilers_entries_in_2022_mens_rumble/"
+      },
+      {
+        "id": "1-3",
+        "title": "WWE Royal Rumble 2026 Results, Entrance Order And Surprises As Oba Femi  Dominates",
+        "page": "https://www.forbes.com/sites/alfredkonuwa/2026/01/31/wwe-royal-rumble-2026-results-entrance-order-and-surprises-as-oba-femi-dominates/"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Hacksaw\" Jim Duggan wins the very first Royal Rumble: This Week in WWE  History, Jan. 21, 2016 - YouTube",
+        "page": "https://www.youtube.com/watch?v=WeDfqdlMYRg"
+      },
+      {
+        "id": "2-1",
+        "title": "Hacksaw\" Jim Duggan wins the inaugural Royal Rumble Match | WWE",
+        "page": "https://www.wwe.com/videos/hacksaw-jim-duggan-wins-the-inaugural-royal-rumble-match"
+      },
+      {
+        "id": "2-2",
+        "title": "Hacksaw\" Jim Duggan: How A Lifelong Midcarder Crafted An Enduring Wrestling  Legacy",
+        "page": "https://www.thesportster.com/wwe-hacksaw-jim-duggan-midcarder-wrestling-legacy/"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "'I was lucky' - WWE hero won disastrous first Royal Rumble before becoming  a prison guard | talkSPORT",
+        "page": "https://talksport.com/wrestling/2761486/wwe-royal-rumble-first-ever-one-man-gang/"
+      },
+      {
+        "id": "3-1",
+        "title": "I was lucky' - WWE hero won disastrous first Royal Rumble before becoming a  prison guard | talkSPORT",
+        "page": "https://talksport.com/wrestling/2761486/wwe-royal-rumble-first-ever-one-man-gang/"
+      },
+      {
+        "id": "3-2",
+        "title": "10 Things You Didn't Know About The First Royal Rumble",
+        "page": "https://www.thesportster.com/wrestling/royal-rumble-facts-trivia-first-match/"
+      },
+      {
+        "id": "3-3",
+        "title": "30 Years of the Royal Rumble : r/SquaredCircle",
+        "page": "https://www.reddit.com/r/SquaredCircle/comments/eg1z0p/30_years_of_the_royal_rumble/"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "30 years of the Royal Rumble Infograph : r/SquaredCircle",
+        "page": "https://www.reddit.com/r/SquaredCircle/comments/7vfv85/30_years_of_the_royal_rumble_infograph/"
+      },
+      {
+        "id": "4-1",
+        "title": "Royal Rumble match - Wikipedia",
+        "page": "https://en.wikipedia.org/wiki/Royal_Rumble_match"
+      },
+      {
+        "id": "4-2",
+        "title": "Apparently the Royal Rumble arena was built in about 2 weeks out of  scaffolding : r/SquaredCircle",
+        "page": "https://www.reddit.com/r/SquaredCircle/comments/1qmqv00/apparently_the_royal_rumble_arena_was_built_in/"
+      },
+      {
+        "id": "4-3",
+        "title": "WWII Women's Royal Naval Service Photo Album from HMS Royal Arthur, 73  Photographs Documenting Named Wrens in Uniform at the Training Camp, 1944 |  Women in Royal Navy",
+        "page": "https://www.maxrambod.com/pages/books/23515/women-in-royal-navy/wwii-women-s-royal-naval-service-photo-album-from-hms-royal-arthur-73-photographs-documenting"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "These WWE Royal Rumble Posters Are the Absolute Worst",
+        "page": "https://www.thesportster.com/wwe-royal-rumble-promotional-posters-absolute-worst/"
+      },
+      {
+        "id": "5-1",
+        "title": "We Love These WWE Royal Rumble Posters",
+        "page": "https://www.thesportster.com/wwe-royal-rumble-ppv-ple-posters-best/"
+      },
+      {
+        "id": "5-2",
+        "title": "Tom Fleming On Designing The Royal Rumble 1994 Poster, How He Started  Working With WWE | 411MANIA | Wrestling News, WWE & AEW Results",
+        "page": "https://411mania.com/wrestling/tom-fleming-on-designing-royal-rumble-1994-poster-how-started-working-wwe/"
+      },
+      {
+        "id": "5-3",
+        "title": "Amazon.com: 1991 Royal Rumble Poster Professional Wrestling Event Wall Art  Aesthetic Room Decor Modern Home Canvas Painting Farmhouse Bedroom Posters  & Prints 16x24inch(40x60cm): Posters & Prints",
+        "page": "https://www.amazon.com/LIXI-Professional-Wrestling-Aesthetic-Farmhouse/dp/B09C1MRQTF"
+      }
+    ]
+  ]
+}

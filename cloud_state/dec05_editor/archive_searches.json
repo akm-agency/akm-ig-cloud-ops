@@ -32,5 +32,10 @@
         "model": "gemini-3.1-flash-lite"
       }
     ]
+  },
+  "dangerconstruction|Washington Monument earthquake damage 2011 rappelling inspection photographs repairs": {
+    "time": "2026-12-05T01:50:45+00:00",
+    "id": null,
+    "model": []
   }
 }

@@ -1,0 +1,144 @@
+{
+  "time": "2026-12-05T01:51:20+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-1",
+      "1-2",
+      "3-1",
+      "4-2",
+      "5-3"
+    ],
+    "caption": "The Dendera zodiac, a Ptolemaic-era bas-relief, features a complex arrangement of Egyptian and Hellenistic celestial figures. Omissions include duplicates of the full relief, low-resolution illustrations, and decorative replicas that do not document the original artifact's specific iconography."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Dendera Zodiac: History, Meaning, Symbols & Location",
+        "page": "https://egyptluxurytrips.com/dendera-zodiac/"
+      },
+      {
+        "id": "0-1",
+        "title": "The Dendera Zodiac - Egypt Museum",
+        "page": "https://egypt-museum.com/the-dendera-zodiac/"
+      },
+      {
+        "id": "0-2",
+        "title": "The Dendera Zodiac - Egypt Museum",
+        "page": "https://egypt-museum.com/the-dendera-zodiac/"
+      },
+      {
+        "id": "0-3",
+        "title": "14. The Zodiac of Dendera - The Linda Hall",
+        "page": "https://www.lindahall.org/experience/digital-exhibitions/napoleon-and-the-scientific-expedition-to-egypt/14-the-zodiac-of-dendera/"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Dendera Zodiac: History, Meaning, Symbols & Location",
+        "page": "https://egyptluxurytrips.com/dendera-zodiac/"
+      },
+      {
+        "id": "1-1",
+        "title": "Is The Iconic Dendera Zodiac of Ancient Egypt The Oldest Horoscope in the  World? | Ancient Origins",
+        "page": "https://www.ancient-origins.net/artifacts-ancient-writings/iconic-dendera-zodiac-ancient-egypt-oldest-horoscope-world-007460"
+      },
+      {
+        "id": "1-2",
+        "title": "Dendera Zodiac Louvre: History, Meaning & Location",
+        "page": "https://egyptluxurytrips.com/dendera-zodiac-louvre/"
+      },
+      {
+        "id": "1-3",
+        "title": "Dendera Zodiac Replica, Ancient Egypt Bas-relief, Luxury Home Decor - Etsy",
+        "page": "https://www.etsy.com/listing/983561305/dendera-zodiac-114-vintage-replica"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Dendera Zodiac: History, Meaning, Symbols & Location",
+        "page": "https://egyptluxurytrips.com/dendera-zodiac/"
+      },
+      {
+        "id": "2-1",
+        "title": "The Dendera Zodiac - Egypt Museum",
+        "page": "https://egypt-museum.com/the-dendera-zodiac/"
+      },
+      {
+        "id": "2-2",
+        "title": "Dendera Zodiac Louvre: History, Meaning & Location",
+        "page": "https://egyptluxurytrips.com/dendera-zodiac-louvre/"
+      },
+      {
+        "id": "2-3",
+        "title": "Dendera Zodiac Explained: Symbols, Meaning & History",
+        "page": "https://egyptluxurytrips.com/dendera-zodiac-explained/"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "The Dendera Zodiac - Egypt Museum",
+        "page": "https://egypt-museum.com/the-dendera-zodiac/"
+      },
+      {
+        "id": "3-1",
+        "title": "Is The Iconic Dendera Zodiac of Ancient Egypt The Oldest Horoscope in the  World? | Ancient Origins",
+        "page": "https://www.ancient-origins.net/artifacts-ancient-writings/iconic-dendera-zodiac-ancient-egypt-oldest-horoscope-world-007460"
+      },
+      {
+        "id": "3-2",
+        "title": "Dendera Zodiac Signs: 12 Symbols & Their Meaning",
+        "page": "https://egyptluxurytrips.com/dendera-zodiac-signs/"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Dendera Temple Ceiling - World History Encyclopedia",
+        "page": "https://www.worldhistory.org/image/6615/dendera-temple-ceiling/"
+      },
+      {
+        "id": "4-1",
+        "title": "The Dendera Zodiac - Egypt Museum",
+        "page": "https://egypt-museum.com/the-dendera-zodiac/"
+      },
+      {
+        "id": "4-2",
+        "title": "The celestial harmonies at Dendera – The Past",
+        "page": "https://the-past.com/ancient-egypt/141/feature/the-celestial-harmonies-at-dendera/"
+      },
+      {
+        "id": "4-3",
+        "title": "Dendera Zodiac: History, Meaning, Symbols & Location",
+        "page": "https://egyptluxurytrips.com/dendera-zodiac/"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "Dendera Zodiac: History, Meaning, Symbols & Location",
+        "page": "https://egyptluxurytrips.com/dendera-zodiac/"
+      },
+      {
+        "id": "5-1",
+        "title": "The Dendera Zodiac - Egypt Museum",
+        "page": "https://egypt-museum.com/the-dendera-zodiac/"
+      },
+      {
+        "id": "5-2",
+        "title": "The Dendera Zodiac - Egypt Museum",
+        "page": "https://egypt-museum.com/the-dendera-zodiac/"
+      },
+      {
+        "id": "5-3",
+        "title": "The Dendera Zodiac on display at the Louvre, Paris, France. This amazing  Egyptian bas-relief depicts a map of the planets and constellations  complete with figures from celestial lore. I have put more",
+        "page": "https://www.reddit.com/r/egyptology/comments/1ay78o6/the_dendera_zodiac_on_display_at_the_louvre_paris/"
+      }
+    ]
+  ]
+}

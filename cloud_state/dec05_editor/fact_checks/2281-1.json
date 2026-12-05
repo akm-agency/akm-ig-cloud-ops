@@ -1,0 +1,16 @@
+{
+  "time": "2026-12-05T01:55:15+00:00",
+  "decision": {
+    "ok": false
+  },
+  "findings": {
+    "cards": [
+      "The claim that the bridge began as a 'skeleton of steel' is unsupported; primary sources describe an incomplete steel framework.",
+      "The claim that brass components converted steam into mechanical motion is inaccurate; sources state pistons and flywheels performed this function.",
+      "The claim that eight cogs rotate to raise the bascules is imprecise; sources specify these cogs connect to a rack on the bascules to facilitate movement.",
+      "The claim that original engines remain as evidence is partially unsupported; while the engines are preserved, the current operational system is electro-hydraulic."
+    ],
+    "caption": "Tower Bridge was originally operated by a steam-hydraulic system to lift its bascules. Preserved Victorian engines and machinery remain on display, though the bridge now operates via electro-hydraulic power."
+  },
+  "model": "gemini-3.1-flash-lite"
+}
