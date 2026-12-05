@@ -51,5 +51,19 @@
         "model": "gemini-3.1-flash-lite"
       }
     ]
+  },
+  "foodservicecrash|Gemini 3 corned beef sandwich crumbs space food photographs": {
+    "time": "2026-12-05T02:02:39+00:00",
+    "id": 133834364957626,
+    "model": [
+      {
+        "stage": "copy_editor",
+        "model": "gemini-3.1-flash-lite"
+      },
+      {
+        "stage": "probe",
+        "model": "gemini-3.1-flash-lite"
+      }
+    ]
   }
 }

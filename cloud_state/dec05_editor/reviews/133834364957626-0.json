@@ -1,0 +1,128 @@
+{
+  "time": "2026-12-05T02:03:24+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 6,
+      "follow": 6,
+      "fit": 9
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": false,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [
+      "Slide 2 uses a launch photo to illustrate a cabin event, violating the requirement that generic images must not imply they document the exact incident.",
+      "Slide 3 uses a splashdown recovery photo to illustrate congressional concern, violating the requirement that images must match the subject.",
+      "Slide 4 uses a recovery ship hoisting photo to illustrate NASA's promise, violating the requirement that images must match the subject.",
+      "Slide 5 uses a post-mission photo to illustrate splashdown, violating the requirement that images must match the subject."
+    ],
+    "best": "Slide 1, as it correctly uses an image of the astronauts inside the spacecraft to illustrate the cabin incident.",
+    "worst": "Slide 2, as it uses a launch photo to represent an event that occurred in orbit, creating a misleading narrative.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.1.0",
+        "reason": "Confirms the astronaut hid a sandwich in his suit.",
+        "url": "https://www.nasa.gov/history/fallout-from-the-unauthorized-gemini-iii-space-sandwich/",
+        "quote": "“I hid a sandwich in my spacesuit,” Astronaut John W."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.2.2",
+        "reason": "Confirms the rye bread crumbled and was stowed.",
+        "url": "https://www.nasa.gov/history/fallout-from-the-unauthorized-gemini-iii-space-sandwich/",
+        "quote": "“I brought it with me,” Young responded, “Let’s see how it tastes.” He didn’t expect the sandwich to be so pungent, “Smells, doesn’t it?” Grissom took a bite but found the rye crumbled so he placed the sandwich in his suit pocket to prevent the crumbs from floating about the cabin."
+      },
+      {
+        "slide": 2,
+        "status": "unclear",
+        "evidence_id": "2.0.0",
+        "reason": "The image shows a launch, but the text discusses the sandwich incident in orbit; the image does not document the incident.",
+        "url": "https://www.nasa.gov/history/60-years-ago-gemini-iii-americas-first-two-person-flight/",
+        "quote": "Gemini III entered an orbit of 100 miles by 139 miles above the Earth."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "0.1.3",
+        "reason": "Confirms Congress expressed concern over the incident.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "0.2.0",
+        "reason": "Confirms NASA promised to prevent future occurrences.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "3.2.3",
+        "reason": "Confirms the mission concluded with a splashdown.",
+        "url": "",
+        "quote": ""
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "id": "0-0",
+      "url": "https://images-assets.nasa.gov/image/s65-23488/s65-23488~large.jpg?w=1920&h=1920&fit=crop&crop=faces%2Cfocalpoint",
+      "title": "John Young looks at his helmet on the day of the Gemini III flight",
+      "page": "https://www.nasa.gov/history/fallout-from-the-unauthorized-gemini-iii-space-sandwich/"
+    },
+    {
+      "id": "1-0",
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/03/s65-24729.jpg",
+      "title": "Grissom and Young inside the Gemini III spacecraft",
+      "page": "https://www.nasa.gov/history/fallout-from-the-unauthorized-gemini-iii-space-sandwich/"
+    },
+    {
+      "id": "2-0",
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/03/gemini-3-4-liftoff-s65-21520orig.jpg",
+      "title": "Distant view of the launch of a Gemini Titan.",
+      "page": "https://www.nasa.gov/history/60-years-ago-gemini-iii-americas-first-two-person-flight/"
+    },
+    {
+      "id": "3-0",
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/03/gemini-3-7-post-splashdown-crew-retrieval-s65-22893orig.jpg",
+      "title": "Image of a space capsule floating in the ocean, with a life raft nearby.",
+      "page": "https://www.nasa.gov/history/60-years-ago-gemini-iii-americas-first-two-person-flight/"
+    },
+    {
+      "id": "4-0",
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/03/gemini-3-8-splashdown-capsule-recovery-s65-18656.jpg",
+      "title": "Image of sailors hoisting a space capsule onto the deck of an aircraft carrier.",
+      "page": "https://www.nasa.gov/history/60-years-ago-gemini-iii-americas-first-two-person-flight/"
+    },
+    {
+      "id": "5-0",
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/03/gemini-3-9-young-grissom-inspect-spacecraft-on-uss-intrepid-s65-18713orig.jpg",
+      "title": "Two astronauts wearing blue flight suits pose with their space capsule aboard the recovery ship.",
+      "page": "https://www.nasa.gov/history/60-years-ago-gemini-iii-americas-first-two-person-flight/"
+    }
+  ],
+  "text": [
+    "An astronaut hid a corned beef sandwich in his suit.",
+    "The rye bread crumbled in the zero-gravity cabin.",
+    "The snack was quickly stowed to prevent floating debris.",
+    "Congress later expressed concern over the unauthorized meal.",
+    "NASA promised to prevent future space-bound sandwiches.",
+    "The mission concluded with a successful ocean splashdown."
+  ],
+  "caption": "Astronaut John Young once smuggled a corned beef sandwich into space. The rye bread crumbled, forcing the crew to stow the snack to avoid floating debris. Congress later questioned the incident, leading NASA to promise no more unauthorized sandwiches."
+}

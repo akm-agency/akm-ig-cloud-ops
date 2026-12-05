@@ -1958,6 +1958,27 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "time": "2026-12-05T02:05:19+00:00",
+      "account": "cookskillchief",
+      "state": "provider_unavailable",
+      "reason": "Gemini unavailable, reserve gate closed: gemini-3.1-flash-lite ReadTimeout, gemini-3.6-flash HTTP 429, gemini-3.5-flash HTTP 429, gemini-3.5-flash-lite HTTP 429, gemini-3-flash-preview HTTP 429",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "7980": [
@@ -2032,6 +2053,58 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "time": "2026-12-05T02:03:41+00:00",
+      "account": "djtransitionsworlds",
+      "state": "declined",
+      "reason": "Visual QA declined: score 3.50, spread 3, follow 3; Slide 3 uses a photo of the Beastie Boys to illustrate a claim about Egyptian Lover.; Slide 4 uses a photo of Kanye West to illustrate a claim about the Beastie Boys.; Slide 5 uses a photo of Daft Punk to illustrate a general claim about the TR-808, failing to document a specific event or technical ",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
+    }
+  ],
+  "133834364957626": [
+    {
+      "time": "2026-12-05T02:03:24+00:00",
+      "account": "foodservicecrash",
+      "state": "declined",
+      "reason": "Visual QA declined: score 6.90, spread 6, follow 6; Slide 2 uses a launch photo to illustrate a cabin event, violating the requirement that generic images must not imply they document the exact incident.; Slide 3 uses a splashdown recovery photo to illustrate congressional concern, violating the requirement that images must match the subject.; Slide ",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ]
 }

@@ -1,0 +1,59 @@
+{
+  "time": "2026-12-05T02:03:00+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "3-0",
+      "4-0",
+      "5-0"
+    ],
+    "caption": "The Gemini III mission is remembered for the unauthorized corned beef sandwich smuggled aboard by John Young, which created floating crumbs that threatened the spacecraft's electronics. This sequence follows the mission from pre-flight preparations and the launch to the successful splashdown and recovery of the capsule and crew."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "John Young looks at his helmet on the day of the Gemini III flight",
+        "page": "https://www.nasa.gov/history/fallout-from-the-unauthorized-gemini-iii-space-sandwich/"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Grissom and Young inside the Gemini III spacecraft",
+        "page": "https://www.nasa.gov/history/fallout-from-the-unauthorized-gemini-iii-space-sandwich/"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Distant view of the launch of a Gemini Titan.",
+        "page": "https://www.nasa.gov/history/60-years-ago-gemini-iii-americas-first-two-person-flight/"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Image of a space capsule floating in the ocean, with a life raft nearby.",
+        "page": "https://www.nasa.gov/history/60-years-ago-gemini-iii-americas-first-two-person-flight/"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Image of sailors hoisting a space capsule onto the deck of an aircraft carrier.",
+        "page": "https://www.nasa.gov/history/60-years-ago-gemini-iii-americas-first-two-person-flight/"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "Two astronauts wearing blue flight suits pose with their space capsule aboard the recovery ship.",
+        "page": "https://www.nasa.gov/history/60-years-ago-gemini-iii-americas-first-two-person-flight/"
+      }
+    ]
+  ]
+}

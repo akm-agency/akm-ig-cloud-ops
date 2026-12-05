@@ -1,0 +1,128 @@
+{
+  "time": "2026-12-05T02:03:41+00:00",
+  "critic": {
+    "parts": {
+      "stop": 4,
+      "spread": 3,
+      "follow": 3,
+      "fit": 5
+    },
+    "checks": {
+      "factual": false,
+      "readable": true,
+      "images_match": false,
+      "story": false,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [
+      "Slide 3 uses a photo of the Beastie Boys to illustrate a claim about Egyptian Lover.",
+      "Slide 4 uses a photo of Kanye West to illustrate a claim about the Beastie Boys.",
+      "Slide 5 uses a photo of Daft Punk to illustrate a general claim about the TR-808, failing to document a specific event or technical history as required.",
+      "The narrative is disjointed due to the mismatch between text and imagery."
+    ],
+    "best": "Slide 1, as it correctly identifies Tadao Kikumoto and the technical origin of the TR-808's analog synthesis.",
+    "worst": "Slide 4, as it uses a generic image of Kanye West that does not document the Beastie Boys' use of the machine.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.2.1",
+        "reason": "Verifies that memory chips were too expensive and analog synthesis was used as a necessity.",
+        "url": "https://www.roland.com/global/promos/roland_tr-808/",
+        "quote": "Memory chips (needed to play back sampled recordings of “real” drum sounds) were too expensive at the time, so the engineers used analog synthesis to recreate the sounds—initially on Roland’s System 700 modular synthesizer before recreating the parameters with the TR-808’s analog circuitry."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "0.1.1",
+        "reason": "Confirms Tadao Kikumoto's role in the development of the machine.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "1.1.1",
+        "reason": "Confirms Yellow Magic Orchestra as early adopters.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 3,
+        "status": "unclear",
+        "evidence_id": "2.1.2",
+        "reason": "The text claims Egyptian Lover helped secure the 808, but the image shows the Beastie Boys, creating a mismatch.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 4,
+        "status": "unclear",
+        "evidence_id": "3.0.2",
+        "reason": "The text claims the Beastie Boys utilized the machine, but the image shows Kanye West, creating a mismatch.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 5,
+        "status": "unclear",
+        "evidence_id": "0.2.2",
+        "reason": "The text makes a general claim about the 808's influence, but the image of Daft Punk is generic and does not document a specific event.",
+        "url": "",
+        "quote": ""
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "id": "0-0",
+      "url": "https://static.roland.com/promos/global_events/808day_2020/images/kikumoto_hero.jpg",
+      "title": "The Roland TR-808 Story | Tadao Kikumoto Interview",
+      "page": "https://www.roland.com/global/promos/roland_tr-808/"
+    },
+    {
+      "id": "1-0",
+      "url": "https://articles.roland.com/wp-content/uploads/2020/08/RyuichiSakamotoJI4-1536x1033.jpg",
+      "title": "Roland 808 Story | How Yellow Magic Orchestra Launched the 808 Revolution",
+      "page": "https://www.roland.com/global/promos/roland_tr-808/"
+    },
+    {
+      "id": "2-0",
+      "url": "https://articles.roland.com/wp-content/uploads/2021/09/MicrosoftTeams-image-4-scaled.jpg",
+      "title": "Roland 808 Story | Egyptian Lover and the Art of Staying Gold",
+      "page": "https://www.roland.com/global/promos/roland_tr-808/"
+    },
+    {
+      "id": "3-0",
+      "url": "https://static.roland.com/promos/global_events/808day_2020/images/avp-tile-2.jpg",
+      "title": "Roland 808 Story | Beastie Boys / Paul Revere",
+      "page": "https://www.roland.com/global/promos/roland_tr-808/"
+    },
+    {
+      "id": "4-0",
+      "url": "https://static.roland.com/promos/global_events/808day_2020/images/avp-tile-3.jpg",
+      "title": "Roland 808 Story | Kanye / Love Lockdown",
+      "page": "https://www.roland.com/global/promos/roland_tr-808/"
+    },
+    {
+      "id": "5-0",
+      "url": "https://static.roland.com/promos/global_events/808day_2020/images/avp-tile-5.jpg",
+      "title": "Roland 808 Story | Daft Punk / Doin’ it Right",
+      "page": "https://www.roland.com/global/promos/roland_tr-808/"
+    }
+  ],
+  "text": [
+    "A drum machine born from a budget constraint.",
+    "Tadao Kikumoto designed the TR-808 using analog synthesis because memory chips were too expensive.",
+    "Early adopters like Yellow Magic Orchestra championed the machine despite its initial lack of commercial success.",
+    "Artists like Egyptian Lover helped secure the 808 as a staple of rhythmic production.",
+    "The Beastie Boys utilized the machine to shape their sound.",
+    "The TR-808 remains a cornerstone of modern music production."
+  ],
+  "caption": "The TR-808 Rhythm Composer began as an experimental project by engineer Tadao Kikumoto. Its unique analog sound was championed by pioneers like Yellow Magic Orchestra and Egyptian Lover. The machine eventually became a cornerstone of music production."
+}
