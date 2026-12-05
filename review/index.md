@@ -162,20 +162,6 @@
 
     nightcreepyvideo__cloud-stock-aa68b40cd7a0840c03c4@97781a020640500161ef147d04d63ca9d00437b4cceb7c1c6df6f3e547286e79.fbd18da162c0b97623ca962a
 
-### @rocksfalls · In Thistle, Utah, the water rose high enough to turn roofs into rafts.
-
-Исходный балл критика **8.4** · балл очереди **8.4** · API
-
-[Обложка](../cloud_state/posts/rocksfalls/cloud-dec05-verified-1914/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/rocksfalls/cloud-dec05-verified-1914/slides/01.jpg) · [2](../cloud_state/posts/rocksfalls/cloud-dec05-verified-1914/slides/02.jpg) · [3](../cloud_state/posts/rocksfalls/cloud-dec05-verified-1914/slides/03.jpg) · [4](../cloud_state/posts/rocksfalls/cloud-dec05-verified-1914/slides/04.jpg) · [5](../cloud_state/posts/rocksfalls/cloud-dec05-verified-1914/slides/05.jpg) · [6](../cloud_state/posts/rocksfalls/cloud-dec05-verified-1914/slides/06.jpg)
-
-**Подпись**
-
-    When a landslide dammed the valley at Thistle, roofs floated off and came to rest along the former shoreline. The Utah Geological Survey photographed them there. A rail tunnel in a later survey photo marks another trace of the 1983 slide.
-
-**Код версии для формы решения**
-
-    rocksfalls__cloud-dec05-verified-1914@30dc7fca480534dba235f39dce1e76fe4fcfecfecb9a02b91b125e649aeb8eab.939d20191143cb8f8a707625
-
 ### @scaryridesus · THE WOODEN COASTER THAT HAD ITS LOOP CUT OFF
 
 Исходный балл критика **7.9** · балл очереди **7.9** · ручная публикация
@@ -222,4 +208,4 @@
 
 Пока пусто.
 
-<!-- posts-tree 9b11b16940d37eaa340373e526c8434405e4d768 -->
+<!-- posts-tree 7074719406b69388838a28fc313230ebbba1c868 -->
