@@ -1,0 +1,53 @@
+{
+  "72646e001fc5584fc6d69b08dcba681b0e1ff6dd58ed6a59d49f2f1614a7f71d": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "0-0",
+        "1-0",
+        "2-0",
+        "3-0",
+        "4-0",
+        "5-0"
+      ],
+      "caption": "The 2024 Paris café race: where the only thing harder than the shift is keeping your tray steady while walking the Marais. No omissions were made as all six rows provided a clear, chronological narrative of the event, from the start line to the podium."
+    }
+  },
+  "1b91ac87927fad4c0258f1d1acbd9626d2123c77bdf66d83ead6fc91a906d8e9": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "the tray is saved by a single hand, but the race is lost by a single step.",
+        "apprentices start the loop with a croissant, a cup, and a glass.",
+        "two hands on the tray mean instant disqualification.",
+        "a low water level adds thirty seconds to the final time.",
+        "the finish line rewards the fastest walk with a medal.",
+        "winners earn a spot at the opening ceremony."
+      ],
+      "caption": "Paris café workers recently raced through the Marais to test their service skills. Participants faced penalties for spills or using two hands to carry their trays. Winners Samy Lamrous and Pauline Van Wymeersch earned tickets to the opening ceremony."
+    }
+  },
+  "c70ab5475a49548b5274ad2f5a088dba3529ed4a31e16b2d0a41e6b88a484d71": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "The tray is saved by a single hand, but the race is lost by a single step.",
+        "Apprentices start the loop with a croissant, a cup, and a glass.",
+        "Two hands on the tray mean instant disqualification.",
+        "A low water level adds thirty seconds to the final time.",
+        "The finish line rewards the fastest walk with a medal.",
+        "Winners earn a spot at the opening ceremony."
+      ],
+      "caption": "Paris café workers recently raced through the Marais to test their service skills. Participants faced penalties for spills or using two hands to carry their trays. Winners Samy Lamrous and Pauline Van Wymeersch earned tickets to the opening ceremony."
+    }
+  }
+}
