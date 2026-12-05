@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-05T00:58:36.167818+00:00",
+ "as_of": "2026-12-05T01:06:21.123385+00:00",
  "operator": "Codex, current Dec 5 workspace",
  "scope": "Two strong editorial feed carousels per account on December 5. The eight advertising Reels are a separate campaign.",
  "accounts": [
@@ -98,6 +98,28 @@
     "published_at": "2026-12-05T00:36:37+0000"
    },
    "folder": "cloud_state/posts/rocksfalls/cloud-dec05-verified-1914"
+  },
+  "wrestlingmomentsus__cloud-dec05-verified-5401": {
+   "slot": "2026-12-05 04:00",
+   "cloud_version": "e8c95d1fca3211196219f907899486e556ae253b76a4dba7d8ef282d417a3b0a",
+   "delivery": {
+    "status": "published",
+    "media_id": "18000297219065290",
+    "permalink": "https://www.instagram.com/p/DgjDSPhmqKE/",
+    "published_at": "2026-12-05T01:01:40+0000"
+   },
+   "folder": "cloud_state/posts/wrestlingmomentsus/cloud-dec05-verified-5401"
+  },
+  "rockclimbermoments__cloud-dec05-verified-4965": {
+   "slot": "2026-12-05 04:03",
+   "cloud_version": "cead72009355bd6bbf47c1087e15cf61a0d59361c7bb6d4e059998be603d541a",
+   "delivery": {
+    "status": "published",
+    "media_id": "18139387237787993",
+    "permalink": "https://www.instagram.com/p/DgjDmxMGvoH/",
+    "published_at": "2026-12-05T01:04:26+0000"
+   },
+   "folder": "cloud_state/posts/rockclimbermoments/cloud-dec05-verified-4965"
   }
  },
  "cloud_workflows": {
