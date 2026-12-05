@@ -56,6 +56,7 @@ def decisions_at_start():
 
 def counted(account,decisions,live_ids):
     published=set(live_ids);pending=set()
+    held=read(STATE/'editor_holds.json',{})
     for folder in (ROOT/'cloud_state/posts'/account).glob('cloud-*'):
         key=account+'__'+folder.name;state=read(folder/'delivery.json',{});decision=decisions.get(key,{})
         if state.get('published_at') and state.get('media_id'):
@@ -63,7 +64,7 @@ def counted(account,decisions,live_ids):
             if dt.astimezone(MSK).date().isoformat()==DATE:published.add(str(state['media_id']))
             continue
         action=decision.get('decision')
-        if action in {'rework','reject','unapprove','uploaded'}:continue
+        if action in {'rework','reject','unapprove','uploaded'} or key in held:continue
         if action=='approved' and str(decision.get('slot','')).startswith(DATE):pending.add(key)
         elif (STATE/'admitted'/(key+'.json')).is_file() and action in (None,'approved'):pending.add(key)
     if account=='boysmomentsus':
@@ -248,7 +249,9 @@ def run():
         prior=ledger.get(str(j['id']),[])
         active=any(e['state']!='provider_unavailable' for e in prior)
         admitted=any(record.get('account')==j['account'] and record['state']=='admitted' for rows in ledger.values() for record in rows)
-        return (active,not j.get('release_priority'),admitted,not 2200<=int(j['id'])<=2312,len(prior))
+        confirmed_photos=sum(bool(row.get('sources') and any(p.get('url') or p.get('path') for p in row.get('photos',[]))) for row in j['rows'])
+        priority=j.get('release_priority') or int(j['id'])==2350 or int(j['id'])>=2300 and confirmed_photos>=5
+        return (active,not priority,admitted,not 2200<=int(j['id'])<=2312,len(prior))
     for job in sorted(jobs,key=order):
         k=str(job["id"]); history=ledger.get(k,[])
         outcomes=[e for e in history if e["state"]!="provider_unavailable"]
