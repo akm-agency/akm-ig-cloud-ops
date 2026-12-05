@@ -217,14 +217,34 @@ def main():
     try:
         url=None
         if available:url=asset(token,revision,r)
+        payload=None
+        if url and os.environ.get("GITHUB_ACTIONS"):
+            source=requests.get(url,timeout=50)
+            if source.status_code!=200:raise RuntimeError("Private source is unavailable for transfer")
+            payload=source.content
+            oid=hashlib.sha1(b"blob "+str(len(payload)).encode()+b"\0"+payload).hexdigest()
+            if oid not in {r["git_blob"],r.get("compact_blob")}:raise RuntimeError("Private transfer hash mismatch")
     except RuntimeError:
         state["lease"]=None
         ledger.checkpoint("ожидание исходника")
         raise
     def prepare(name,rec,a):
         if not rec.get("container_id"):
-            obj=meta(a,"POST",a["ig_id"]+"/media",{"media_type":"REELS","video_url":url,"caption":r["caption"],"share_to_feed":"true"})
-            rec.update(container_id=obj["id"],status="processing",created_cairo=stamp())
+            fields={"media_type":"REELS","caption":r["caption"],"share_to_feed":"true"}
+            if payload is not None:
+                try:obj=meta(a,"POST",a["ig_id"]+"/media",{**fields,"upload_type":"resumable"})
+                except MetaError as exc:
+                    if exc.code!=100:raise
+                    obj=meta(a,"POST",a["ig_id"]+"/media",{**fields,"video_url":url})
+            else:obj=meta(a,"POST",a["ig_id"]+"/media",{**fields,"video_url":url})
+            rec.update(container_id=obj["id"],status="processing",created_cairo=stamp(),transport="file" if obj.get("uri") else "url")
+            if obj.get("uri"):
+                u=urlsplit(obj["uri"])
+                if u.scheme!="https" or u.netloc!="rupload.facebook.com" or u.path.rsplit("/",1)[-1]!=obj["id"]:raise RuntimeError("Unexpected Meta upload URI")
+                try:
+                    upload=requests.post(obj["uri"],data=payload,headers={"Authorization":"OAuth "+a["token"],"offset":"0","file_size":str(len(payload)),"Content-Type":"application/octet-stream"},timeout=100,allow_redirects=False)
+                    if not upload.ok or upload.json().get("success") is not True:raise RuntimeError("Meta file transfer "+str(upload.status_code))
+                except (requests.RequestException,ValueError):raise RuntimeError("Meta file transfer interrupted") from None
             rec.pop("error",None)
         return True
     waiting=group(available,prepare)
