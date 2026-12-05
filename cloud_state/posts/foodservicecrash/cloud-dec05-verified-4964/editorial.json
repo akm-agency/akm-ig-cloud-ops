@@ -1,0 +1,218 @@
+{
+  "spec": {
+    "topic": "Coke’s button promised a great taste while the phone staff grew from a dozen to 180",
+    "title": "A hotline for a new taste became a crisis center for the old one.",
+    "cards": [
+      {
+        "text": "A hotline for a new taste became a crisis center for the old one."
+      },
+      {
+        "text": "Nearly 200,000 people preferred the new formula in blind tests."
+      },
+      {
+        "text": "Protesters like Gay Mullins demanded the return of the original."
+      },
+      {
+        "text": "Donald Keough announced the return after 79 days of public outcry."
+      },
+      {
+        "text": "The original formula returned to shelves alongside the new version."
+      }
+    ],
+    "caption": "When Coca-Cola launched a new formula, their consumer hotline staff grew from a dozen to 180 to handle the backlash. Despite taste tests favoring the new drink, the public demanded the original. After 79 days, the company brought back the classic formula.",
+    "editorial_test": {
+      "recipient": "A friend who still complains about the time a favorite food company changed the recipe.",
+      "payoff": "Six physical images from the Coca-Cola company and the original CBS report with the voice of consumer affairs manager Lynn Henkel. Form a single story about what the hotline heard. Cover: the badge says I Love the Great New Taste; compare the line Coke was selling to the dozen or so customer care workers who had to become 180. The 1985 formula WAS preferred in taste tests involving nearly 200,000 people, not by every one of them. One letter addressed to Chief Dodo really reached the company CEO. Identify protester Gay Mullins and the six-pack on his card; do not transfer the San Antonio stockpiler’s purchase to Mullins. In CBS’s original press-conference picture, Donald Keough announces the return. The newspaper clipping is the payoff: after 79 days the original was back, but old and new then sold alongside each other. No claim everyone disliked the drink; no claim an ad shows a protest. Avoid repeating the opener. Only these pinned source photographs.",
+      "primary_metric": "shares_per_1000"
+    }
+  },
+  "sources": [
+    {
+      "slide": 0,
+      "results": [
+        {
+          "url": "https://www.coca-colacompany.com/about-us/history/the-infamous-1985-launch-of-new-coke",
+          "title": "An actual red button reads I Love the Great New Taste! Coke is it! From the Coca-Cola company archive.",
+          "snippet": "As manager of consumer affairs for The Coca‑Cola Company, Lynn Henkel was on the front lines of the New Coke backlash. After the product hit the market, a staff of a dozen or so consumer care reps – responsible for answering calls to Coke’s toll-free hotline and responding to letters – ballooned to 180 practically overnight to manage an onslaught of consumer queries and feedback.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.coca-colacompany.com/about-us/history/the-infamous-1985-launch-of-new-coke",
+          "title": "An actual red button reads I Love the Great New Taste! Coke is it! From the Coca-Cola company archive.",
+          "snippet": "“We were fortunate because, by May, the local Atlanta colleges had dismissed for the summer and we had access to part-time workers. We quickly realized we couldn’t keep up with the call volume and needed help. I remember all of us seated at long tables with phone lines coming down through the ceiling, working very long hours. People who called in were very upset; most just wanted to complain, but many shared personal stories about their connection to, and love of, Coca‑Cola – from memories of trying it for the first time, or sharing a toast at their wedding. The passion was amazing. Many of the letters we got were funny, and some or touching. And we replied to every single one… if we had an address they got a response. We even included a coupon to try the “new taste of Coke” with our replies. The infamous “Dear Chief Dodo” letter Mr. Keough mentioned during the press conference came to us. We would compile daily reports to share with senior management. In fact, Mr. Keough often stopped by our call center… he was very interested in and aware of what was going on. When we made the announcement to bring original Coke back, it was like flipping a switch. Everyone wanted to know where they could buy it. From a consumer affairs standpoint, New Coke raised the visibility of the public’s power because people suddenly realized they could call and that we would listen.”",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever",
+          "title": "Coca-Cola company hotline before and after launch",
+          "snippet": "Calls flooded in not just to the 800-GET-COKE phone line, but to Coca‑Cola offices across the United States. By June 1985, The Coca‑Cola Company was getting 1,500 calls a day on its consumer hotline, compared with 400 a day before the taste change. People seemed to hold any Coca‑Cola employee — from security officers at our headquarters building to their neighbors who worked for Coke — personally responsible for the change.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 1,
+      "results": [
+        {
+          "url": "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever",
+          "title": "A close-up of a red can with NEW! beside the Coke logo, from the company archive.",
+          "snippet": "The Coca‑Cola Company introduced reformulated Coca‑Cola, often referred to as \"new Coke,\" marking the first formula change in 99 years. The company didn't set out to create the firestorm of consumer protest that ensued; instead, The Coca‑Cola Company intended to re-energize its Coca‑Cola brand and the cola category in its largest market, the United States.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever",
+          "title": "A close-up of a red can with NEW! beside the Coke logo, from the company archive.",
+          "snippet": "The fabled secret formula for Coca‑Cola was changed, adopting a formula preferred in taste tests of nearly 200,000 consumers. What these tests didn't show, of course, was the bond consumers felt with their Coca‑Cola — something they didn't want anyone, including The Coca‑Cola Company, tampering with.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "results": [
+        {
+          "url": "https://www.cbsnews.com/news/30-years-ago-today-coca-cola-new-coke-failure/",
+          "title": "CBS archive photograph caption",
+          "snippet": "Gay Mullins, president of the Old Cola Drinkers of America, holds a six-pack of the original formula Coke which is being brought back to the market as Coca-Cola Classic, in Bellevue, Wash., July 24, 1985. Mullins was promised the first delivery by the company. AP",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever",
+          "title": "Gay Mullins, president of the Old Cola Drinkers of America, holds a six-pack of the original formula Coke which is being brought back to the market as Coca-Cola Classic, in Bellevue, Wash., July 24, 1985. Mullins was promised the first delivery by the company. AP",
+          "snippet": "When the taste change was announced, some consumers panicked, filling their basements with cases of Coke®. A man in San Antonio, Texas, drove to a local bottler and bought $1,000 worth of Coca‑Cola. Some people got depressed over the loss of their favorite soft drink. Suddenly everyone was talking about Coca‑Cola, realizing what an important role it played in his or her life.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever",
+          "title": "Gay Mullins, president of the Old Cola Drinkers of America, holds a six-pack of the original formula Coke which is being brought back to the market as Coca-Cola Classic, in Bellevue, Wash., July 24, 1985. Mullins was promised the first delivery by the company. AP",
+          "snippet": "Protest groups — such as the Society for the Preservation of the Real Thing and Old Cola Drinkers of America (which claimed to have recruited 100,000 in a drive to bring back \"old\" Coke) — popped up around the country. Songs were written to honor the old taste. Protesters at a Coca‑Cola event in downtown Atlanta in May carried signs with \"We want the real thing\" and \"Our children will never know refreshment.\"",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "results": [
+        {
+          "url": "https://www.cbsnews.com/news/30-years-ago-today-coca-cola-new-coke-failure/",
+          "title": "CBS archive photograph caption",
+          "snippet": "Donald Keough, the former president of the Coca-Cola Company, announces the return of old Coke during a press conference on July 11, 1985 CBS News",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.cbsnews.com/news/30-years-ago-today-coca-cola-new-coke-failure/",
+          "title": "Donald Keough, the former president of the Coca-Cola Company, announces the return of old Coke during a press conference on July 11, 1985 CBS News",
+          "snippet": "\"We're bringing it back, the original taste of Coca-Cola returns as Coca-Cola Classic and soon America will have a real choice: the new taste of Coke or the original taste of Coca-Cola Classic,\" said Donald Keough, Pres. Coca-Cola Company.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.cbsnews.com/news/30-years-ago-today-coca-cola-new-coke-failure/",
+          "title": "Donald Keough, the former president of the Coca-Cola Company, announces the return of old Coke during a press conference on July 11, 1985 CBS News",
+          "snippet": "Donald Keough, the former president of the Coca-Cola Company, announces the return of old Coke during a press conference on July 11, 1985 CBS News",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.cbsnews.com/news/30-years-ago-today-coca-cola-new-coke-failure/",
+          "title": "Donald Keough, the former president of the Coca-Cola Company, announces the return of old Coke during a press conference on July 11, 1985 CBS News",
+          "snippet": "\"The simple fact is that all of the time and money and skill poured into consumer research on a new Coca-Cola could not measure or reveal the depth and abiding emotional attachment to original Coca-Cola felt by so many people,\" said Keough.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "results": [
+        {
+          "url": "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever",
+          "title": "The photographed newspaper clipping reads The old Coke is back. The company saved it in the archive.",
+          "snippet": "That firestorm ended with the return of the original formula, now called Coca‑Cola classic, a few months later. The return of original formula Coca‑Cola on July 11, 1985, put the cap on 79 days that revolutionized the soft-drink industry, transformed The Coca‑Cola Company and stands today as testimony to the power of taking intelligent risks, even when they don't quite work as intended.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever",
+          "title": "The photographed newspaper clipping reads The old Coke is back. The company saved it in the archive.",
+          "snippet": "That July day, the story that the \"old\" Coca‑Cola was returning to store shelves as Coca‑Cola classic led two network newscasts and made the front page of virtually every major newspaper. Consumers applauded the decision. In just two days after the announcement of Coca‑Cola classic, The Coca‑Cola Company received 31,600 telephone calls on the hotline. Coca‑Cola was obviously more than just a soft drink.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever",
+          "title": "The photographed newspaper clipping reads The old Coke is back. The company saved it in the archive.",
+          "snippet": "Coca‑Cola classic was sold alongside Coca‑Cola (\"new Coke\"), and the two brands had distinct advertising campaigns, with the youthful, leading-edge \"Catch the Wave\" campaign for the new taste of Coke and the emotional \"Red, White and You\" for Coca‑Cola classic. Later, the name of the new taste of Coca‑Cola was changed to Coke II; the product is no longer available in the United States.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    }
+  ],
+  "models": [
+    {
+      "stage": "revision",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "critic",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "probe",
+      "model": "gemini-3.1-flash-lite"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://www.coca-colacompany.com/content/dam/corporate/us/en/articles/new-coke-love-1440x480.jpg",
+      "page": "https://www.coca-colacompany.com/about-us/history/the-infamous-1985-launch-of-new-coke",
+      "title": "An actual red button reads I Love the Great New Taste! Coke is it! From the Coca-Cola company archive.",
+      "photo_sha256": "44243ba031a8d41755972b1cfb90b5517b0046fe1d96ce3ed32d2bbd85ff9a41",
+      "id": "0-0"
+    },
+    {
+      "url": "https://www.coca-colacompany.com/content/dam/corporate/us/en/about-us/history/new-coke-1440x480.jpg",
+      "page": "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever",
+      "title": "A close-up of a red can with NEW! beside the Coke logo, from the company archive.",
+      "photo_sha256": "880712023425cb74ae47eb91cfc360c0b1df6e6ae53ba8d9de0c5f9eee283258",
+      "id": "1-0"
+    },
+    {
+      "url": "https://assets3.cbsnewsstatic.com/hub/i/r/2015/04/23/4e068d54-d5a0-4a0f-bfc1-f3c14fb83c2b/thumbnail/620x412/098ddcc09f873fa8e0896dbe0e374958/ap509348419339.jpg",
+      "page": "https://www.cbsnews.com/news/30-years-ago-today-coca-cola-new-coke-failure/",
+      "title": "Gay Mullins, president of the Old Cola Drinkers of America, holds a six-pack of the original formula Coke which is being brought back to the market as Coca-Cola Classic, in Bellevue, Wash., July 24, 1985. Mullins was promised the first delivery by the company. AP",
+      "photo_sha256": "f8fd571b367c3f97addc8328b2cc4b15ae9b9772300789d9d224f4ba83498bed",
+      "id": "2-0"
+    },
+    {
+      "url": "https://assets2.cbsnewsstatic.com/hub/i/r/2015/04/23/929f6414-1d59-4f52-9f8c-02a9c69f0b3e/thumbnail/620x465/d8548d23cabb872fed689cd7316ebbeb/coke-1985-hnc93frame11982.jpg",
+      "page": "https://www.cbsnews.com/news/30-years-ago-today-coca-cola-new-coke-failure/",
+      "title": "Donald Keough, the former president of the Coca-Cola Company, announces the return of old Coke during a press conference on July 11, 1985 CBS News",
+      "photo_sha256": "5f11f9e2d689d5ae5168d9af6d378ba9de20ab989771e6b667a5f69afd0a9d25",
+      "id": "3-0"
+    },
+    {
+      "url": "https://www.coca-colacompany.com/content/dam/corporate/us/en/articles/new-coke-love-2.jpg",
+      "page": "https://www.coca-colacompany.com/about-us/history/the-infamous-1985-launch-of-new-coke",
+      "title": "The photographed newspaper clipping reads The old Coke is back. The company saved it in the archive.",
+      "photo_sha256": "bc4f0fac801221038cb6bc987913d2fd99017520bc73ab420615d0f257ae571e",
+      "id": "4-0"
+    }
+  ],
+  "slide_sha256": [
+    "f8ee5cf58ac7b0d08511bcd9a47dcc418b365ccf53aaca71691567ba2506bcc0",
+    "7267d3f9c108bb3fa9459815f1ca0abdc16ae4b68260a05317e23e22fdbe98f2",
+    "9f6a1ab436ac0595f197ac2e00cb2a6d1e2f1917fdbf3f2fc4420486fd9c2054",
+    "1db1559186f3630f955eb9021b766d2a04aaa40eef23488839ae3ef8e26e82ab",
+    "d139ee954c3393e05074c4f59edde7e17bbb050139f73bc7afea3fbcefca4912",
+    "84d63ecbc20b9a411fddc5c5ac0ca8f1c14e6c41616862530f1a0de9b5733ea9"
+  ],
+  "primary_domains": [
+    "coca-colacompany.com",
+    "cbsnews.com"
+  ],
+  "supersedes": "cloud-dec05-verified-3964"
+}

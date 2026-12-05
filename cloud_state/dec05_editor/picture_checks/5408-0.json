@@ -1,0 +1,51 @@
+{
+  "time": "2026-12-05T01:43:58+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "2-0",
+      "1-0",
+      "0-0",
+      "3-0",
+      "4-0"
+    ],
+    "caption": "Dr. Virginia Apgar, renowned for the Apgar score, was also a dedicated luthier. This sequence traces her life from her early musical interests in the 1920s to her medical career, her craftsmanship in the 1960s, and the continued legacy of her instruments in a 2025 student concert."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Library of Congress photograph by Al Ravenna of Virginia Apgar examining the instrument fashioned from an old telephone shelf.",
+        "page": "https://loc.gov/pictures/resource/cph.3c31541/"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Virginia Apgar listening to an infant's heart, 1966",
+        "page": "https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_virginia_apgar.html"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Young Virginia Apgar practicing her violin in the open air, 1920s",
+        "page": "https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_virginia_apgar.html"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Virginia Apgar making a violin, 1960s, from the Mount Holyoke College Archives",
+        "page": "https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_virginia_apgar.html"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "A genuine detail of the March 26, 2025 Columbia concert program listing the four student musicians and their instruments.",
+        "page": "https://www.cuimc.columbia.edu/file/55942/download?token=UpBDHJAC#page=4"
+      }
+    ]
+  ]
+}

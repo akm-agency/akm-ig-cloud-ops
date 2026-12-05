@@ -1,0 +1,74 @@
+{
+  "time": "2026-12-05T01:44:59+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "3-0",
+      "4-0",
+      "5-0"
+    ],
+    "caption": "Lane Johnson and Chris Long popularized the underdog identity, with Johnson launching 'Home Dogs Gonna Eat' shirts that sold 3,000 units in 24 hours to benefit the Fund for the School District of Philadelphia. The locker-room joke involving German shepherd masks was distinct from the fundraising shirts. Coach Doug Pederson signaled the end of the symbol in June, moving the team forward. Omissions were made to ensure chronological accuracy and avoid redundant imagery."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Lane Johnson's 'home dogs' T-shirt, dog masks raise $100K for Philadelphia  schools",
+        "page": "https://www.inquirer.com/philly/sports/eagles/lane-johnson-dog-mask-shirt-schools-philadelphia-eagles-20180119.html"
+      },
+      {
+        "id": "0-1",
+        "title": "Underdog Eagles speak after big win",
+        "page": "https://6abc.com/post/eagles-players-wear-dog-masks-after-beating-falcons/2942312/"
+      },
+      {
+        "id": "0-2",
+        "title": "Eagles players Lane Johnson and Chris Long start dog mask craze ahead of  NFC title game | The Fund for the School District of Philadelphia",
+        "page": "https://www.thefundsdp.org/news/2018/01/eagles-players-lane-johnson-and-chris-long-start-dog-mask-craze-ahead-of-nfc-title-game/"
+      },
+      {
+        "id": "0-3",
+        "title": "Lane Johnson's Dog Mask is Completely Out of Stock - Crossing Broad",
+        "page": "https://www.crossingbroad.com/news/eagles/lane-johnsons-dog-mask-is-completely-out-of-stock/"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "CB Jalen Mills",
+        "page": "https://www.philadelphiaeagles.com/news/these-underdogs-rise-up-in-brotherhood-to-send-the-falcons-packing-20250632"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "DE Chris Long",
+        "page": "https://www.philadelphiaeagles.com/news/these-underdogs-rise-up-in-brotherhood-to-send-the-falcons-packing-20250632"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "PHILADELPHIA (WTXF) – Philadelphia Eagles All-Pro right tackle Lane Johnson is fully embracing the team’s underdog status heading into Sunday’s NFC Championship game against the Minnesota Vikings, by selling “Home Dogs Gonna Eat” t-shirts. Johnson, 27, and teammate Chris Long made a statement after Saturday’s game by walking off the field wearing rubber German Shepherd masks. The masks mocked the team’s underdog stat",
+        "page": "https://www.thefundsdp.org/news/2018/01/eagles-johnson-selling-home-dogs-gonna-eat-shirts-proceeds-go-to-philly-schools/"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "\"Underdog masks\" making an appearance at the tailgates",
+        "page": "https://www.philadelphiaeagles.com/photos/vikings-vs-eagles-january-21-20278417"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "Head Coach Doug Pederson",
+        "page": "https://www.philadelphiaeagles.com/photos/vikings-vs-eagles-january-21-20278417"
+      }
+    ]
+  ]
+}

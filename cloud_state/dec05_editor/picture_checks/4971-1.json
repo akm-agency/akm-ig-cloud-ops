@@ -1,0 +1,74 @@
+{
+  "time": "2026-12-05T01:45:30+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "SKIP",
+      "3-0",
+      "4-0",
+      "5-0"
+    ],
+    "caption": "Super Bowl LII featured trick plays where both quarterbacks were targeted as receivers. Tom Brady was unable to secure a downfield pass from Danny Amendola. In contrast, Nick Foles successfully caught a touchdown on fourth-and-goal after suggesting the 'Philly Special' to coach Doug Pederson. The play involved Corey Clement pitching to Trey Burton, who threw to Foles. Later, Brandon Graham’s strip-sack of Brady provided a key defensive play. The sequence concludes with Pederson lifting the Lombardi Trophy. Row 2 was omitted as it contained only promotional graphics and merchandise links rather than game photography."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "New England Patriots quarterback Tom Brady can't catch a pass during the first half of the NFL Super Bowl 52 football game against the Philadelphia Eagles Sunday, Feb. 4, 2018, in Minneapolis. (AP Photo/Jeff Roberson)",
+        "page": "https://www.patriots.com/photos/eagles-vs-patriots-super-bowl-lii-323996"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "New England Patriots' Danny Amendola, left, throws a pass to quarterback Tom Brady during the first half of the NFL Super Bowl 52 football game against the Philadelphia Eagles Sunday, Feb. 4, 2018, in Minneapolis. (AP Photo/Matt York)",
+        "page": "https://www.patriots.com/photos/eagles-vs-patriots-super-bowl-lii-323996"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "ESPN Films' latest 30 for 30 'The Philly Special' to premiere February 6 -  ESPN Press Room",
+        "page": "https://espnpressroom.com/press-release/espn-films-latest-30-for-30-the-philly-special-to-premiere-february-6/"
+      },
+      {
+        "id": "2-1",
+        "title": "The Philly Special - Philly Cheesesteak Sandwich Plano » The Philly Special",
+        "page": "https://www.my-philly-special.com/"
+      },
+      {
+        "id": "2-2",
+        "title": "What is the Philly Special? – The greatest and gutsiest NFL play call ever",
+        "page": "https://www.youtube.com/watch?v=3rfLGwIC3sU"
+      },
+      {
+        "id": "2-3",
+        "title": "Listen to A Philly Special Christmas Party - Album by The Philly Specials |  Spotify",
+        "page": "https://open.spotify.com/album/00sHwszwC3PXLQmEjmemzF"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Nick Foles caps off the Philly Special with a touchdown catch in Super Bowl LII.",
+        "page": "https://www.philadelphiaeagles.com/photos/best-moments-photo-gallery-eagles-vs-patriots"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Brandon Graham's strip sack of Tom Brady during Super Bowl LII.",
+        "page": "https://www.philadelphiaeagles.com/photos/best-moments-photo-gallery-eagles-vs-patriots"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "Head Coach Doug Pederson lifts the Lombardi Trophy after defeating the Patriots in Super Bowl LII.",
+        "page": "https://www.philadelphiaeagles.com/photos/best-moments-photo-gallery-eagles-vs-patriots"
+      }
+    ]
+  ]
+}

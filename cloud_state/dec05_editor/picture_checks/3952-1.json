@@ -1,0 +1,102 @@
+{
+  "time": "2026-12-05T01:45:23+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "1-0",
+      "2-0",
+      "2-1",
+      "3-1",
+      "4-0",
+      "0-1",
+      "6-1"
+    ],
+    "caption": "This sequence documents the Miami Miracle play from December 2018. We omit 0-0, 1-1, 3-0, 4-1, 5-0, 5-1, and 6-0 to avoid redundant angles of the same moments, ensuring a clean chronological progression from the snap, through the lateral sequence, the blocking, the final run against Rob Gronkowski, the touchdown, and the emotional aftermath."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Miami No. 32 reaching the end zone, a Patriots defender going to ground near the goal line. Introduce the tight end who stood between Drake and the end zone. | Miami Dolphins official play-by-play photograph #20",
+        "page": "https://www.miamidolphins.com/photos/dolphins-darkroom-the-miami-miracle-play-by-play"
+      },
+      {
+        "id": "0-1",
+        "title": "Miami No. 32 reaching the end zone, a Patriots defender going to ground near the goal line. Introduce the tight end who stood between Drake and the end zone. | Miami Dolphins official play-by-play photograph #21",
+        "page": "https://www.miamidolphins.com/photos/dolphins-darkroom-the-miami-miracle-play-by-play"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Back up to the snap in Miami. Seven seconds remained; the Dolphins trailed New England by five. | Miami Dolphins official play-by-play photograph #1",
+        "page": "https://www.miamidolphins.com/photos/dolphins-darkroom-the-miami-miracle-play-by-play"
+      },
+      {
+        "id": "1-1",
+        "title": "Back up to the snap in Miami. Seven seconds remained; the Dolphins trailed New England by five. | Miami Dolphins official play-by-play photograph #2",
+        "page": "https://www.miamidolphins.com/photos/dolphins-darkroom-the-miami-miracle-play-by-play"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "The Dolphins move the ball laterally. Explain exactly: Tannehill to Stills, then Stills pitched to Parker and Parker pitched to Drake. | Miami Dolphins official play-by-play photograph #4",
+        "page": "https://www.miamidolphins.com/photos/dolphins-darkroom-the-miami-miracle-play-by-play"
+      },
+      {
+        "id": "2-1",
+        "title": "The Dolphins move the ball laterally. Explain exactly: Tannehill to Stills, then Stills pitched to Parker and Parker pitched to Drake. | Miami Dolphins official play-by-play photograph #5",
+        "page": "https://www.miamidolphins.com/photos/dolphins-darkroom-the-miami-miracle-play-by-play"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Mid-run blocking. Miami guard Ted Larsen got downfield to shield a Patriots defender during Drake’s run. | Miami Dolphins official play-by-play photograph #6",
+        "page": "https://www.miamidolphins.com/photos/dolphins-darkroom-the-miami-miracle-play-by-play"
+      },
+      {
+        "id": "3-1",
+        "title": "Mid-run blocking. Miami guard Ted Larsen got downfield to shield a Patriots defender during Drake’s run. | Miami Dolphins official play-by-play photograph #10",
+        "page": "https://www.miamidolphins.com/photos/dolphins-darkroom-the-miami-miracle-play-by-play"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Kenyan Drake carrying the ball in the open. His own account says Rob Gronkowski was the only man left in front; do not invent a special defensive assignment. | Miami Dolphins official play-by-play photograph #12",
+        "page": "https://www.miamidolphins.com/photos/dolphins-darkroom-the-miami-miracle-play-by-play"
+      },
+      {
+        "id": "4-1",
+        "title": "Kenyan Drake carrying the ball in the open. His own account says Rob Gronkowski was the only man left in front; do not invent a special defensive assignment. | Miami Dolphins official play-by-play photograph #18",
+        "page": "https://www.miamidolphins.com/photos/dolphins-darkroom-the-miami-miracle-play-by-play"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "After scoring, Drake threw the football into the stands and teammates celebrated. | Miami Dolphins official play-by-play photograph #27",
+        "page": "https://www.miamidolphins.com/photos/dolphins-darkroom-the-miami-miracle-play-by-play"
+      },
+      {
+        "id": "5-1",
+        "title": "After scoring, Drake threw the football into the stands and teammates celebrated. | Miami Dolphins official play-by-play photograph #28",
+        "page": "https://www.miamidolphins.com/photos/dolphins-darkroom-the-miami-miracle-play-by-play"
+      }
+    ],
+    [
+      {
+        "id": "6-0",
+        "title": "The sideline aftermath. The final score was 34–33. The team quotes and identifies the participants. | Miami Dolphins official play-by-play photograph #30",
+        "page": "https://www.miamidolphins.com/photos/dolphins-darkroom-the-miami-miracle-play-by-play"
+      },
+      {
+        "id": "6-1",
+        "title": "The sideline aftermath. The final score was 34–33. The team quotes and identifies the participants. | Miami Dolphins official play-by-play photograph #47",
+        "page": "https://www.miamidolphins.com/photos/dolphins-darkroom-the-miami-miracle-play-by-play"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "time": "2026-12-05T01:45:36+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 6,
+      "follow": 6,
+      "fit": 9
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 2, as it clearly distinguishes the Philly Special play mechanics and outcome from the Brady attempt.",
+    "worst": "Slide 0, as the phrasing 'targeted as receivers' is technically accurate but slightly ambiguous regarding the nature of the plays.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.1",
+        "reason": "Confirms Brady was targeted as a receiver and the pass fell incomplete.",
+        "url": "https://www.nfl.com/photos/phi-at-ne-2018-02-04-0ap3000000914083",
+        "quote": "Amendola's pass attempt to Tom Brady was just the third time Brady has ever been targeted as a receiver and the first to fall incomplete."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.1",
+        "reason": "Confirms the pass attempt from Amendola to Brady.",
+        "url": "https://www.nfl.com/photos/phi-at-ne-2018-02-04-0ap3000000914083",
+        "quote": "Amendola's pass attempt to Tom Brady was just the third time Brady has ever been targeted as a receiver and the first to fall incomplete."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.0",
+        "reason": "Confirms the mechanics of the Philly Special involving Burton and Foles.",
+        "url": "https://www.philadelphiaeagles.com/news/nick-foles-trey-burton-eagles-philly-special-espn-30-documentary",
+        "quote": "What ensued was one of the most memorable plays of all time: Foles motioning to his right, Corey Clement taking the direct snap and pitching it to Trey Burton, who floated a perfect pass to a wide-open Foles."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.1.0",
+        "reason": "Confirms the strip sack of Tom Brady by Brandon Graham.",
+        "url": "https://www.philadelphiaeagles.com/photos/best-moments-photo-gallery-eagles-vs-patriots",
+        "quote": "Brandon Graham's strip sack of Tom Brady during Super Bowl LII."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.0.1",
+        "reason": "Confirms Foles became the first Super Bowl MVP in Eagles history.",
+        "url": "https://www.philadelphiaeagles.com/news/nick-foles-trey-burton-eagles-philly-special-espn-30-documentary",
+        "quote": "He became the first Super Bowl MVP in team history and an instant icon."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "id": "0-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/patriots/duce98ygksnyfi2m20ok.jpg",
+      "title": "New England Patriots quarterback Tom Brady can't catch a pass during the first half of the NFL Super Bowl 52 football game against the Philadelphia Eagles Sunday, Feb. 4, 2018, in Minneapolis. (AP Photo/Jeff Roberson)",
+      "page": "https://www.patriots.com/photos/eagles-vs-patriots-super-bowl-lii-323996"
+    },
+    {
+      "id": "1-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/patriots/uua8ffggo6i6sqytshdo.jpg",
+      "title": "New England Patriots' Danny Amendola, left, throws a pass to quarterback Tom Brady during the first half of the NFL Super Bowl 52 football game against the Philadelphia Eagles Sunday, Feb. 4, 2018, in Minneapolis. (AP Photo/Matt York)",
+      "page": "https://www.patriots.com/photos/eagles-vs-patriots-super-bowl-lii-323996"
+    },
+    {
+      "id": "3-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/eagles/k5ojt8rqijczmxipviit.jpg",
+      "title": "Nick Foles caps off the Philly Special with a touchdown catch in Super Bowl LII.",
+      "page": "https://www.philadelphiaeagles.com/photos/best-moments-photo-gallery-eagles-vs-patriots"
+    },
+    {
+      "id": "4-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/eagles/tovdsgl3j5nobfx3l7c9.jpg",
+      "title": "Brandon Graham's strip sack of Tom Brady during Super Bowl LII.",
+      "page": "https://www.philadelphiaeagles.com/photos/best-moments-photo-gallery-eagles-vs-patriots"
+    },
+    {
+      "id": "5-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/eagles/riikikfmf8f7jeattzz7.jpg",
+      "title": "Head Coach Doug Pederson lifts the Lombardi Trophy after defeating the Patriots in Super Bowl LII.",
+      "page": "https://www.philadelphiaeagles.com/photos/best-moments-photo-gallery-eagles-vs-patriots"
+    }
+  ],
+  "text": [
+    "In Super Bowl LII, both quarterbacks were targeted as receivers, but only one found the end zone.",
+    "Tom Brady attempted to haul in a pass from Danny Amendola, but the ball fell incomplete.",
+    "Nick Foles suggested the Philly Special, catching a touchdown pass from Trey Burton on fourth down.",
+    "Later, Brandon Graham forced a critical strip sack of Tom Brady to shift the game's momentum.",
+    "Coach Doug Pederson lifted the Lombardi Trophy as Foles became the Eagles' first Super Bowl MVP."
+  ],
+  "caption": "Super Bowl LII featured trick plays where both quarterbacks acted as receivers. While Tom Brady could not secure his pass, Nick Foles caught a touchdown on a play he suggested. Brandon Graham later secured a strip sack to help seal the victory."
+}

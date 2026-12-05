@@ -465,11 +465,25 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "time": "2026-12-05T01:45:59+00:00",
+      "account": "cookskillchief",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
     }
   ],
   "2201": [
     {
       "time": "2026-12-05T00:43:02+00:00",
+      "account": "cookskillchief",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
+    },
+    {
+      "time": "2026-12-05T01:46:35+00:00",
       "account": "cookskillchief",
       "state": "declined",
       "reason": "Fewer than five independently documented photo rows",
@@ -680,6 +694,18 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "time": "2026-12-05T01:45:23+00:00",
+      "account": "americanfootballfights",
+      "state": "declined",
+      "reason": "Picture editor found fewer than five distinct, relevant real photos",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
     }
   ],
   "2232": [
@@ -861,6 +887,26 @@
         },
         {
           "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-05T01:45:36+00:00",
+      "account": "americanfootballfights",
+      "state": "declined",
+      "reason": "Visual QA declined: score 6.90, spread 6, follow 6; Slide 0, as the phrasing 'targeted as receivers' is technically accurate but slightly ambiguous regarding the nature of the plays.",
+      "models": [
+        {
+          "stage": "revision",
           "model": "gemini-3.1-flash-lite"
         },
         {
@@ -1326,6 +1372,30 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "time": "2026-12-05T01:45:15+00:00",
+      "account": "americanfootballfights",
+      "state": "declined",
+      "reason": "Visual QA declined: score 6.80, spread 6, follow 6; Slide 1, as it uses a generic image of a player celebrating that does not specifically depict the 'locker-room identity' or the dog mask context mentioned in the text.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
     }
   ],
   "5406": [
@@ -1570,6 +1640,64 @@
       "state": "already_admitted",
       "reason": "",
       "models": []
+    }
+  ],
+  "5408": [
+    {
+      "time": "2026-12-05T01:43:58+00:00",
+      "account": "anesthesiareactiontopeople",
+      "state": "declined",
+      "reason": "Picture editor found fewer than five distinct, relevant real photos",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
+  ],
+  "4964": [
+    {
+      "time": "2026-12-05T01:44:34+00:00",
+      "account": "foodservicecrash",
+      "state": "admitted",
+      "reason": "",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
+  ],
+  "19695358184547": [
+    {
+      "time": "2026-12-05T01:44:53+00:00",
+      "account": "cookskillchief",
+      "state": "declined",
+      "reason": "Picture editor found fewer than five distinct, relevant real photos",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
     }
   ]
 }

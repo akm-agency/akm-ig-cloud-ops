@@ -1,0 +1,51 @@
+{
+  "time": "2026-12-05T01:44:03+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "3-0",
+      "4-0"
+    ],
+    "caption": "The 1985 New Coke launch triggered a massive consumer backlash, forcing the company to scale its hotline staff from a dozen to 180 to handle the outcry. While taste tests had shown promise, the public attachment to the original formula was underestimated. Gay Mullins led the vocal opposition, eventually forcing Donald Keough to announce the return of the original formula as Coca-Cola Classic after 79 days of market confusion."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "An actual red button reads I Love the Great New Taste! Coke is it! From the Coca-Cola company archive.",
+        "page": "https://www.coca-colacompany.com/about-us/history/the-infamous-1985-launch-of-new-coke"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "A close-up of a red can with NEW! beside the Coke logo, from the company archive.",
+        "page": "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Gay Mullins, president of the Old Cola Drinkers of America, holds a six-pack of the original formula Coke which is being brought back to the market as Coca-Cola Classic, in Bellevue, Wash., July 24, 1985. Mullins was promised the first delivery by the company. AP",
+        "page": "https://www.cbsnews.com/news/30-years-ago-today-coca-cola-new-coke-failure/"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Donald Keough, the former president of the Coca-Cola Company, announces the return of old Coke during a press conference on July 11, 1985 CBS News",
+        "page": "https://www.cbsnews.com/news/30-years-ago-today-coca-cola-new-coke-failure/"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "The photographed newspaper clipping reads The old Coke is back. The company saved it in the archive.",
+        "page": "https://www.coca-colacompany.com/about-us/history/the-infamous-1985-launch-of-new-coke"
+      }
+    ]
+  ]
+}

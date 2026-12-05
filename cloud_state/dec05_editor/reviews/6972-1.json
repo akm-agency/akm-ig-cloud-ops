@@ -1,0 +1,123 @@
+{
+  "time": "2026-12-05T01:45:15+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 6,
+      "follow": 6,
+      "fit": 8
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 3, as it provides a clear, specific, and verifiable narrative about the fundraiser that directly addresses the user's request for the locker-room joke's outcome.",
+    "worst": "Slide 1, as it uses a generic image of a player celebrating that does not specifically depict the 'locker-room identity' or the dog mask context mentioned in the text.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.1.0",
+        "reason": "Confirms Lane Johnson wore a dog mask following the win over the Falcons.",
+        "url": "https://www.philadelphiaeagles.com/news/these-underdogs-rise-up-in-brotherhood-to-send-the-falcons-packing-20250632",
+        "quote": "Tackle Lane Johnson embraced the sentiment so much that he paraded around the field wearing a dog mask following the 15-10 win over the Falcons."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.1.1",
+        "reason": "Confirms the team's focus on execution and winning as the core identity.",
+        "url": "https://www.philadelphiaeagles.com/news/these-underdogs-rise-up-in-brotherhood-to-send-the-falcons-packing-20250632",
+        "quote": "\"As long as we go out there and execute like we did today, come out with a win, that's all that matters.\""
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.0",
+        "reason": "Confirms Chris Long joined Lane Johnson in wearing the masks.",
+        "url": "https://www.thefundsdp.org/news/2018/01/eagles-johnson-selling-home-dogs-gonna-eat-shirts-proceeds-go-to-philly-schools/",
+        "quote": "Johnson, 27, and teammate Chris Long made a statement after Saturday’s game by walking off the field wearing rubber German Shepherd masks."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.3.0",
+        "reason": "Confirms the sale of 3,000 shirts in 24 hours.",
+        "url": "https://www.nfl.com/news/lane-johnson-s-underdog-t-shirt-sales-raises-over-50k-0ap3000000907635",
+        "quote": "Over 3,000 shirts sold in 24 hours! #EaglesNation you are the best - let's keep it going! #ForTheKids #LJ65 #Underdogs https://t.co/KZ4qfWhBTG"
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.0.0",
+        "reason": "Confirms fans were allowed to bring masks to the stadium under specific conditions.",
+        "url": "https://www.thefundsdp.org/news/2018/01/eagles-johnson-selling-home-dogs-gonna-eat-shirts-proceeds-go-to-philly-schools/",
+        "quote": "Since Saturday, similar masks have sold out on Amazon, and the Eagles have announced they will allow fans to wear the masks during Sunday’s game, as long as they take them off before walking through security."
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "5.2.0",
+        "reason": "Confirms Coach Pederson's statement about moving on from the masks.",
+        "url": "https://www.philadelphiaeagles.com/news/doug-pederson-time-to-rip-off-the-dog-masks",
+        "quote": "On Tuesday, head coach Doug Pederson said it's time to toss the dog masks aside and embrace the challenge ahead as the Eagles look to get back to the mountaintop in 2018."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "title": "Lane Johnson's 'home dogs' T-shirt, dog masks raise $100K for Philadelphia  schools",
+      "url": "https://www.inquirer.com/resizer/v2/FOGYZKSWARHF5DT2YKTPXBPLLQ.jpg?auth=9c0c9b2e0db149b4284c12c760642ba9a9c76848e4102de8ff29d9ea496cabd1&width=760&height=507&smart=true",
+      "page": "https://www.inquirer.com/philly/sports/eagles/lane-johnson-dog-mask-shirt-schools-philadelphia-eagles-20180119.html",
+      "id": "0-0"
+    },
+    {
+      "id": "1-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/eagles/f4exn0tjjzqhxi8up9yk.jpg",
+      "title": "CB Jalen Mills",
+      "page": "https://www.philadelphiaeagles.com/news/these-underdogs-rise-up-in-brotherhood-to-send-the-falcons-packing-20250632"
+    },
+    {
+      "id": "2-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/eagles/bpsdelmppmzl3mlxapmx.jpg",
+      "title": "DE Chris Long",
+      "page": "https://www.philadelphiaeagles.com/news/these-underdogs-rise-up-in-brotherhood-to-send-the-falcons-packing-20250632"
+    },
+    {
+      "id": "3-0",
+      "url": "https://www.thefundsdp.org/wp-content/uploads/2022/06/homedogtee.png",
+      "title": "PHILADELPHIA (WTXF) – Philadelphia Eagles All-Pro right tackle Lane Johnson is fully embracing the team’s underdog status heading into Sunday’s NFC Championship game against the Minnesota Vikings, by selling “Home Dogs Gonna Eat” t-shirts. Johnson, 27, and teammate Chris Long made a statement after Saturday’s game by walking off the field wearing rubber German Shepherd masks. The masks mocked the team’s underdog stat",
+      "page": "https://www.thefundsdp.org/news/2018/01/eagles-johnson-selling-home-dogs-gonna-eat-shirts-proceeds-go-to-philly-schools/"
+    },
+    {
+      "id": "4-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/eagles/xwcdmvsd7a1ylmzk0zxq.jpg",
+      "title": "\"Underdog masks\" making an appearance at the tailgates",
+      "page": "https://www.philadelphiaeagles.com/photos/vikings-vs-eagles-january-21-20278417"
+    },
+    {
+      "id": "5-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/eagles/iascjbzwvnspod0zgdhr.jpg",
+      "title": "Head Coach Doug Pederson",
+      "page": "https://www.philadelphiaeagles.com/photos/vikings-vs-eagles-january-21-20278417"
+    }
+  ],
+  "text": [
+    "The No. 1 seed Eagles were called underdogs, so Lane Johnson wore a dog mask to mock the narrative.",
+    "After a 15-10 win, the team embraced the joke as a locker-room identity.",
+    "Chris Long joined the act, wearing a German shepherd mask to walk off the field.",
+    "Johnson sold 3,000 shirts in 24 hours to raise money for the School District of Philadelphia.",
+    "Fans brought the masks to the stadium to show support for the team's run.",
+    "Coach Doug Pederson later told the team it was time to toss the masks aside."
+  ],
+  "caption": "Lane Johnson and Chris Long turned a locker-room joke into a fundraiser for the School District of Philadelphia. Fans purchased 3,000 shirts in 24 hours to support the cause. In June, Coach Doug Pederson suggested it was time to move on."
+}

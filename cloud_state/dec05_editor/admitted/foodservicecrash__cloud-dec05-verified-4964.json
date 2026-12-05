@@ -1,0 +1,32 @@
+{
+  "account": "foodservicecrash",
+  "slug": "cloud-dec05-verified-4964",
+  "content_sha256": "e62d3c210e61f9b429f6f55bbb2bca32979241add0db12695440e3eb21c6b2e6",
+  "caption_sha256": "45960d53381f962be1c237ac7a869d04be9ca72d6e4b807401d00e28f01ad1fd",
+  "slide_sha256": [
+    "f8ee5cf58ac7b0d08511bcd9a47dcc418b365ccf53aaca71691567ba2506bcc0",
+    "7267d3f9c108bb3fa9459815f1ca0abdc16ae4b68260a05317e23e22fdbe98f2",
+    "9f6a1ab436ac0595f197ac2e00cb2a6d1e2f1917fdbf3f2fc4420486fd9c2054",
+    "1db1559186f3630f955eb9021b766d2a04aaa40eef23488839ae3ef8e26e82ab",
+    "d139ee954c3393e05074c4f59edde7e17bbb050139f73bc7afea3fbcefca4912",
+    "84d63ecbc20b9a411fddc5c5ac0ca8f1c14e6c41616862530f1a0de9b5733ea9"
+  ],
+  "score": 7.5,
+  "parts": {
+    "stop": 8,
+    "spread": 7,
+    "follow": 7,
+    "fit": 9
+  },
+  "sources": [
+    "https://www.coca-colacompany.com/about-us/history/the-infamous-1985-launch-of-new-coke",
+    "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever",
+    "https://www.cbsnews.com/news/30-years-ago-today-coca-cola-new-coke-failure/"
+  ],
+  "critic_model": "gemini-3.1-flash-lite",
+  "fact_model": "gemini-3.1-flash-lite",
+  "fact_verified": true,
+  "qualified_at": "2026-12-05T01:44:34+00:00",
+  "edition": "2026-12-05",
+  "approval_status": "required"
+}

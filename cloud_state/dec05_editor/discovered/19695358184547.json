@@ -1,0 +1,298 @@
+{
+  "id": 19695358184547,
+  "account": "cookskillchief",
+  "channel": {
+    "display_name": "cookskillchief",
+    "floor": 7,
+    "face": {
+      "origin": "Pro cooking: a chef's kitchen, with its skills, tricks and techniques, told as secrets and myths rather than recipes.",
+      "promise": "A skeptical pro chef puts kitchen myths, forbidden ingredient lore and chef-only secrets on trial, so you learn what really happens in a pro kitchen and which food claims to stop believing.",
+      "who": "Broad English-speaking adults (likely US), 172K followers. Age, gender and geography unknown. They react to myth-busting and 'you've been lied to' claims, not to cooking instruction.",
+      "never": [
+        "Step-by-step recipes or 'how to cook X' tutorials (they ran ×0.2–0.3)",
+        "Practical tips, checklists, red-flag lists, safety PSAs or self-tests",
+        "Earnest nutrition lectures with no roast or twist",
+        "Cozy potion or Pinterest drink posts and herb pairing guides",
+        "Personality quizzes with no food claim to argue with",
+        "Future-year timelines, Bible trivia or body facts unrelated to food and cooking",
+        "Covers with long text, soft generic stock food, or no claim or number",
+        "A preachy or wellness-guru tone (that is @chiefchefskills' territory)"
+      ],
+      "pillars": [
+        {
+          "name": "Chef's Kitchen Secrets & Taboos (pro techniques told as bold claims with a twist)",
+          "share": 0.3,
+          "origin": true,
+          "mechanic": "converter",
+          "examples": [
+            "Why pro kitchens never wash mushrooms, and the science that says the chefs are right",
+            "The 1 pinch of salt timing that separates a line cook from a home cook",
+            "Restaurants salt your pasta water 10x more than you do. Here's the chemistry excuse"
+          ]
+        },
+        {
+          "name": "Cooking Myths on Trial (pro skills vs folklore)",
+          "share": 0.2,
+          "origin": true,
+          "mechanic": "spreader",
+          "examples": [
+            "5 'searing seals in juices' claims, tried by a chef",
+            "'Wine kills all bacteria' and other kitchen lies, rated harmless to please stop",
+            "Does a wooden spoon over the pot stop boil-overs? Verdict"
+          ]
+        },
+        {
+          "name": "Viral Food Hacks on Trial",
+          "share": 0.25,
+          "origin": false,
+          "mechanic": "spreader",
+          "examples": [
+            "7 viral TikTok food 'cures', rated from 'harmless' to 'please stop'",
+            "Garlic instead of therapy? A chef's verdict",
+            "The 42-day beet detox: what it does to you"
+          ]
+        },
+        {
+          "name": "Dark & Ancient Kitchen Lore",
+          "share": 0.15,
+          "origin": false,
+          "mechanic": "converter",
+          "examples": [
+            "Wormwood: the herb once said to open a portal to the underworld",
+            "7,000-year-old olives, and the ingredients that outlived empires",
+            "The chemical betrayal hiding in your popcorn"
+          ]
+        },
+        {
+          "name": "Nutrition Plot Twists",
+          "share": 0.1,
+          "origin": false,
+          "mechanic": "spreader",
+          "examples": [
+            "Oranges vs broccoli: who really owns the vitamin C?",
+            "Pumpkin seeds vs spinach: the showdown",
+            "Foods that quietly beat the superfoods they're famous for"
+          ]
+        }
+      ]
+    },
+    "examples": {
+      "historical_examples": [
+        {
+          "url": "https://www.instagram.com/p/DgGWbG-DM5S/",
+          "caption_excerpt": "What if the secret to releasing bad energy has been hiding in your kitchen all along? In some spiritual traditions, garlic is more than a cooking ingredient. It's a symbol of protection, purification, and keeping unwanted influences away. One unusual folk ritual uses a single garlic clove ",
+          "reach": 7930,
+          "shares": 295,
+          "shares_per_1000": 37.2,
+          "follows": 30,
+          "follows_per_1000": 3.78
+        }
+      ],
+      "recent_tests": [
+        {
+          "headline": "WHAT SEARING REALLY DOES TO A STEAK",
+          "link": "https://www.instagram.com/p/DgbI5yFFJ-y/",
+          "reach": 1882,
+          "shares": 3,
+          "follows": 0,
+          "age_h": 62.1
+        }
+      ]
+    },
+    "playbook": "# Профиль @cookskillchief — 2026-11-04 (данных: 65 постов, метрика: лайки, уверенность: medium)\n\n**Позиционирование:** A tongue-in-cheek 'food myths on trial' feed for broad adults who scroll past viral food hacks and kitchen folklore. It roasts the claims, reveals surprising nutrition plot twists and digs into the strange or dark lore behind everyday ingredients, as a skeptical chef who has heard every 'doctors hate this' trick. It is not a practical healthy-eating or recipe page.\n\nСтраница растёт не на готовке, а на ироничном разборе вирусных пищевых хаков и мифов (хит ×35, ещё несколько ×5–8). Рецепты стабильно проваливаются (×0.2–0.3). Предлагаем позиционирование 'пищевые мифы под судом': скептичный шеф высмеивает лайфхаки, сравнивает продукты и раскапывает тёмные легенды ингредиентов. Это отделяет страницу от практичной wellness-подачи @chiefchefskills. Уверенность средняя: интим- и тёмные темы показывают сильный лифт, но на 5–6 постах, а данных об аудитории нет.\n\n**Аудитория:** Demographics are unknown because no insights were provided. From the data, the page pulls broad adults, likely US/English-speaking, who engage with viral health and food claims, ironic wellness humor and 'you've been lied to' nutrition comparisons. Gender, age and geography are unknown. The 172K followers likely came for a cooking-skills promise (bio), but engagement shows they react to myth and hack commentary, not to cooking instruction.  \n**Тон:** Skeptical, self-roasting, 'chef rolling his ey\n…\nives, honey and others that never spoil\n\n## Категории (данные)\n\n| категория | постов | медиана × | доля ≥3× |\n|---|---|---|---|\n| интим/отношения | 6 | 2.27 | 0.5 |\n| тёмное/тайны | 5 | 1.67 | 0.4 |\n| тело/здоровье | 24 | 1.33 | 0.25 |\n| прочее | 20 | 0.69 | 0.05 |\n| кино | 3 | 1.08 | 0.0 |\n| психология | 4 | 0.62 | 0.25 |\n| спорт/бои | 1 | 2.47 | 0.0 |\n| история | 2 | 0.6 | 0.0 |\n\n## Уроки конвейера (обновлено 12.11 11:50, learn.py — не править руками)\nСредняя оценка критика по форматам: {'hit': 6.2, 'own': 7.0, 'converter': 7.8, 'spreader': 9.0, 'origin': 6.4}; слабые места: [('follow', 4.1), ('fit', 5.2), ('save', 5.2)]; постов с реальными итогами: 0.\n\nДелать:\n- Обложка: крупное лицо с эмоцией/скепсисом + еда/объект, нижняя треть под текст; без текста на фото.\n- Число и обещание на обложке должны совпадать со слайдами и вердиктами: «6» = 6 кейсов, «BUSTED» = реальный вердикт.\n- Каждый слайд: картинка буквально под текст; нерелевантный сток/гравюру/размытый кадр заменять на еду, шефа или объект из строки.\n- Держать рубрику CHEF'S VERDICT: кейсы с вердикт-штампами TRUE / BUSTED / PLEASE STOP на слайдах.\n- Подпись: убрать «Subscribe… useful information every day», открыть шуткой-роастом/вердиктом, закрыть follow-hook «Follow for tomorrow's Case #».\n- Последний слайд/подпись: конкретный повод подписаться — анонс следующего Case # (протеиновые порошки, коллаген, pre-hops, detox juice).\n- Добавлять адресата пересылки: «Send this to…» конкретному типажу (отец с добавками, 12-jar guy, кто ест чеснок перед свиданием, кто заказывает дюжину устриц).\n\nНе делать:\n- Не публиковать hit без follow-hook: 2 hit-поста дали 0 подписок при visits_x 3.81 и 93.46, shares=0.\n- Не открывать подпись офф-брендовым «Subscribe… useful information every day» — это убивает юмор и повод подписаться.\n- Не оставлять непроверенные цифры/факты: 1000 сестерциев ≠ 3 года, «15,000 scientists», «500×», 39%, «no browning», room-temp rest.\n- Не давать опасные советы: сырой чеснок на кожу, стейк при комнатной температуре как food safety risk.\n- Не брать темы вне ниши кухни/шеф-мифов: Библия, здоровье/PSA, общие лайфхаки.\n- Не ставить обложку без лица/эмоции/еды: скан, пустой фон, гравюра или сток без связи с заголовком.\n- Не оставлять слайды с картинками не по тексту: проверять каждый кадр против строки.\n\nФорматы: Усиливать spreader и converter (avg_score 9.0 и 7.8), но всегда добавлять follow-hook; hit (6.2) не масштабировать без него — 2 hit-поста дали 0 подписок.\nОбложки: Обложка: крупное лицо с эмоцией/скепсисом + еда/объект, число/угроза в тексте, нижняя треть пустая; без текста на фото.\n",
+    "formula": {
+      "engines": [
+        "insider_named",
+        "debate"
+      ],
+      "voice": "line cook spilling kitchen secrets",
+      "do": [
+        "v0045: FAMILIAR + FORBIDDEN - 5-7 names this audience knows + one forbidden/hidden/ranked verdict (banned, killed, never, closed, tier list)",
+        "chef insider lists — what chefs refuse to eat/order (6 THINGS CHEFS SWEAR THEY NEVER EAT x1.77, x4 at 18 h)",
+        "named food origin twists (THE FIRST CAFÉ WASN'T EUROPEAN x0.88 at 18 h)"
+      ],
+      "dont": [
+        "v0045: \"you/your\" explainers, self-tests, \"which one are you\", relationship advice, plain named facts with no verdict, obscure names",
+        "the '… ON TRIAL' claims format — pumpkin seeds 0 likes, superfoods x0.11, youth foods x0.12, pantry staples x0.2: never again"
+      ],
+      "evidence": [
+        "6 THINGS CHEFS SWEAR THEY NEVER EAT x4.0 (18 h)",
+        "5 PUMPKIN SEED CLAIMS ON TRIAL x0",
+        "7 'YOUTH' FOODS ON TRIAL x0.12",
+        "v0045 (140 posts, 19.11): 6 THINGS CHEFS SWEAR THEY NEVER EAT x4.37; THE FIRST CAFÉ WASN'T EUROPEAN x0.86; 6 DISHES CHEFS BRIGHTEN WITH ACID x0.22; 5 PUMPKIN SEED CLAIMS ON TRIAL x0.00"
+      ]
+    }
+  },
+  "topic": "Mastering the fudgy cookie texture by swapping creamed butter for melted butter",
+  "primary_domains": [
+    "kingarthurbaking.com"
+  ],
+  "archive_page": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter",
+  "release_priority": true,
+  "rows": [
+    {
+      "query": "Buckwheat chocolate chip cookies",
+      "photos": [
+        {
+          "url": "https://www.kingarthurbaking.com/sites/default/files/styles/featured_image_sm/public/2022-03/Buckwheat-Chocolate-Chip-Cookies_Hero_0269_0.jpg?itok=D8UZZQi4",
+          "page": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter",
+          "title": "Buckwheat chocolate chip cookies"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter",
+          "title": "The secret to fudgier cookies? It's all about the butter.",
+          "snippet": "Chocolate Chocolate Chip Cookies: While this recipe calls for using softened butter, it's a prime example of a cookie that could be adapted to be made with melted butter. Doing so will lean into the brownie qualities of the cookie and make the centers even fudgier. Just make sure to bake off a test cookie to make sure the dough doesn't need to be chilled first. If the test cookie spreads too much, chilling the dough for one hour will do the trick.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter",
+          "title": "The secret to fudgier cookies? It's all about the butter.",
+          "snippet": "Melted butter is best suited for drop doughs such as chocolate chip, peanut butter, and sugar cookies, as well as most cookie bars. You can usually adapt recipes that don't originally call for melted butter to use this technique if you're looking for an even fudgier texture.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter",
+          "title": "The secret to fudgier cookies? It's all about the butter.",
+          "snippet": "Rye Chocolate Chip Cookies: Any variation of chocolate chip cookies is prime for using melted butter. This version, made with nutty rye flour, is a great example of how melted butter can make the centers pleasantly gooey without being undercooked.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "query": "Oh, the possibilities of melted butter.",
+      "photos": [
+        {
+          "url": "https://www.kingarthurbaking.com/sites/default/files/styles/scaled_small/public/2022-03/Jenn%20Bakos_33A9657-340.jpg?itok=q2VjPFry",
+          "page": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter",
+          "title": "Oh, the possibilities of melted butter."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter",
+          "title": "The secret to fudgier cookies? It's all about the butter.",
+          "snippet": "Chocolate Chocolate Chip Cookies: While this recipe calls for using softened butter, it's a prime example of a cookie that could be adapted to be made with melted butter. Doing so will lean into the brownie qualities of the cookie and make the centers even fudgier. Just make sure to bake off a test cookie to make sure the dough doesn't need to be chilled first. If the test cookie spreads too much, chilling the dough for one hour will do the trick.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter",
+          "title": "The secret to fudgier cookies? It's all about the butter.",
+          "snippet": "Rye Chocolate Chip Cookies: Any variation of chocolate chip cookies is prime for using melted butter. This version, made with nutty rye flour, is a great example of how melted butter can make the centers pleasantly gooey without being undercooked.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter",
+          "title": "The secret to fudgier cookies? It's all about the butter.",
+          "snippet": "I’ve always been a fan of cookies that are rich and fudgy in the center, so the idea of forgoing the creaming process made sense to me. About halfway through writing Cookies, I started using melted butter instead of creaming it. By switching up the technique, I omitted all the extra air that gets incorporated into the dough during creaming, and as a result, the cookies made with melted butter were significantly chewier and fudgier than those made with creamed butter.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "query": "Using melted butter in a nostalgic chocolate chip cookie recipe is an excellent decision.",
+      "photos": [
+        {
+          "url": "https://www.kingarthurbaking.com/sites/default/files/styles/scaled_small/public/2022-03/_33A9777-460.jpg?itok=MqXkSIVi",
+          "page": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter",
+          "title": "Using melted butter in a nostalgic chocolate chip cookie recipe is an excellent decision."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter",
+          "title": "The secret to fudgier cookies? It's all about the butter.",
+          "snippet": "Using melted butter in a nostalgic chocolate chip cookie recipe is an excellent decision.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter",
+          "title": "The secret to fudgier cookies? It's all about the butter.",
+          "snippet": "Chocolate Chocolate Chip Cookies: While this recipe calls for using softened butter, it's a prime example of a cookie that could be adapted to be made with melted butter. Doing so will lean into the brownie qualities of the cookie and make the centers even fudgier. Just make sure to bake off a test cookie to make sure the dough doesn't need to be chilled first. If the test cookie spreads too much, chilling the dough for one hour will do the trick.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter",
+          "title": "The secret to fudgier cookies? It's all about the butter.",
+          "snippet": "Melted butter is best suited for drop doughs such as chocolate chip, peanut butter, and sugar cookies, as well as most cookie bars. You can usually adapt recipes that don't originally call for melted butter to use this technique if you're looking for an even fudgier texture.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter",
+          "title": "The secret to fudgier cookies? It's all about the butter.",
+          "snippet": "To do so, use the same amount of butter called for in the recipe and melt it until just liquified but not browned. Combine that with your sugar and proceed with the recipe as written. (One bonus: Melted butter is a lot easier to mix into sugar by hand.) Because melted butter is warmer, the dough might require an hour or two of chilling in the fridge to prevent the cookies from spreading too much in the oven. (I always recommend baking off one test cookie in the oven before committing to baking the whole batch, especially when tweaking recipes for the first time.)",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "query": "These Rye Chocolate Chip Cookies have an extra-soft texture from a combo of melted butter and rye flour.",
+      "photos": [
+        {
+          "url": "https://www.kingarthurbaking.com/sites/default/files/styles/scaled_small/public/2020-02/rye-chocolate-chip-cookies.jpg?itok=UZz5pVhW",
+          "page": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter",
+          "title": "These Rye Chocolate Chip Cookies have an extra-soft texture from a combo of melted butter and rye flour."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter",
+          "title": "The secret to fudgier cookies? It's all about the butter.",
+          "snippet": "These Rye Chocolate Chip Cookies have an extra-soft texture from a combo of melted butter and rye flour.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter",
+          "title": "The secret to fudgier cookies? It's all about the butter.",
+          "snippet": "Think of it this way: Brownies and blondies both have an amazing dense texture — not raw or undercooked in the center, but legitimately fudgy. These treats are almost always made with melted butter, omitting that extra rise that comes from creamed butter. Using melted butter in cookies helps you achieve a similar fudgy-yet-cooked texture and prevents any unwanted cakiness.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter",
+          "title": "The secret to fudgier cookies? It's all about the butter.",
+          "snippet": "Melted butter is best suited for drop doughs such as chocolate chip, peanut butter, and sugar cookies, as well as most cookie bars. You can usually adapt recipes that don't originally call for melted butter to use this technique if you're looking for an even fudgier texture.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter",
+          "title": "The secret to fudgier cookies? It's all about the butter.",
+          "snippet": "Rye Chocolate Chip Cookies: Any variation of chocolate chip cookies is prime for using melted butter. This version, made with nutty rye flour, is a great example of how melted butter can make the centers pleasantly gooey without being undercooked.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "query": "Scooping cookies with a cookie scoop",
+      "photos": [
+        {
+          "url": "https://www.kingarthurbaking.com/sites/default/files/styles/kaf_thumbnail/public/2025-09/cookie-scoops.jpg?itok=qQF1PZvl",
+          "page": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter",
+          "title": "Scooping cookies with a cookie scoop"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter",
+          "title": "The secret to fudgier cookies? It's all about the butter.",
+          "snippet": "Chocolate Chocolate Chip Cookies: While this recipe calls for using softened butter, it's a prime example of a cookie that could be adapted to be made with melted butter. Doing so will lean into the brownie qualities of the cookie and make the centers even fudgier. Just make sure to bake off a test cookie to make sure the dough doesn't need to be chilled first. If the test cookie spreads too much, chilling the dough for one hour will do the trick.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter",
+          "title": "The secret to fudgier cookies? It's all about the butter.",
+          "snippet": "Melted butter is best suited for drop doughs such as chocolate chip, peanut butter, and sugar cookies, as well as most cookie bars. You can usually adapt recipes that don't originally call for melted butter to use this technique if you're looking for an even fudgier texture.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter",
+          "title": "The secret to fudgier cookies? It's all about the butter.",
+          "snippet": "To do so, use the same amount of butter called for in the recipe and melt it until just liquified but not browned. Combine that with your sugar and proceed with the recipe as written. (One bonus: Melted butter is a lot easier to mix into sugar by hand.) Because melted butter is warmer, the dough might require an hour or two of chilling in the fridge to prevent the cookies from spreading too much in the oven. (I always recommend baking off one test cookie in the oven before committing to baking the whole batch, especially when tweaking recipes for the first time.)",
+          "contiguous_archive_passage": true
+        }
+      ]
+    }
+  ],
+  "recipient": "A fellow fan who will recognize the pictured detail that changes the story.",
+  "direction": "Tell exactly one photographed story. Use only these primary captions and contiguous passages. Do not identify a generic photo as an event. Open on the pictured surprise, finish on the observed result. No procedural instructions or health advice. Named subject: chocolate chip cookies melted butter creamed butter test photographs"
+}
