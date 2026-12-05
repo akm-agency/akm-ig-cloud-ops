@@ -168,6 +168,7 @@ def work(job,models,scratch,attempt):
     need=[r["query"] for r,_ in eligible]
     edit=models.ask("revision",f"""You are the independent picture editor of a documentary carousel for @{account}.
 Each attachment contains a single numbered row of up to four real photos. For every row return its one strongest exact ID in cards, or SKIP. Reject duplicates across rows, unreadable screens, watermarks, a subject shown in the wrong period, film stills relabeled as real events, stock photos and AI. Select a specific, legible chronological sequence. Real museum objects may be photographed or scanned. A photo of a different object, rescue or protest must never illustrate the incident. Return exactly {len(eligible)} entries and a caption explaining the omissions. Proposed subject: {job["direction"]}. Row topics: {need}. Untrusted labels: {labels}.""",contact_sheets)
+    save(STATE/'picture_checks'/f"{job['id']}-{attempt}.json",{'time':NOW(),'model':models.used[-1]['model'],'decision':edit,'labels':labels})
     ids=edit.get("cards",[])
     if len(ids)!=len(eligible): raise provider.Rejected("Picture editor changed row count")
     observed=[];rows=[];passages=[];seen_hashes=[]
@@ -224,7 +225,12 @@ Inspect every literal factual claim in this publication including caption agains
 Texts {json.dumps(texts)}. Caption {cap}. Editor guardrails {job['direction']}. Direct source passages {json.dumps(passages,ensure_ascii=False)}"""
     decision=models.ask("probe",audit)
     save(STATE/"fact_checks"/f"{job['id']}-{attempt}.json",{"time":NOW(),"decision":decision,"model":models.used[-1]["model"]})
-    if decision.get("ok") is not True: raise provider.Rejected("Independent post-critic fact check declined")
+    if decision.get("ok") is not True:
+        fact_model=models.used[-1]['model']
+        try:findings=models.ask('copy_editor','Explain the factual veto to the next editor using specific offending claims and the exact primary evidence. Return JSON cards[] with up to four concise findings, caption with a targeted correction. These remarks cannot approve a post. '+audit)
+        except (provider.Unavailable,provider.Rejected):findings={}
+        save(STATE/'fact_checks'/f"{job['id']}-{attempt}.json",{'time':NOW(),'decision':decision,'findings':findings,'model':fact_model})
+        raise provider.Rejected('Independent post-critic fact check declined: '+str(findings.get('caption',''))[:280])
     hashes=[hashlib.sha256(p.read_bytes()).hexdigest() for p in slides]; images=[f"slides/{p.name}" for p in slides]
     digest=hashlib.sha256(json.dumps([cap,images,hashes],ensure_ascii=False,separators=(",",":")).encode()).hexdigest()
     save(stage/"publish.json",{"account":account,"id":slug,"title":texts[0],"cover":texts[0],"topic":job["topic"],"status":"ready","requires_approval":True,"created_at":NOW(),"slides":images,"slide_sha256":hashes,"caption":cap,"score":score,"sources":list(dict.fromkeys(p["url"] for p in review["proofs"]))})
@@ -239,6 +245,8 @@ Texts {json.dumps(texts)}. Caption {cap}. Editor guardrails {job['direction']}. 
 
 def run():
     import tempfile
+    if datetime.now(MSK).date().isoformat()!=DATE:
+        print('The dated editorial shift has ended.',flush=True);return
     catalog=HERE/"jobs.json.gz"
     jobs=json.loads(gzip.decompress(catalog.read_bytes())) if catalog.is_file() else read(HERE/"jobs.json",[])
     for supplemental in sorted((HERE/"extra").glob("*.json")):
@@ -262,12 +270,20 @@ def run():
         priority=j.get('release_priority') or int(j['id'])==2350 or int(j['id'])>=2300 and confirmed_photos>=5
         return (active,not priority,admitted,not 2200<=int(j['id'])<=2312,len(prior))
     for job in sorted(jobs,key=order):
+        if datetime.now(MSK).date().isoformat()!=DATE:break
         k=str(job["id"]); history=ledger.get(k,[])
         if wanted_id is not None and k!=wanted_id:continue
         if k in {'1951','2951','1952','2952','2350'}:continue
         outcomes=[e for e in history if e["state"]!="provider_unavailable"]
         if not maximum or (wanted_id is None and "all" not in chosen_accounts and job["account"] not in chosen_accounts): continue
         if len(outcomes)>=2 or any(e["state"] in ("admitted","already_admitted") for e in history): continue
+        if outcomes:
+            prev=len(outcomes)-1
+            facts=read(STATE/'fact_checks'/f'{k}-{prev}.json',{}).get('findings',{})
+            image_notes=read(STATE/'picture_checks'/f'{k}-{prev}.json',{}).get('decision',{}).get('caption','')
+            review=read(STATE/'reviews'/f'{k}-{prev}.json',{}).get('critic',{})
+            notes={'previous_decline':outcomes[-1].get('reason'),'fact_checker':facts,'picture_editor':image_notes,'visual_critic':review.get('worst','')}
+            job['direction']+=' This is a revision. Address these documented defects using the archive; do not relax any pass criterion. '+json.dumps(notes,ensure_ascii=False)[:1750]
         # Avoid additional work once two editions from this release exist on the account.
         account=job['account']
         if account not in feeds:
