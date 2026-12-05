@@ -8,6 +8,48 @@
 
 ## Ожидают решения
 
+### @americanfootballfights · giving the opponent two points on purpose can actually win you the game.
+
+Исходный балл критика **7.5** · балл очереди **7.5** · API
+
+[Обложка](../cloud_state/posts/americanfootballfights/cloud-dec05-verified-1951/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/americanfootballfights/cloud-dec05-verified-1951/slides/01.jpg) · [2](../cloud_state/posts/americanfootballfights/cloud-dec05-verified-1951/slides/02.jpg) · [3](../cloud_state/posts/americanfootballfights/cloud-dec05-verified-1951/slides/03.jpg) · [4](../cloud_state/posts/americanfootballfights/cloud-dec05-verified-1951/slides/04.jpg) · [5](../cloud_state/posts/americanfootballfights/cloud-dec05-verified-1951/slides/05.jpg) · [6](../cloud_state/posts/americanfootballfights/cloud-dec05-verified-1951/slides/06.jpg)
+
+**Подпись**
+
+    Strategic gambles and creative plays have defined gridiron history. From intentional safeties to tractor-cleared field goals, these moments show how unconventional decisions can shift the outcome of a game.
+
+**Код версии для формы решения**
+
+    americanfootballfights__cloud-dec05-verified-1951@03333deaa912e675b9e2dc616ec606f53c0f234d3f5edc059b3ea9bc33b60549.f6ebb21a32683e69b3c7eac8
+
+### @basketballmomentsus · the ten-foot hoop height was not a choice, but the height of the gym balcony rail where the first peach baskets were nailed.
+
+Исходный балл критика **8.5** · балл очереди **8.5** · API
+
+[Обложка](../cloud_state/posts/basketballmomentsus/cloud-dec05-verified-1953/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/basketballmomentsus/cloud-dec05-verified-1953/slides/01.jpg) · [2](../cloud_state/posts/basketballmomentsus/cloud-dec05-verified-1953/slides/02.jpg) · [3](../cloud_state/posts/basketballmomentsus/cloud-dec05-verified-1953/slides/03.jpg) · [4](../cloud_state/posts/basketballmomentsus/cloud-dec05-verified-1953/slides/04.jpg) · [5](../cloud_state/posts/basketballmomentsus/cloud-dec05-verified-1953/slides/05.jpg) · [6](../cloud_state/posts/basketballmomentsus/cloud-dec05-verified-1953/slides/06.jpg)
+
+**Подпись**
+
+    The ten-foot hoop height originated from the gymnasium balcony rail where peach baskets were first mounted. Early play required manual retrieval of the ball from the basket. These rules were later shared globally via a college magazine.
+
+**Код версии для формы решения**
+
+    basketballmomentsus__cloud-dec05-verified-1953@87da2364cac0988d31df2c4c9f53e3b6734a6db07d9dc30776e3283b12e86f83.27e0054659593c5972be73b1
+
+### @basketballmomentsus · the chase-down block that defined a game seven.
+
+Исходный балл критика **7.5** · балл очереди **7.5** · API
+
+[Обложка](../cloud_state/posts/basketballmomentsus/cloud-dec05-verified-1954/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/basketballmomentsus/cloud-dec05-verified-1954/slides/01.jpg) · [2](../cloud_state/posts/basketballmomentsus/cloud-dec05-verified-1954/slides/02.jpg) · [3](../cloud_state/posts/basketballmomentsus/cloud-dec05-verified-1954/slides/03.jpg) · [4](../cloud_state/posts/basketballmomentsus/cloud-dec05-verified-1954/slides/04.jpg) · [5](../cloud_state/posts/basketballmomentsus/cloud-dec05-verified-1954/slides/05.jpg) · [6](../cloud_state/posts/basketballmomentsus/cloud-dec05-verified-1954/slides/06.jpg)
+
+**Подпись**
+
+    LeBron James and Kyrie Irving each scored 41 points to keep the Cavaliers alive after trailing 3-1 in the 2016 Finals. Following a Game 6 victory, the team secured the title in Game 7, becoming the first to erase a 3-1 deficit in Finals history.
+
+**Код версии для формы решения**
+
+    basketballmomentsus__cloud-dec05-verified-1954@a21f98acd1e32ccfa443a0f484352fc650a75096b74ad4e2afd59f31d445303b.35cc2c34d80ded169a7518ed
+
 ### @chiefchefskills · SOME EVERYDAY BREAKFASTS SPIKE BLOOD SUGAR QUICKLY.
 
 Исходный балл критика **8.8** · балл очереди **8.8** · ручная публикация
@@ -192,24 +234,6 @@
 
 ## Одобрены
 
-### @privatehoroscope · ZODIAC SIGNS AS YOUR UNHINGED COFFEE ORDER
+Пока пусто.
 
-Исходный балл критика **9.1** · балл очереди **9.1** · API · 2026-12-05 03:05 МСК
-
-[Обложка](../cloud_state/posts/privatehoroscope/cloud-stock-d16723ad8f14f3a7bc76/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/privatehoroscope/cloud-stock-d16723ad8f14f3a7bc76/slides/01.jpg) · [2](../cloud_state/posts/privatehoroscope/cloud-stock-d16723ad8f14f3a7bc76/slides/02.jpg) · [3](../cloud_state/posts/privatehoroscope/cloud-stock-d16723ad8f14f3a7bc76/slides/03.jpg) · [4](../cloud_state/posts/privatehoroscope/cloud-stock-d16723ad8f14f3a7bc76/slides/04.jpg) · [5](../cloud_state/posts/privatehoroscope/cloud-stock-d16723ad8f14f3a7bc76/slides/05.jpg) · [6](../cloud_state/posts/privatehoroscope/cloud-stock-d16723ad8f14f3a7bc76/slides/06.jpg) · [7](../cloud_state/posts/privatehoroscope/cloud-stock-d16723ad8f14f3a7bc76/slides/07.jpg) · [8](../cloud_state/posts/privatehoroscope/cloud-stock-d16723ad8f14f3a7bc76/slides/08.jpg)
-
-**Подпись**
-
-    Tag your favorite caffeinated menace in the comments.
-    
-    Some signs are trying to function on pure spite and ice, while others treat a simple morning latte like an emotional trial.
-    
-    Which order matches your current survival strategy?
-    
-    Follow → @privatehoroscope
-
-**Код версии для формы решения**
-
-    privatehoroscope__cloud-stock-d16723ad8f14f3a7bc76@2d7a6df798da61198f1af7cddc8cfdfd62f61cebb07374e090cac4af8737bd88.cd51975bde5538f786ab4975
-
-<!-- posts-tree 76140afa982a6ecee8044fbeed758f01be62b56f -->
+<!-- posts-tree 1e99a7a789144893a36977616aad42012b063bd6 -->
