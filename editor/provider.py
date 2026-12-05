@@ -76,6 +76,12 @@ def schema(stage, image_count=0):
         return {"type":"OBJECT","properties":fields,"required":list(fields)}
     def array(item, **bounds):
         return {"type":"ARRAY","items":item,**bounds}
+    if stage == "claim_audit":
+        boolean={"type":"BOOLEAN"}
+        claim=obj(claim=string,url=string,quote=string,ok=boolean)
+        number=obj(literal=string,claimed_role=string,source_role=string,role_agrees=boolean)
+        segment=obj(index={"type":"INTEGER"},ok=boolean,claims=array(claim),numbers=array(number))
+        return obj(ok=boolean,segments=array(segment))
     if stage == "research_editor":
         return obj(pitches=array(obj(query=string,image_query=string,tension=string,payoff=string,cover_photo=string),minItems=2,maxItems=2))
     if stage == "photo_search":
