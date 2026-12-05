@@ -1,0 +1,148 @@
+{
+  "spec": {
+    "topic": "What a janitor’s peach baskets did to the height of the hoop",
+    "title": "the ten-foot hoop height was not a choice, but the height of the gym balcony rail where the first peach baskets were nailed.",
+    "cards": [
+      {
+        "text": "the ten-foot hoop height was not a choice, but the height of the gym balcony rail where the first peach baskets were nailed."
+      },
+      {
+        "text": "early games required a man stationed on the balcony to retrieve the ball from the basket after every successful shot."
+      },
+      {
+        "text": "the original thirteen rules were typed to keep players from tackling each other, as they did in football and rugby."
+      },
+      {
+        "text": "dribbling was not part of the original rules, and the bottoms of the peach baskets remained intact for the first few years."
+      },
+      {
+        "text": "the game spread globally after the rules were printed in a college magazine and mailed to YMCAs around the country."
+      }
+    ],
+    "caption": "The ten-foot hoop height originated from the gymnasium balcony rail where peach baskets were first mounted. Early play required manual retrieval of the ball from the basket. These rules were later shared globally via a college magazine.",
+    "editorial_test": {
+      "recipient": "Teammates arguing why a regulation hoop is precisely ten feet.",
+      "payoff": "The ten-foot hoop height followed a gym balcony. Start with the tangible object, surprise a modern pickup player at every swipe, then end on how the rules traveled. The outdoor picture is an early example, not the first game.",
+      "primary_metric": "shares_per_1000"
+    }
+  },
+  "sources": [
+    {
+      "slide": 0,
+      "results": [
+        {
+          "url": "https://springfield.edu/about/birthplace-of-basketball",
+          "title": "springfield.edu",
+          "snippet": "Naismith approached the school janitor, hoping he could find two, 18-inch square boxes to use as goals. The janitor came back with two peach baskets instead. Naismith then nailed them to the lower rail of the gymnasium balcony, one at each end. The height of that lower balcony rail happened to be ten feet. A man was stationed at each end of the balcony to pick the ball from the basket and put it back into play. It wasn’t until a few years later that the bottoms of those peach baskets were cut to let the ball fall loose."
+        }
+      ]
+    },
+    {
+      "slide": 1,
+      "results": [
+        {
+          "url": "https://springfield.edu/about/birthplace-of-basketball",
+          "title": "springfield.edu",
+          "snippet": "Naismith approached the school janitor, hoping he could find two, 18-inch square boxes to use as goals. The janitor came back with two peach baskets instead. Naismith then nailed them to the lower rail of the gymnasium balcony, one at each end. The height of that lower balcony rail happened to be ten feet. A man was stationed at each end of the balcony to pick the ball from the basket and put it back into play. It wasn’t until a few years later that the bottoms of those peach baskets were cut to let the ball fall loose."
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "results": [
+        {
+          "url": "https://kuhistory.ku.edu/rules",
+          "title": "kuhistory.ku.edu",
+          "snippet": "In 1891, Dr. James Naismith was charged with creating a new game that would keep his class of 18 young men occupied during an especially bitter New England winter. He knew he would have to keep the group from tackling each other, as they did in football and rugby, and he would have to keep them from throwing or hitting the ball as hard as they could, as they did in baseball and cricket. He typed 13 rules that laid out a game that worked within the confines of a small gymnasium."
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "results": [
+        {
+          "url": "https://kuhistory.ku.edu/rules",
+          "title": "kuhistory.ku.edu",
+          "snippet": "It was made clear through these rules that the game would not be played with clenched fist, nor would harming an opponent be tolerated. There was no mention of dribbling, although it became a part of the game just a few years later. Many of the Original Rules remain a part of the spirit of the game today. And there is no other major sport in the world that boasts an initiating document like the Original Rules of \"Basket Ball.\""
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "results": [
+        {
+          "url": "https://springfield.edu/about/birthplace-of-basketball",
+          "title": "springfield.edu",
+          "snippet": "Word of the new game spread like wildfire. It was an instant success. A few weeks after the game was invented, students introduced the game at their own YMCAs. The rules were printed in a College magazine, which was mailed to YMCAs around the country. Because of the College’s well-represented international student body, the game of basketball was introduced to many foreign nations in a relatively short period of time. High schools and colleges began to introduce the new game, and by 1905, basketball was officially recognized as a permanent winter sport."
+        },
+        {
+          "url": "https://springfield.edu/about/birthplace-of-basketball",
+          "title": "Springfield College archive photograph",
+          "snippet": "Springfield College's Triangle magazine, where the first rules of the game were printed and shared around the world."
+        }
+      ]
+    }
+  ],
+  "models": [
+    {
+      "stage": "revision",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "critic",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "probe",
+      "model": "gemini-3.1-flash-lite"
+    }
+  ],
+  "photos": [
+    {
+      "id": "0-0",
+      "url": "https://springfield.edu/sites/default/files/styles/feature_smaller/public/2017-02/Dr_Naismith_with_peach_basket_0.jpg?h=03236d71&itok=e9PTue0L",
+      "title": "James Naismith holds up a peach basket and basketball during the games early years at Springfield College.",
+      "page": "https://springfield.edu/about/birthplace-of-basketball"
+    },
+    {
+      "id": "1-0",
+      "url": "https://springfield.edu/sites/default/files/styles/feature_smaller/public/2017-02/Early_outdoor_basketball_game.jpg?h=78f3ca2a&itok=_ZkZfxBj",
+      "title": "An early outdoor basketball game using a peach basket is played at Springfield College.",
+      "page": "https://springfield.edu/about/birthplace-of-basketball"
+    },
+    {
+      "title": "The 13 Original Rules of Basketball - QHF Sports",
+      "url": "https://qhfsports.com/wp-content/uploads/2022/01/Orig.rules-Page-1.png",
+      "page": "https://qhfsports.com/layout-design/the-13-original-rules-of-basketball/",
+      "id": "2-0"
+    },
+    {
+      "title": "The 13 Original Rules of Basketball - QHF Sports",
+      "url": "https://qhfsports.com/wp-content/uploads/2022/01/Orig.rules-Page-2.png",
+      "page": "https://qhfsports.com/layout-design/the-13-original-rules-of-basketball/",
+      "id": "3-0"
+    },
+    {
+      "id": "4-0",
+      "url": "https://springfield.edu/sites/default/files/styles/feature_smaller/public/2017-02/Basket_Ball_Rules_for_Basket_Ball_Page_1.jpg?h=4b17eaff&itok=u1hOAoBc",
+      "title": "Springfield College's Triangle magazine, where the first rules of the game were printed and shared around the world.",
+      "page": "https://springfield.edu/about/birthplace-of-basketball"
+    }
+  ],
+  "slide_sha256": [
+    "e91fd10c3895cd2887b69a0037aa49f10561edc95a46539128a3162930fb62a5",
+    "703ab1638166dd54a5dd159fa766fb42cd94abd7e61d596bf26a50aac450f75e",
+    "eb0a346867481cb2418e1b0182e83eb0b123308e1faeea8ee347cfc77268d2cd",
+    "6ff561c39d957a2444dbe0014ef5b8d1a583c5f87db30ff544b43d135a2c6fc3",
+    "43018c20920007b9b6ed2e3d75474b69d5a7b3b873fb81275b30544481281ec9",
+    "46f97e70874e3b4362c520becf9a58f1c2510e00ef55bd366978f152ae740230"
+  ],
+  "primary_domains": [
+    "springfield.edu",
+    "ku.edu"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "account": "basketballmomentsus",
+  "id": "cloud-dec05-verified-1953",
+  "title": "the ten-foot hoop height was not a choice, but the height of the gym balcony rail where the first peach baskets were nailed.",
+  "cover": "the ten-foot hoop height was not a choice, but the height of the gym balcony rail where the first peach baskets were nailed.",
+  "topic": "What a janitor’s peach baskets did to the height of the hoop",
+  "status": "ready",
+  "requires_approval": true,
+  "created_at": "2026-12-05T00:21:16+00:00",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg"
+  ],
+  "slide_sha256": [
+    "e91fd10c3895cd2887b69a0037aa49f10561edc95a46539128a3162930fb62a5",
+    "703ab1638166dd54a5dd159fa766fb42cd94abd7e61d596bf26a50aac450f75e",
+    "eb0a346867481cb2418e1b0182e83eb0b123308e1faeea8ee347cfc77268d2cd",
+    "6ff561c39d957a2444dbe0014ef5b8d1a583c5f87db30ff544b43d135a2c6fc3",
+    "43018c20920007b9b6ed2e3d75474b69d5a7b3b873fb81275b30544481281ec9",
+    "46f97e70874e3b4362c520becf9a58f1c2510e00ef55bd366978f152ae740230"
+  ],
+  "caption": "The ten-foot hoop height originated from the gymnasium balcony rail where peach baskets were first mounted. Early play required manual retrieval of the ball from the basket. These rules were later shared globally via a college magazine.",
+  "score": 8.5,
+  "sources": [
+    "https://springfield.edu/about/birthplace-of-basketball",
+    "https://kuhistory.ku.edu/rules"
+  ]
+}

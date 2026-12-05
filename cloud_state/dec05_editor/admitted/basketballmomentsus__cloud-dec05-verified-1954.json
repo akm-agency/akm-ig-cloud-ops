@@ -1,0 +1,31 @@
+{
+  "account": "basketballmomentsus",
+  "slug": "cloud-dec05-verified-1954",
+  "content_sha256": "1c0b7fa5a6383e503294318931d7effa871c1e8cccc8631e5338a38d8e93f5d8",
+  "caption_sha256": "40d779e5294abdc515c9219f32ab20ed6e418646871a470ec31302a51c74bc6f",
+  "slide_sha256": [
+    "54412b2bc4d571b397394c9cfaba69146e6ddbfdcde623b47d3cca5622ab57e1",
+    "44eb665502ee22518fe350cfea8af56c2f1bb5df62d4155ece1224699fa0fd76",
+    "160c95b0cd3cf9de59c9f077c99a9eca98f17cffdfa054c067da81c4b1ecafed",
+    "48cdbba308772c0a7353456d40141d594626b15a642e4a83081a26b2135a1203",
+    "333c89d97057d6b49c51c5c741dfc866fa61acda726cf1cc122b34707b0500cd",
+    "1a93275c5fb8eece923d9fd5708a7b457944d08d0749af858e2e45732f20ceb8"
+  ],
+  "score": 7.5,
+  "parts": {
+    "stop": 8,
+    "spread": 7,
+    "follow": 7,
+    "fit": 9
+  },
+  "sources": [
+    "https://www.nba.com/news/history-top-moments-cavaliers-erase-3-1-deficit-2016-finals",
+    "https://www.nba.com/news/history-top-moments-warriors-cavaliers-four-straight-finals"
+  ],
+  "critic_model": "gemini-3.1-flash-lite",
+  "fact_model": "gemini-3.1-flash-lite",
+  "fact_verified": true,
+  "qualified_at": "2026-12-05T00:21:34+00:00",
+  "edition": "2026-12-05",
+  "approval_status": "required"
+}

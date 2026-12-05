@@ -1,0 +1,108 @@
+{
+  "time": "2026-12-05T00:20:47+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 7,
+      "follow": 7,
+      "fit": 9
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 4, as it provides a highly specific and memorable historical anecdote about the 'Snow Plow' game that perfectly aligns with the niche interest in unconventional gridiron moments.",
+    "worst": "Slide 1, as the image is heavily blurred and generic, failing to provide the visual payoff expected for a 'double pass' highlight.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.3",
+        "reason": "Confirms the intentional safety was a strategic choice by Bill Belichick.",
+        "url": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments",
+        "quote": "Facing a fourth down from his own 1-yard line, Bill Belichick elected to take an intentional safety rather than punt from the back of the end zone."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.2",
+        "reason": "Confirms the double pass was the signature play used to overcome the deficit.",
+        "url": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments",
+        "quote": "The signature play was a double pass that featured wideout Julian Edelman completing a 51-yard TD pass to Danny Amendola."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.3",
+        "reason": "Confirms David Patten's unique feat of running, passing, and catching a touchdown in one game.",
+        "url": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments",
+        "quote": "Wide receiver David Patten stole the show, however, when he ran 29 yards for a touchdown, caught a 91-yard TD pass and threw a 60-yard TD pass to become the first player since Walter Payton in 1976 to accomplish such a feat."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.3",
+        "reason": "Confirms the onside kick recovery led to the game-winning touchdown within 30 seconds.",
+        "url": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments",
+        "quote": "The Patriots then recovered their first onside kick since 1995 and scored again 30 seconds later on a Brady-to-Danny Amendola pass with 31 seconds left for a miraculous 27-26 win."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.0.4",
+        "reason": "Confirms the use of a tractor to clear the field for the game-winning field goal.",
+        "url": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments",
+        "quote": "As John Smith prepared to attempt a 33-yard field goal, Head Coach Ron Meyer sent Mark Henderson onto the field on his John Deere tractor to clear a spot for the field goal try."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "id": "0-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/t_lazy/f_auto/patriots/r6et3bcrqsmalholrqd5.jpg",
+      "title": "54. Belichick's intentional safety pays dividends in comeback win in Denver",
+      "page": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments"
+    },
+    {
+      "id": "1-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/t_lazy/f_auto/patriots/dfcblbxgqvk7ynynmhxk.jpg",
+      "title": "21. Patriots overcome two 14-point deficits to win 2014 Divisional Playoff over Baltimore",
+      "page": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments"
+    },
+    {
+      "id": "2-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/t_lazy/f_auto/patriots/cikxyiddetspvtv66v1k.jpg",
+      "title": "45. David Patten becomes first player in 25 years to run for, pass for and catch a TD pass",
+      "page": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments"
+    },
+    {
+      "id": "3-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/t_lazy/f_auto/patriots/znpvqwyudp3hbdqdvlh9.jpg",
+      "title": "49. Pats score two TDs in 30 seconds in comeback win over Cleveland (Dec. 8, 2013)",
+      "page": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments"
+    },
+    {
+      "id": "4-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/t_lazy/f_auto/v1573865026/patriots/czepcrhr5urknhown0e1.jpg",
+      "title": "28. The Snow Plow",
+      "page": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments"
+    }
+  ],
+  "text": [
+    "giving the opponent two points on purpose can actually win you the game.",
+    "a double pass can erase a fourteen-point deficit.",
+    "one player can run, pass, and catch a touchdown in a single game.",
+    "recovering an onside kick can lead to two touchdowns in thirty seconds.",
+    "a tractor clearing the field for a field goal secured the only points."
+  ],
+  "caption": "Strategic gambles and creative plays have defined gridiron history. From intentional safeties to tractor-cleared field goals, these moments show how unconventional decisions can shift the outcome of a game."
+}

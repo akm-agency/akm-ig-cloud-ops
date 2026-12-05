@@ -1,0 +1,126 @@
+{
+  "time": "2026-12-05T00:20:58+00:00",
+  "critic": {
+    "parts": {
+      "stop": 4,
+      "spread": 3,
+      "follow": 3,
+      "fit": 2
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": false,
+      "niche_fit": false,
+      "safe": true
+    },
+    "blocking": [
+      "The content fails to deliver on the channel's core promise of 'football fights' and 'brutal hits', instead presenting a generic list of defensive highlights.",
+      "The narrative lacks the requested 'twist' or 'man-to-man talk', resulting in a weak, unengaging story that does not fit the niche."
+    ],
+    "best": "Slide 1, as it provides a specific, high-impact defensive play with a clear description of the action.",
+    "worst": "Slide 0, as it is a generic summary of a game rather than a specific, visceral 'fight' or 'brutal hit' moment promised by the channel.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.2",
+        "reason": "Confirms Ty Law intercepted Peyton Manning three times in the 2003 AFC Championship game.",
+        "url": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments",
+        "quote": "Colts in 2003 AFC Championship – Peyton Manning and the stampeding Colts were left prancing home after Ty Law intercepted one of history's most prolific passers three times in a 24-14 AFC Championship win at Gillette."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.2",
+        "reason": "Confirms Tedy Bruschi ripped the ball from Dominic Rhodes.",
+        "url": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments",
+        "quote": "Colts QB Peyton Manning completed a short pass to running back Dominic Rhodes at the Patriots 39-yard line, but Tedy Bruschi latched on to Rhodes and ripped the ball from his hands for a turnover."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.1",
+        "reason": "Confirms Otis Smith returned a fumble 47 yards to clinch the 1996 AFC Championship.",
+        "url": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments",
+        "quote": "Otis Smith's 47-yard fumble return clinches 1996 AFC Championship – The Patriots were clinging to a 13-6 AFC Championship Game lead over the upset-minded Jacksonville Jaguars when Chris Slade forced a fumble that Otis Smith returned 47 yards for a late fourth-quarter touchdown that cemented a berth in Super Bowl XXXI."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.3",
+        "reason": "Confirms Ty Law intercepted Kurt Warner and returned it 47 yards for a touchdown.",
+        "url": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments",
+        "quote": "But when Ty Law intercepted Kurt Warner and raced 47 yards for a touchdown and a 7-3 lead, the tide turned."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.0.1",
+        "reason": "Confirms Stephon Gilmore intercepted Jared Goff to clinch Super Bowl LIII.",
+        "url": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments",
+        "quote": "Gilmore interception clinches sixth title – The Pats were clinging to a 10-3 lead with less than five minutes left in Super Bowl LIII when cornerback Stephon Gilmore intercepted Rams quarterback Jared Goff at the Patriots 4-yard line to essentially clinch the championship win."
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "5.0.1",
+        "reason": "Confirms Malcolm Butler secured the Super Bowl XLIX win with a goal line interception.",
+        "url": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments",
+        "quote": "Butler's interception on the goal line wins Super Bowl XLIX – Undrafted rookie free agent Malcolm Butler made the greatest play in Super Bowl history to secure a 28-24 championship win after Tom Brady completed 13-of-15 fourth quarter passes to overcome a 10-point deficit."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "id": "0-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/t_lazy/f_auto/patriots/rxrg3ywq53vxfrrsbfxj.jpg",
+      "title": "15. Ty Law's three interceptions vs. Colts in 2003 AFC Championship",
+      "page": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments"
+    },
+    {
+      "id": "1-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/t_lazy/f_auto/patriots/fpdkbetvlnlc9tfdu5i5.jpg",
+      "title": "52. Bruschi rips ball from Rhodes in 2004 playoffs",
+      "page": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments"
+    },
+    {
+      "id": "2-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/t_lazy/f_auto/patriots/q0bqwbrufyzswzqlsoch.jpg",
+      "title": "26. Otis Smith's 47-yard fumble return clinches 1996 AFC Championship",
+      "page": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments"
+    },
+    {
+      "id": "3-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/t_lazy/f_auto/patriots/c6iohykjsu3wt1t2ortj.jpg",
+      "title": "9. Ty Law's Super Bowl XXXVI pick-six",
+      "page": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments"
+    },
+    {
+      "id": "4-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/t_lazy/f_auto/patriots/rdmd0srfmdqyz6rz0xyb.jpg",
+      "title": "50. Gilmore interception clinches sixth title",
+      "page": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments"
+    },
+    {
+      "id": "5-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/t_lazy/f_auto/patriots/prhyzekqon2klyjckmrh.jpg",
+      "title": "2. Butler's interception on the goal line wins Super Bowl XLIX",
+      "page": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments"
+    }
+  ],
+  "text": [
+    "Ty Law intercepted Peyton Manning three times in one playoff game.",
+    "Tedy Bruschi ripped the ball from Dominic Rhodes to force a turnover.",
+    "Otis Smith returned a fumble 47 yards to clinch the AFC title.",
+    "Ty Law returned an interception 47 yards for a Super Bowl touchdown.",
+    "Stephon Gilmore intercepted Jared Goff to clinch a Super Bowl win.",
+    "Malcolm Butler secured a championship with a goal line interception."
+  ],
+  "caption": "Defensive plays define the biggest moments in football history. From Ty Law's three-interception game against Peyton Manning to Malcolm Butler's goal line stand, these turnovers shifted the outcome of championship runs."
+}

@@ -169,5 +169,105 @@
         }
       ]
     }
+  ],
+  "1951": [
+    {
+      "time": "2026-12-05T00:20:47+00:00",
+      "account": "americanfootballfights",
+      "state": "admitted",
+      "reason": "",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
+  ],
+  "1952": [
+    {
+      "time": "2026-12-05T00:20:58+00:00",
+      "account": "americanfootballfights",
+      "state": "declined",
+      "reason": "Visual QA declined: score 3.20, spread 3, follow 3; The content fails to deliver on the channel's core promise of 'football fights' and 'brutal hits', instead presenting a generic list of defensive highlights.; The narrative lacks the requested 'twist' or 'man-to-man talk', resulting in a weak, unengaging story that does not fit the niche.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
+  ],
+  "1953": [
+    {
+      "time": "2026-12-05T00:21:16+00:00",
+      "account": "basketballmomentsus",
+      "state": "admitted",
+      "reason": "",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
+  ],
+  "1954": [
+    {
+      "time": "2026-12-05T00:21:34+00:00",
+      "account": "basketballmomentsus",
+      "state": "admitted",
+      "reason": "",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
   ]
 }

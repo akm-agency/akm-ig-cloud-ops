@@ -1,0 +1,108 @@
+{
+  "time": "2026-12-05T00:21:15+00:00",
+  "critic": {
+    "parts": {
+      "stop": 9,
+      "spread": 8,
+      "follow": 8,
+      "fit": 10
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 0, as it immediately establishes the hook regarding the ten-foot hoop height with a clear, historical image.",
+    "worst": "Slide 3, as the text is slightly dense compared to the other slides, though still accurate.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.3",
+        "reason": "The source confirms the ten-foot height was the height of the balcony rail.",
+        "url": "https://springfield.edu/about/birthplace-of-basketball",
+        "quote": "The height of that lower balcony rail happened to be ten feet."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.4",
+        "reason": "The source confirms a man was stationed to retrieve the ball.",
+        "url": "https://springfield.edu/about/birthplace-of-basketball",
+        "quote": "A man was stationed at each end of the balcony to pick the ball from the basket and put it back into play."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.2",
+        "reason": "The source confirms the rules were created to prevent tackling as seen in football and rugby.",
+        "url": "https://kuhistory.ku.edu/rules",
+        "quote": "He knew he would have to keep the group from tackling each other, as they did in football and rugby, and he would have to keep them from throwing or hitting the ball as hard as they could, as they did in baseball and cricket."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.1",
+        "reason": "The source confirms dribbling was not in the original rules.",
+        "url": "https://kuhistory.ku.edu/rules",
+        "quote": "There was no mention of dribbling, although it became a part of the game just a few years later."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.0.3",
+        "reason": "The source confirms the rules were printed in a college magazine and mailed to YMCAs.",
+        "url": "https://springfield.edu/about/birthplace-of-basketball",
+        "quote": "The rules were printed in a College magazine, which was mailed to YMCAs around the country."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "id": "0-0",
+      "url": "https://springfield.edu/sites/default/files/styles/feature_smaller/public/2017-02/Dr_Naismith_with_peach_basket_0.jpg?h=03236d71&itok=e9PTue0L",
+      "title": "James Naismith holds up a peach basket and basketball during the games early years at Springfield College.",
+      "page": "https://springfield.edu/about/birthplace-of-basketball"
+    },
+    {
+      "id": "1-0",
+      "url": "https://springfield.edu/sites/default/files/styles/feature_smaller/public/2017-02/Early_outdoor_basketball_game.jpg?h=78f3ca2a&itok=_ZkZfxBj",
+      "title": "An early outdoor basketball game using a peach basket is played at Springfield College.",
+      "page": "https://springfield.edu/about/birthplace-of-basketball"
+    },
+    {
+      "title": "The 13 Original Rules of Basketball - QHF Sports",
+      "url": "https://qhfsports.com/wp-content/uploads/2022/01/Orig.rules-Page-1.png",
+      "page": "https://qhfsports.com/layout-design/the-13-original-rules-of-basketball/",
+      "id": "2-0"
+    },
+    {
+      "title": "The 13 Original Rules of Basketball - QHF Sports",
+      "url": "https://qhfsports.com/wp-content/uploads/2022/01/Orig.rules-Page-2.png",
+      "page": "https://qhfsports.com/layout-design/the-13-original-rules-of-basketball/",
+      "id": "3-0"
+    },
+    {
+      "id": "4-0",
+      "url": "https://springfield.edu/sites/default/files/styles/feature_smaller/public/2017-02/Basket_Ball_Rules_for_Basket_Ball_Page_1.jpg?h=4b17eaff&itok=u1hOAoBc",
+      "title": "Springfield College's Triangle magazine, where the first rules of the game were printed and shared around the world.",
+      "page": "https://springfield.edu/about/birthplace-of-basketball"
+    }
+  ],
+  "text": [
+    "the ten-foot hoop height was not a choice, but the height of the gym balcony rail where the first peach baskets were nailed.",
+    "early games required a man stationed on the balcony to retrieve the ball from the basket after every successful shot.",
+    "the original thirteen rules were typed to keep players from tackling each other, as they did in football and rugby.",
+    "dribbling was not part of the original rules, and the bottoms of the peach baskets remained intact for the first few years.",
+    "the game spread globally after the rules were printed in a college magazine and mailed to YMCAs around the country."
+  ],
+  "caption": "The ten-foot hoop height originated from the gymnasium balcony rail where peach baskets were first mounted. Early play required manual retrieval of the ball from the basket. These rules were later shared globally via a college magazine."
+}

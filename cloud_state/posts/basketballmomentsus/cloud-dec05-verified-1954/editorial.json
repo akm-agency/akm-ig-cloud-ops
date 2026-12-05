@@ -1,0 +1,142 @@
+{
+  "spec": {
+    "topic": "How Cleveland reached the backboard in Game 7 of the 2016 NBA Finals",
+    "title": "the chase-down block that defined a game seven.",
+    "cards": [
+      {
+        "text": "the chase-down block that defined a game seven."
+      },
+      {
+        "text": "facing a three-to-one deficit, the team needed a miracle."
+      },
+      {
+        "text": "lebron james and kyrie irving each scored forty-one points."
+      },
+      {
+        "text": "a game six win forced the series to a final showdown."
+      },
+      {
+        "text": "the cavaliers became the first to erase a finals deficit."
+      }
+    ],
+    "caption": "LeBron James and Kyrie Irving each scored 41 points to keep the Cavaliers alive after trailing 3-1 in the 2016 Finals. Following a Game 6 victory, the team secured the title in Game 7, becoming the first to erase a 3-1 deficit in Finals history.",
+    "editorial_test": {
+      "recipient": "The fan who remembers the block but forgot who scored the other 41.",
+      "payoff": "Open on the actual chase-down photographed in Game 7, then rewind to what it took to get there. State the two different forty-one-point scorers by name and show their celebratory embrace. Show Game 6 as Game 6, not the chasedown. Finish with the historic Finals result and trophy. No claim that the block produced a lead by itself.",
+      "primary_metric": "shares_per_1000"
+    }
+  },
+  "sources": [
+    {
+      "slide": 0,
+      "results": [
+        {
+          "url": "https://www.nba.com/news/history-top-moments-cavaliers-erase-3-1-deficit-2016-finals",
+          "title": "www.nba.com",
+          "snippet": "Instantly iconic plays from James (an unbelievable chase-down block on Iguodala) and Irving (a clutch shot over Curry with the game tied 89-89) pushed Cleveland into the lead with less than a minute to go."
+        }
+      ]
+    },
+    {
+      "slide": 1,
+      "results": [
+        {
+          "url": "https://www.nba.com/news/history-top-moments-warriors-cavaliers-four-straight-finals",
+          "title": "www.nba.com",
+          "snippet": "With a 3-1 series lead, the Warriors were one win away from repeating as champions."
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "results": [
+        {
+          "url": "https://www.nba.com/news/history-top-moments-warriors-cavaliers-four-straight-finals",
+          "title": "www.nba.com",
+          "snippet": "The Cavaliers took advantage of Green’s one-game absence with a legendary performance from James and Irving, who each scored 41 points."
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "results": [
+        {
+          "url": "https://www.nba.com/news/history-top-moments-warriors-cavaliers-four-straight-finals",
+          "title": "www.nba.com",
+          "snippet": "Green returned in Game 6, but Cleveland won and sent the series to a classic Game 7 in Oakland."
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "results": [
+        {
+          "url": "https://www.nba.com/news/history-top-moments-cavaliers-erase-3-1-deficit-2016-finals",
+          "title": "www.nba.com",
+          "snippet": "The Cavs top the Warriors in a Game 7 thriller, becoming the first NBA team to erase a 3-1 Finals deficit."
+        }
+      ]
+    }
+  ],
+  "models": [
+    {
+      "stage": "revision",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "critic",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "probe",
+      "model": "gemini-3.1-flash-lite"
+    }
+  ],
+  "photos": [
+    {
+      "id": "0-0",
+      "url": "https://cdn.nba.com/teams/legacy/www.nba.com/cavaliers/sites/cavaliers/files/getty-images-541766186.jpg",
+      "title": "James and Iguodala at the backboard, Game Seven, 2016",
+      "page": "https://www.nba.com/cavaliers/photogallery/top-photos-gsw-finals-2016"
+    },
+    {
+      "id": "1-0",
+      "url": "https://cdn.nba.com/teams/legacy/www.nba.com/cavaliers/sites/cavaliers/files/getty-images-540018270.jpg",
+      "title": "Cleveland huddle, Game Five",
+      "page": "https://www.nba.com/cavaliers/photogallery/top-photos-gsw-finals-2016"
+    },
+    {
+      "id": "2-0",
+      "url": "https://cdn.nba.com/teams/legacy/www.nba.com/cavaliers/sites/cavaliers/files/getty-images-540023118.jpg",
+      "title": "James and Irving together after Game Five",
+      "page": "https://www.nba.com/cavaliers/photogallery/top-photos-gsw-finals-2016"
+    },
+    {
+      "id": "3-0",
+      "url": "https://cdn.nba.com/teams/legacy/www.nba.com/cavaliers/sites/cavaliers/files/getty-images-540884106.jpg",
+      "title": "Cleveland in white, Game Six action, photographed from overhead",
+      "page": "https://www.nba.com/cavaliers/photogallery/top-photos-gsw-finals-2016"
+    },
+    {
+      "id": "4-0",
+      "url": "https://cdn.nba.com/teams/legacy/www.nba.com/cavaliers/sites/cavaliers/files/getty-images-541552518.jpg",
+      "title": "Cavaliers lift the trophy after Game Seven",
+      "page": "https://www.nba.com/cavaliers/photogallery/top-photos-gsw-finals-2016"
+    }
+  ],
+  "slide_sha256": [
+    "54412b2bc4d571b397394c9cfaba69146e6ddbfdcde623b47d3cca5622ab57e1",
+    "44eb665502ee22518fe350cfea8af56c2f1bb5df62d4155ece1224699fa0fd76",
+    "160c95b0cd3cf9de59c9f077c99a9eca98f17cffdfa054c067da81c4b1ecafed",
+    "48cdbba308772c0a7353456d40141d594626b15a642e4a83081a26b2135a1203",
+    "333c89d97057d6b49c51c5c741dfc866fa61acda726cf1cc122b34707b0500cd",
+    "1a93275c5fb8eece923d9fd5708a7b457944d08d0749af858e2e45732f20ceb8"
+  ],
+  "primary_domains": [
+    "nba.com"
+  ]
+}

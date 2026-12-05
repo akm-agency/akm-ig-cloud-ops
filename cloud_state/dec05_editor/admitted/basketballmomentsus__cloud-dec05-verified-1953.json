@@ -1,0 +1,31 @@
+{
+  "account": "basketballmomentsus",
+  "slug": "cloud-dec05-verified-1953",
+  "content_sha256": "6f82c3799bf0235d67c235333be31ef97ec759db5ec97cba956f73fb478e528d",
+  "caption_sha256": "7594b3c49f354efc04c24d41dcb923b0e3dbc86f3d501b1114ee4c26f7245f51",
+  "slide_sha256": [
+    "e91fd10c3895cd2887b69a0037aa49f10561edc95a46539128a3162930fb62a5",
+    "703ab1638166dd54a5dd159fa766fb42cd94abd7e61d596bf26a50aac450f75e",
+    "eb0a346867481cb2418e1b0182e83eb0b123308e1faeea8ee347cfc77268d2cd",
+    "6ff561c39d957a2444dbe0014ef5b8d1a583c5f87db30ff544b43d135a2c6fc3",
+    "43018c20920007b9b6ed2e3d75474b69d5a7b3b873fb81275b30544481281ec9",
+    "46f97e70874e3b4362c520becf9a58f1c2510e00ef55bd366978f152ae740230"
+  ],
+  "score": 8.5,
+  "parts": {
+    "stop": 9,
+    "spread": 8,
+    "follow": 8,
+    "fit": 10
+  },
+  "sources": [
+    "https://springfield.edu/about/birthplace-of-basketball",
+    "https://kuhistory.ku.edu/rules"
+  ],
+  "critic_model": "gemini-3.1-flash-lite",
+  "fact_model": "gemini-3.1-flash-lite",
+  "fact_verified": true,
+  "qualified_at": "2026-12-05T00:21:16+00:00",
+  "edition": "2026-12-05",
+  "approval_status": "required"
+}

@@ -1,0 +1,31 @@
+{
+  "account": "americanfootballfights",
+  "id": "cloud-dec05-verified-1951",
+  "title": "giving the opponent two points on purpose can actually win you the game.",
+  "cover": "giving the opponent two points on purpose can actually win you the game.",
+  "topic": "New England games that turned on an unlikely decision",
+  "status": "ready",
+  "requires_approval": true,
+  "created_at": "2026-12-05T00:20:47+00:00",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg"
+  ],
+  "slide_sha256": [
+    "bd9c36ee34e48ca2d5306e10889a73568fe404522b92c3e63e96d7cd7190cd12",
+    "48068c8eb742ea324dee3669d0e98a29723c6abd5d482edc6600897ac5338d63",
+    "375c1cf79b3485c6e30acea23558ca7318458ec539f54873bd80bba5967fe2b6",
+    "022e880a652150cf28174148311e481e7be4df3c938678c6b7024acc544d010e",
+    "d5fbf22aab3946e90fd86cc752b0b3758f91c50d577ff5ab3679f5a802dd7059",
+    "8cc6171f931e2dd7e22f193aca41f4e8ea9c45376a45d1e2baf662eabbb781a2"
+  ],
+  "caption": "Strategic gambles and creative plays have defined gridiron history. From intentional safeties to tractor-cleared field goals, these moments show how unconventional decisions can shift the outcome of a game.",
+  "score": 7.5,
+  "sources": [
+    "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments"
+  ]
+}

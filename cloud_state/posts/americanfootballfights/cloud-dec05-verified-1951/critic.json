@@ -1,0 +1,70 @@
+{
+  "parts": {
+    "stop": 8,
+    "spread": 7,
+    "follow": 7,
+    "fit": 9
+  },
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true,
+    "safe": true
+  },
+  "blocking": [],
+  "best": "Slide 4, as it provides a highly specific and memorable historical anecdote about the 'Snow Plow' game that perfectly aligns with the niche interest in unconventional gridiron moments.",
+  "worst": "Slide 1, as the image is heavily blurred and generic, failing to provide the visual payoff expected for a 'double pass' highlight.",
+  "proofs": [
+    {
+      "slide": 0,
+      "status": "supported",
+      "evidence_id": "0.0.3",
+      "reason": "Confirms the intentional safety was a strategic choice by Bill Belichick.",
+      "url": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments",
+      "quote": "Facing a fourth down from his own 1-yard line, Bill Belichick elected to take an intentional safety rather than punt from the back of the end zone."
+    },
+    {
+      "slide": 1,
+      "status": "supported",
+      "evidence_id": "1.0.2",
+      "reason": "Confirms the double pass was the signature play used to overcome the deficit.",
+      "url": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments",
+      "quote": "The signature play was a double pass that featured wideout Julian Edelman completing a 51-yard TD pass to Danny Amendola."
+    },
+    {
+      "slide": 2,
+      "status": "supported",
+      "evidence_id": "2.0.3",
+      "reason": "Confirms David Patten's unique feat of running, passing, and catching a touchdown in one game.",
+      "url": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments",
+      "quote": "Wide receiver David Patten stole the show, however, when he ran 29 yards for a touchdown, caught a 91-yard TD pass and threw a 60-yard TD pass to become the first player since Walter Payton in 1976 to accomplish such a feat."
+    },
+    {
+      "slide": 3,
+      "status": "supported",
+      "evidence_id": "3.0.3",
+      "reason": "Confirms the onside kick recovery led to the game-winning touchdown within 30 seconds.",
+      "url": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments",
+      "quote": "The Patriots then recovered their first onside kick since 1995 and scored again 30 seconds later on a Brady-to-Danny Amendola pass with 31 seconds left for a miraculous 27-26 win."
+    },
+    {
+      "slide": 4,
+      "status": "supported",
+      "evidence_id": "4.0.4",
+      "reason": "Confirms the use of a tractor to clear the field for the game-winning field goal.",
+      "url": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments",
+      "quote": "As John Smith prepared to attempt a 33-yard field goal, Head Coach Ron Meyer sent Mark Henderson onto the field on his John Deere tractor to clear a spot for the field goal try."
+    }
+  ],
+  "score": 7.5,
+  "raw_score": 7.5,
+  "verdict": "ready",
+  "review_stage": "finished_carousel",
+  "model": "gemini-3.1-flash-lite",
+  "content_sha256": "e0f95985522dc4c852a0dd01696082965ec582a32130cdfdd1aaee9ade783296",
+  "independent_fact_audit": {
+    "ok": true
+  }
+}

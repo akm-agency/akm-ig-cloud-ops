@@ -1,0 +1,142 @@
+{
+  "spec": {
+    "topic": "New England games that turned on an unlikely decision",
+    "title": "giving the opponent two points on purpose can actually win you the game.",
+    "cards": [
+      {
+        "text": "giving the opponent two points on purpose can actually win you the game."
+      },
+      {
+        "text": "a double pass can erase a fourteen-point deficit."
+      },
+      {
+        "text": "one player can run, pass, and catch a touchdown in a single game."
+      },
+      {
+        "text": "recovering an onside kick can lead to two touchdowns in thirty seconds."
+      },
+      {
+        "text": "a tractor clearing the field for a field goal secured the only points."
+      }
+    ],
+    "caption": "Strategic gambles and creative plays have defined gridiron history. From intentional safeties to tractor-cleared field goals, these moments show how unconventional decisions can shift the outcome of a game.",
+    "editorial_test": {
+      "recipient": "A fan who remembers the box score but wants to argue about the coach’s actual call.",
+      "payoff": "Lead with giving Denver two points on purpose; establish the payoff in the same card if possible. Each following photo is a different game. Give its literal surprising decision or reversal. Avoid claims about a rule being invented. Close on the tractor and the only points of the game.",
+      "primary_metric": "shares_per_1000"
+    }
+  },
+  "sources": [
+    {
+      "slide": 0,
+      "results": [
+        {
+          "url": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments",
+          "title": "www.patriots.com",
+          "snippet": "54. Belichick's intentional safety pays dividends in comeback win in Denver – The Patriots trailed the Broncos in Denver, 24-23, with 2:51 remaining in the game back on Nov. 3, 2003. Facing a fourth down from his own 1-yard line, Bill Belichick elected to take an intentional safety rather than punt from the back of the end zone. Deltha O'Neal than misplayed the ensuing free kick pinning Denver at its own 15-yard line. The intentional safety paid off when the Patriots defense forced a three-and-out, and Tom Brady hit David Givens for an 18-yard game-winning touchdown with 36 seconds left."
+        }
+      ]
+    },
+    {
+      "slide": 1,
+      "results": [
+        {
+          "url": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments",
+          "title": "www.patriots.com",
+          "snippet": "21. Patriots overcome two 14-point deficits to win 2014 Divisional Playoff over Baltimore – The Patriots trailed seemingly all afternoon against the Ravens, but some creative formations and some trickery helped them storm back from the two different 14-point deficits before eventually pulling out a win. The signature play was a double pass that featured wideout Julian Edelman completing a 51-yard TD pass to Danny Amendola."
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "results": [
+        {
+          "url": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments",
+          "title": "www.patriots.com",
+          "snippet": "45. David Patten becomes first player in 25 years to run for, pass for and catch a TD pass – The 2-3 Patriots traveled to Indianapolis for an Oct. 21, 2001 matchup and Tom Brady's fourth career start. Wide receiver David Patten stole the show, however, when he ran 29 yards for a touchdown, caught a 91-yard TD pass and threw a 60-yard TD pass to become the first player since Walter Payton in 1976 to accomplish such a feat."
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "results": [
+        {
+          "url": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments",
+          "title": "www.patriots.com",
+          "snippet": "49. Pats score two TDs in 30 seconds in comeback win over Cleveland (Dec. 8, 2013) – The Patriots trailed, 26-14, when Tom Brady connected with Julian Edelman for a 2-yard touchdown pass with 1:01 left in the game. The Patriots then recovered their first onside kick since 1995 and scored again 30 seconds later on a Brady-to-Danny Amendola pass with 31 seconds left for a miraculous 27-26 win."
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "results": [
+        {
+          "url": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments",
+          "title": "www.patriots.com",
+          "snippet": "28. The Snow Plow – December 12, 1982. An awful, snowy day in Foxborough. The Pats and Dolphins were tied, 0-0, in the fourth quarter. As John Smith prepared to attempt a 33-yard field goal, Head Coach Ron Meyer sent Mark Henderson onto the field on his John Deere tractor to clear a spot for the field goal try. Smith nailed it and the Patriots won, 3-0. Soon after, such a plowing move was deemed illegal."
+        }
+      ]
+    }
+  ],
+  "models": [
+    {
+      "stage": "revision",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "critic",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "probe",
+      "model": "gemini-3.1-flash-lite"
+    }
+  ],
+  "photos": [
+    {
+      "id": "0-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/t_lazy/f_auto/patriots/r6et3bcrqsmalholrqd5.jpg",
+      "title": "54. Belichick's intentional safety pays dividends in comeback win in Denver",
+      "page": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments"
+    },
+    {
+      "id": "1-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/t_lazy/f_auto/patriots/dfcblbxgqvk7ynynmhxk.jpg",
+      "title": "21. Patriots overcome two 14-point deficits to win 2014 Divisional Playoff over Baltimore",
+      "page": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments"
+    },
+    {
+      "id": "2-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/t_lazy/f_auto/patriots/cikxyiddetspvtv66v1k.jpg",
+      "title": "45. David Patten becomes first player in 25 years to run for, pass for and catch a TD pass",
+      "page": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments"
+    },
+    {
+      "id": "3-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/t_lazy/f_auto/patriots/znpvqwyudp3hbdqdvlh9.jpg",
+      "title": "49. Pats score two TDs in 30 seconds in comeback win over Cleveland (Dec. 8, 2013)",
+      "page": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments"
+    },
+    {
+      "id": "4-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/t_lazy/f_auto/v1573865026/patriots/czepcrhr5urknhown0e1.jpg",
+      "title": "28. The Snow Plow",
+      "page": "https://www.patriots.com/photos/the-hall-s-top-60-patriots-moments"
+    }
+  ],
+  "slide_sha256": [
+    "bd9c36ee34e48ca2d5306e10889a73568fe404522b92c3e63e96d7cd7190cd12",
+    "48068c8eb742ea324dee3669d0e98a29723c6abd5d482edc6600897ac5338d63",
+    "375c1cf79b3485c6e30acea23558ca7318458ec539f54873bd80bba5967fe2b6",
+    "022e880a652150cf28174148311e481e7be4df3c938678c6b7024acc544d010e",
+    "d5fbf22aab3946e90fd86cc752b0b3758f91c50d577ff5ab3679f5a802dd7059",
+    "8cc6171f931e2dd7e22f193aca41f4e8ea9c45376a45d1e2baf662eabbb781a2"
+  ],
+  "primary_domains": [
+    "patriots.com"
+  ]
+}

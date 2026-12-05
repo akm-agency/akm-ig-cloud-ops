@@ -1,0 +1,70 @@
+{
+  "parts": {
+    "stop": 8,
+    "spread": 7,
+    "follow": 7,
+    "fit": 9
+  },
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true,
+    "safe": true
+  },
+  "blocking": [],
+  "best": "Slide 2, which provides the specific, high-value statistical detail about the 41-point performances that anchors the narrative.",
+  "worst": "Slide 3, as the image shows Game 6 action but the caption is slightly generic, though still factually accurate to the series progression.",
+  "proofs": [
+    {
+      "slide": 0,
+      "status": "supported",
+      "evidence_id": "0.0.0",
+      "reason": "The passage confirms the chase-down block was an iconic play in Game 7.",
+      "url": "https://www.nba.com/news/history-top-moments-cavaliers-erase-3-1-deficit-2016-finals",
+      "quote": "Instantly iconic plays from James (an unbelievable chase-down block on Iguodala) and Irving (a clutch shot over Curry with the game tied 89-89) pushed Cleveland into the lead with less than a minute to go."
+    },
+    {
+      "slide": 1,
+      "status": "supported",
+      "evidence_id": "1.0.0",
+      "reason": "The passage confirms the 3-1 deficit context.",
+      "url": "https://www.nba.com/news/history-top-moments-warriors-cavaliers-four-straight-finals",
+      "quote": "With a 3-1 series lead, the Warriors were one win away from repeating as champions."
+    },
+    {
+      "slide": 2,
+      "status": "supported",
+      "evidence_id": "2.0.0",
+      "reason": "The passage confirms both James and Irving scored 41 points.",
+      "url": "https://www.nba.com/news/history-top-moments-warriors-cavaliers-four-straight-finals",
+      "quote": "The Cavaliers took advantage of Green’s one-game absence with a legendary performance from James and Irving, who each scored 41 points."
+    },
+    {
+      "slide": 3,
+      "status": "supported",
+      "evidence_id": "3.0.0",
+      "reason": "The passage confirms the Game 6 win forced the series to a Game 7.",
+      "url": "https://www.nba.com/news/history-top-moments-warriors-cavaliers-four-straight-finals",
+      "quote": "Green returned in Game 6, but Cleveland won and sent the series to a classic Game 7 in Oakland."
+    },
+    {
+      "slide": 4,
+      "status": "supported",
+      "evidence_id": "4.0.0",
+      "reason": "The passage confirms the Cavaliers were the first team to erase a 3-1 Finals deficit.",
+      "url": "https://www.nba.com/news/history-top-moments-cavaliers-erase-3-1-deficit-2016-finals",
+      "quote": "The Cavs top the Warriors in a Game 7 thriller, becoming the first NBA team to erase a 3-1 Finals deficit."
+    }
+  ],
+  "score": 7.5,
+  "raw_score": 7.5,
+  "verdict": "ready",
+  "review_stage": "finished_carousel",
+  "model": "gemini-3.1-flash-lite",
+  "content_sha256": "1c0b7fa5a6383e503294318931d7effa871c1e8cccc8631e5338a38d8e93f5d8",
+  "independent_fact_audit": {
+    "ok": true
+  }
+}

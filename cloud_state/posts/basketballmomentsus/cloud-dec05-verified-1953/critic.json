@@ -1,0 +1,70 @@
+{
+  "parts": {
+    "stop": 9,
+    "spread": 8,
+    "follow": 8,
+    "fit": 10
+  },
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true,
+    "safe": true
+  },
+  "blocking": [],
+  "best": "Slide 0, as it immediately establishes the hook regarding the ten-foot hoop height with a clear, historical image.",
+  "worst": "Slide 3, as the text is slightly dense compared to the other slides, though still accurate.",
+  "proofs": [
+    {
+      "slide": 0,
+      "status": "supported",
+      "evidence_id": "0.0.3",
+      "reason": "The source confirms the ten-foot height was the height of the balcony rail.",
+      "url": "https://springfield.edu/about/birthplace-of-basketball",
+      "quote": "The height of that lower balcony rail happened to be ten feet."
+    },
+    {
+      "slide": 1,
+      "status": "supported",
+      "evidence_id": "1.0.4",
+      "reason": "The source confirms a man was stationed to retrieve the ball.",
+      "url": "https://springfield.edu/about/birthplace-of-basketball",
+      "quote": "A man was stationed at each end of the balcony to pick the ball from the basket and put it back into play."
+    },
+    {
+      "slide": 2,
+      "status": "supported",
+      "evidence_id": "2.0.2",
+      "reason": "The source confirms the rules were created to prevent tackling as seen in football and rugby.",
+      "url": "https://kuhistory.ku.edu/rules",
+      "quote": "He knew he would have to keep the group from tackling each other, as they did in football and rugby, and he would have to keep them from throwing or hitting the ball as hard as they could, as they did in baseball and cricket."
+    },
+    {
+      "slide": 3,
+      "status": "supported",
+      "evidence_id": "3.0.1",
+      "reason": "The source confirms dribbling was not in the original rules.",
+      "url": "https://kuhistory.ku.edu/rules",
+      "quote": "There was no mention of dribbling, although it became a part of the game just a few years later."
+    },
+    {
+      "slide": 4,
+      "status": "supported",
+      "evidence_id": "4.0.3",
+      "reason": "The source confirms the rules were printed in a college magazine and mailed to YMCAs.",
+      "url": "https://springfield.edu/about/birthplace-of-basketball",
+      "quote": "The rules were printed in a College magazine, which was mailed to YMCAs around the country."
+    }
+  ],
+  "score": 8.5,
+  "raw_score": 8.5,
+  "verdict": "ready",
+  "review_stage": "finished_carousel",
+  "model": "gemini-3.1-flash-lite",
+  "content_sha256": "6f82c3799bf0235d67c235333be31ef97ec759db5ec97cba956f73fb478e528d",
+  "independent_fact_audit": {
+    "ok": true
+  }
+}
