@@ -353,14 +353,15 @@
       "verified_cairo": "2026-12-05T06:16:51+02:00"
     },
     "cookskillchief/590743": {
-      "status": "processing",
+      "status": "publishing",
       "account": "cookskillchief",
       "message": 590743,
       "quota": 5,
       "container_id": "17920042479514493",
       "created_cairo": "2026-12-05T08:00:43+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-05T08:03:30+02:00"
     },
     "cookskillchief/590744": {
       "status": "pending",
@@ -631,14 +632,15 @@
       "verified_cairo": "2026-12-05T06:17:01+02:00"
     },
     "djtransitionsworlds/590743": {
-      "status": "processing",
+      "status": "publishing",
       "account": "djtransitionsworlds",
       "message": 590743,
       "quota": 5,
       "container_id": "17941641732407743",
       "created_cairo": "2026-12-05T08:00:45+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-05T08:03:30+02:00"
     },
     "djtransitionsworlds/590744": {
       "status": "pending",
@@ -1314,7 +1316,7 @@
       "message": 590758
     }
   },
-  "updated_cairo": "2026-12-05T08:02:39+02:00",
+  "updated_cairo": "2026-12-05T08:03:30+02:00",
   "identities": {
     "monstrousmovies": {
       "at": "2026-12-05T08:00:36+02:00",
