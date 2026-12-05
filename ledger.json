@@ -55,18 +55,19 @@
       "message": 590758
     },
     "anesthesiareactiontopeople/590739": {
-      "status": "pending",
+      "status": "processing",
       "account": "anesthesiareactiontopeople",
       "message": 590739,
       "quota": 0,
-      "created_cairo": "2026-12-05T02:10:56+02:00",
+      "created_cairo": "2026-12-05T02:16:12+02:00",
       "container_status": "ERROR",
       "failed_containers": [
         "17919565497498870",
         "17919565548498870",
         "17919565611498870"
       ],
-      "error": "Container ERROR Error: Media upload has failed with error code 2207076"
+      "container_id": "17919565977498870",
+      "transport": "url"
     },
     "anesthesiareactiontopeople/590740": {
       "status": "pending",
@@ -202,18 +203,19 @@
       "message": 590758
     },
     "coverededit/590739": {
-      "status": "pending",
+      "status": "processing",
       "account": "coverededit",
       "message": 590739,
       "quota": 1,
-      "created_cairo": "2026-12-05T02:10:57+02:00",
+      "created_cairo": "2026-12-05T02:16:12+02:00",
       "container_status": "ERROR",
       "failed_containers": [
         "18398171203227487",
         "18398171326227487",
         "18398171374227487"
       ],
-      "error": "Container ERROR Error: Media upload has failed with error code 2207076"
+      "container_id": "18398171815227487",
+      "transport": "url"
     },
     "coverededit/590740": {
       "status": "pending",
@@ -693,5 +695,5 @@
       "message": 590758
     }
   },
-  "updated_cairo": "2026-12-05T02:15:04+02:00"
+  "updated_cairo": "2026-12-05T02:16:12+02:00"
 }
