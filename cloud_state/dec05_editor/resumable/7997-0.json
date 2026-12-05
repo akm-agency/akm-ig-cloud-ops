@@ -49,5 +49,89 @@
       ],
       "caption": "Paris café workers recently raced through the Marais to test their service skills. Participants faced penalties for spills or using two hands to carry their trays. Winners Samy Lamrous and Pauline Van Wymeersch earned tickets to the opening ceremony."
     }
+  },
+  "c49f2319b3e1fd2bed0cb8c8395b5614c11b8a361f1d4647020fcdd57ff4f919": {
+    "provider": {
+      "stage": "critic",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "parts": {
+        "stop": 8,
+        "spread": 7,
+        "follow": 8,
+        "fit": 9
+      },
+      "checks": {
+        "factual": true,
+        "readable": true,
+        "images_match": true,
+        "story": true,
+        "niche_fit": true,
+        "safe": true
+      },
+      "blocking": [],
+      "best": "Slide 3, for providing a clear, rule-based hook that explains the stakes of the competition without unnecessary fluff.",
+      "worst": "Slide 1, as the caption is slightly generic compared to the more specific rule-based insights provided in later slides.",
+      "proofs": [
+        {
+          "slide": 0,
+          "status": "supported",
+          "evidence_id": "0.1.3",
+          "reason": "The source confirms the challenge is to keep the tray intact without running or spilling.",
+          "url": "https://www.eaudeparis.fr/actualit%C3%A9s/revivez-la-course-des-cafes",
+          "quote": "Le défi : établir le meilleur chronomètre et garder son plateau intact, sans courir et sans en renverser le contenu, jusqu’à l’arrivée."
+        },
+        {
+          "slide": 1,
+          "status": "supported",
+          "evidence_id": "1.0.0",
+          "reason": "The source confirms the tray contents include a glass of water, a cup, and a croissant.",
+          "url": "https://www.eaudeparis.fr/actualit%C3%A9s/revivez-la-course-des-cafes",
+          "quote": "Une cinquantaine de bénévoles s’affaire pour distribuer rapidement dossards, tabliers, plateaux, verres d’eau, tasses et croissants."
+        },
+        {
+          "slide": 2,
+          "status": "supported",
+          "evidence_id": "2.1.0",
+          "reason": "The rules explicitly state that carrying the tray with two hands results in disqualification.",
+          "url": "https://www.eaudeparis.fr/sites/default/files/2024-03/R%C3%A8glement%20course%20des%20caf%C3%A9s%2024%20mars%202024.pdf#page=3",
+          "quote": "À l’arrivée des concurrents, un contrôle des participants par un jury sera effectué et des pénalités pourront être attribuées (minutes retirées du chrono d’arrivée ou disqualification) : Rappel de ce que contiendra le plateau : un verre d’eau, une tasse à café, un croissant - Niveau d’eau du verre en dessous de la jauge située à 10 cm de hauteur du verre : + 30 s - Verre vide : + 1 min - Élément manquant ou cassé : + 2 min - Plateau perdu : disqualification - Mauvais comportement pendant l’épreuve : disqualification - Plateau porté à deux mains : disqualification - Non-respect du parcours : disqualification - Non-respect du code vestimentaire"
+        },
+        {
+          "slide": 3,
+          "status": "supported",
+          "evidence_id": "3.0.0",
+          "reason": "The rules confirm that a water level below the 10cm mark incurs a 30-second penalty.",
+          "url": "https://www.eaudeparis.fr/sites/default/files/2024-03/R%C3%A8glement%20course%20des%20caf%C3%A9s%2024%20mars%202024.pdf#page=3",
+          "quote": "À l’arrivée des concurrents, un contrôle des participants par un jury sera effectué et des pénalités pourront être attribuées (minutes retirées du chrono d’arrivée ou disqualification) : Rappel de ce que contiendra le plateau : un verre d’eau, une tasse à café, un croissant - Niveau d’eau du verre en dessous de la jauge située à 10 cm de hauteur du verre : + 30 s - Verre vide : + 1 min - Élément manquant ou cassé : + 2 min - Plateau perdu : disqualification - Mauvais comportement pendant l’épreuve : disqualification - Plateau porté à deux mains : disqualification - Non-respect du parcours : disqualification - Non-respect du code vestimentaire"
+        },
+        {
+          "slide": 4,
+          "status": "supported",
+          "evidence_id": "4.0.0",
+          "reason": "The source confirms the race rewards the fastest walk to the finish line.",
+          "url": "https://www.eaudeparis.fr/actualit%C3%A9s/revivez-la-course-des-cafes",
+          "quote": "En seulement 13 minutes et 30 secondes plus tard, Samy Lamrous arrive le premier sur la ligne d’arrivée."
+        },
+        {
+          "slide": 5,
+          "status": "supported",
+          "evidence_id": "5.1.2",
+          "reason": "The source confirms the winners received a place at the Olympic opening ceremony.",
+          "url": "https://www.eaudeparis.fr/actualit%C3%A9s/revivez-la-course-des-cafes",
+          "quote": "En plus des très beaux lots offerts par GHR Paris-Île de France et l’UMIH Paris-Île de France , ils et elles reçoivent une place pour la cérémonie d’ouverture des Jeux Olympiques, le 26 juillet prochain."
+        }
+      ]
+    }
+  },
+  "d353d8b91d9fb73b6d8cf93b68ff4cc4f42e672c0dbdbab3b3269a3b47bc77ab": {
+    "provider": {
+      "stage": "probe",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "ok": true
+    }
   }
 }
