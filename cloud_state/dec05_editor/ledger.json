@@ -1699,5 +1699,19 @@
         }
       ]
     }
+  ],
+  "7980": [
+    {
+      "time": "2026-12-05T01:47:08+00:00",
+      "account": "anesthesiareactiontopeople",
+      "state": "declined",
+      "reason": "Picture editor found fewer than five distinct, relevant real photos",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
   ]
 }
