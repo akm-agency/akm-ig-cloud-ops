@@ -3246,6 +3246,19 @@
       "reason": "Gemini unavailable, reserve gate closed: gemini-3.6-flash HTTP 429, gemini-3.5-flash HTTP 429, gemini-3.5-flash-lite HTTP 429, gemini-3-flash-preview HTTP 429, gemini-3.1-flash-lite HTTP 429",
       "models": [],
       "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T06:12:53+00:00",
+      "account": "coverededit",
+      "state": "provider_unavailable",
+      "reason": "Gemini unavailable, reserve gate closed: gemini-3.1-flash-lite HTTP 429, gemini-3.6-flash HTTP 429, gemini-3.5-flash HTTP 429, gemini-3.5-flash-lite HTTP 429, gemini-3-flash-preview HTTP 429",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "9990": [

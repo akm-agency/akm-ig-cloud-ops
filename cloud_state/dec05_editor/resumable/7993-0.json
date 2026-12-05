@@ -1,0 +1,19 @@
+{
+  "76af0424353e628ee409e21724ac5fa74323928098ea8f929c05e3a22c78e354": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "0-0",
+        "1-0",
+        "2-0",
+        "3-0",
+        "4-0",
+        "5-0"
+      ],
+      "caption": "Toyama turns infrastructure into art. We begin at the moat with a Pokémon lid, then explore the City Hall display and the Mizuhashi festival card. We visit the station information center for a character card, verify the tram lid via its coordinates, and conclude with the real tram matching the street-level design."
+    }
+  }
+}
