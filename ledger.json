@@ -1,9 +1,6 @@
 {
   "campaign": "ad-reels-20261205",
-  "lease": {
-    "worker": "f224836528c94ea593b3d2f7d1a53199",
-    "until": "2026-12-05T02:23:55.241979+02:00"
-  },
+  "lease": null,
   "jobs": {
     "americanfootballfights/590739": {
       "status": "pending",
@@ -692,5 +689,5 @@
       "message": 590758
     }
   },
-  "updated_cairo": "2026-12-05T02:11:55+02:00"
+  "updated_cairo": "2026-12-05T02:12:45+02:00"
 }
