@@ -1,0 +1,228 @@
+{
+  "spec": {
+    "topic": "Who took the Everest summit photograph on May 29, 1953?",
+    "title": "The summit camera changed hands.",
+    "cards": [
+      {
+        "text": "The summit camera changed hands."
+      },
+      {
+        "text": "Tenzing Norgay on the summit, 1953."
+      },
+      {
+        "text": "Tenzing on Chukhung Peak, April."
+      },
+      {
+        "text": "Hillary assists on the crevasse."
+      },
+      {
+        "text": "The ridge before the final push."
+      },
+      {
+        "text": "The team after the return."
+      }
+    ],
+    "caption": "The 1953 Everest expedition relied on a rotating team of photographers including Edmund Hillary, John Hunt, and Alfred Gregory. Tenzing Norgay is pictured on the summit and Chukhung Peak. These archival prints document the team's shared mountain efforts.",
+    "editorial_test": {
+      "recipient": "The friend who has seen the flag on Everest and never wondered who was standing behind the camera.",
+      "payoff": "A single photographic puzzle. The famous summit shot shows Tenzing; his partner Edmund Hillary took it. Distinguish Tenzing on Chukhung Peak from Everest, and the together photo after the return from the summit itself. Show how the camera changed hands among Hillary, Hunt and expedition photographer Alfred Gregory. No claim that only one summit image exists or that Tenzing could not use a camera. No current route, climb instructions or speculative motives. Every image arrives directly from the original archive print publisher. This is a revision. Address these documented defects using the archive; do not relax any pass criterion. {\"previous_decline\": \"Visual QA declined: score 7.10, spread 7, follow 6; Slide 3, as it is a generic image of John Hunt that lacks the specific narrative punch of the other slides.\", \"fact_checker\": {}, \"picture_editor\": \"\", \"visual_critic\": \"Slide 3, as it is a generic image of John Hunt that lacks the specific narrative punch of the other slides.\"}",
+      "primary_metric": "shares_per_1000"
+    }
+  },
+  "sources": [
+    {
+      "slide": 0,
+      "results": [
+        {
+          "url": "https://www.salto-ulbeek.com/prints-everest-1953",
+          "title": "Salto Ulbeek / RGS 1953 archival caption",
+          "snippet": "Tenzing Norgay on the summit by Edmund Hillary, 29th May 1953",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.rgs.org/our-collections/buy-and-license-images/platinum-prints/everest-1953",
+          "title": "Royal Geographical Society, Everest 1953",
+          "snippet": "To mark the 70th anniversary of the first successful ascent of Mount Everest by Tenzing Norgay and Edmund Hillary on 29 May 1953, the Society collaborated with the Salto Ulbeek studio in Belgium to create the first ever limited edition series of platinum prints from photographs taken on the 1953 Mount Everest Expedition.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.rgs.org/our-collections/buy-and-license-images/platinum-prints/everest-1953",
+          "title": "Royal Geographical Society, Everest 1953",
+          "snippet": "Taken by Edmund Hillary, John Hunt and Alfred Gregory, these dramatic images capture the extraordinary stories of human endeavour and challenge to reach the summit of the world’s highest mountain.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 1,
+      "results": [
+        {
+          "url": "https://www.salto-ulbeek.com/prints-everest-1953",
+          "title": "Salto Ulbeek / RGS 1953 archival caption",
+          "snippet": "Tenzing Norgay on the summit of Chukhung Peak by John Hunt, 3rd April 1953",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.rgs.org/our-collections/buy-and-license-images/platinum-prints/everest-1953",
+          "title": "Royal Geographical Society, Everest 1953",
+          "snippet": "Taken by Edmund Hillary, John Hunt and Alfred Gregory, these dramatic images capture the extraordinary stories of human endeavour and challenge to reach the summit of the world’s highest mountain.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "results": [
+        {
+          "url": "https://www.salto-ulbeek.com/prints-everest-1953",
+          "title": "Salto Ulbeek / RGS 1953 archival caption",
+          "snippet": "Edmund Hillary assists Tenzing Norgay over a crevasse by John Hunt, 25th April 1953",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.rgs.org/our-collections/buy-and-license-images/platinum-prints/everest-1953",
+          "title": "Royal Geographical Society, Everest 1953",
+          "snippet": "Taken by Edmund Hillary, John Hunt and Alfred Gregory, these dramatic images capture the extraordinary stories of human endeavour and challenge to reach the summit of the world’s highest mountain.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "results": [
+        {
+          "url": "https://www.rgs.org/our-collections/buy-and-license-images/platinum-prints/everest-1953",
+          "title": "Royal Geographical Society, Everest 1953",
+          "snippet": "Since the 1921 British Mount Everest Reconnaissance Expedition, there had been a further eight expeditions to Everest, all with the aim to summit the world’s highest mountain. Until 1953 all had been unsuccessful.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.rgs.org/our-collections/buy-and-license-images/platinum-prints/everest-1953",
+          "title": "Royal Geographical Society, Everest 1953",
+          "snippet": "The final objective, however, was the summit. On 26 May, the first assault party, comprising Tom Bourdillon and Charles Evans, set off for the South Summit. At the South Summit they realised that they would not be able to reach the summit owing to lack of time so, wearily, they turned back.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "results": [
+        {
+          "url": "https://www.salto-ulbeek.com/prints-everest-1953",
+          "title": "Salto Ulbeek / RGS 1953 archival caption",
+          "snippet": "Edmund Hillary and Tenzing Norgay on the South-East ridge by Alfred Gregory, 28th May 1953",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.rgs.org/our-collections/buy-and-license-images/platinum-prints/everest-1953",
+          "title": "Royal Geographical Society, Everest 1953",
+          "snippet": "On 28 May, the second assault party comprising Edmund Hillary and Tenzing Norgay made their bid. With support from George Lowe, Alfred Gregory and Ang Nyima they established Camp IX at 27,900 feet (8,503m), before watching their companions head back down the mountain to the South Col. After a bitterly cold and desolate night, Hillary and Tenzing rose at 4.00am and began preparing themselves for their attempt on the summit.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.rgs.org/our-collections/buy-and-license-images/platinum-prints/everest-1953",
+          "title": "Royal Geographical Society, Everest 1953",
+          "snippet": "Alfred Gregory, official photographer to the 1953 Mount Everest Expedition, photographed some of the most famous of the expedition’s images, including the last photograph of Tenzing and Hillary on the South-East Ridge before they started off for the summit and as they celebrated their success following their successful summit.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "results": [
+        {
+          "url": "https://www.salto-ulbeek.com/prints-everest-1953",
+          "title": "Salto Ulbeek / RGS 1953 archival caption",
+          "snippet": "Tenzing and Hillary after returning from the summit by Alfred Gregory",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.rgs.org/our-collections/buy-and-license-images/platinum-prints/everest-1953",
+          "title": "Royal Geographical Society, Everest 1953",
+          "snippet": "Using open-circuit oxygen equipment they departed at 6.30am and climbed steadily, reaching the South Summit at 9.00am After a further two and a half hours of perseverance they overcame their final obstacle; a steep ridge of rock and ice – now called the Hillary Step. It was 11.30am on Friday 29 May 1953 and Tenzing Norgay and Edmund Hillary had reached the highest point on the earth.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.rgs.org/our-collections/buy-and-license-images/platinum-prints/everest-1953",
+          "title": "Royal Geographical Society, Everest 1953",
+          "snippet": "Alfred Gregory, official photographer to the 1953 Mount Everest Expedition, photographed some of the most famous of the expedition’s images, including the last photograph of Tenzing and Hillary on the South-East Ridge before they started off for the summit and as they celebrated their success following their successful summit.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    }
+  ],
+  "models": [
+    {
+      "stage": "revision",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "critic",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "probe",
+      "model": "gemini-3.1-flash-lite"
+    }
+  ],
+  "photos": [
+    {
+      "id": "0-0",
+      "url": "https://images.squarespace-cdn.com/content/v1/68ad8443eaf9b0780d036831/967c2a86-a1bf-4d49-9240-890eb79c8432/01_Tenzing_Everest53_0002.jpg",
+      "title": "Tenzing Norgay on the summit by Edmund Hillary, 29th May 1953",
+      "page": "https://www.salto-ulbeek.com/prints-everest-1953"
+    },
+    {
+      "id": "1-0",
+      "url": "https://images.squarespace-cdn.com/content/v1/68ad8443eaf9b0780d036831/c184db13-f81d-4d7e-9075-1e17996610e3/07_Everest53_0004.jpg",
+      "title": "Tenzing Norgay on the summit of Chukhung Peak by John Hunt, 3rd April 1953",
+      "page": "https://www.salto-ulbeek.com/prints-everest-1953"
+    },
+    {
+      "id": "2-0",
+      "url": "https://images.squarespace-cdn.com/content/v1/68ad8443eaf9b0780d036831/c32b6cf3-af05-41ba-b8cd-5086088d18fb/08_Everest53_0003.jpg",
+      "title": "Edmund Hillary assists Tenzing Norgay over a crevasse by John Hunt, 25th April 1953",
+      "page": "https://www.salto-ulbeek.com/prints-everest-1953"
+    },
+    {
+      "id": "3-0",
+      "url": "https://images.squarespace-cdn.com/content/v1/68ad8443eaf9b0780d036831/f8a902cf-0116-43a5-8f04-eb00ffe3713f/12_Everest53_0520.jpg",
+      "title": "John Hunt by Alfred Gregory",
+      "page": "https://www.salto-ulbeek.com/prints-everest-1953"
+    },
+    {
+      "id": "4-0",
+      "url": "https://images.squarespace-cdn.com/content/v1/68ad8443eaf9b0780d036831/c24e0f70-415e-4bdd-957e-5061c76cd464/06_Everest53_0001.jpg",
+      "title": "Edmund Hillary and Tenzing Norgay on the South-East ridge by Alfred Gregory, 28th May 1953",
+      "page": "https://www.salto-ulbeek.com/prints-everest-1953"
+    },
+    {
+      "id": "5-0",
+      "url": "https://images.squarespace-cdn.com/content/v1/68ad8443eaf9b0780d036831/45d17c12-344b-4dfd-b8fd-dd98421fc757/02_Everest53_0009.jpg",
+      "title": "Tenzing and Hillary after returning from the summit by Alfred Gregory",
+      "page": "https://www.salto-ulbeek.com/prints-everest-1953"
+    }
+  ],
+  "slide_sha256": [
+    "6b7d0fed098712ef2c289f170af8bafab07e51f76cc293c28c2dc8d9369cf7e8",
+    "9383934c4d160082781b67bb6de09958b63562072803c0f4a1e2231403b5f8ff",
+    "f47ba456767fc57adc7c7f2f54eee228b6df5e7bd675ecdba4a8bffc085be25f",
+    "82d3b158d261af7eef6af89c5b39bef732fd7fa9377c89ae9ebcd7a74a59d91a",
+    "20de1734d3f48a7bbccd9aaea5adf1efdcbb09195548d88bbc67d85b48b9cf05",
+    "27207d8622a1c74f33f7ce251a8a4562e7e801bd5c72129f7e1b72d645ae360d",
+    "e2a4da69b182ba76fe63d8dd35c53ba9b2ff500f9289be5e7bd12c1515bb7dbc"
+  ],
+  "primary_domains": [
+    "rgs.org",
+    "salto-ulbeek.com"
+  ],
+  "supersedes": null
+}

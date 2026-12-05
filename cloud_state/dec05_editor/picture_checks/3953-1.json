@@ -1,0 +1,99 @@
+{
+  "time": "2026-12-05T01:41:57+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "SKIP",
+      "1-0",
+      "SKIP",
+      "SKIP",
+      "4-0",
+      "5-0"
+    ],
+    "caption": "Rows 0, 2, and 3 were omitted as they contained irrelevant lifestyle or commercial imagery. The selected sequence documents the 2010 Patriots-Packers game, showing the Green Bay sideline, the Patriots' offensive pressure, and the game-day intensity surrounding Dan Connolly's historic 71-yard return."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Joshua McKinley 3373 GirliGirl Boutique",
+        "page": "https://www.girligirlboutique.com/p24527233/joshua-mckinley-3373.html"
+      },
+      {
+        "id": "0-1",
+        "title": "Materials | CameronJRolling",
+        "page": "https://www.cameronjrolling.com/general-6"
+      },
+      {
+        "id": "0-2",
+        "title": "KaMillion",
+        "page": "https://www.imdb.com/name/nm3854199/mediaviewer/rm3148709890/"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "36 / 58 2010 - Packers at Patriots Harmann Studios",
+        "page": "https://www.packers.com/photos/packers-at-patriots-bridgestone-performance-moments-in-time"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "nuLOOM Hillstone Collection Traditional Vintage Medallion Calianna Brown 9  ft. x 12 ft. Area Rug LRHV02A-9012",
+        "page": "https://www.homedepot.com/p/nuLOOM-Hillstone-Collection-Traditional-Vintage-Medallion-Calianna-Brown-9-ft-x-12-ft-Area-Rug-LRHV02A-9012/332030374"
+      },
+      {
+        "id": "2-1",
+        "title": "nuLOOM Ethel Medallion Fringe Silver 8 ft. x 10 ft. Area Rug KHMC04G-8010 -  The Home Depot",
+        "page": "https://www.homedepot.com/p/nuLOOM-Ethel-Medallion-Fringe-Silver-8-ft-x-10-ft-Area-Rug-KHMC04G-8010/308760063"
+      },
+      {
+        "id": "2-2",
+        "title": "DCN-01 NATURAL | Loloi Rugs",
+        "page": "https://www.loloirugs.com/products/dcn-01-natural?srsltid=AY6E960B44-IgJJefYlqWlQj661_n29NuG0Z9NbApWTSU_ByysP5A9su"
+      },
+      {
+        "id": "2-3",
+        "title": "Nuloom Carolyn Modern Shag Area Rug | Ashley",
+        "page": "https://www.ashleyfurniture.com/p/nuloom_carolyn_modern_shag_area_rug/R600017106.html?srsltid=AY6E962wffPNbiNil3pCxsK-RDWzSvbrCEOhzIMsHIwjUp4muEy86z3h"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "My life in food: Martin Morales",
+        "page": "https://www.lovefood.com/news/74176/my-life-in-food-martin-morales"
+      },
+      {
+        "id": "3-1",
+        "title": "The Seven Sins of Martin Morales",
+        "page": "https://www.thecriticsguide.com/sevensins/321/martin-morales.html"
+      },
+      {
+        "id": "3-2",
+        "title": "Martin Morales",
+        "page": "https://www.imdb.com/name/nm0602701/mediaviewer/rm2136929281/"
+      },
+      {
+        "id": "3-3",
+        "title": "Martin Morales Obituary & Funeral | Grand Rapids, MI | Heritage Life Story  Funeral Homes",
+        "page": "https://heritagelifestory.com/obituaries/martin-morales.113214"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "48 / 58 2010 - Packers at Patriots Harmann Studios",
+        "page": "https://www.packers.com/photos/packers-at-patriots-bridgestone-performance-moments-in-time"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "46 / 58 2010 - Packers at Patriots Stephan Savoia, AP",
+        "page": "https://www.packers.com/photos/packers-at-patriots-bridgestone-performance-moments-in-time"
+      }
+    ]
+  ]
+}

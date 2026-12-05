@@ -1,0 +1,32 @@
+{
+  "account": "rockclimbermoments",
+  "slug": "cloud-dec05-verified-3965",
+  "content_sha256": "eca49bbf41ff279572c67ea18d5425dcc10b06e8d50ad3fdc19799d1ba420520",
+  "caption_sha256": "814cbeaacb815e1e9a282f8bed077a3ebc2b88cd40ded1f118bad16a78d093fb",
+  "slide_sha256": [
+    "6b7d0fed098712ef2c289f170af8bafab07e51f76cc293c28c2dc8d9369cf7e8",
+    "9383934c4d160082781b67bb6de09958b63562072803c0f4a1e2231403b5f8ff",
+    "f47ba456767fc57adc7c7f2f54eee228b6df5e7bd675ecdba4a8bffc085be25f",
+    "82d3b158d261af7eef6af89c5b39bef732fd7fa9377c89ae9ebcd7a74a59d91a",
+    "20de1734d3f48a7bbccd9aaea5adf1efdcbb09195548d88bbc67d85b48b9cf05",
+    "27207d8622a1c74f33f7ce251a8a4562e7e801bd5c72129f7e1b72d645ae360d",
+    "e2a4da69b182ba76fe63d8dd35c53ba9b2ff500f9289be5e7bd12c1515bb7dbc"
+  ],
+  "score": 7.4,
+  "parts": {
+    "stop": 8,
+    "spread": 7,
+    "follow": 7,
+    "fit": 8
+  },
+  "sources": [
+    "https://www.salto-ulbeek.com/prints-everest-1953",
+    "https://www.rgs.org/our-collections/buy-and-license-images/platinum-prints/everest-1953"
+  ],
+  "critic_model": "gemini-3.1-flash-lite",
+  "fact_model": "gemini-3.1-flash-lite",
+  "fact_verified": true,
+  "qualified_at": "2026-12-05T01:40:35+00:00",
+  "edition": "2026-12-05",
+  "approval_status": "required"
+}

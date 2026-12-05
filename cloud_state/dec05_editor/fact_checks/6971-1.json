@@ -1,0 +1,16 @@
+{
+  "time": "2026-12-05T01:42:56+00:00",
+  "decision": {
+    "ok": false
+  },
+  "findings": {
+    "cards": [
+      "The claim that the quarterback chased his teammate across the diamond is unsupported; the event occurred on the Fenway Park field during pregame ceremonies, not a diamond.",
+      "The claim that a final tackle settled the score on the grass is misleading; the tackle was a playful joke between teammates, not a resolution to a score or conflict.",
+      "The claim that the recovered shirt was finally back on the field implies the jersey was returned to active play, whereas it was displayed at a ceremonial event.",
+      "The claim that the locker room theft was only the beginning implies a sequence of crimes, but the Fenway incident was a teammate's joke, not a second theft."
+    ],
+    "caption": "After the FBI recovered two stolen Super Bowl jerseys from different games, Rob Gronkowski playfully snatched the Super Bowl LI jersey from Tom Brady during Red Sox opening day ceremonies at Fenway Park, leading to a lighthearted chase and tackle on the field."
+  },
+  "model": "gemini-3.1-flash-lite"
+}

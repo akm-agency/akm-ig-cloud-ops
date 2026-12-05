@@ -1,0 +1,59 @@
+{
+  "time": "2026-12-05T01:41:16+00:00",
+  "model": "gemini-3-flash-preview",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "3-0",
+      "4-0",
+      "5-0"
+    ],
+    "caption": "This sequence documents PJ Hamel's specific experiment for the King Arthur test kitchen, leading with the structural failure of the unweighted control crust to address previous engagement concerns. Each of the six rows provided a distinct chronological step in the trial, from the initial crimped shells to the final observation of the drawstring pouch, so no rows were omitted."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "PJ Hamel Why you need to weigh down your crust while prebaking: At left, crust secured in place with weights. At right, crust baked without weights.",
+        "page": "https://www.kingarthurbaking.com/blog/2025/10/08/prebake-pie-weights"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "PJ Hamel There's no reason for these crusts to shrink as they prebake; you simply have to know how to prepare them for the oven.",
+        "page": "https://www.kingarthurbaking.com/blog/2025/10/08/prebake-pie-weights"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "PJ Hamel Ceramic pie weights and parchment vs. ceramic weights in a perforated silicone pouch: Which works best?",
+        "page": "https://www.kingarthurbaking.com/blog/2025/10/08/prebake-pie-weights"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "PJ Hamel Dry rice vs. sugar: Both perform well, but rice (or beans) are easier to reuse.",
+        "page": "https://www.kingarthurbaking.com/blog/2025/10/08/prebake-pie-weights"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "PJ Hamel Plan ahead: Be sure to have somewhere safe to place those hot weights once you take the crust out of the oven.",
+        "page": "https://www.kingarthurbaking.com/blog/2025/10/08/prebake-pie-weights"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "PJ Hamel The Perfect Pie Pouch is both effective and easy to use: The silicone pouch makes it virtually impossible for its ceramic weights to spill out, unlike with parchment.",
+        "page": "https://www.kingarthurbaking.com/blog/2025/10/08/prebake-pie-weights"
+      }
+    ]
+  ]
+}

@@ -612,6 +612,18 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "time": "2026-12-05T01:41:04+00:00",
+      "account": "cookskillchief",
+      "state": "declined",
+      "reason": "Picture editor found fewer than five distinct, relevant real photos",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
     }
   ],
   "3953": [
@@ -624,6 +636,18 @@
         {
           "stage": "revision",
           "model": "gemini-3.5-flash-lite"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-05T01:41:57+00:00",
+      "account": "americanfootballfights",
+      "state": "declined",
+      "reason": "Picture editor found fewer than five distinct, relevant real photos",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
         }
       ]
     }
@@ -756,6 +780,18 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "time": "2026-12-05T01:41:44+00:00",
+      "account": "foodservicecrash",
+      "state": "declined",
+      "reason": "Picture editor found fewer than five distinct, relevant real photos",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
     }
   ],
   "3965": [
@@ -779,6 +815,34 @@
         },
         {
           "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-05T01:40:35+00:00",
+      "account": "rockclimbermoments",
+      "state": "admitted",
+      "reason": "",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "probe",
           "model": "gemini-3.1-flash-lite"
         }
       ]
@@ -828,6 +892,26 @@
         {
           "stage": "critic",
           "model": "gemini-3-flash-preview"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-05T01:41:39+00:00",
+      "account": "cookskillchief",
+      "state": "declined",
+      "reason": "Visual QA declined: score 6.90, spread 6, follow 6; Slide 1 uses setup text that is slightly less engaging than the dramatic comparative photography.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
         }
       ]
     }
@@ -1176,6 +1260,38 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "time": "2026-12-05T01:42:56+00:00",
+      "account": "americanfootballfights",
+      "state": "declined",
+      "reason": "Independent post-critic fact check declined: After the FBI recovered two stolen Super Bowl jerseys from different games, Rob Gronkowski playfully snatched the Super Bowl LI jersey from Tom Brady during Red Sox opening day ceremonies at Fenway Park, leading to a lighthearted chase and tackle on the field.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
     }
   ],
   "6972": [
@@ -1215,6 +1331,18 @@
   "5406": [
     {
       "time": "2026-12-05T01:32:13+00:00",
+      "account": "womandrivings",
+      "state": "declined",
+      "reason": "Picture editor found fewer than five distinct, relevant real photos",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-05T01:41:46+00:00",
       "account": "womandrivings",
       "state": "declined",
       "reason": "Picture editor found fewer than five distinct, relevant real photos",
@@ -1432,6 +1560,15 @@
       "account": "womandrivings",
       "state": "declined",
       "reason": "Fewer than five independently documented photo rows",
+      "models": []
+    }
+  ],
+  "5407": [
+    {
+      "time": "2026-12-05T01:40:05+00:00",
+      "account": "djtransitionsworlds",
+      "state": "already_admitted",
+      "reason": "",
       "models": []
     }
   ]

@@ -1,0 +1,123 @@
+{
+  "time": "2026-12-05T01:41:39+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 6,
+      "follow": 6,
+      "fit": 9
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 5 clearly demonstrates the unique drawstring silicone pouch solving the specific hassle of spilling hot weights.",
+    "worst": "Slide 1 uses setup text that is slightly less engaging than the dramatic comparative photography.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.1.0",
+        "reason": "The quote establishes that the control crust shrank markedly and slid down the sides of the pan.",
+        "url": "https://www.kingarthurbaking.com/blog/2025/10/08/prebake-pie-weights",
+        "quote": "The control crust shrank markedly, sliding partway down the sides of the pan."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.0",
+        "reason": "The quote confirms PJ Hamel prepared five identical crusts using the recipe with specific ratios.",
+        "url": "https://www.kingarthurbaking.com/blog/2025/10/08/prebake-pie-weights",
+        "quote": "Using our recipe for Classic Double Pie Crust (25% shortening, 75% butter), I prepared five crusts, each with a slightly raised crimp."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.1.0",
+        "reason": "The quote verifies testing ceramic weights, dry rice, and granulated sugar with parchment liners.",
+        "url": "https://www.kingarthurbaking.com/blog/2025/10/08/prebake-pie-weights",
+        "quote": "I lined each of the remaining three crusts with a 12\" square of parchment, then filled one with ceramic pie weights, one with dry rice, and one with granulated sugar. (Since I've used dried beans in the past and found them similar to rice, I didn't use them in this test.) I baked the crusts for 20 minutes at 375°F, then removed the weights and continued to bake for an additional 30 minutes, until light golden brown."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.1.0",
+        "reason": "The quote confirms that both performed well, but rice is easier to reuse.",
+        "url": "https://www.kingarthurbaking.com/blog/2025/10/08/prebake-pie-weights",
+        "quote": "Dry rice vs. sugar: Both perform well, but rice (or beans) are easier to reuse."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.2.1",
+        "reason": "The quote establishes that slick parchment liners flatten and cause weights to spill.",
+        "url": "https://www.kingarthurbaking.com/blog/2025/10/08/prebake-pie-weights",
+        "quote": "The bottom of the liner will be slick from the fat in the crust and, in the case of weights with a parchment liner, the parchment will flatten and the ceramic balls, rice, beans, or sugar will spill out."
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "5.0.0",
+        "reason": "The quote verifies the silicone pouch prevents ceramic weights from spilling out compared to parchment.",
+        "url": "https://www.kingarthurbaking.com/blog/2025/10/08/prebake-pie-weights",
+        "quote": "The Perfect Pie Pouch is both effective and easy to use: The silicone pouch makes it virtually impossible for its ceramic weights to spill out, unlike with parchment."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3-flash-preview"
+  },
+  "photos": [
+    {
+      "url": "https://www.kingarthurbaking.com/sites/default/files/2025-09/best-way-to-prep-pie-crust-for-prebaking-6.jpeg",
+      "page": "https://www.kingarthurbaking.com/blog/2025/10/08/prebake-pie-weights",
+      "title": "PJ Hamel Why you need to weigh down your crust while prebaking: At left, crust secured in place with weights. At right, crust baked without weights.",
+      "id": "0-0"
+    },
+    {
+      "url": "https://www.kingarthurbaking.com/sites/default/files/2025-09/best-way-to-prep-pie-crust-for-prebaking-5.jpg",
+      "page": "https://www.kingarthurbaking.com/blog/2025/10/08/prebake-pie-weights",
+      "title": "PJ Hamel There's no reason for these crusts to shrink as they prebake; you simply have to know how to prepare them for the oven.",
+      "id": "1-0"
+    },
+    {
+      "url": "https://www.kingarthurbaking.com/sites/default/files/2025-09/best-way-to-prep-pie-crust-for-prebaking-2.jpeg",
+      "page": "https://www.kingarthurbaking.com/blog/2025/10/08/prebake-pie-weights",
+      "title": "PJ Hamel Ceramic pie weights and parchment vs. ceramic weights in a perforated silicone pouch: Which works best?",
+      "id": "2-0"
+    },
+    {
+      "url": "https://www.kingarthurbaking.com/sites/default/files/2025-09/best-way-to-prep-pie-crust-for-prebaking-3.jpeg",
+      "page": "https://www.kingarthurbaking.com/blog/2025/10/08/prebake-pie-weights",
+      "title": "PJ Hamel Dry rice vs. sugar: Both perform well, but rice (or beans) are easier to reuse.",
+      "id": "3-0"
+    },
+    {
+      "url": "https://www.kingarthurbaking.com/sites/default/files/2025-09/best-way-to-prep-pie-crust-for-prebaking-7.jpg",
+      "page": "https://www.kingarthurbaking.com/blog/2025/10/08/prebake-pie-weights",
+      "title": "PJ Hamel Plan ahead: Be sure to have somewhere safe to place those hot weights once you take the crust out of the oven.",
+      "id": "4-0"
+    },
+    {
+      "url": "https://www.kingarthurbaking.com/sites/default/files/2025-09/best-way-to-prep-pie-crust-for-prebaking-1.jpeg",
+      "page": "https://www.kingarthurbaking.com/blog/2025/10/08/prebake-pie-weights",
+      "title": "PJ Hamel The Perfect Pie Pouch is both effective and easy to use: The silicone pouch makes it virtually impossible for its ceramic weights to spill out, unlike with parchment.",
+      "id": "5-0"
+    }
+  ],
+  "text": [
+    "An unweighted pie crust can slide right down the sides of the pan during baking.",
+    "PJ Hamel prepared five identical handmade crusts for the King Arthur test kitchen, leaving one empty as a control.",
+    "She tested different weights, including loose ceramic balls on parchment and a perforated silicone pouch.",
+    "While both dry rice and granulated sugar held the crust shape, Hamel found rice much easier to reuse.",
+    "Lifting loose hot weights out on parchment can be a struggle, as they often spill once the paper flattens.",
+    "In this trial, the drawstring pouch kept the weights bound together and held the crust walls erect most effectively."
+  ],
+  "caption": "PJ Hamel tested five pie crusts for the King Arthur test kitchen to compare pre-baking weights. The unweighted control crust slumped, while rice and sugar successfully preserved the shell shape. Hamel reported that a silicone pouch prevented hot weights from spilling."
+}

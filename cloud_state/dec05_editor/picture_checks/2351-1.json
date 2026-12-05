@@ -1,0 +1,59 @@
+{
+  "time": "2026-12-05T01:41:44+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "1-0",
+      "2-0",
+      "3-0",
+      "4-0",
+      "0-0",
+      "5-0"
+    ],
+    "caption": "The Apollo-Soyuz mission featured a rigorous food-rating process on Earth, followed by a historic orbital rendezvous. The crew exchange and shared meal provided the setting for a lighthearted prank involving relabeled food tubes, followed by a personal artistic tribute from Leonov to Stafford."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Stafford and Slayton aboard Soyuz raising food tubes bearing vodka labels. NASA identifies the contents of the pictured tubes as beet soup.",
+        "page": "https://images.nasa.gov/details/ast-003-175"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "At Johnson Space Center in April 1974, Kubasov marked preferences on a food rating chart while Brand and Leonov sampled candidate menu items.",
+        "page": "https://images.nasa.gov/details/S74-20797"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "NASA shows Soyuz from Apollo shortly before the spacecraft docked. The food-rating session was on Earth more than a year before this orbital meeting.",
+        "page": "https://www.nasa.gov/history/45-years-ago-historic-handshake-in-space/"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "The mission photograph records Leonov and Stafford shaking hands. NASA reports that the crews then exchanged visits and shared a meal in Soyuz.",
+        "page": "https://www.nasa.gov/history/45-years-ago-historic-handshake-in-space/"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "This photograph records the crew exchange aboard Soyuz, not the food prank itself. NASA reports that Leonov offered tubes relabelled with Russian vodka labels for a toast; the food in the photograph on the cover was beet soup.",
+        "page": "https://www.nasa.gov/history/45-years-ago-historic-handshake-in-space/"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "A second surprise survived in a different photograph: aboard Soyuz, Leonov displayed his drawing of Stafford. NASA says he presented the astronauts with sketches he had drawn during joint training.",
+        "page": "https://images.nasa.gov/details/ast-005-275"
+      }
+    ]
+  ]
+}

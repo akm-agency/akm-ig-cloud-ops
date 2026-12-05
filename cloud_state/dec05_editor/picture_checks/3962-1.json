@@ -1,0 +1,144 @@
+{
+  "time": "2026-12-05T01:41:04+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "2-3",
+      "3-3",
+      "5-3",
+      "4-1",
+      "2-1"
+    ],
+    "caption": "Jesse Szewczyk’s King Arthur kitchen test reveals how pan surfaces alter cookie outcomes. Foil causes the most significant spread, while greased sheets often result in darkened, burned edges. Bare, ungreased sheets yield a distinct, tighter structure compared to other surfaces. Parchment paper consistently produces uniform, even rounds. The silicone mat provides a unique, soft texture that the tester personally prefers over the other methods."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Jesse Szewczyk Leans Into Savory Baking | Great Jones",
+        "page": "https://greatjonesgoods.com/blogs/great-ones/how-jesse-szewczyk-empowers-home-bakers?srsltid=AY6E963T6lGEcA5Nkl02O9oNJtuWCPQaBxIFJJGKHWzx1GZ7Ix9K19OU"
+      },
+      {
+        "id": "0-1",
+        "title": "Cookies : The New Classics: A Baking Book",
+        "page": "https://www.penguinrandomhouse.com/books/691099/cookies-by-jesse-szewczyk/"
+      },
+      {
+        "id": "0-2",
+        "title": "Jesse Szewczyk Leans Into Savory Baking | Great Jones",
+        "page": "https://greatjonesgoods.com/blogs/great-ones/how-jesse-szewczyk-empowers-home-bakers?srsltid=AY6E962WVDSeug8DXShViyM_IHgLEoDSsM5_e9xQtODx5B9MgLFKrCXi"
+      },
+      {
+        "id": "0-3",
+        "title": "Jesse Szewczyk Leans Into Savory Baking | Great Jones",
+        "page": "https://greatjonesgoods.com/blogs/great-ones/how-jesse-szewczyk-empowers-home-bakers?srsltid=AY6E963CnWGoxm3fSVnbF0IV5hAqmaV2RKBRD0IM2ooc-igH72aljlSC"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Cookies by Jesse Szewczyk: 9780593235669 | PenguinRandomHouse.com: Books",
+        "page": "https://www.penguinrandomhouse.com/books/691099/cookies-by-jesse-szewczyk/"
+      },
+      {
+        "id": "1-1",
+        "title": "Permission to Bake Cookies All Year Long | TASTE",
+        "page": "https://tastecooking.com/permission-to-bake-cookies-all-year-long/"
+      },
+      {
+        "id": "1-2",
+        "title": "Cookies: The New Classics: A Baking Book: Szewczyk, Jesse: 9780593235669:  Amazon.com: Books",
+        "page": "https://www.amazon.com/Cookies-New-Classics-Baking-Book/dp/0593235665"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Jesse Szewczyk Leans Into Savory Baking | Great Jones",
+        "page": "https://greatjonesgoods.com/blogs/great-ones/how-jesse-szewczyk-empowers-home-bakers?srsltid=AY6E963o-aw5EN1WfqjFrcVuwSvHFBst70nt1A6G970NKrDNmglmuoqS"
+      },
+      {
+        "id": "2-1",
+        "title": "Jesse Szewczyk Leans Into Savory Baking | Great Jones",
+        "page": "https://greatjonesgoods.com/blogs/great-ones/how-jesse-szewczyk-empowers-home-bakers?srsltid=AY6E962OkqxdIvjnatfrCPdQCujN6OfqaQWM3WKPJCzPLV-4QO20eDUl"
+      },
+      {
+        "id": "2-2",
+        "title": "Jesse Szewczyk Leans Into Savory Baking | Great Jones",
+        "page": "https://greatjonesgoods.com/blogs/great-ones/how-jesse-szewczyk-empowers-home-bakers?srsltid=AY6E963gyVXEyMlGNo8Dz7l1wBfJ4BW0rVLOdCoq_eqKrGluc3yydDZD"
+      },
+      {
+        "id": "2-3",
+        "title": "12 Tips For Making Better Cookies",
+        "page": "https://www.buzzfeed.com/jesseszewczyk/tips-for-making-better-cookies"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Jesse Szewczyk Leans Into Savory Baking | Great Jones",
+        "page": "https://greatjonesgoods.com/blogs/great-ones/how-jesse-szewczyk-empowers-home-bakers?srsltid=AY6E961DphjC3nijOKMcLnbByvY7-A1laKTlIikxDm0mpLluiN8s10tK"
+      },
+      {
+        "id": "3-1",
+        "title": "Cookies: The New Classics, A Baking Book by Jesse Szewczyk",
+        "page": "https://gneissspice.com/products/cookies-cookbook?srsltid=AY6E961vP3GDotTNBImnx4bl6YcjLyKrZwKu0bOGXOT_-bi52JmyFpcQ"
+      },
+      {
+        "id": "3-2",
+        "title": "Jesse Szewczyk Leans Into Savory Baking | Great Jones",
+        "page": "https://greatjonesgoods.com/blogs/great-ones/how-jesse-szewczyk-empowers-home-bakers?srsltid=AY6E963jMvjw96ves8F4ZN0dp8qRBv3-SVf1T3VohV0S51C2cP1MGOMC"
+      },
+      {
+        "id": "3-3",
+        "title": "BuzzFeed's Guide To Making The Ultimate Chocolate Chip Cookies",
+        "page": "https://www.buzzfeed.com/jesseszewczyk/buzzfeed-foods-best-chocolate-chip-cookie-guide"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Jesse Szewczyk Makes Peppermint Bark Cookies",
+        "page": "https://www.bonappetit.com/video/watch/jesse-szewczyk-makes-peppermint-bark-cookies?srsltid=AY6E960-HqfhchO3HAl5kq82Yt_1OaCPC0BGxxTep62yzTrKMDs4ChoH"
+      },
+      {
+        "id": "4-1",
+        "title": "Cookies: The New Classics, A Baking Book by Jesse Szewczyk",
+        "page": "https://gneissspice.com/products/cookies-cookbook?srsltid=AY6E960v5CJRJv80hbDXqDiyVit5Zv05-r76mo3sX0tBNwFaSCj5W2zP"
+      },
+      {
+        "id": "4-2",
+        "title": "Cookies: The New Classics – Kitchen Arts & Letters",
+        "page": "https://www.kitchenartsandletters.com/products/cookies-the-new-classics?srsltid=AY6E9618lvBeNs-MY5NlP_L-OzTKLwJeIC7UvqtiCq1UJ2MOHZCX6sFl"
+      },
+      {
+        "id": "4-3",
+        "title": "Cookies: The New Classics: A Baking Book: Szewczyk, Jesse: 9780593235669:  Amazon.com: Books",
+        "page": "https://www.amazon.com/Cookies-New-Classics-Baking-Book/dp/0593235665"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "Jesse Szewczyk Leans Into Savory Baking | Great Jones",
+        "page": "https://greatjonesgoods.com/blogs/great-ones/how-jesse-szewczyk-empowers-home-bakers?srsltid=AY6E963frLn869JFTwifEiW-f-ip2XWEYyH8jL7cjv_aohEeunlQwsID"
+      },
+      {
+        "id": "5-1",
+        "title": "cookbook — Jesse Szewczyk",
+        "page": "https://www.jesseszewczyk.com/new-page-1"
+      },
+      {
+        "id": "5-2",
+        "title": "Permission to Bake Cookies All Year Long | TASTE",
+        "page": "https://tastecooking.com/permission-to-bake-cookies-all-year-long/"
+      },
+      {
+        "id": "5-3",
+        "title": "Cookies: The New Classics, A Baking Book by Jesse Szewczyk",
+        "page": "https://gneissspice.com/products/cookies-cookbook?srsltid=AY6E9613bc1tJhagfKFL9PCgHDFbX3vgaPG_gXvsodYSIv7egI2ySAtv"
+      }
+    ]
+  ]
+}

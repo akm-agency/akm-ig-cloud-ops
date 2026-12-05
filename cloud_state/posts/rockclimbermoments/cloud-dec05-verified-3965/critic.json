@@ -1,0 +1,78 @@
+{
+  "parts": {
+    "stop": 8,
+    "spread": 7,
+    "follow": 7,
+    "fit": 8
+  },
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true,
+    "safe": true
+  },
+  "blocking": [],
+  "best": "Slide 0, as it effectively uses the iconic summit photograph to establish the core narrative of the rotating summit camera.",
+  "worst": "Slide 3, as it is a generic portrait of John Hunt that lacks the specific narrative punch of the other slides.",
+  "proofs": [
+    {
+      "slide": 0,
+      "status": "supported",
+      "evidence_id": "0.0.0",
+      "reason": "Confirms Tenzing Norgay on the summit by Edmund Hillary, establishing the camera hand-off.",
+      "url": "https://www.salto-ulbeek.com/prints-everest-1953",
+      "quote": "Tenzing Norgay on the summit by Edmund Hillary, 29th May 1953"
+    },
+    {
+      "slide": 1,
+      "status": "supported",
+      "evidence_id": "1.0.0",
+      "reason": "Confirms Tenzing Norgay on Chukhung Peak by John Hunt.",
+      "url": "https://www.salto-ulbeek.com/prints-everest-1953",
+      "quote": "Tenzing Norgay on the summit of Chukhung Peak by John Hunt, 3rd April 1953"
+    },
+    {
+      "slide": 2,
+      "status": "supported",
+      "evidence_id": "2.0.0",
+      "reason": "Confirms Edmund Hillary assisting Tenzing Norgay over a crevasse.",
+      "url": "https://www.salto-ulbeek.com/prints-everest-1953",
+      "quote": "Edmund Hillary assists Tenzing Norgay over a crevasse by John Hunt, 25th April 1953"
+    },
+    {
+      "slide": 3,
+      "status": "supported",
+      "evidence_id": "3.0.0",
+      "reason": "Confirms the context of the 1953 expedition and the goal to summit.",
+      "url": "https://www.rgs.org/our-collections/buy-and-license-images/platinum-prints/everest-1953",
+      "quote": "Since the 1921 British Mount Everest Reconnaissance Expedition, there had been a further eight expeditions to Everest, all with the aim to summit the world’s highest mountain."
+    },
+    {
+      "slide": 4,
+      "status": "supported",
+      "evidence_id": "4.0.0",
+      "reason": "Confirms Hillary and Tenzing on the South-East ridge by Alfred Gregory.",
+      "url": "https://www.salto-ulbeek.com/prints-everest-1953",
+      "quote": "Edmund Hillary and Tenzing Norgay on the South-East ridge by Alfred Gregory, 28th May 1953"
+    },
+    {
+      "slide": 5,
+      "status": "supported",
+      "evidence_id": "5.0.0",
+      "reason": "Confirms Tenzing and Hillary after returning from the summit by Alfred Gregory.",
+      "url": "https://www.salto-ulbeek.com/prints-everest-1953",
+      "quote": "Tenzing and Hillary after returning from the summit by Alfred Gregory"
+    }
+  ],
+  "score": 7.4,
+  "raw_score": 7.4,
+  "verdict": "ready",
+  "review_stage": "finished_carousel",
+  "model": "gemini-3.1-flash-lite",
+  "content_sha256": "eca49bbf41ff279572c67ea18d5425dcc10b06e8d50ad3fdc19799d1ba420520",
+  "independent_fact_audit": {
+    "ok": true
+  }
+}

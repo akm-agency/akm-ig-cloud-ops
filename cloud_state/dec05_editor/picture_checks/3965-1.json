@@ -1,0 +1,59 @@
+{
+  "time": "2026-12-05T01:40:13+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "3-0",
+      "4-0",
+      "5-0"
+    ],
+    "caption": "This sequence documents the 1953 Everest expedition, distinguishing between training on Chukhung Peak, the arduous approach, and the historic summit success. We include John Hunt’s portrait to acknowledge his leadership role in the mission's success, alongside the iconic images captured by Hillary and Gregory that define the climbers' partnership."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Tenzing Norgay on the summit by Edmund Hillary, 29th May 1953",
+        "page": "https://www.salto-ulbeek.com/prints-everest-1953"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Tenzing Norgay on the summit of Chukhung Peak by John Hunt, 3rd April 1953",
+        "page": "https://www.salto-ulbeek.com/prints-everest-1953"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Edmund Hillary assists Tenzing Norgay over a crevasse by John Hunt, 25th April 1953",
+        "page": "https://www.salto-ulbeek.com/prints-everest-1953"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "John Hunt by Alfred Gregory",
+        "page": "https://www.salto-ulbeek.com/prints-everest-1953"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Edmund Hillary and Tenzing Norgay on the South-East ridge by Alfred Gregory, 28th May 1953",
+        "page": "https://www.salto-ulbeek.com/prints-everest-1953"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "Tenzing and Hillary after returning from the summit by Alfred Gregory",
+        "page": "https://www.salto-ulbeek.com/prints-everest-1953"
+      }
+    ]
+  ]
+}

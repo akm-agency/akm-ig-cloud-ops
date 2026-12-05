@@ -1,0 +1,123 @@
+{
+  "time": "2026-12-05T01:42:37+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 7,
+      "follow": 7,
+      "fit": 9
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 5, which provides the punchline to the narrative arc established in the preceding slides.",
+    "worst": "Slide 2, which uses a generic trophy celebration image that lacks the specific context of the jersey theft story.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.1.2",
+        "reason": "Confirms Gronkowski snatched the jersey from Brady's hands at Fenway Park.",
+        "url": "https://www.patriots.com/news/taking-a-look-back-at-gronk-s-best-off-the-field-moments",
+        "quote": "Tom held up the jersey to show it off to the crowd, and Gronk snatched it out of his hands."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.1.1",
+        "reason": "Confirms both jerseys were stolen and subsequently recovered.",
+        "url": "https://www.patriots.com/news/tom-brady-s-super-bowl-xlix-jersey-to-be-displayed-at-the-hall-at-patriot-296361",
+        "quote": "Both jerseys had been stolen and recently retrieved by the FBI and returned to Robert Kraft at Gillette Stadium in Foxborough last month."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.1.1",
+        "reason": "Confirms the investigation led to the recovery of both the Super Bowl LI and XLIX jerseys.",
+        "url": "https://www.patriots.com/news/statement-from-robert-kraft-after-receiving-super-bowl-xlix-and-super-bow-295586",
+        "quote": "Working along with the Patriots and NFL security, those agencies collectively coordinated an investigation that also led to the recovery of Tom's missing Super Bowl XLIX jersey."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.0",
+        "reason": "Confirms Brady displayed the recovered jersey at Fenway Park.",
+        "url": "https://www.patriots.com/photos/patriots-honored-during-red-sox-opening-day-ceremonies-at-fenway-park-296181",
+        "quote": "New England Patriots quarterback Tom Brady displays his recovered jersey, which was stolen from the locker room after the Patriots' February Super Bowl victory over the Atlanta Falcons in Houston, during pregame ceremonies before a baseball game between the Boston Red Sox and the Pittsburgh Pirates on opening day at Fenway Park, Monday, April 3, 2017, in Boston. (AP Photo/Steven Senne)"
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.1.2",
+        "reason": "Confirms the playful interaction where Gronkowski snatched the jersey, leading to a chase.",
+        "url": "https://www.patriots.com/news/taking-a-look-back-at-gronk-s-best-off-the-field-moments",
+        "quote": "Tom held up the jersey to show it off to the crowd, and Gronk snatched it out of his hands."
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "5.0.0",
+        "reason": "Confirms the tackle occurred as part of the playful interaction at Fenway Park.",
+        "url": "https://www.patriots.com/photos/patriots-honored-during-red-sox-opening-day-ceremonies-at-fenway-park-296181",
+        "quote": "New England Patriots quarterback Tom Brady, top, tackles teammate Rob Gronkowski after he ran with Brady's recovered Super Bowl jersey as they joke around during Boston Red Sox Home Opening Day ceremonies at Fenway Park, Monday, April 3, 2017, in Boston."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "id": "0-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/patriots/mcdvtdmxojeonj3itd51.jpg",
+      "title": "New England Patriots tight End Rob Gronkowski jumps to take quarterback Tom Brady's recovered Super Bowl jersey as he jokes around during baseball Boston Red Sox Home Opening Day ceremonies at Fenway Park, Monday, April 3, 2017, in Boston. The Red Sox face the Pittsburgh Pirates. (AP Photo/Elise Amendola).",
+      "page": "https://www.patriots.com/photos/patriots-honored-during-red-sox-opening-day-ceremonies-at-fenway-park-296181"
+    },
+    {
+      "id": "1-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/patriots/vsd30le4r3dglwxcbrst.jpg",
+      "title": "February 5, 2017: Tom Brady celebrates the Patriots 34-28 win over the Falcons in Super Bowl LI.",
+      "page": "https://www.patriots.com/photos/through-the-years-tom-brady-bill-belichick-and-robert-kraft-celebrate-six-super-"
+    },
+    {
+      "id": "2-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/patriots/xkekwsuvxelqeauuhet8.jpg",
+      "title": "February 1, 2015: Tom Brady celebrates the Patriots 28-24 win over the Seahawks in Super Bowl XLIX.",
+      "page": "https://www.patriots.com/photos/through-the-years-tom-brady-bill-belichick-and-robert-kraft-celebrate-six-super-"
+    },
+    {
+      "id": "3-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/patriots/neeiug4qrelorpkfvmj3.jpg",
+      "title": "New England Patriots quarterback Tom Brady displays his recovered jersey, which was stolen from the locker room after the Patriots' February Super Bowl victory over the Atlanta Falcons in Houston, during pregame ceremonies before a baseball game between the Boston Red Sox and the Pittsburgh Pirates on opening day at Fenway Park, Monday, April 3, 2017, in Boston. (AP Photo/Steven Senne)",
+      "page": "https://www.patriots.com/photos/patriots-honored-during-red-sox-opening-day-ceremonies-at-fenway-park-296181"
+    },
+    {
+      "id": "4-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/patriots/qks4fqdaiqg1guep55mc.jpg",
+      "title": "New England Patriots quarterback Tom Brady, left, chases tight End Rob Gronkowski, right, who had grabbed Brady's recovered jersey, which was stolen from the locker room after the Patriots' February Super Bowl victory over the Atlanta Falcons in Houston, during pregame ceremonies before a baseball game between the Boston Red Sox and the Pittsburgh Pirates on opening day at Fenway Park, Monday, April 3, 2017, in Boston. (AP Photo/Steven Senne)",
+      "page": "https://www.patriots.com/photos/patriots-honored-during-red-sox-opening-day-ceremonies-at-fenway-park-296181"
+    },
+    {
+      "id": "5-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/patriots/rb9zqmga8zi5gwyz5cgm.jpg",
+      "title": "New England Patriots quarterback Tom Brady, top, tackles teammate Rob Gronkowski after he ran with Brady's recovered Super Bowl jersey as they joke around during Boston Red Sox Home Opening Day ceremonies at Fenway Park, Monday, April 3, 2017, in Boston. The Red Sox face the Pittsburgh Pirates in the baseball game. (AP Photo/Elise Amendola)",
+      "page": "https://www.patriots.com/photos/patriots-honored-during-red-sox-opening-day-ceremonies-at-fenway-park-296181"
+    }
+  ],
+  "text": [
+    "A teammate snatched the jersey right out of his hands.",
+    "The locker room theft was only the beginning.",
+    "Investigators actually recovered two missing jerseys.",
+    "The recovered shirt was finally back on the field.",
+    "The quarterback chased his teammate across the diamond.",
+    "A final tackle settled the score on the grass."
+  ],
+  "caption": "After a locker room theft, Tom Brady's recovered Super Bowl jersey was briefly snatched by Rob Gronkowski at Fenway Park. The investigation ultimately led to the recovery of two missing jerseys from different games. Hilarity ensued on the field."
+}
