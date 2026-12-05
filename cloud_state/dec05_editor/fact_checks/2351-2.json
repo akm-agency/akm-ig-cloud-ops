@@ -1,0 +1,16 @@
+{
+  "time": "2026-12-05T02:09:22+00:00",
+  "decision": {
+    "ok": false
+  },
+  "findings": {
+    "cards": [
+      "The claim that the host offered tubes labeled as vodka during the dinner is unsupported; NASA records state Leonov applied these labels before launch.",
+      "The claim that the tubes contained only beet soup is incomplete; NASA records specify the tubes contained borsch and blackcurrant juice.",
+      "The claim that the host presented sketches drawn during joint training is imprecise; NASA records indicate these were sketches Leonov had drawn during joint training.",
+      "The caption incorrectly implies the food rating session and the orbital dinner were part of the same event sequence, whereas NASA records confirm they occurred over a year apart."
+    ],
+    "caption": "Astronauts sampled space food on Earth in 1974, over a year before the 1975 Apollo-Soyuz mission. During the orbital dinner, Leonov surprised the crew with tubes he had pre-labeled as vodka, which actually contained borsch and blackcurrant juice, and presented sketches he had drawn during their joint training."
+  },
+  "model": "gemini-3.1-flash-lite"
+}

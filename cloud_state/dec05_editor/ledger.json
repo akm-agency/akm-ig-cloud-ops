@@ -889,6 +889,39 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "time": "2026-12-05T02:09:22+00:00",
+      "account": "foodservicecrash",
+      "state": "declined",
+      "reason": "Independent post-critic fact check declined: Astronauts sampled space food on Earth in 1974, over a year before the 1975 Apollo-Soyuz mission. During the orbital dinner, Leonov surprised the crew with tubes he had pre-labeled as vodka, which actually contained borsch and blackcurrant juice, and presented sketches he had dra",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "3965": [
@@ -1523,6 +1556,14 @@
       "state": "declined",
       "reason": "Fewer than five independently documented photo rows",
       "models": []
+    },
+    {
+      "time": "2026-12-05T02:09:36+00:00",
+      "account": "monstrousmovies",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": [],
+      "picture_selection": "by_image_id"
     }
   ],
   "2302": [
@@ -1532,6 +1573,14 @@
       "state": "declined",
       "reason": "Fewer than five independently documented photo rows",
       "models": []
+    },
+    {
+      "time": "2026-12-05T02:09:51+00:00",
+      "account": "monstrousmovies",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": [],
+      "picture_selection": "by_image_id"
     }
   ],
   "6971": [
@@ -1670,6 +1719,27 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "time": "2026-12-05T02:08:49+00:00",
+      "account": "womandrivings",
+      "state": "declined",
+      "reason": "Unverified exact quotation for slide 2",
+      "models": [
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "2310": [
@@ -1679,6 +1749,39 @@
       "state": "declined",
       "reason": "Fewer than five independently documented photo rows",
       "models": []
+    },
+    {
+      "time": "2026-12-05T02:10:48+00:00",
+      "account": "rocksfalls",
+      "state": "declined",
+      "reason": "Wrong primary-source row for 1",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "2311": [
@@ -1979,6 +2082,39 @@
         }
       ],
       "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T02:08:08+00:00",
+      "account": "cookskillchief",
+      "state": "declined",
+      "reason": "Wrong primary-source row for 1",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "7980": [
@@ -2105,6 +2241,31 @@
         }
       ],
       "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T02:08:38+00:00",
+      "account": "foodservicecrash",
+      "state": "declined",
+      "reason": "Visual QA declined: score 3.50, spread 3, follow 3; Slide 2 uses a launch photo to illustrate an event that occurred in orbit, violating the requirement that generic images must not imply they document the exact incident.; Slide 3 uses a splashdown recovery photo to illustrate the claim about floating crumbs, violating the requirement that images mus",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "7990": [
@@ -2136,6 +2297,27 @@
         },
         {
           "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T02:07:24+00:00",
+      "account": "privatehoroscope",
+      "state": "declined",
+      "reason": "Visual QA declined: score 6.90, spread 6, follow 6; Slide 4, as the image of the celestial chart is less visually engaging than the individual constellation cards.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
           "model": "gemini-3.1-flash-lite"
         }
       ],

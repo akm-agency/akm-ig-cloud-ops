@@ -1,0 +1,108 @@
+{
+  "time": "2026-12-05T02:07:56+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 7,
+      "follow": 7,
+      "fit": 9
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 2, as it clearly explains the 'why' behind the technique by comparing it to brownies, which provides a strong, relatable culinary insight.",
+    "worst": "Slide 4, as the image of cookie scoops is generic and does not directly illustrate the 'test cookie' concept as effectively as a photo of a test cookie would.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.2.2",
+        "reason": "The source confirms that omitting the creaming process removes air and results in chewier, fudgier cookies.",
+        "url": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter",
+        "quote": "By switching up the technique, I omitted all the extra air that gets incorporated into the dough during creaming, and as a result, the cookies made with melted butter were significantly chewier and fudgier than those made with creamed butter."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.1.1",
+        "reason": "The source confirms that using melted butter leans into brownie qualities and makes centers fudgier.",
+        "url": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter",
+        "quote": "Doing so will lean into the brownie qualities of the cookie and make the centers even fudgier."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.1.2",
+        "reason": "The source confirms that using melted butter helps achieve a fudgy texture and prevents unwanted cakiness.",
+        "url": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter",
+        "quote": "Using melted butter in cookies helps you achieve a similar fudgy-yet-cooked texture and prevents any unwanted cakiness."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.2.1",
+        "reason": "The source explicitly recommends baking off one test cookie before baking the whole batch.",
+        "url": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter",
+        "quote": "Combine that with your sugar and proceed with the recipe as written. (One bonus: Melted butter is a lot easier to mix into sugar by hand.) Because melted butter is warmer, the dough might require an hour or two of chilling in the fridge to prevent the cookies from spreading too much in the oven. (I always recommend baking off one test cookie in the oven before committing to baking the whole batch, especially when tweaking recipes for the first time.)"
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.0.3",
+        "reason": "The source confirms that chilling the dough can prevent excess spreading.",
+        "url": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter",
+        "quote": "If the test cookie spreads too much, chilling the dough for one hour will do the trick."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "title": "The Beauty of (Melted) Butter | Mountain Home Magazine",
+      "url": "https://cdn3.locable.com/uploads/resource/file/1098662/fill/800x600/tess0.jpg?timestamp=1789531812",
+      "page": "https://www.mountainhomemag.com/2024/03/01/482268/the-beauty-of-melted-butter",
+      "id": "1-0"
+    },
+    {
+      "title": "The Melted Butter Chocolate Chip Cookie — Unwritten Recipes",
+      "url": "https://images.squarespace-cdn.com/content/v1/53fcc989e4b09024f2bcfa11/1463445335988-M5BEWSYOTWB2RJV5RF8Q/image-asset.jpeg",
+      "page": "https://unwrittenrecipes.com/blog/2016/the-melted-butter-chocolate-chip-cookie",
+      "id": "2-1"
+    },
+    {
+      "title": "Rye Chocolate Chip Cookies",
+      "url": "https://buttermilkbysam.com/wp-content/uploads/2026/01/rye-chocolate-chip-cookies-7.jpg",
+      "page": "https://buttermilkbysam.com/rye-chocolate-chip-cookies/",
+      "id": "3-0"
+    },
+    {
+      "title": "Best Cookie Scoops (Cookie Scooper) - Cookies for Days",
+      "url": "https://cookiesfordays.com/wp-content/uploads/2023/03/cookie-scoops-photos-14.jpg",
+      "page": "https://cookiesfordays.com/best-cookie-scoops/",
+      "id": "4-0"
+    },
+    {
+      "title": "Buckwheat Chocolate Cookies",
+      "url": "https://assets.bonappetit.com/photos/5e3da6f92ea8b70008d6216d/1:1/w_2560%2Cc_limit/BBaking_ChocolateChip_Article%252016x9.jpg",
+      "page": "https://www.bonappetit.com/recipe/salty-buckwheat-chocolate-chunk-cookies?srsltid=AY6E963ar573-9Ik0T13u5L7N1B3GC2JxNS9z-hJos3vPT58et0VhbSp",
+      "id": "0-0"
+    }
+  ],
+  "text": [
+    "Melted butter changes the cookie game.",
+    "Skipping the creaming process removes air.",
+    "The result is a significantly fudgier center.",
+    "Always bake a test cookie first.",
+    "Chilling the dough may prevent excess spread."
+  ],
+  "caption": "Swapping creamed butter for melted butter omits incorporated air, resulting in a chewier, fudgier cookie. Baking a test cookie is suggested to determine if chilling is required to prevent spreading. This technique leans into brownie-like qualities."
+}

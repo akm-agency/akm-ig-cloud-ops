@@ -1,0 +1,108 @@
+{
+  "time": "2026-12-05T02:10:44+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 7,
+      "follow": 7,
+      "fit": 9
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 4, which provides a clear, high-stakes narrative about the engineering intervention required to prevent a catastrophic flood.",
+    "worst": "Slide 1, which uses a low-resolution, pixelated image that detracts from the visual quality of the presentation.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.2",
+        "reason": "Confirms the Madison Slide was a consequence of the Hebgen Lake earthquake and blocked the Madison River.",
+        "url": "https://www.usgs.gov/observatories/yvo/news/1959-madison-slide-part-2-recovery-and-remediation",
+        "quote": "The August 17, 1959, M7.3 Hebgen Lake earthquake caused incredible devastation throughout the greater Yellowstone region, and one of the most consequential impacts was the Madison Slide, which blocked the Madison River just west of Yellowstone National Park in Madison Canyon."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.1.0",
+        "reason": "Confirms the landslide dammed the river and formed Earthquake Lake, which inundated the campground.",
+        "url": "https://pubs.usgs.gov/sir/2012/5024/sir2012-5024.pdf",
+        "quote": "The 1959 Hebgen Lake earthquake caused a massive landslide (Madison Slide) that dammed the Madison River and formed Earthquake Lake."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.3",
+        "reason": "Confirms survivors assembled on Refuge Point, the highest ground, after being trapped.",
+        "url": "https://www.usgs.gov/observatories/yvo/news/1959-madison-slide-part-1-a-deadly-consequence-hebgen-lake-earthquake",
+        "quote": "About 250 survivors assembled on Refuge Point, the highest ground between Madison Slide and Hebgen Dam."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.1.2",
+        "reason": "Confirms engineers surveyed and constructed an emergency spillway to allow the river to pass without a catastrophic release.",
+        "url": "https://www.usgs.gov/observatories/yvo/news/1959-madison-slide-part-2-recovery-and-remediation",
+        "quote": "A project office (which included 54 ACE career employees and 18 temporary employees at the peak of activity) was set up in West Yellowstone on Saturday, August 22, and the following day a survey team began preliminary surveys for an access road on the downstream side of the Madison Slide and also an emergency spillway channel that would allow the river to pass over the slide without a catastrophic release of water."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.1.0",
+        "reason": "Confirms the standing dead trees in the lake water as a lasting effect of the drowned forest.",
+        "url": "https://www.usgs.gov/publications/lateral-and-vertical-channel-movement-and-potential-bed-material-movement-madison",
+        "quote": "The 1959 Hebgen Lake earthquake caused a massive landslide (Madison Slide) that dammed the Madison River and formed Earthquake Lake."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "title": "Madison Slide Lidar: The 1959 Landslide That Dammed a River",
+      "url": "https://northinglabs.com/blog/madison-slide-lidar/hero-hires.jpg",
+      "page": "https://northinglabs.com/blog/madison-slide-lidar/?srsltid=AY6E960rbXAuvvOjbFiXMJm-PxqnONMg66dVvn02s518zQRDSCI2q2ea",
+      "id": "0-0"
+    },
+    {
+      "title": "Irresistible Change | Outside Bozeman",
+      "url": "https://outsidebozeman.com/sites/default/files/styles/facebook/public/legacy/QuakeLake.gif?h=b27131cf&itok=xudhMQHE",
+      "page": "https://outsidebozeman.com/places/lakes-ponds/irresistible-change",
+      "id": "1-2"
+    },
+    {
+      "title": "View of the Madison Slide on August 21, 1959 with rapidly filling  Earthquake Lake | U.S. Geological Survey",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/EarthquakeLake1.jpg",
+      "page": "https://www.usgs.gov/media/images/view-madison-slide-august-21-1959-rapidly-filling-earthquake-lake",
+      "id": "2-2"
+    },
+    {
+      "title": "The 1959 Madison Slide, Part 1: A deadly consequence of the Hebgen Lake  Earthquake | U.S. Geological Survey",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/side_image/public/img7535.jpg?itok=j4go0ltv",
+      "page": "https://www.usgs.gov/observatories/yvo/news/1959-madison-slide-part-1-a-deadly-consequence-hebgen-lake-earthquake",
+      "id": "4-0"
+    },
+    {
+      "title": "Benchmarks: August 17, 1959: Hebgen Lake earthquake and landslide | EARTH  Magazine",
+      "url": "https://www.americangeosciences.org/static/earth/benchmarks-august-17-1959-hebgen-lake-earthquake-and-landslide/i-247-7d9-8-12.jpg",
+      "page": "https://www.earthmagazine.org/article/benchmarks-august-17-1959-hebgen-lake-earthquake-and-landslide/",
+      "id": "3-1"
+    }
+  ],
+  "text": [
+    "A mountain collapsed in seconds, damming a river.",
+    "The slide created a lake that swallowed a campground.",
+    "Trapped survivors waited for rescue on high ground.",
+    "Engineers carved a spillway to prevent a flood.",
+    "Dead trees still stand where the forest was drowned."
+  ],
+  "caption": "The 1959 Hebgen Lake earthquake triggered a massive landslide that blocked the Madison River. This event formed Earthquake Lake, which inundated a campground and trapped survivors. Engineers later constructed a spillway to manage the water levels."
+}

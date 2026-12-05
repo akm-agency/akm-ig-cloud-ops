@@ -1,0 +1,123 @@
+{
+  "time": "2026-12-05T02:09:11+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 7,
+      "follow": 7,
+      "fit": 8
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 4, as it provides the specific, humorous payoff of the 'vodka' prank being revealed as beet soup, which aligns perfectly with the channel's niche.",
+    "worst": "Slide 1, as it is a generic space image that lacks the immediate 'food mishap' hook required for the channel's specific brand identity.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.0",
+        "reason": "Confirms the Earth-based food rating session involving the astronauts.",
+        "url": "https://images.nasa.gov/details/S74-20797",
+        "quote": "At Johnson Space Center in April 1974, Kubasov marked preferences on a food rating chart while Brand and Leonov sampled candidate menu items."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.0",
+        "reason": "Confirms the Soyuz spacecraft approach.",
+        "url": "https://www.nasa.gov/history/45-years-ago-historic-handshake-in-space/",
+        "quote": "NASA shows Soyuz from Apollo shortly before the spacecraft docked."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.1",
+        "reason": "Confirms the crews shared a meal in orbit.",
+        "url": "https://www.nasa.gov/history/45-years-ago-historic-handshake-in-space/",
+        "quote": "NASA reports that the crews then exchanged visits and shared a meal in Soyuz."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.1",
+        "reason": "Confirms the relabeled vodka tubes contained beet soup.",
+        "url": "https://www.nasa.gov/history/45-years-ago-historic-handshake-in-space/",
+        "quote": "NASA reports that Leonov offered tubes relabelled with Russian vodka labels for a toast; the food in the photograph on the cover was beet soup."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.0.1",
+        "reason": "Confirms the contents of the tubes were beet soup.",
+        "url": "https://images.nasa.gov/details/ast-003-175",
+        "quote": "NASA identifies the contents of the pictured tubes as beet soup."
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "5.0.1",
+        "reason": "Confirms the presentation of sketches drawn during training.",
+        "url": "https://images.nasa.gov/details/ast-005-275",
+        "quote": "NASA says he presented the astronauts with sketches he had drawn during joint training."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "id": "1-0",
+      "url": "https://images-assets.nasa.gov/image/S74-20797/S74-20797~medium.jpg",
+      "title": "At Johnson Space Center in April 1974, Kubasov marked preferences on a food rating chart while Brand and Leonov sampled candidate menu items.",
+      "page": "https://images.nasa.gov/details/S74-20797"
+    },
+    {
+      "id": "2-0",
+      "url": "https://www.nasa.gov/wp-content/uploads/2020/07/astp_docking_soyuz_before_docking_ast-01-056.jpg",
+      "title": "NASA shows Soyuz from Apollo shortly before the spacecraft docked. The food-rating session was on Earth more than a year before this orbital meeting.",
+      "page": "https://www.nasa.gov/history/45-years-ago-historic-handshake-in-space/"
+    },
+    {
+      "id": "3-0",
+      "url": "https://www.nasa.gov/wp-content/uploads/2020/07/astp_docking_handshake_in_space_from_16_mm_film_s75-29432.jpg",
+      "title": "The mission photograph records Leonov and Stafford shaking hands. NASA reports that the crews then exchanged visits and shared a meal in Soyuz.",
+      "page": "https://www.nasa.gov/history/45-years-ago-historic-handshake-in-space/"
+    },
+    {
+      "id": "4-0",
+      "url": "https://www.nasa.gov/wp-content/uploads/2020/07/astp_docking_slayton_leonov_stafford_in_soyuz_ast-005-301.jpg",
+      "title": "This photograph records the crew exchange aboard Soyuz, not the food prank itself. NASA reports that Leonov offered tubes relabelled with Russian vodka labels for a toast; the food in the photograph on the cover was beet soup.",
+      "page": "https://www.nasa.gov/history/45-years-ago-historic-handshake-in-space/"
+    },
+    {
+      "id": "0-0",
+      "url": "https://images-assets.nasa.gov/image/ast-003-175/ast-003-175~medium.jpg",
+      "title": "Stafford and Slayton aboard Soyuz raising food tubes bearing vodka labels. NASA identifies the contents of the pictured tubes as beet soup.",
+      "page": "https://images.nasa.gov/details/ast-003-175"
+    },
+    {
+      "id": "5-0",
+      "url": "https://images-assets.nasa.gov/image/ast-005-275/ast-005-275~medium.jpg",
+      "title": "A second surprise survived in a different photograph: aboard Soyuz, Leonov displayed his drawing of Stafford. NASA says he presented the astronauts with sketches he had drawn during joint training.",
+      "page": "https://images.nasa.gov/details/ast-005-275"
+    }
+  ],
+  "text": [
+    "A serious food rating session on Earth.",
+    "The Soyuz spacecraft approaches for docking.",
+    "Crews meet to share a meal in orbit.",
+    "A toast with tubes labeled as vodka.",
+    "The surprise was actually beet soup.",
+    "A final gift of a hand-drawn sketch."
+  ],
+  "caption": "Astronauts once rated space food on Earth before sharing a meal in orbit. During the dinner, a host offered tubes labeled as vodka that actually contained beet soup. He also presented the crew with sketches drawn during their joint training."
+}

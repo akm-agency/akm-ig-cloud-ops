@@ -1,0 +1,125 @@
+{
+  "time": "2026-12-05T02:10:34+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-2",
+      "2-2",
+      "4-0",
+      "3-1"
+    ],
+    "caption": "The 1959 Hebgen Lake earthquake triggered a massive landslide that dammed the Madison River, creating Earthquake Lake. Images were selected to show the geological scar, the resulting impoundment, the impact on local infrastructure, and the enduring presence of drowned timber. Duplicates and non-archival imagery were excluded to maintain a verified chronological narrative."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Madison Slide Lidar: The 1959 Landslide That Dammed a River",
+        "page": "https://northinglabs.com/blog/madison-slide-lidar/?srsltid=AY6E960rbXAuvvOjbFiXMJm-PxqnONMg66dVvn02s518zQRDSCI2q2ea"
+      },
+      {
+        "id": "0-1",
+        "title": "Hebgen Dam (Montana, 1959) | ASDSO Dam Failures and Lessons Learned",
+        "page": "https://damfailures.org/case-study/hebgen-dam-montana-1959"
+      },
+      {
+        "id": "0-2",
+        "title": "The 1959 Madison Slide, Part 1: A deadly consequence of the Hebgen Lake  Earthquake | U.S. Geological Survey",
+        "page": "https://www.usgs.gov/observatories/yvo/news/1959-madison-slide-part-1-a-deadly-consequence-hebgen-lake-earthquake"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Madison Slide Lidar: The 1959 Landslide That Dammed a River",
+        "page": "https://northinglabs.com/blog/madison-slide-lidar/?srsltid=AY6E963tKgB9AoY7Fz_InFo46WpADo3xG2K5FVaG9MgLYW7-4GhYiBLE"
+      },
+      {
+        "id": "1-1",
+        "title": "In 1959, a 7.3 quake hurled a landslide across Montana's Madison River: 67  years later Earthquake Lake still floods the valley west of Yellowstone -  The Times of India",
+        "page": "https://timesofindia.indiatimes.com/world/us/in-1959-a-7-3-quake-hurled-a-landslide-across-montanas-madison-river-67-years-later-earthquake-lake-still-floods-the-valley-west-of-yellowstone/articleshow/133423331.cms"
+      },
+      {
+        "id": "1-2",
+        "title": "Irresistible Change | Outside Bozeman",
+        "page": "https://outsidebozeman.com/places/lakes-ponds/irresistible-change"
+      },
+      {
+        "id": "1-3",
+        "title": "Hebgen Dam (Montana, 1959) | ASDSO Dam Failures and Lessons Learned",
+        "page": "https://damfailures.org/case-study/hebgen-dam-montana-1959"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "In 1959, a 7.3 quake hurled a landslide across Montana's Madison River: 67  years later Earthquake Lake still floods the valley west of Yellowstone -  The Times of India",
+        "page": "https://timesofindia.indiatimes.com/world/us/in-1959-a-7-3-quake-hurled-a-landslide-across-montanas-madison-river-67-years-later-earthquake-lake-still-floods-the-valley-west-of-yellowstone/articleshow/133423331.cms"
+      },
+      {
+        "id": "2-1",
+        "title": "Benchmarks: August 17, 1959: Hebgen Lake earthquake and landslide | EARTH  Magazine",
+        "page": "https://www.earthmagazine.org/article/benchmarks-august-17-1959-hebgen-lake-earthquake-and-landslide/"
+      },
+      {
+        "id": "2-2",
+        "title": "View of the Madison Slide on August 21, 1959 with rapidly filling  Earthquake Lake | U.S. Geological Survey",
+        "page": "https://www.usgs.gov/media/images/view-madison-slide-august-21-1959-rapidly-filling-earthquake-lake"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "In 1959, a 7.3 quake hurled a landslide across Montana's Madison River: 67  years later Earthquake Lake still floods the valley west of Yellowstone -  The Times of India",
+        "page": "https://timesofindia.indiatimes.com/world/us/in-1959-a-7-3-quake-hurled-a-landslide-across-montanas-madison-river-67-years-later-earthquake-lake-still-floods-the-valley-west-of-yellowstone/articleshow/133423331.cms"
+      },
+      {
+        "id": "3-1",
+        "title": "Benchmarks: August 17, 1959: Hebgen Lake earthquake and landslide | EARTH  Magazine",
+        "page": "https://www.earthmagazine.org/article/benchmarks-august-17-1959-hebgen-lake-earthquake-and-landslide/"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "The 1959 Madison Slide, Part 1: A deadly consequence of the Hebgen Lake  Earthquake | U.S. Geological Survey",
+        "page": "https://www.usgs.gov/observatories/yvo/news/1959-madison-slide-part-1-a-deadly-consequence-hebgen-lake-earthquake"
+      },
+      {
+        "id": "4-1",
+        "title": "Madison Slide Lidar: The 1959 Landslide That Dammed a River",
+        "page": "https://northinglabs.com/blog/madison-slide-lidar/?srsltid=AY6E9630uHhitF_ws_qPCDzVyFBNOYwD2yUyW3leHPSi3lSfZoMHBIBL"
+      },
+      {
+        "id": "4-2",
+        "title": "In 1959, a 7.3 quake hurled a landslide across Montana's Madison River: 67  years later Earthquake Lake still floods the valley west of Yellowstone -  The Times of India",
+        "page": "https://timesofindia.indiatimes.com/world/us/in-1959-a-7-3-quake-hurled-a-landslide-across-montanas-madison-river-67-years-later-earthquake-lake-still-floods-the-valley-west-of-yellowstone/articleshow/133423331.cms"
+      },
+      {
+        "id": "4-3",
+        "title": "Benchmarks: August 17, 1959: Hebgen Lake earthquake and landslide | EARTH  Magazine",
+        "page": "https://www.earthmagazine.org/article/benchmarks-august-17-1959-hebgen-lake-earthquake-and-landslide/"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "5e8b382e90cfa8c919aba48d7513c9fdee9e4abe9f4a51dd25ba8e5694fabf42",
+    "0-1": "04651b05f6e6c4850bf47596c700be05b3411c1110c0ebdaefc853e3a296e036",
+    "0-2": "8633d484af177bd1687b21e420ba09db27e84c8219693937968e652667a0f15e",
+    "1-0": "5e8b382e90cfa8c919aba48d7513c9fdee9e4abe9f4a51dd25ba8e5694fabf42",
+    "1-1": "4c9f92148d23f39c1f8841b9152b442787b0da9e46638f6e5a61db785e6a9a0b",
+    "1-2": "c02ef6db7b6fa5bb34becf52687f755f5cd58149a5b50c538cd7c193d717667b",
+    "1-3": "04651b05f6e6c4850bf47596c700be05b3411c1110c0ebdaefc853e3a296e036",
+    "2-0": "4c9f92148d23f39c1f8841b9152b442787b0da9e46638f6e5a61db785e6a9a0b",
+    "2-1": "b03107f53872626edea95e2bf54a759d025dc0112c980271f040a82ee0ce8172",
+    "2-2": "18484821686c2f55017f803ffb12a9ffe229ea7f12cd3254057844ed50d8a9a8",
+    "3-0": "77b50d7ea524379047ce803dab196f60400b8f04a6dc6db4bc40b47b2f3f239a",
+    "3-1": "b03107f53872626edea95e2bf54a759d025dc0112c980271f040a82ee0ce8172",
+    "4-0": "8633d484af177bd1687b21e420ba09db27e84c8219693937968e652667a0f15e",
+    "4-1": "5e8b382e90cfa8c919aba48d7513c9fdee9e4abe9f4a51dd25ba8e5694fabf42",
+    "4-2": "364b100479ab2ed2c1e285c3725140063a07af85aa1ca2645415f14b1934157c",
+    "4-3": "b03107f53872626edea95e2bf54a759d025dc0112c980271f040a82ee0ce8172"
+  },
+  "replayed_exact_photo_selection": null
+}
