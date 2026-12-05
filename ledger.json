@@ -224,7 +224,7 @@
       "verified_cairo": "2026-12-05T04:31:55+02:00"
     },
     "basketballmomentsus/590742": {
-      "status": "publishing",
+      "status": "confirmed",
       "account": "basketballmomentsus",
       "message": 590742,
       "quota": 5,
@@ -232,7 +232,11 @@
       "created_cairo": "2026-12-05T06:15:44+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-05T06:18:08+02:00"
+      "intent_cairo": "2026-12-05T06:18:08+02:00",
+      "media_id": "18419684785092353",
+      "permalink": "https://www.instagram.com/reel/DgjZmcRBQ0A/",
+      "published_at": "2026-12-05T04:18:12+0000",
+      "verified_cairo": "2026-12-05T06:18:18+02:00"
     },
     "basketballmomentsus/590743": {
       "status": "pending",
@@ -1145,7 +1149,7 @@
       "verified_cairo": "2026-12-05T04:32:22+02:00"
     },
     "wrestlingmomentsus/590742": {
-      "status": "publishing",
+      "status": "confirmed",
       "account": "wrestlingmomentsus",
       "message": 590742,
       "quota": 4,
@@ -1153,7 +1157,11 @@
       "created_cairo": "2026-12-05T06:15:49+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-05T06:18:08+02:00"
+      "intent_cairo": "2026-12-05T06:18:08+02:00",
+      "media_id": "17971715565232613",
+      "permalink": "https://www.instagram.com/reel/DgjZpbhNaRP/",
+      "published_at": "2026-12-05T04:18:12+0000",
+      "verified_cairo": "2026-12-05T06:18:18+02:00"
     },
     "wrestlingmomentsus/590743": {
       "status": "pending",
@@ -1176,7 +1184,7 @@
       "message": 590758
     }
   },
-  "updated_cairo": "2026-12-05T06:18:08+02:00",
+  "updated_cairo": "2026-12-05T06:18:18+02:00",
   "identities": {
     "monstrousmovies": {
       "at": "2026-12-05T06:15:40+02:00",
