@@ -573,5 +573,31 @@
         }
       ]
     }
+  ],
+  "2350": [
+    {
+      "time": "2026-12-05T00:47:25+00:00",
+      "account": "foodservicecrash",
+      "state": "declined",
+      "reason": "Visual QA declined: score 7.10, spread 7, follow 6; Slide 3, as it is a generic product shot that lacks the narrative momentum of the other slides.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
   ]
 }

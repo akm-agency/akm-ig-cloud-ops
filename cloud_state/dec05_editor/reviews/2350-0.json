@@ -1,0 +1,123 @@
+{
+  "time": "2026-12-05T00:47:25+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 7,
+      "follow": 6,
+      "fit": 8
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 0, as it establishes the core 'wait, really?' hook of the space prank with a clear, verified visual.",
+    "worst": "Slide 3, as it is a generic product shot that lacks the narrative momentum of the other slides.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.1",
+        "reason": "NASA confirms the tubes labeled as vodka actually contained beet soup.",
+        "url": "https://images.nasa.gov/details/ast-003-175",
+        "quote": "NASA identifies the contents of the pictured tubes as beet soup."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.0",
+        "reason": "The source confirms the crew sampled and rated menu items at Johnson Space Center.",
+        "url": "https://images.nasa.gov/details/S74-20797",
+        "quote": "At Johnson Space Center in April 1974, Kubasov marked preferences on a food rating chart while Brand and Leonov sampled candidate menu items."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.0",
+        "reason": "The source confirms the use of an accordion-style drink dispenser during the tasting.",
+        "url": "https://images.nasa.gov/details/S74-20798",
+        "quote": "The April 1974 tasting also included a drink dispenser that folded like an accordion."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.0",
+        "reason": "The source confirms cheddar cheese spread was a selected food item for the mission.",
+        "url": "https://images.nasa.gov/details/S74-25635",
+        "quote": "NASA photographed cheddar cheese spread in August 1974 and identifies it as one of the foods selected for the Apollo-Soyuz flight."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.0.1",
+        "reason": "The source confirms the inspection of food in a trainer was a rehearsal on Earth.",
+        "url": "https://images.nasa.gov/details/S75-22187",
+        "quote": "The scene was a rehearsal on Earth."
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "5.0.1",
+        "reason": "The source confirms the crews practiced shared meals on the ground and Leonov's relabeling prank in orbit.",
+        "url": "https://images.nasa.gov/details/S75-22770",
+        "quote": "In July 1975 the crews shared meals in orbit; NASA's mission account describes Leonov's relabelled tubes."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "id": "0-0",
+      "url": "https://images-assets.nasa.gov/image/ast-003-175/ast-003-175~medium.jpg",
+      "title": "Stafford and Slayton aboard Soyuz raising food tubes bearing vodka labels. NASA identifies the contents of the pictured tubes as beet soup.",
+      "page": "https://images.nasa.gov/details/ast-003-175"
+    },
+    {
+      "id": "1-0",
+      "url": "https://images-assets.nasa.gov/image/S74-20797/S74-20797~medium.jpg",
+      "title": "At Johnson Space Center in April 1974, Kubasov marked preferences on a food rating chart while Brand and Leonov sampled candidate menu items.",
+      "page": "https://images.nasa.gov/details/S74-20797"
+    },
+    {
+      "id": "2-0",
+      "url": "https://images-assets.nasa.gov/image/S74-20798/S74-20798~medium.jpg",
+      "title": "The April 1974 tasting also included a drink dispenser that folded like an accordion. NASA identifies the drink as orange juice and the man pictured drinking it as Leonov.",
+      "page": "https://images.nasa.gov/details/S74-20798"
+    },
+    {
+      "id": "3-0",
+      "url": "https://images-assets.nasa.gov/image/S74-25635/S74-25635~medium.jpg",
+      "title": "NASA photographed cheddar cheese spread in August 1974 and identifies it as one of the foods selected for the Apollo-Soyuz flight.",
+      "page": "https://images.nasa.gov/details/S74-25635"
+    },
+    {
+      "id": "4-0",
+      "url": "https://images-assets.nasa.gov/image/S75-22187/S75-22187~medium.jpg",
+      "title": "On February 25, 1975, Stafford and Leonov inspected packaged food in a Soyuz trainer at Johnson Space Center. The scene was a rehearsal on Earth.",
+      "page": "https://images.nasa.gov/details/S75-22187"
+    },
+    {
+      "id": "5-0",
+      "url": "https://images-assets.nasa.gov/image/S75-22770/S75-22770~medium.jpg",
+      "title": "Four crew members practiced a shared meal in a Soyuz mock-up on the ground. In July 1975 the crews shared meals in orbit; NASA's mission account describes Leonov's relabelled tubes.",
+      "page": "https://images.nasa.gov/details/S75-22770"
+    }
+  ],
+  "text": [
+    "A space toast that was actually just soup.",
+    "Crews carefully rated every menu item.",
+    "Accordion dispensers kept the juice flowing.",
+    "Cheddar cheese spread was a mission staple.",
+    "Rehearsals on Earth ensured perfect timing.",
+    "Leonov swapped labels for a orbital prank."
+  ],
+  "caption": "Astronauts and cosmonauts carefully tested their space menu before launch. While the tubes appeared to contain vodka during an orbital toast, they actually held beet soup and juice. Leonov had simply applied custom labels to the containers."
+}
