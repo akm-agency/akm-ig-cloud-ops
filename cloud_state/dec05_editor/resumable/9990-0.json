@@ -30,5 +30,78 @@
       ],
       "caption": "Thirty-two cards were published to teach the night sky using pinpricked holes. An early advertisement suggested the design belonged to a young lady. In 1994, a Royal Astronomical Society librarian identified the author as Reverend Richard Rouse Bloxam."
     }
+  },
+  "db9985ae7a768ded32a84e14d67df4b51a80c86106417c4229fad58546cc4971": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "Hold this Archer card to the light and actual pinholes match the stars of the sky",
+        "Spot the goat beard and fish scales while matching the Orion hunter constellation",
+        "The original boxed set held thirty two cards with illustrated figures",
+        "An early advertisement credited the design to a young lady while Aspin wrote the book",
+        "In nineteen ninety four a Royal Astronomical Society librarian attributed the card design to Reverend Richard Rouse Bloxam"
+      ],
+      "caption": "Thirty-two cards were published to teach the night sky using pinpricked holes. An early advertisement suggested the design belonged to a young lady. In 1994, a Royal Astronomical Society librarian identified the author as Reverend Richard Rouse Bloxam."
+    }
+  },
+  "d16930cc21e0b2be7419a98a89983a97098b95e07325605c66e7f88cadcbcde3": {
+    "provider": {
+      "stage": "critic",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "parts": {
+        "stop": 8,
+        "spread": 7,
+        "follow": 6,
+        "fit": 9
+      },
+      "checks": {
+        "factual": true,
+        "readable": true,
+        "images_match": true,
+        "story": true,
+        "niche_fit": true,
+        "safe": true
+      },
+      "blocking": [],
+      "best": "Slide 0, as it provides a clear, interactive hook that invites the reader to engage with the historical artifact.",
+      "worst": "Slide 1, as the instruction to 'match the Orion hunter' is confusing when the image is of Capricornus.",
+      "proofs": [
+        {
+          "slide": 0,
+          "status": "supported",
+          "evidence_id": "0.0.2",
+          "reason": "The source confirms that holes punched in the cards allow one to hold them up to a light to compare the star pattern."
+        },
+        {
+          "slide": 1,
+          "status": "supported",
+          "evidence_id": "1.1.1",
+          "reason": "The source confirms the set includes 32 cards."
+        },
+        {
+          "slide": 2,
+          "status": "supported",
+          "evidence_id": "2.0.1",
+          "reason": "The source confirms the set includes 32 cards."
+        },
+        {
+          "slide": 3,
+          "status": "supported",
+          "evidence_id": "3.0.0",
+          "reason": "The source confirms an early advertisement noted the invention was by a Lady."
+        },
+        {
+          "slide": 4,
+          "status": "supported",
+          "evidence_id": "4.1.1",
+          "reason": "The source confirms that in 1994, the librarian identified the author as Reverend Richard Rouse Bloxam."
+        }
+      ]
+    }
   }
 }

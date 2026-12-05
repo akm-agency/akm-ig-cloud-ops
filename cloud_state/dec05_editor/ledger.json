@@ -3222,6 +3222,43 @@
         }
       ],
       "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T05:28:37+00:00",
+      "account": "privatehoroscope",
+      "state": "declined",
+      "reason": "Visual QA declined: score 7.20, spread 7, follow 6; Slide 1, as the instruction to 'match the Orion hunter' is confusing when the image is of Capricornus.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite",
+          "replayed_exact_input": "d9e9f53816e9dc386454bf1dccab12e41da9aef062077fa881adfe9930dd518b"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite",
+          "replayed_exact_input": "9f817205b7a3af6e7cefc1314e118f7d9814684505701c8eb50a8be1df00790e"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
+    }
+  ],
+  "188826648984706": [
+    {
+      "time": "2026-12-05T05:28:39+00:00",
+      "account": "anesthesiareactiontopeople",
+      "state": "provider_unavailable",
+      "reason": "Gemini unavailable, reserve gate closed: gemini-3.6-flash HTTP 429, gemini-3.5-flash HTTP 429, gemini-3.5-flash-lite HTTP 429, gemini-3-flash-preview HTTP 429, gemini-3.1-flash-lite HTTP 429",
+      "models": [],
+      "picture_selection": "by_image_id"
     }
   ]
 }
