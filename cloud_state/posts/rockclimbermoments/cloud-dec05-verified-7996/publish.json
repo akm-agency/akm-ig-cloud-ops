@@ -1,0 +1,38 @@
+{
+  "account": "rockclimbermoments",
+  "id": "cloud-dec05-verified-7996",
+  "title": "Fay Fuller stood on fake studio ice, but she was the first known woman to reach the summit of Mount Rainier in 1890.",
+  "cover": "Fay Fuller stood on fake studio ice, but she was the first known woman to reach the summit of Mount Rainier in 1890.",
+  "topic": "The ice in Fay Fuller’s climbing portrait was fake. The boys’ boot in the museum was hers.",
+  "status": "ready",
+  "requires_approval": true,
+  "created_at": "2026-12-05T04:16:49+00:00",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg"
+  ],
+  "slide_sha256": [
+    "e7bc5e180236bddb80c6a2f7632252efd413a19756c5e1b4ed89b60e1f301bd1",
+    "9077a7e3789e470cc0ee6ff2724d456c6ced0378a6394302fd726fadbb75b57f",
+    "e4365818fe1f3e6a5f3cd8efc1573ed71bc3aa8696b88aa4b4d842290793774e",
+    "2f4729ec7607ff416af6280972e7e6aed0048fbd5593e89d9161002d972ec0fd",
+    "78b3ba1d9605d49763bf6fd7176de5d77fba21a0b01d761017d0af0f80831110",
+    "5bddf34ad358f9009e14a9e2c37b2517f2c1063e475a3cd4ce2f7cc4d7588c8b",
+    "aa68ce916acf37cd4d5a65637647797c5d04b24f9c7e5e5cfc8620a6566f884f"
+  ],
+  "caption": "Fay Fuller became the first known woman to summit Mount Rainier in 1890. She wore boys' calfskin shoes for the climb and spent an unplanned night in the summit ice caves. Her legacy is now preserved through historical artifacts and textile art.\n\nImages: National Park Service, Washington State Historical Society and Mark Frye (quilt by Rachel Brumer).",
+  "score": 7.4,
+  "sources": [
+    "https://npshistory.com/publications/mora/c-v10n4-1996.pdf#page=4",
+    "https://npshistory.com/publications/mora/c-v10n4-1996.pdf#page=5",
+    "https://npshistory.com/publications/mora/c-v10n4-1996.pdf#page=7",
+    "https://www.nps.gov/people/fay-fuller.htm",
+    "https://npgallery.nps.gov/AssetDetail/ed09353a-f46b-4cd4-87a3-217292259567",
+    "https://www.nps.gov/features/mora_cenn/slideshow/27.htm"
+  ]
+}

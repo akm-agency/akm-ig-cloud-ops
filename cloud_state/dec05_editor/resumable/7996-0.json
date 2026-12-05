@@ -49,5 +49,106 @@
       ],
       "caption": "Fay Fuller became the first known woman to summit Mount Rainier in 1890. She wore boys' calfskin shoes for the climb and spent an unplanned night in the summit ice caves. Her legacy is now preserved through historical artifacts and textile art."
     }
+  },
+  "537973f876952be7a4784ffdf1402142158ac00396bab729a5e7f93a10ae7aed": {
+    "provider": {
+      "stage": "critic",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "parts": {
+        "stop": 8,
+        "spread": 7,
+        "follow": 7,
+        "fit": 8
+      },
+      "checks": {
+        "factual": true,
+        "readable": true,
+        "images_match": true,
+        "story": true,
+        "niche_fit": true,
+        "safe": true
+      },
+      "blocking": [],
+      "best": "Slide 2, as it effectively contrasts the lack of specialized gear with the resourcefulness of using boys' calfskin shoes, providing a tangible, relatable historical detail.",
+      "worst": "Slide 3, as the image of the Cowlitz Glacier is a generic landscape that does not depict the specific summit ice caves mentioned in the text.",
+      "proofs": [
+        {
+          "slide": 0,
+          "status": "supported",
+          "evidence_id": "0.0.archive",
+          "reason": "Confirms Fay Fuller posed on fake ice and was the first woman to summit Mount Rainier.",
+          "url": "https://npshistory.com/publications/mora/c-v10n4-1996.pdf#page=4",
+          "quote": "Complete with cumbersome costume and alpenstock, and standing on fake ice, Fay Fuller posed in Tacoma for I. G. Davidson, a professional photographer from Portland, after she became the first woman to “conquer” Mount Rainier."
+        },
+        {
+          "slide": 1,
+          "status": "supported",
+          "evidence_id": "1.1.1",
+          "reason": "Confirms she joined the Van Trump family outing but summited with another party.",
+          "url": "https://npshistory.com/publications/mora/c-v10n4-1996.pdf#page=5",
+          "quote": "Fay joined the Van Trump family on their 1890 summer outing to Mount Rainier, continuing to the top with another party."
+        },
+        {
+          "slide": 2,
+          "status": "supported",
+          "evidence_id": "2.0.0",
+          "reason": "Confirms she wore sturdy boys' calfskin shoes because women's gear was unavailable.",
+          "url": "https://npshistory.com/publications/mora/c-v10n4-1996.pdf#page=7",
+          "quote": "Women’s hiking boots were not available in 1890, so Fay Fuller purchased a pair of sturdy calfskin boys’ shoes to wear on her Mount Rainier hike."
+        },
+        {
+          "slide": 3,
+          "status": "supported",
+          "evidence_id": "3.2.0",
+          "reason": "Confirms she spent an unplanned night in the summit ice caves due to a late summit.",
+          "url": "https://www.nps.gov/people/fay-fuller.htm",
+          "quote": "She climbed in adverse conditions and, due to summiting later in the day than expected, spent an unplanned night in the summit ice caves."
+        },
+        {
+          "slide": 4,
+          "status": "supported",
+          "evidence_id": "4.0.0",
+          "reason": "Confirms the banner commemorates the 1990 centennial of her climb.",
+          "url": "https://npgallery.nps.gov/AssetDetail/ed09353a-f46b-4cd4-87a3-217292259567",
+          "quote": "Banner depicting a woman walking on top of a mountain with text reading \"1990 Fay Fuller Centennial Climb."
+        },
+        {
+          "slide": 5,
+          "status": "supported",
+          "evidence_id": "5.0.0",
+          "reason": "Confirms the artwork is titled 'Fay Fuller's Boot' by Rachel Brumer.",
+          "url": "https://www.nps.gov/features/mora_cenn/slideshow/27.htm",
+          "quote": "Rachel Brumer, \"Fay Fuller's Boot\" 1998."
+        }
+      ]
+    }
+  },
+  "9c63efb0a363b61b7a25325a2bb711dc6a0b607a355552047247001482588125": {
+    "provider": {
+      "stage": "probe",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "ok": true
+    }
+  },
+  "751657bd8fcda6453ae3b32bd0d5a808efaf240d7f5af4bcaad9ed1d9d3421af": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "0|PASS|0.0.archive,0.1.0|Fay Fuller posed on fake ice and was the first woman to summit Mount Rainier in 1890",
+        "1|PASS|1.0.1,1.1.1|Fay Fuller was inspired by P.B. Van Trump and joined his family outing before summiting with another party",
+        "2|PASS|2.0.0|Fay Fuller wore boys' calfskin shoes because women's hiking boots were unavailable in 1890",
+        "3|PASS|3.2.0|Fay Fuller spent an unplanned night in summit ice caves due to a late arrival",
+        "4|PASS|4.0.0,4.0.1|A 1990 banner celebrated the 100-year legacy of women climbing Mount Rainier",
+        "5|PASS|5.1.2,5.2.1|The Washington State Historical Society holds the boot donated by Fay Fuller, which is depicted in textile art"
+      ],
+      "caption": "caption|PASS|0.1.0,2.0.0,3.2.0,5.1.3|Fay Fuller was the first woman to summit Mount Rainier in 1890, wore boys' shoes, spent a night in ice caves, and her legacy is preserved in artifacts"
+    }
   }
 }

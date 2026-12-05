@@ -2775,6 +2775,42 @@
         }
       ],
       "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T04:16:49+00:00",
+      "account": "rockclimbermoments",
+      "state": "admitted",
+      "reason": "",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite",
+          "replayed_exact_input": "589d09c21ebe1671b107b62caec381757a476be2a0907ac980e86b1dd9cdfe26"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite",
+          "replayed_exact_input": "8b61b9b4a702484e50e410c16bd67e2cfdc51c68d25e8e088ce15484f006f219"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite",
+          "replayed_exact_input": "0629043903b4d4b5e7cf0ddd568b7087c71c8548c5bdbe45f72015ab233f0122"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "7997": [
@@ -2947,6 +2983,26 @@
           "model": "gemini-3.1-flash-lite"
         }
       ],
+      "picture_selection": "by_image_id"
+    }
+  ],
+  "5423": [
+    {
+      "time": "2026-12-05T04:16:52+00:00",
+      "account": "djtransitionsworlds",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": [],
+      "picture_selection": "by_image_id"
+    }
+  ],
+  "5422": [
+    {
+      "time": "2026-12-05T04:16:52+00:00",
+      "account": "womandrivings",
+      "state": "provider_unavailable",
+      "reason": "Gemini unavailable, reserve gate closed: gemini-3.6-flash HTTP 429, gemini-3.5-flash HTTP 429, gemini-3.5-flash-lite HTTP 429, gemini-3-flash-preview HTTP 429, gemini-3.1-flash-lite HTTP 429",
+      "models": [],
       "picture_selection": "by_image_id"
     }
   ]

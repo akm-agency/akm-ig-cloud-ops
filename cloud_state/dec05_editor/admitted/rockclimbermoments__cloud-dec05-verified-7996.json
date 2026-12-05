@@ -1,0 +1,37 @@
+{
+  "account": "rockclimbermoments",
+  "slug": "cloud-dec05-verified-7996",
+  "content_sha256": "67e51415ad205e34e2c878458c2cc7f4a61bc3d6b8b0a59dc7d394b47aae2e79",
+  "caption_sha256": "0235085ed020eaabded021743737a7d982175c0a989fff95ae7a6c7b4e3116dc",
+  "slide_sha256": [
+    "e7bc5e180236bddb80c6a2f7632252efd413a19756c5e1b4ed89b60e1f301bd1",
+    "9077a7e3789e470cc0ee6ff2724d456c6ced0378a6394302fd726fadbb75b57f",
+    "e4365818fe1f3e6a5f3cd8efc1573ed71bc3aa8696b88aa4b4d842290793774e",
+    "2f4729ec7607ff416af6280972e7e6aed0048fbd5593e89d9161002d972ec0fd",
+    "78b3ba1d9605d49763bf6fd7176de5d77fba21a0b01d761017d0af0f80831110",
+    "5bddf34ad358f9009e14a9e2c37b2517f2c1063e475a3cd4ce2f7cc4d7588c8b",
+    "aa68ce916acf37cd4d5a65637647797c5d04b24f9c7e5e5cfc8620a6566f884f"
+  ],
+  "score": 7.4,
+  "parts": {
+    "stop": 8,
+    "spread": 7,
+    "follow": 7,
+    "fit": 8
+  },
+  "sources": [
+    "https://npshistory.com/publications/mora/c-v10n4-1996.pdf#page=4",
+    "https://npshistory.com/publications/mora/c-v10n4-1996.pdf#page=5",
+    "https://npshistory.com/publications/mora/c-v10n4-1996.pdf#page=7",
+    "https://www.nps.gov/people/fay-fuller.htm",
+    "https://npgallery.nps.gov/AssetDetail/ed09353a-f46b-4cd4-87a3-217292259567",
+    "https://www.nps.gov/features/mora_cenn/slideshow/27.htm"
+  ],
+  "critic_model": "gemini-3.1-flash-lite",
+  "fact_model": "gemini-3.5-flash-lite",
+  "fact_verified": true,
+  "qualified_at": "2026-12-05T04:16:49+00:00",
+  "edition": "2026-12-05",
+  "approval_status": "required",
+  "attribution_path": "cloud_state/dec05_editor/attribution/7996-0.json"
+}
