@@ -1,0 +1,59 @@
+{
+  "time": "2026-12-05T01:47:52+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "2-0",
+      "3-0",
+      "0-0",
+      "4-0",
+      "5-0",
+      "5-0"
+    ],
+    "caption": "The conservation of Padihershef, gifted to MGH in 1823, required moving him from a damaging upright case to a horizontal one. In 2013, the team carefully transported him to the imaging suite after hours to avoid disrupting patient care. CT scans revealed a broom handle inserted during a 1984 restoration to support his head, a modern intervention rather than an ancient artifact. The final frame shows his new, stable display. Image 1-0 was omitted as it depicts the Ether Dome architecture rather than the specific conservation narrative."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Egyptian mummy going through CT scanner at Mass General with scanner light running parallell with body",
+        "page": "https://www.russellmuseum.org/ether-dome/"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Interior view of Mass General Ether Dome viewing dome above",
+        "page": "https://www.russellmuseum.org/ether-dome/"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Conservators remove Padihershef from the older upright case at Massachusetts General Hospital.",
+        "page": "https://padihershef-mgh.blogspot.com/2013/05/"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Project photograph of security and facilities personnel escorting the stretcher through Massachusetts General Hospital before scanning.",
+        "page": "https://padihershef-mgh.blogspot.com/2013/05/"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "The project team’s CT image marks the broom handle inside the mummy with a circle.",
+        "page": "https://padihershef-mgh.blogspot.com/2013/05/"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "The mummy of Padihershef rests next to its coffin in the Massachusetts General Hospital's Ether Dome.",
+        "page": "https://www.harvardmagazine.com/2014/01/from-egypt-to-the-ether-dome"
+      }
+    ]
+  ]
+}

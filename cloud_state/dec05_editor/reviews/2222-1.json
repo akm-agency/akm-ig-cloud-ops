@@ -1,0 +1,108 @@
+{
+  "time": "2026-12-05T01:49:39+00:00",
+  "critic": {
+    "parts": {
+      "stop": 5,
+      "spread": 4,
+      "follow": 4,
+      "fit": 8
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 2, as it provides a clear, specific visual of the iconic DJ booth design that defines the club's aesthetic legacy.",
+    "worst": "Slide 4, as it uses a generic reunion flyer that lacks the historical weight of the original club's primary documentation.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "1.0.0",
+        "reason": "Confirms the Haçienda was a legendary club associated with Factory Records.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.7",
+        "reason": "Confirms Ben Kelly as the architectural designer of the Haçienda.",
+        "url": "https://blog.scienceandindustrymuseum.org.uk/a-factory-sample/",
+        "quote": "Ben brought with him his own personal Factory history, as a designer of record sleeves for the label and, more significantly, as the architectural designer of buildings and spaces that include the Haçienda, Dry and the Factory HQ."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.0",
+        "reason": "Confirms the iconic status of the Haçienda nightclub and its residencies.",
+        "url": "https://www.mmu.ac.uk/news-and-events/news/story/house-music-dj-and-alumna-dj-paulette-delivers-inspirational-talk",
+        "quote": "During her career, DJ Paulette became one of two women to have a residency at the iconic Haçienda nightclub and became a staple at Heaven and ..."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.2",
+        "reason": "Confirms Factory Communications Ltd ran the Haçienda nightclub.",
+        "url": "https://blog.scienceandindustrymuseum.org.uk/peter-saville-factory/",
+        "quote": "FCL was the company that ran Factory Records, the Haçienda nightclub and Dry Bar."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.0.0",
+        "reason": "Confirms the Haçienda's historical significance within the Factory Records story.",
+        "url": "https://www.scienceandindustrymuseum.org.uk/what-was-on/use-hearing-protection",
+        "quote": "The Hacienda Room inside Use Hearing Protection: The early years of Factory Records."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "title": "The Hacienda in Manchester Live Classic Club Nights DJ-Sets Compilation  1982 - 2012",
+      "url": "https://files.ekmcdn.com/96911f/images/the-hacienda-in-manchester-live-classic-club-nights-dj-sets-compilation-1982-2012-5909-p.jpg",
+      "page": "https://www.ravesuperstore.com/the-hacienda-in-manchester-live-classic-club-nights-dj-sets-compilation-1982---2012-5909-p.asp",
+      "id": "0-0"
+    },
+    {
+      "title": "The Haçienda DJ Booth | Electrofunkroots",
+      "url": "https://electrofunkroots.co.uk/wp-content/uploads/2012/05/The-Ha%C3%A7ienda.jpg",
+      "page": "https://electrofunkroots.co.uk/the-hacienda-dj-booth/",
+      "id": "1-0"
+    },
+    {
+      "title": "The Haçienda DJ Booth | Electrofunkroots",
+      "url": "https://electrofunkroots.co.uk/wp-content/uploads/2011/11/The-Ha%C3%A7ienda-DJ-Booth-1983-Copyright-Hewan-Clarke.jpg",
+      "page": "https://electrofunkroots.co.uk/the-hacienda-dj-booth/",
+      "id": "2-0"
+    },
+    {
+      "title": "Fac 51 The Hacienda Tour at The Syndicate, North",
+      "url": "https://images.ra.co/96eb95676f400f5ac73c901d2bbbf0b5937ccebb.jpg",
+      "page": "https://ra.co/events/90628",
+      "id": "3-0"
+    },
+    {
+      "title": "Ticket - The Hacienda, 17th June 1993 – Manchester Digital Music Archive",
+      "url": "https://www.mdmarchive.co.uk/gfx/24414/400-1.jpg",
+      "page": "https://www.mdmarchive.co.uk/artefact/24414/The-Hacienda-Ticket-1993",
+      "id": "4-3"
+    }
+  ],
+  "text": [
+    "The Haçienda was built on a foundation of pure Factory Records ambition.",
+    "Architect Ben Kelly designed the space with iconic hazard stripes.",
+    "The DJ booth stood as the central command for legendary residencies.",
+    "Reunion events later kept the club's aesthetic legacy in motion.",
+    "A simple ticket once granted entry to the heart of Manchester's scene."
+  ],
+  "caption": "The Haçienda was a central project for Factory Records, featuring architectural design by Ben Kelly. The club's booth hosted influential residencies, while its distinct hazard stripe aesthetic remains a documented part of its legacy."
+}

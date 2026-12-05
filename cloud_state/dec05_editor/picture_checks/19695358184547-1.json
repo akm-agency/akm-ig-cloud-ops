@@ -1,0 +1,121 @@
+{
+  "time": "2026-12-05T01:48:08+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "1-0",
+      "3-0",
+      "4-0",
+      "2-2",
+      "0-0"
+    ],
+    "caption": "The process begins by melting butter to achieve a specific texture, followed by incorporating it into a rye-based dough, portioning with a scoop, and finishing with the final baked buckwheat chocolate chip cookies. Other images were omitted as they were either redundant, advertisements, or lacked the necessary procedural clarity for the narrative."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Buckwheat Chocolate Cookies",
+        "page": "https://www.bonappetit.com/recipe/salty-buckwheat-chocolate-chunk-cookies?srsltid=AY6E960GavuBK6JWMo9M6uw4JsA1KNDpfyr854nToGm1Iaf-XIEN9Q63"
+      },
+      {
+        "id": "0-1",
+        "title": "Buckwheat Chocolate Chip Cookies",
+        "page": "https://www.davidlebovitz.com/buckwheat-chocolate-chip-cookies-cookie-recipe-lappart-david-lebovitz/"
+      },
+      {
+        "id": "0-2",
+        "title": "Brown Butter Buckwheat Chocolate Chip Cookies",
+        "page": "https://kate-cooks.com/blog/brown-butter-buckwheat-chocolate-chip-cookies/"
+      },
+      {
+        "id": "0-3",
+        "title": "Buckwheat Chocolate Chunk Cookies",
+        "page": "https://www.thekitchn.com/buckwheat-chocolate-chunk-cookies-23494594"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "The Beauty of (Melted) Butter | Mountain Home Magazine",
+        "page": "https://www.mountainhomemag.com/2024/03/01/482268/the-beauty-of-melted-butter"
+      },
+      {
+        "id": "1-1",
+        "title": "1990 Land O Lakes Unsalted Butter Ad - Taste the other Land O Lakes Butter  | eBay",
+        "page": "https://www.ebay.com/itm/402347864770"
+      },
+      {
+        "id": "1-2",
+        "title": "Land O'Lakes Salted Butter - 4 sticks, 1 lb box",
+        "page": "https://www.hy-vee.com/aisles-online/p/8409/land-o-lakes-salted-butter-sticks?srsltid=AY6E9605SJcex_8VwazlX2o6Z6ZqXGxuNssw9m28Vnh6SU2GA_CQ7bpt"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Melted Butter Chocolate Chip Cookies",
+        "page": "https://1840farm.com/2022/03/melted-butter-chocolate-chip-cookies/"
+      },
+      {
+        "id": "2-1",
+        "title": "Melted Butter Chocolate Chip Cookies - 1840 Farm",
+        "page": "https://1840farm.com/2022/03/melted-butter-chocolate-chip-cookies/"
+      },
+      {
+        "id": "2-2",
+        "title": "The Melted Butter Chocolate Chip Cookie — Unwritten Recipes",
+        "page": "https://unwrittenrecipes.com/blog/2016/the-melted-butter-chocolate-chip-cookie"
+      },
+      {
+        "id": "2-3",
+        "title": "The secret to fudgier cookies? It's all about the butter. | King Arthur  Baking",
+        "page": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Rye Chocolate Chip Cookies",
+        "page": "https://buttermilkbysam.com/rye-chocolate-chip-cookies/"
+      },
+      {
+        "id": "3-1",
+        "title": "Rye Chocolate Chip Cookies",
+        "page": "https://twocupsflour.com/rye-chocolate-chip-cookies/"
+      },
+      {
+        "id": "3-2",
+        "title": "Rye Chocolate Chip Cookie recipe",
+        "page": "https://www.sweetestmenu.com/rye-chocolate-chip-cookies/"
+      },
+      {
+        "id": "3-3",
+        "title": "Rye Chocolate Chip Cookies",
+        "page": "https://twocupsflour.com/rye-chocolate-chip-cookies/"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Best Cookie Scoops (Cookie Scooper) - Cookies for Days",
+        "page": "https://cookiesfordays.com/best-cookie-scoops/"
+      },
+      {
+        "id": "4-1",
+        "title": "Best Cookie Scoops (Cookie Scooper) - Cookies for Days",
+        "page": "https://cookiesfordays.com/best-cookie-scoops/"
+      },
+      {
+        "id": "4-2",
+        "title": "The Best Cookie Scoops - Good Things Baking Co",
+        "page": "https://goodthingsbaking.com/the-best-cookie-scoops/"
+      },
+      {
+        "id": "4-3",
+        "title": "Cookie Scoop Guide",
+        "page": "https://paperstreetparlour.com/cookie-scoop-guide/"
+      }
+    ]
+  ]
+}

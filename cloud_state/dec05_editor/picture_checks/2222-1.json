@@ -1,0 +1,116 @@
+{
+  "time": "2026-12-05T01:49:22+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "3-0",
+      "4-3"
+    ],
+    "caption": "This sequence documents the Haçienda's physical evolution from its Whitworth Street exterior to the iconic interior design, the specific DJ booth configuration, and promotional ephemera. Duplicate booth images, modern VR recreations, and future event flyers were excluded to maintain historical integrity."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "The Hacienda in Manchester Live Classic Club Nights DJ-Sets Compilation  1982 - 2012",
+        "page": "https://www.ravesuperstore.com/the-hacienda-in-manchester-live-classic-club-nights-dj-sets-compilation-1982---2012-5909-p.asp"
+      },
+      {
+        "id": "0-1",
+        "title": "The Haçienda - Wikiwand",
+        "page": "https://www.wikiwand.com/en/The_Ha%C3%A7ienda"
+      },
+      {
+        "id": "0-2",
+        "title": "The Haçienda DJ Booth | Electrofunkroots",
+        "page": "https://electrofunkroots.co.uk/the-hacienda-dj-booth/"
+      },
+      {
+        "id": "0-3",
+        "title": "Visit The Haçienda in Virtual Reality - Attack Magazine",
+        "page": "https://www.attackmagazine.com/news/hacienda-vr-2/"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "The Haçienda DJ Booth | Electrofunkroots",
+        "page": "https://electrofunkroots.co.uk/the-hacienda-dj-booth/"
+      },
+      {
+        "id": "1-1",
+        "title": "The Haçienda is being recreated in VR - Global - Mixmag Asia",
+        "page": "https://mixmag.asia/read/the-hacienda-is-being-recreated-in-vr-international"
+      },
+      {
+        "id": "1-2",
+        "title": "The Haçienda DJ Booth | Electrofunkroots",
+        "page": "https://electrofunkroots.co.uk/the-hacienda-dj-booth/"
+      },
+      {
+        "id": "1-3",
+        "title": "The Hacienda 24 Hour House Party NYE | Music | Creative Tourist",
+        "page": "https://www.creativetourist.com/event/the-hacienda-24-hour-house-party-nye/"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "The Haçienda DJ Booth | Electrofunkroots",
+        "page": "https://electrofunkroots.co.uk/the-hacienda-dj-booth/"
+      },
+      {
+        "id": "2-1",
+        "title": "The Haçienda DJ Booth | Electrofunkroots",
+        "page": "https://electrofunkroots.co.uk/the-hacienda-dj-booth/"
+      },
+      {
+        "id": "2-2",
+        "title": "The Haçienda is being recreated in VR - Global - Mixmag Asia",
+        "page": "https://mixmag.asia/read/the-hacienda-is-being-recreated-in-vr-international"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Fac 51 The Hacienda Tour at The Syndicate, North",
+        "page": "https://ra.co/events/90628"
+      },
+      {
+        "id": "3-1",
+        "title": "The Haçienda DJ Booth | Electrofunkroots",
+        "page": "https://electrofunkroots.co.uk/the-hacienda-dj-booth/"
+      },
+      {
+        "id": "3-2",
+        "title": "FAC51 The Haçienda Open Air - Birmingham | Luna Springs Digbeth Birmingham  Sun 30 August 2026",
+        "page": "https://www.skiddle.com/whats-on/Birmingham/Luna-Springs-Digbeth-/FAC51-The-Haienda-Open-Air---Birmingham/42332669/"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "The Haçienda DJ Booth | Electrofunkroots",
+        "page": "https://electrofunkroots.co.uk/the-hacienda-dj-booth/"
+      },
+      {
+        "id": "4-1",
+        "title": "The Haçienda DJ Booth | Electrofunkroots",
+        "page": "https://electrofunkroots.co.uk/the-hacienda-dj-booth/"
+      },
+      {
+        "id": "4-2",
+        "title": "The Haçienda is being recreated in VR - Global - Mixmag Asia",
+        "page": "https://mixmag.asia/read/the-hacienda-is-being-recreated-in-vr-international"
+      },
+      {
+        "id": "4-3",
+        "title": "Ticket - The Hacienda, 17th June 1993 – Manchester Digital Music Archive",
+        "page": "https://www.mdmarchive.co.uk/artefact/24414/The-Hacienda-Ticket-1993"
+      }
+    ]
+  ]
+}

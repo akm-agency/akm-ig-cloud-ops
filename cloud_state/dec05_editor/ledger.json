@@ -497,6 +497,13 @@
       "state": "declined",
       "reason": "Fewer than five independently documented photo rows",
       "models": []
+    },
+    {
+      "time": "2026-12-05T01:48:24+00:00",
+      "account": "cookskillchief",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
     }
   ],
   "2210": [
@@ -533,11 +540,25 @@
       "state": "declined",
       "reason": "Fewer than five independently documented photo rows",
       "models": []
+    },
+    {
+      "time": "2026-12-05T01:48:39+00:00",
+      "account": "djtransitionsworlds",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
     }
   ],
   "2221": [
     {
       "time": "2026-12-05T00:45:14+00:00",
+      "account": "djtransitionsworlds",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
+    },
+    {
+      "time": "2026-12-05T01:48:56+00:00",
       "account": "djtransitionsworlds",
       "state": "declined",
       "reason": "Fewer than five independently documented photo rows",
@@ -551,11 +572,42 @@
       "state": "declined",
       "reason": "Fewer than five independently documented photo rows",
       "models": []
+    },
+    {
+      "time": "2026-12-05T01:49:39+00:00",
+      "account": "djtransitionsworlds",
+      "state": "declined",
+      "reason": "Visual QA declined: score 4.70, spread 4, follow 4; Slide 4, as it uses a generic reunion flyer that lacks the historical weight of the original club's primary documentation.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
     }
   ],
   "2230": [
     {
       "time": "2026-12-05T00:45:45+00:00",
+      "account": "anesthesiareactiontopeople",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
+    },
+    {
+      "time": "2026-12-05T01:49:59+00:00",
       "account": "anesthesiareactiontopeople",
       "state": "declined",
       "reason": "Fewer than five independently documented photo rows",
@@ -1698,6 +1750,18 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "time": "2026-12-05T01:48:08+00:00",
+      "account": "cookskillchief",
+      "state": "declined",
+      "reason": "Picture editor found fewer than five distinct, relevant real photos",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
     }
   ],
   "7980": [
@@ -1712,6 +1776,27 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "time": "2026-12-05T01:47:52+00:00",
+      "account": "anesthesiareactiontopeople",
+      "state": "declined",
+      "reason": "Picture editor found fewer than five distinct, relevant real photos",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
+  ],
+  "5409": [
+    {
+      "time": "2026-12-05T01:47:49+00:00",
+      "account": "anesthesiareactiontopeople",
+      "state": "already_admitted",
+      "reason": "",
+      "models": []
     }
   ]
 }

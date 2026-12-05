@@ -22,5 +22,15 @@
         "model": "gemini-3.1-flash-lite"
       }
     ]
+  },
+  "coverededit|Ellis Island abandoned hospital photographs immigrant hospital buildings": {
+    "time": "2026-12-05T01:47:49+00:00",
+    "id": null,
+    "model": [
+      {
+        "stage": "copy_editor",
+        "model": "gemini-3.1-flash-lite"
+      }
+    ]
   }
 }
