@@ -1,0 +1,50 @@
+{
+  "94d6fdfebd562f70767fa12e0efe1d283837f890757ded91dc9ea4c7229bbd54": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "0-1",
+        "1-1",
+        "2-0",
+        "3-0",
+        "4-1"
+      ],
+      "caption": "The carousel highlights iconic fast-food meal toys with notable historical records, while omitting cluttered multi-item lots and unverified images to ensure chronological accuracy and visual clarity."
+    }
+  },
+  "fa9a8df8f260861c6beb20ae1e2ebbf3874ed207087464d02651be01bdb69ff5": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "promotional items may face recalls",
+        "certain balls pose suffocation hazards",
+        "some toy parts can detach",
+        "certain items violate small parts bans",
+        "light-up toys may violate mandatory standards"
+      ],
+      "caption": "Promotional items may face recalls. Certain balls pose suffocation hazards. Some toy parts can detach."
+    }
+  },
+  "92f46026d265fa348275e8d326aa8429978ccadc112a1660a2e2a15ae831f102": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "Promotional items may face recalls.",
+        "Certain balls pose suffocation hazards.",
+        "Some toy parts can detach.",
+        "Certain items violate small parts bans.",
+        "Light-up toys may violate mandatory standards."
+      ],
+      "caption": "Promotional items may face recalls. Certain balls pose suffocation hazards. Some toy parts can detach."
+    }
+  }
+}
