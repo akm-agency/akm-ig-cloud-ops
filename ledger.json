@@ -364,7 +364,7 @@
       "verified_cairo": "2026-12-05T11:31:58+02:00"
     },
     "basketballmomentsus/590758": {
-      "status": "publishing",
+      "status": "confirmed",
       "account": "basketballmomentsus",
       "message": 590758,
       "quota": 9,
@@ -372,7 +372,11 @@
       "created_cairo": "2026-12-05T13:15:43+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-05T13:18:15+02:00"
+      "intent_cairo": "2026-12-05T13:18:15+02:00",
+      "media_id": "18203613949380459",
+      "permalink": "https://www.instagram.com/reel/DgkJpu9vm19/",
+      "published_at": "2026-12-05T11:18:20+0000",
+      "verified_cairo": "2026-12-05T13:18:27+02:00"
     },
     "cookskillchief/590739": {
       "status": "confirmed",
@@ -484,7 +488,7 @@
       "verified_cairo": "2026-12-05T11:32:10+02:00"
     },
     "cookskillchief/590758": {
-      "status": "publishing",
+      "status": "confirmed",
       "account": "cookskillchief",
       "message": 590758,
       "quota": 8,
@@ -492,7 +496,11 @@
       "created_cairo": "2026-12-05T13:15:44+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-05T13:18:15+02:00"
+      "intent_cairo": "2026-12-05T13:18:15+02:00",
+      "media_id": "18097694081179252",
+      "permalink": "https://www.instagram.com/reel/DgkJpEQhvC_/",
+      "published_at": "2026-12-05T11:18:19+0000",
+      "verified_cairo": "2026-12-05T13:18:26+02:00"
     },
     "coverededit/590739": {
       "status": "confirmed",
@@ -853,7 +861,7 @@
       "verified_cairo": "2026-12-05T11:32:21+02:00"
     },
     "djtransitionsworlds/590758": {
-      "status": "publishing",
+      "status": "confirmed",
       "account": "djtransitionsworlds",
       "message": 590758,
       "quota": 8,
@@ -861,7 +869,11 @@
       "created_cairo": "2026-12-05T13:15:45+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-05T13:18:15+02:00"
+      "intent_cairo": "2026-12-05T13:18:15+02:00",
+      "media_id": "18121502680812742",
+      "permalink": "https://www.instagram.com/reel/DgkJtRjuotk/",
+      "published_at": "2026-12-05T11:18:20+0000",
+      "verified_cairo": "2026-12-05T13:18:28+02:00"
     },
     "foodservicecrash/590739": {
       "status": "confirmed",
@@ -1732,7 +1744,7 @@
       "verified_cairo": "2026-12-05T13:17:25+02:00"
     }
   },
-  "updated_cairo": "2026-12-05T13:18:15+02:00",
+  "updated_cairo": "2026-12-05T13:18:28+02:00",
   "identities": {
     "monstrousmovies": {
       "at": "2026-12-05T13:15:36+02:00",
