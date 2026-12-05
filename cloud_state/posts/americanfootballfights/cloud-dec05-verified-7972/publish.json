@@ -1,0 +1,36 @@
+{
+  "account": "americanfootballfights",
+  "id": "cloud-dec05-verified-7972",
+  "title": "Lane Johnson put on a dog mask after a playoff win. Philadelphia had been called the underdog as the No. 1 seed.",
+  "cover": "Lane Johnson put on a dog mask after a playoff win. Philadelphia had been called the underdog as the No. 1 seed.",
+  "topic": "Why a playoff lineman put on a dog’s head and the schools got the shirt money",
+  "caption": "Lane Johnson and Chris Long wore dog masks after the Eagles beat Atlanta. Johnson sold underdog T-shirts for Philadelphia schools and reported over 3,000 shirts sold in 24 hours.",
+  "status": "ready",
+  "requires_approval": true,
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg"
+  ],
+  "slide_sha256": [
+    "4c022c956a2a304824b1273c9057e8cc6c501bc435298d0b999b6b47caa813db",
+    "2cd6462b5d84ce6d665971f8b7d573145dfba8ec4e99a4a1372c841d2e50b828",
+    "2c2c097f1d5c7ee64965c11d10140b89c882c1934afba2402a7321c0e9e2ff0e",
+    "de3d1dd754e5e6c04b8f2606e33e2efe74356a7d7d19133cd62f5db1eca875d0",
+    "cc22153cc178327dcf1224fd08f3cc7c493bf2bfb23e642a0e87c7ec303382c6",
+    "79c75c5e992daa81710c6b0fbb326965d3a11a4cc3c92897a3eedde530c610f5",
+    "083aa0c4536cd5ff3a8ceff23de65390db1e50a77c85fcc35328bb5dd6625cb9"
+  ],
+  "score": 7.5,
+  "sources": [
+    "https://www.philadelphiaeagles.com/news/these-underdogs-rise-up-in-brotherhood-to-send-the-falcons-packing-20250632",
+    "https://www.thefundsdp.org/news/2018/01/eagles-johnson-selling-home-dogs-gonna-eat-shirts-proceeds-go-to-philly-schools/",
+    "https://www.nfl.com/news/lane-johnson-s-underdog-t-shirt-sales-raises-over-50k-0ap3000000907635",
+    "https://www.philadelphiaeagles.com/news/doug-pederson-time-to-rip-off-the-dog-masks"
+  ],
+  "created_at": "2026-12-05T01:43:47.825591+00:00"
+}

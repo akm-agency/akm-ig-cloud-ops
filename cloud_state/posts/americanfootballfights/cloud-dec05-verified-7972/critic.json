@@ -1,0 +1,78 @@
+{
+  "parts": {
+    "stop": 8,
+    "spread": 7,
+    "follow": 7,
+    "fit": 9
+  },
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true,
+    "safe": true
+  },
+  "blocking": [],
+  "best": "Slide 3, as it provides a clear, verifiable connection between the player's initiative, the specific charitable cause, and the quantifiable success of the fundraising effort.",
+  "worst": "Slide 5, as the image of the coach being doused in Gatorade is a generic post-game celebration photo that does not specifically illustrate the coach's June remarks about retiring the dog mask symbol.",
+  "proofs": [
+    {
+      "slide": 0,
+      "status": "supported",
+      "evidence_id": "0.1.0",
+      "reason": "Confirms Lane Johnson wore a dog mask after the 15-10 win over Atlanta.",
+      "url": "https://www.philadelphiaeagles.com/news/these-underdogs-rise-up-in-brotherhood-to-send-the-falcons-packing-20250632",
+      "quote": "Tackle Lane Johnson embraced the sentiment so much that he paraded around the field wearing a dog mask following the 15-10 win over the Falcons."
+    },
+    {
+      "slide": 1,
+      "status": "supported",
+      "evidence_id": "1.1.0",
+      "reason": "Confirms Jalen Mills made the game-clinching stop against Julio Jones on fourth-and-goal.",
+      "url": "https://www.philadelphiaeagles.com/news/these-underdogs-rise-up-in-brotherhood-to-send-the-falcons-packing-20250632",
+      "quote": "\"Everybody's entitled to their own opinion,\" said cornerback Jalen Mills, who made the game-clinching stop against Julio Jones in the end zone on fourth-and-goal."
+    },
+    {
+      "slide": 2,
+      "status": "supported",
+      "evidence_id": "2.0.0",
+      "reason": "Confirms Chris Long joined Lane Johnson in wearing the masks after the game.",
+      "url": "https://www.thefundsdp.org/news/2018/01/eagles-johnson-selling-home-dogs-gonna-eat-shirts-proceeds-go-to-philly-schools/",
+      "quote": "Johnson, 27, and teammate Chris Long made a statement after Saturday’s game by walking off the field wearing rubber German Shepherd masks."
+    },
+    {
+      "slide": 3,
+      "status": "supported",
+      "evidence_id": "3.3.0",
+      "reason": "Confirms the sale of over 3,000 shirts in 24 hours for Philadelphia schools.",
+      "url": "https://www.nfl.com/news/lane-johnson-s-underdog-t-shirt-sales-raises-over-50k-0ap3000000907635",
+      "quote": "Over 3,000 shirts sold in 24 hours! #EaglesNation you are the best - let's keep it going! #ForTheKids #LJ65 #Underdogs https://t.co/KZ4qfWhBTG"
+    },
+    {
+      "slide": 4,
+      "status": "supported",
+      "evidence_id": "4.0.0",
+      "reason": "Confirms fans wore masks at the tailgate before the Minnesota game.",
+      "url": "https://www.thefundsdp.org/news/2018/01/eagles-johnson-selling-home-dogs-gonna-eat-shirts-proceeds-go-to-philly-schools/",
+      "quote": "Since Saturday, similar masks have sold out on Amazon, and the Eagles have announced they will allow fans to wear the masks during Sunday’s game, as long as they take them off before walking through security."
+    },
+    {
+      "slide": 5,
+      "status": "supported",
+      "evidence_id": "5.2.0",
+      "reason": "Confirms Doug Pederson asked the team to put the masks aside in June.",
+      "url": "https://www.philadelphiaeagles.com/news/doug-pederson-time-to-rip-off-the-dog-masks",
+      "quote": "On Tuesday, head coach Doug Pederson said it's time to toss the dog masks aside and embrace the challenge ahead as the Eagles look to get back to the mountaintop in 2018."
+    }
+  ],
+  "score": 7.5,
+  "raw_score": 7.5,
+  "verdict": "ready",
+  "review_stage": "finished_carousel",
+  "model": "gemini-3.1-flash-lite",
+  "content_sha256": "b7f174126371bc98b40ef6ace2c808c8f646bcf59f2d18cab38c5abf5c099cc0",
+  "independent_fact_audit": {
+    "ok": true
+  }
+}

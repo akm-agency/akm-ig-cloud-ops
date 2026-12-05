@@ -1,0 +1,35 @@
+{
+  "account": "americanfootballfights",
+  "slug": "cloud-dec05-verified-7972",
+  "content_sha256": "b7f174126371bc98b40ef6ace2c808c8f646bcf59f2d18cab38c5abf5c099cc0",
+  "caption_sha256": "a74920080227f3624ee75a4cc2f113c209fdd6dd834f7f6f2d649041bb7761c5",
+  "slide_sha256": [
+    "4c022c956a2a304824b1273c9057e8cc6c501bc435298d0b999b6b47caa813db",
+    "2cd6462b5d84ce6d665971f8b7d573145dfba8ec4e99a4a1372c841d2e50b828",
+    "2c2c097f1d5c7ee64965c11d10140b89c882c1934afba2402a7321c0e9e2ff0e",
+    "de3d1dd754e5e6c04b8f2606e33e2efe74356a7d7d19133cd62f5db1eca875d0",
+    "cc22153cc178327dcf1224fd08f3cc7c493bf2bfb23e642a0e87c7ec303382c6",
+    "79c75c5e992daa81710c6b0fbb326965d3a11a4cc3c92897a3eedde530c610f5",
+    "083aa0c4536cd5ff3a8ceff23de65390db1e50a77c85fcc35328bb5dd6625cb9"
+  ],
+  "score": 7.5,
+  "parts": {
+    "stop": 8,
+    "spread": 7,
+    "follow": 7,
+    "fit": 9
+  },
+  "sources": [
+    "https://www.philadelphiaeagles.com/news/these-underdogs-rise-up-in-brotherhood-to-send-the-falcons-packing-20250632",
+    "https://www.thefundsdp.org/news/2018/01/eagles-johnson-selling-home-dogs-gonna-eat-shirts-proceeds-go-to-philly-schools/",
+    "https://www.nfl.com/news/lane-johnson-s-underdog-t-shirt-sales-raises-over-50k-0ap3000000907635",
+    "https://www.philadelphiaeagles.com/news/doug-pederson-time-to-rip-off-the-dog-masks"
+  ],
+  "critic_model": "gemini-3.1-flash-lite",
+  "fact_model": "gemini-3.1-flash-lite",
+  "fact_verified": true,
+  "qualified_at": "2026-12-05T01:45:15+00:00",
+  "edition": "2026-12-05",
+  "approval_status": "required",
+  "fact_check_path": "cloud_state/dec05_editor/fact_checks/7972-desk.json"
+}

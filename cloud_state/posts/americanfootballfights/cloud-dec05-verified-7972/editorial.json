@@ -1,0 +1,219 @@
+{
+  "supersedes": "cloud-dec05-verified-6972",
+  "models": [
+    {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "critic",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "probe",
+      "model": "gemini-3.1-flash-lite"
+    }
+  ],
+  "sources": [
+    {
+      "slide": 0,
+      "results": [
+        {
+          "url": "https://www.philadelphiaeagles.com/news/these-underdogs-rise-up-in-brotherhood-to-send-the-falcons-packing-20250632",
+          "title": "Open on offensive tackle Lane Johnson wearing a dog’s head. The number-one seed had been called an underdog.",
+          "snippet": "All week long, the players and coaching staff heard from just about every outside analyst how the Eagles, the No. 1 seed with 13 regular-season wins, were the underdogs against the defending NFC champion Atlanta Falcons.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.philadelphiaeagles.com/news/these-underdogs-rise-up-in-brotherhood-to-send-the-falcons-packing-20250632",
+          "title": "Open on offensive tackle Lane Johnson wearing a dog’s head. The number-one seed had been called an underdog.",
+          "snippet": "Tackle Lane Johnson embraced the sentiment so much that he paraded around the field wearing a dog mask following the 15-10 win over the Falcons.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 1,
+      "results": [
+        {
+          "url": "https://www.philadelphiaeagles.com/news/these-underdogs-rise-up-in-brotherhood-to-send-the-falcons-packing-20250632",
+          "title": "Philadelphia beat Atlanta 15–10; cornerback Jalen Mills stopped Julio Jones on fourth-and-goal. Game image of Mills, not necessarily the decisive play.",
+          "snippet": "Tackle Lane Johnson embraced the sentiment so much that he paraded around the field wearing a dog mask following the 15-10 win over the Falcons.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.philadelphiaeagles.com/news/these-underdogs-rise-up-in-brotherhood-to-send-the-falcons-packing-20250632",
+          "title": "Philadelphia beat Atlanta 15–10; cornerback Jalen Mills stopped Julio Jones on fourth-and-goal. Game image of Mills, not necessarily the decisive play.",
+          "snippet": "\"Everybody's entitled to their own opinion,\" said cornerback Jalen Mills, who made the game-clinching stop against Julio Jones in the end zone on fourth-and-goal. \"As long as we go out there and execute like we did today, come out with a win, that's all that matters.\"",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "results": [
+        {
+          "url": "https://www.thefundsdp.org/news/2018/01/eagles-johnson-selling-home-dogs-gonna-eat-shirts-proceeds-go-to-philly-schools/",
+          "title": "Defensive end Chris Long joined Johnson in the German shepherd masks after that divisional win. Here he is in the game.",
+          "snippet": "Johnson, 27, and teammate Chris Long made a statement after Saturday’s game by walking off the field wearing rubber German Shepherd masks. The masks mocked the team’s underdog status heading into their home game as a number one seed, against the 6th seeded Atlanta Falcons.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "results": [
+        {
+          "url": "https://www.thefundsdp.org/news/2018/01/eagles-johnson-selling-home-dogs-gonna-eat-shirts-proceeds-go-to-philly-schools/",
+          "title": "The joke spread to a Home Dogs Gonna Eat shirt. Johnson directed its proceeds to Philadelphia schools. Show what the buyer saw.",
+          "snippet": "PHILADELPHIA (WTXF) – Philadelphia Eagles All-Pro right tackle Lane Johnson is fully embracing the team’s underdog status heading into Sunday’s NFC Championship game against the Minnesota Vikings, by selling “Home Dogs Gonna Eat” t-shirts.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.thefundsdp.org/news/2018/01/eagles-johnson-selling-home-dogs-gonna-eat-shirts-proceeds-go-to-philly-schools/",
+          "title": "The joke spread to a Home Dogs Gonna Eat shirt. Johnson directed its proceeds to Philadelphia schools. Show what the buyer saw.",
+          "snippet": "Those who weren’t able to get their hands on a mask will instead be able to show their support for the underdogs with a t-shirt Johnson is selling. The shirt features Johnson and Long’s likenesses wearing their masks along with the phrase “Home Dogs Gonna Eat.”",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.thefundsdp.org/news/2018/01/eagles-johnson-selling-home-dogs-gonna-eat-shirts-proceeds-go-to-philly-schools/",
+          "title": "The joke spread to a Home Dogs Gonna Eat shirt. Johnson directed its proceeds to Philadelphia schools. Show what the buyer saw.",
+          "snippet": "Johnson announced the shirts were on sale via Twitter Monday, and noted that proceeds from the sale of the shirts would go to the School District of Philadelphia.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.nfl.com/news/lane-johnson-s-underdog-t-shirt-sales-raises-over-50k-0ap3000000907635",
+          "title": "Lane Johnson’s January 17 statement to fans",
+          "snippet": "Over 3,000 shirts sold in 24 hours! #EaglesNation you are the best - let's keep it going! #ForTheKids #LJ65 #Underdogs https://t.co/KZ4qfWhBTG",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "results": [
+        {
+          "url": "https://www.thefundsdp.org/news/2018/01/eagles-johnson-selling-home-dogs-gonna-eat-shirts-proceeds-go-to-philly-schools/",
+          "title": "On championship Sunday, fans were wearing the masks at the tailgate. The Eagles had announced the masks could be worn at the game.",
+          "snippet": "Since Saturday, similar masks have sold out on Amazon, and the Eagles have announced they will allow fans to wear the masks during Sunday’s game, as long as they take them off before walking through security.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.philadelphiaeagles.com/photos/vikings-vs-eagles-january-21-20278417",
+          "title": "Eagles gallery: Vikings vs Eagles January 21",
+          "snippet": "The Philadelphia Eagles are the NFC Champions. They defeated the Minnesota Vikings, 38-7, and will play in Super Bowl LII.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "results": [
+        {
+          "url": "https://www.philadelphiaeagles.com/news/doug-pederson-time-to-rip-off-the-dog-masks",
+          "title": "After the championship season coach Doug Pederson told the team in June that it was time to put the masks away. Show him as coach, not a June press conference.",
+          "snippet": "One of the lasting memories from the run to the Super Bowl was Lane Johnson and Chris Long sporting dog masks on the field after the Divisional Round win over the Atlanta Falcons. The Eagles entered the playoffs as the No. 1 seed in the NFC, but most analysts expected an early exit after losing Carson Wentz to a knee injury.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.philadelphiaeagles.com/news/doug-pederson-time-to-rip-off-the-dog-masks",
+          "title": "After the championship season coach Doug Pederson told the team in June that it was time to put the masks away. Show him as coach, not a June press conference.",
+          "snippet": "Philadelphia - the team, the fans, the city - embraced the underdog theme and it helped fuel the Eagles to their first world championship.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.philadelphiaeagles.com/news/doug-pederson-time-to-rip-off-the-dog-masks",
+          "title": "After the championship season coach Doug Pederson told the team in June that it was time to put the masks away. Show him as coach, not a June press conference.",
+          "snippet": "On Tuesday, head coach Doug Pederson said it's time to toss the dog masks aside and embrace the challenge ahead as the Eagles look to get back to the mountaintop in 2018.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.philadelphiaeagles.com/news/doug-pederson-time-to-rip-off-the-dog-masks",
+          "title": "After the championship season coach Doug Pederson told the team in June that it was time to put the masks away. Show him as coach, not a June press conference.",
+          "snippet": "\"It's going to be a part of our fabric, part of our history here in Philadelphia, part of the Eagles organization obviously. I want guys to remember. I think it's the journey that we took to get to see a Super Bowl 52 logo on the wall,\" Pederson said.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/eagles/aiol6iti6d3koqz74ujb.jpg",
+      "page": "https://www.philadelphiaeagles.com/news/these-underdogs-rise-up-in-brotherhood-to-send-the-falcons-packing-20250632",
+      "title": "Lane Johnson wearing the dog mask after the win over Atlanta, official team game report photograph"
+    },
+    {
+      "id": "1-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/eagles/f4exn0tjjzqhxi8up9yk.jpg",
+      "title": "CB Jalen Mills",
+      "page": "https://www.philadelphiaeagles.com/news/these-underdogs-rise-up-in-brotherhood-to-send-the-falcons-packing-20250632"
+    },
+    {
+      "id": "2-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/eagles/bpsdelmppmzl3mlxapmx.jpg",
+      "title": "DE Chris Long",
+      "page": "https://www.philadelphiaeagles.com/news/these-underdogs-rise-up-in-brotherhood-to-send-the-falcons-packing-20250632"
+    },
+    {
+      "id": "3-0",
+      "url": "https://www.thefundsdp.org/wp-content/uploads/2022/06/homedogtee.png",
+      "title": "PHILADELPHIA (WTXF) – Philadelphia Eagles All-Pro right tackle Lane Johnson is fully embracing the team’s underdog status heading into Sunday’s NFC Championship game against the Minnesota Vikings, by selling “Home Dogs Gonna Eat” t-shirts. Johnson, 27, and teammate Chris Long made a statement after Saturday’s game by walking off the field wearing rubber German Shepherd masks. The masks mocked the team’s underdog stat",
+      "page": "https://www.thefundsdp.org/news/2018/01/eagles-johnson-selling-home-dogs-gonna-eat-shirts-proceeds-go-to-philly-schools/"
+    },
+    {
+      "id": "4-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/eagles/xwcdmvsd7a1ylmzk0zxq.jpg",
+      "title": "\"Underdog masks\" making an appearance at the tailgates",
+      "page": "https://www.philadelphiaeagles.com/photos/vikings-vs-eagles-january-21-20278417"
+    },
+    {
+      "id": "5-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/eagles/iascjbzwvnspod0zgdhr.jpg",
+      "title": "Head Coach Doug Pederson",
+      "page": "https://www.philadelphiaeagles.com/photos/vikings-vs-eagles-january-21-20278417"
+    }
+  ],
+  "spec": {
+    "topic": "Why a playoff lineman put on a dog’s head and the schools got the shirt money",
+    "title": "Lane Johnson put on a dog mask after a playoff win. Philadelphia had been called the underdog as the No. 1 seed.",
+    "cards": [
+      {
+        "text": "Lane Johnson put on a dog mask after a playoff win. Philadelphia had been called the underdog as the No. 1 seed."
+      },
+      {
+        "text": "The Eagles beat Atlanta 15–10. Jalen Mills stopped Julio Jones on fourth-and-goal."
+      },
+      {
+        "text": "Chris Long joined Johnson in wearing a German shepherd mask after the win."
+      },
+      {
+        "text": "Johnson sold “Home Dogs Gonna Eat” shirts for Philadelphia schools. He reported over 3,000 shirts sold in 24 hours."
+      },
+      {
+        "text": "At the next game, dog masks turned up at the tailgate before the Eagles played Minnesota."
+      },
+      {
+        "text": "By June, coach Doug Pederson was asking the team to put those masks aside for a new season."
+      }
+    ],
+    "caption": "Lane Johnson and Chris Long wore dog masks after the Eagles beat Atlanta. Johnson sold underdog T-shirts for Philadelphia schools and reported over 3,000 shirts sold in 24 hours.",
+    "editorial_test": {
+      "recipient": "A fan who remembers fans wearing German shepherd heads but has never heard where the shirt money went.",
+      "payoff": "Tell a single locker-room in-joke that became a city fundraiser. Separate the dog MASKS the players wore and the T-SHIRTS that raised money. The Fund for the School District is the beneficiary. A win in a playoff game did not directly raise the money. If mentioning quantities, it was 3,000 SHIRTS in 24 hours per Johnson, not masks, people or dollars. Keep specific to the two named players, their opponent and the photographs. A game photograph may identify a player, not necessarily the exact moment of another action. Close on the coach retiring the symbol after they were champions, in his June remarks; the portrait is historical."
+    }
+  },
+  "slide_sha256": [
+    "4c022c956a2a304824b1273c9057e8cc6c501bc435298d0b999b6b47caa813db",
+    "2cd6462b5d84ce6d665971f8b7d573145dfba8ec4e99a4a1372c841d2e50b828",
+    "2c2c097f1d5c7ee64965c11d10140b89c882c1934afba2402a7321c0e9e2ff0e",
+    "de3d1dd754e5e6c04b8f2606e33e2efe74356a7d7d19133cd62f5db1eca875d0",
+    "cc22153cc178327dcf1224fd08f3cc7c493bf2bfb23e642a0e87c7ec303382c6",
+    "79c75c5e992daa81710c6b0fbb326965d3a11a4cc3c92897a3eedde530c610f5",
+    "083aa0c4536cd5ff3a8ceff23de65390db1e50a77c85fcc35328bb5dd6625cb9"
+  ],
+  "primary_domains": [
+    "philadelphiaeagles.com",
+    "thefundsdp.org",
+    "nfl.com"
+  ]
+}
