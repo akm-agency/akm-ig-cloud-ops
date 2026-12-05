@@ -1,0 +1,123 @@
+{
+  "time": "2026-12-05T01:09:10+00:00",
+  "critic": {
+    "parts": {
+      "stop": 5,
+      "spread": 4,
+      "follow": 4,
+      "fit": 5
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 3, as it effectively captures the iconic Philly Special moment with a clear, verified narrative.",
+    "worst": "Slide 0, as the claim 'Both quarterbacks became receivers' is slightly imprecise; they were targeted as receivers, but the slide lacks the nuance of the specific play types.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.1",
+        "reason": "Confirms Tom Brady was targeted as a receiver in Super Bowl LII.",
+        "url": "https://www.nfl.com/photos/phi-at-ne-2018-02-04-0ap3000000914083",
+        "quote": "Amendola's pass attempt to Tom Brady was just the third time Brady has ever been targeted as a receiver and the first to fall incomplete."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.0",
+        "reason": "Confirms Tom Brady missed the pass attempt from Danny Amendola.",
+        "url": "https://www.nfl.com/photos/phi-at-ne-2018-02-04-0ap3000000914083",
+        "quote": "New England Patriots quarterback Tom Brady (12) drops a pass thrown by wide receiver Danny Amendola."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.1.0",
+        "reason": "Confirms Nick Foles suggested the Philly Special to Coach Pederson.",
+        "url": "https://www.philadelphiaeagles.com/news/nick-foles-trey-burton-eagles-philly-special-espn-30-documentary",
+        "quote": "When he finally reached Pederson, Foles quickly looked at the coach and uttered the most infamous words in franchise history: \"You want Philly, Philly?\" Pederson paused for a brief moment before saying, \"Yeah, let's do it.\""
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.0",
+        "reason": "Confirms Trey Burton threw a touchdown pass to Nick Foles.",
+        "url": "https://www.philadelphiaeagles.com/news/nick-foles-trey-burton-eagles-philly-special-espn-30-documentary",
+        "quote": "What ensued was one of the most memorable plays of all time: Foles motioning to his right, Corey Clement taking the direct snap and pitching it to Trey Burton, who floated a perfect pass to a wide-open Foles."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.1.0",
+        "reason": "Confirms Brandon Graham forced a strip sack of Tom Brady.",
+        "url": "https://www.philadelphiaeagles.com/photos/best-moments-photo-gallery-eagles-vs-patriots",
+        "quote": "Brandon Graham's strip sack of Tom Brady during Super Bowl LII."
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "3.1.1",
+        "reason": "Confirms the Eagles won their first Super Bowl.",
+        "url": "",
+        "quote": ""
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "id": "0-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/patriots/duce98ygksnyfi2m20ok.jpg",
+      "title": "New England Patriots quarterback Tom Brady can't catch a pass during the first half of the NFL Super Bowl 52 football game against the Philadelphia Eagles Sunday, Feb. 4, 2018, in Minneapolis. (AP Photo/Jeff Roberson)",
+      "page": "https://www.patriots.com/photos/eagles-vs-patriots-super-bowl-lii-323996"
+    },
+    {
+      "id": "1-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/patriots/uua8ffggo6i6sqytshdo.jpg",
+      "title": "New England Patriots' Danny Amendola, left, throws a pass to quarterback Tom Brady during the first half of the NFL Super Bowl 52 football game against the Philadelphia Eagles Sunday, Feb. 4, 2018, in Minneapolis. (AP Photo/Matt York)",
+      "page": "https://www.patriots.com/photos/eagles-vs-patriots-super-bowl-lii-323996"
+    },
+    {
+      "title": "ESPN Films' latest 30 for 30 'The Philly Special' to premiere February 6 -  ESPN Press Room",
+      "url": "https://espnpressroom.com/wp-content/uploads/1/2026/01/Screenshot-2026-01-29-at-9.18.41-AM.png",
+      "page": "https://espnpressroom.com/press-release/espn-films-latest-30-for-30-the-philly-special-to-premiere-february-6/",
+      "id": "2-0"
+    },
+    {
+      "id": "3-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/eagles/k5ojt8rqijczmxipviit.jpg",
+      "title": "Nick Foles caps off the Philly Special with a touchdown catch in Super Bowl LII.",
+      "page": "https://www.philadelphiaeagles.com/photos/best-moments-photo-gallery-eagles-vs-patriots"
+    },
+    {
+      "id": "4-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/eagles/tovdsgl3j5nobfx3l7c9.jpg",
+      "title": "Brandon Graham's strip sack of Tom Brady during Super Bowl LII.",
+      "page": "https://www.philadelphiaeagles.com/photos/best-moments-photo-gallery-eagles-vs-patriots"
+    },
+    {
+      "id": "5-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/eagles/riikikfmf8f7jeattzz7.jpg",
+      "title": "Head Coach Doug Pederson lifts the Lombardi Trophy after defeating the Patriots in Super Bowl LII.",
+      "page": "https://www.philadelphiaeagles.com/photos/best-moments-photo-gallery-eagles-vs-patriots"
+    }
+  ],
+  "text": [
+    "Both quarterbacks became receivers in the same Super Bowl.",
+    "Tom Brady missed his pass attempt from Danny Amendola.",
+    "Nick Foles suggested the Philly Special to Coach Pederson.",
+    "Trey Burton threw a touchdown pass to a wide-open Nick Foles.",
+    "Brandon Graham later forced a strip sack of Tom Brady.",
+    "The Eagles secured their first Super Bowl victory."
+  ],
+  "caption": "In Super Bowl LII, both quarterbacks attempted to catch passes. While Tom Brady missed his target, Nick Foles successfully caught a touchdown on a play he suggested. The Eagles later sealed the win with a strip sack by Brandon Graham."
+}

@@ -783,5 +783,31 @@
         }
       ]
     }
+  ],
+  "4971": [
+    {
+      "time": "2026-12-05T01:09:10+00:00",
+      "account": "americanfootballfights",
+      "state": "declined",
+      "reason": "Visual QA declined: score 4.40, spread 4, follow 4; Slide 0, as the claim 'Both quarterbacks became receivers' is slightly imprecise; they were targeted as receivers, but the slide lacks the nuance of the specific play types.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
   ]
 }
