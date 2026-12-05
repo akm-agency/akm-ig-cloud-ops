@@ -11,6 +11,7 @@ import sys
 import time
 import unicodedata
 import uuid
+from urllib.parse import urlsplit
 
 import requests
 
@@ -124,6 +125,22 @@ def asset(token,revision,r):
         raise RuntimeError("Missing signed source")
     return url
 
+def checked_meta_source(a,r):
+    evidence_path=HERE/"reference_checks.json"
+    if not evidence_path.is_file():raise RuntimeError("No verified copy in the network")
+    candidates=[v for v in json.loads(evidence_path.read_text(encoding="utf-8")) if v["approved"] and v["message"]==r["message"]]
+    if len(candidates)!=1:raise RuntimeError("No verified copy in the network")
+    record=candidates[0]
+    q=f"business_discovery.username({record['page']}){{media.limit(100){{id,media_url,media_product_type}}}}"
+    media=meta(a,"GET",a["ig_id"],{"fields":q})["business_discovery"]["media"]["data"]
+    url=next((p["media_url"] for p in media if p["id"]==record["media_id"] and p["media_product_type"]=="REELS"),None)
+    if not url:raise RuntimeError("Meta source unavailable")
+    host=urlsplit(url)
+    if host.scheme!="https" or not host.hostname.endswith((".fbcdn.net",".cdninstagram.com")):raise RuntimeError("Unexpected Meta video host")
+    response=requests.get(url,timeout=45)
+    if response.status_code!=200 or hashlib.sha256(response.content).hexdigest()!=record["sha256"]:raise RuntimeError("Meta source checksum differs")
+    return url
+
 def main():
     plan=json.loads((HERE/"plan.json").read_text(encoding="utf-8"))
     revision=(HERE/"asset_revision.txt").read_text().strip()
@@ -198,7 +215,10 @@ def main():
         return True
     available=group(list(tasks),gate)
     try:
-        url=asset(token,revision,r) if available else None
+        url=None
+        if available:
+            try:url=asset(token,revision,r)
+            except RuntimeError:url=checked_meta_source(acl[available[0]],r)
     except RuntimeError:
         state["lease"]=None
         ledger.checkpoint("ожидание исходника")
