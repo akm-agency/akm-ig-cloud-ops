@@ -56,5 +56,17 @@
     "decision": "approved",
     "review_run": "47451314638",
     "slot": "2026-12-05 03:05"
+  },
+  "rocksfalls__cloud-dec05-verified-1914": {
+    "by": "AKM Dec 5 editorial campaign (owner instruction in Codex)",
+    "at": "2026-12-05T03:34:06.868946+03:00",
+    "campaign": "feed-2026-12-05",
+    "campaign_run": "47455263254",
+    "admission_digest": "7053106e57c5be7f83ab0db29d4bc50d923371bab7433982c929255577208b95",
+    "decision": "approved",
+    "comment": "Owner authorized the Dec 5 campaign in Codex. Exact rendered version passed the independent editorial and fact checks, live history comparison and two-per-account limit.",
+    "cloud_version": "30dc7fca480534dba235f39dce1e76fe4fcfecfecb9a02b91b125e649aeb8eab",
+    "slot": "2026-12-05 03:35",
+    "cloud_edit_at": null
   }
 }
