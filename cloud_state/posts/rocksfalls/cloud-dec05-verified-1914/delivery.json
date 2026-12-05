@@ -1,5 +1,9 @@
 {
-  "status": "ready",
+  "status": "approved",
   "caption": "When a landslide dammed the valley at Thistle, roofs floated off and came to rest along the former shoreline. The Utah Geological Survey photographed them there. A rail tunnel in a later survey photo marks another trace of the 1983 slide.",
-  "updated": "2026-12-05T00:33:51.207664+00:00"
+  "updated": "2026-12-05T00:35:49.506543+00:00",
+  "decision_at": "2026-12-05T03:34:06.868946+03:00",
+  "comment": "Owner authorized the Dec 5 campaign in Codex. Exact rendered version passed the independent editorial and fact checks, live history comparison and two-per-account limit.",
+  "by": "AKM Dec 5 editorial campaign (owner instruction in Codex)",
+  "slot": "2026-12-05 03:35"
 }
