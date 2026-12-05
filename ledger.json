@@ -364,14 +364,15 @@
       "verified_cairo": "2026-12-05T11:31:58+02:00"
     },
     "basketballmomentsus/590758": {
-      "status": "processing",
+      "status": "publishing",
       "account": "basketballmomentsus",
       "message": 590758,
       "quota": 9,
       "container_id": "17971531110207460",
       "created_cairo": "2026-12-05T13:15:43+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-05T13:18:15+02:00"
     },
     "cookskillchief/590739": {
       "status": "confirmed",
@@ -483,14 +484,15 @@
       "verified_cairo": "2026-12-05T11:32:10+02:00"
     },
     "cookskillchief/590758": {
-      "status": "processing",
+      "status": "publishing",
       "account": "cookskillchief",
       "message": 590758,
       "quota": 8,
       "container_id": "17920061376514493",
       "created_cairo": "2026-12-05T13:15:44+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-05T13:18:15+02:00"
     },
     "coverededit/590739": {
       "status": "confirmed",
@@ -851,14 +853,15 @@
       "verified_cairo": "2026-12-05T11:32:21+02:00"
     },
     "djtransitionsworlds/590758": {
-      "status": "processing",
+      "status": "publishing",
       "account": "djtransitionsworlds",
       "message": 590758,
       "quota": 8,
       "container_id": "17941676013407743",
       "created_cairo": "2026-12-05T13:15:45+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-05T13:18:15+02:00"
     },
     "foodservicecrash/590739": {
       "status": "confirmed",
@@ -1729,7 +1732,7 @@
       "verified_cairo": "2026-12-05T13:17:25+02:00"
     }
   },
-  "updated_cairo": "2026-12-05T13:17:25+02:00",
+  "updated_cairo": "2026-12-05T13:18:15+02:00",
   "identities": {
     "monstrousmovies": {
       "at": "2026-12-05T13:15:36+02:00",
