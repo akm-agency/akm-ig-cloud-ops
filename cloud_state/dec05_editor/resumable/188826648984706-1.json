@@ -1,0 +1,118 @@
+{
+  "5f66987d49d6ca96530ee589e689f2048fb633d3f0f6eecac69204e5d6a34c20": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "0-0",
+        "1-0",
+        "2-0",
+        "3-0",
+        "4-0",
+        "5-0"
+      ],
+      "caption": "A chronological photo sequence detailing the artisanal crafting of glass prosthetic eyes by ocularist Jost, from raw tubing to hand-painted iris and fine vein detailing, showcasing traditional medical craftsmanship."
+    }
+  },
+  "1a964ccac2660102ac560eef9985ad5ce5817f54662138d21a47724532c200e8": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "the eye-making process starts with a length of glass tubing sourced from a town in germany famous for blown glass and christmas baubles",
+        "he heats the end of the glass rod in a bunsen burner and blows a ball matching the shape and size of the patient eye",
+        "he fuses a dark glass disc onto this ball to create the iris",
+        "he then paints onto this disc with rods of coloured glass to match the patient eye colour",
+        "he far prefers to work with the patient in situ to get the best match, but if they cannot travel he works from a pattern",
+        "he will go to great lengths to match the eye to the patient, adding tiny details including veins"
+      ],
+      "caption": "the eye-making process starts with a length of glass tubing and a bunsen burner. he fuses a dark glass disc onto a blown glass ball to create the iris, painting onto it with rods of coloured glass. he goes to great lengths to match the eye to the patient."
+    }
+  },
+  "8c207a85833744281dd84f4835538056f743d90ddbd908adeb165c59f88d48fa": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "The eye-making process starts with a length of glass tubing sourced from a town in Germany famous for blown glass and Christmas baubles",
+        "He heats the end of the glass rod in a Bunsen burner and blows a ball matching the shape and size of the patient eye",
+        "He fuses a dark glass disc onto this ball to create the iris",
+        "He then paints onto this disc with rods of coloured glass to match the patient eye colour",
+        "He far prefers to work with the patient in situ to get the best match, but if they cannot travel he works from a pattern",
+        "He will go to great lengths to match the eye to the patient, adding tiny details including veins"
+      ],
+      "caption": "The eye-making process starts with a length of glass tubing and a Bunsen burner. He fuses a dark glass disc onto a blown glass ball to create the iris, painting onto it with rods of coloured glass. He goes to great lengths to match the eye to the patient."
+    }
+  },
+  "9a7cd15f123123703ed23c48af2f6d99d9e1e1a6e98fbc91f51a6e65288f3213": {
+    "provider": {
+      "stage": "critic",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "parts": {
+        "stop": 4,
+        "spread": 3,
+        "follow": 3,
+        "fit": 2
+      },
+      "checks": {
+        "factual": true,
+        "readable": true,
+        "images_match": true,
+        "story": true,
+        "niche_fit": false,
+        "safe": true
+      },
+      "blocking": [
+        "Content mismatch: making glass prosthetic eyes does not match the account niche of anesthesia reactions and consciousness switching off."
+      ],
+      "best": "Slide 0 clearly introduces the unique craft with strong documentary imagery.",
+      "worst": "Slide 0 fails to hook the target audience expecting anesthesia reactions.",
+      "proofs": [
+        {
+          "slide": 0,
+          "status": "supported",
+          "evidence_id": "0.0.archive",
+          "reason": "The extract establishes the glass-making process starting with tubing from Lauscha, Germany."
+        },
+        {
+          "slide": 1,
+          "status": "supported",
+          "evidence_id": "1.0.archive",
+          "reason": "The extract confirms heating the glass rod in a Bunsen burner and blowing a ball."
+        },
+        {
+          "slide": 2,
+          "status": "supported",
+          "evidence_id": "2.0.archive",
+          "reason": "The extract verifies fusing a dark glass disc onto the ball to create the iris."
+        },
+        {
+          "slide": 3,
+          "status": "supported",
+          "evidence_id": "3.0.archive",
+          "reason": "The extract confirms painting onto the disc with coloured glass rods."
+        },
+        {
+          "slide": 4,
+          "status": "supported",
+          "evidence_id": "4.0.archive",
+          "reason": "The extract confirms preferring work in situ or from a pattern."
+        },
+        {
+          "slide": 5,
+          "status": "supported",
+          "evidence_id": "5.0.archive",
+          "reason": "The extract confirms going to great lengths to match details like veins."
+        }
+      ]
+    }
+  }
+}

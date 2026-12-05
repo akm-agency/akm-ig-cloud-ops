@@ -1,0 +1,32 @@
+{
+  "account": "wrestlingmomentsus",
+  "id": "cloud-dec05-verified-5424",
+  "title": "Mark Henry defended the World Heavyweight Championship against Big Show.",
+  "cover": "Mark Henry defended the World Heavyweight Championship against Big Show.",
+  "topic": "Two different championships were decided around the same collapsed ring at Vengeance 2011",
+  "status": "ready",
+  "requires_approval": true,
+  "created_at": "2026-12-05T08:22:51+00:00",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg"
+  ],
+  "slide_sha256": [
+    "cd3a644d3390f7896cce0197f2516949f1493b214f7418412ad442d8cc39ef71",
+    "392e42ffc782e0cac8877fdb0a90d33a88115eb083d1e4a5f70b8597d89acc92",
+    "fe7f9c283412f12dfdee23689c6b98c384ce06622a38aa4f0a002f2ec98ab328",
+    "eea1f5fadc4ffffcf1a7e8ac2ebcdde4a63b13c6733a45a93e647a0d223b2cac",
+    "2cf87736d9b813ecf92cb21a0c4962d8b9164720689ed5748c7ab8a4c00fdfe0",
+    "88144b04e723d764652c0ed19ba69c85ca20ac473fab858e570813c325cee513"
+  ],
+  "caption": "Mark Henry defended the World Heavyweight Championship against Big Show in a match that ended in a no contest due to a ring collapse. The subsequent WWE Championship match between John Cena and Alberto Del Rio proceeded in the damaged ring. Alberto Del Rio retained his title after interference from The Miz and R-Truth.",
+  "score": 7.5,
+  "sources": [
+    "https://www.wwe.com/shows/vengeance/2011/henry-show",
+    "https://www.wwe.com/shows/vengeance/john-cena-vs-alberto-del-rio"
+  ]
+}

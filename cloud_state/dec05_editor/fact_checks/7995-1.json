@@ -1,0 +1,14 @@
+{
+  "time": "2026-12-05T08:21:38+00:00",
+  "decision": {
+    "ok": false
+  },
+  "findings": {
+    "cards": [
+      "The draft claims the move began in January, but primary evidence shows the tower began its move on steel mats starting on June 17, 1999.",
+      "The draft asserts the sign photo shows construction elements, whereas NPS records state on June 25, 1999, park employees placed the sign at the end of the entrance road."
+    ],
+    "caption": "The 1999 Cape Hatteras relocation preserved a historic landmark from encroaching tides. We begin with the tower before its move, examine builders' marks found on March 17, and follow the June 17 move where traffic cones tracked the first 10.5 feet on steel mats. A park-made sign marks the entrance road, and a 2015 aerial view confirms the preserved inland route."
+  },
+  "model": "gemini-3-flash-preview"
+}

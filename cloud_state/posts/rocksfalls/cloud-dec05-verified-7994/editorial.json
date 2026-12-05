@@ -1,0 +1,299 @@
+{
+  "spec": {
+    "topic": "The rock moved in the camera frame. Its two neighbors stayed still.",
+    "title": "Unidentified visitors photographed dry trails at the playa long before direct observation.",
+    "cards": [
+      {
+        "text": "Unidentified visitors photographed dry trails at the playa long before direct observation."
+      },
+      {
+        "text": "Researchers installed GPS loggers inside custom stones to track movement."
+      },
+      {
+        "text": "Shallow winter ponds froze at night and formed thin floating ice panels."
+      },
+      {
+        "text": "Light winds drove large ice sheets that pushed multiple rocks across the mud."
+      },
+      {
+        "text": "Thin ice sheets slid over stones without lifting them off the bottom."
+      },
+      {
+        "text": "Fixed blue arrows and a red arrow prove motion in sequential frames."
+      }
+    ],
+    "caption": "Light winds drove floating ice panels over a shallow pond, pushing stones through soft mud without lifting them. Researchers reported the first direct observations of these moving rocks. Viewers can check the red arrow relative to the fixed blue ones.\n\nPhotos: NPS and Norris et al., PLOS ONE (cropped and paired). doi.org/10.1371/journal.pone.0105948 · creativecommons.org/licenses/by/4.0/",
+    "editorial_test": {
+      "recipient": "The friend who would put a finger on the still rock to see whether the one beside it really moves.",
+      "payoff": "Single documentary experiment at Death Valley’s Racetrack Playa. Show a dry rock with an inexplicable trail, the GPS stone, the real ice on the shore, trails after a December event, a delicate pane of ice on a rock, and end with an actual pair of before-and-after photographs: follow the red arrow relative to the fixed blue ones. Set up that visual test on the cover. Brief, spoken, audience can check the evidence itself. In the events observed, LIGHT WINDS drove floating panels of ice over a shallow pond; panels pushed stones along soft mud without lifting them. Do not say a wind alone pushed 60 stones, that 60 rocks appear in one frame, that all rocks had GPS, or that all trails always form this way. The December 20, 2013, movement of over 60 rocks was a different event from the January 9, 2014, close-up of a single moving stone. Do not equate frame timestamps with the duration of motion. The person pictured at the dry lakebed is unidentified and photographed in 2012, not a named study scientist or a witness to the recorded movement. The study authors said these were the first direct scientific observations of these movements. A broad claim about every rock or all human history goes beyond the paper. Do not repeat institution credits in the copy. Photographs will be credited separately. This is a revision. Address these documented defects using the archive; do not relax any pass criterion. {\"previous_decline\": \"Specific source attribution declined: 0|FAIL|0.1.0, 0.2.1|none counted; own-slide passages do not cite red or blue arrows or camera frames\", \"fact_checker\": {\"caption\": \"Specific source attribution declined: 0|FAIL|0.1.0, 0.2.1|none counted; own-slide passages do not cite red or blue arrows or camera frames\"}, \"picture_editor\": \"We selected six direct photographic records from the Racetrack Playa study in chronological sequence. In these recorded events, light winds drove floating ice panels across a shallow pond, pushing stones through soft mud without lifting them. The 2012 image shows an unidentified visitor on the dry playa, not the research team observing movement. The December 20, 2013 event in which over 60 rocks moved was distinct from the January 9, 2014 close-up of a single moving stone.\", \"visual_critic\": \"Slide 2 is slightly less engaging visually compared to the dramatic trail photos on other cards.\"}",
+      "primary_metric": "shares_per_1000"
+    }
+  },
+  "sources": [
+    {
+      "slide": 0,
+      "results": [
+        {
+          "url": "https://npgallery.nps.gov/AssetDetail/110b291c-4a86-4157-ab94-92e7fe19c19e",
+          "title": "National Park Service, Racetrack Playa photograph, November 7, 2012",
+          "snippet": "Racetrack Playa moving rocks. A person is squatting and taking a picture of a small boulder with tracks behind it. The ground is made up of dry hexagons that puff up and there are many tracks around. Tall mountains are in the background.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time",
+          "title": "Research team’s original paper, gallery caption or university account",
+          "snippet": "Racetrack Playa is home to an enduring Death Valley mystery. Littered across the surface of this dry lake, also called a “playa,” are hundreds of rocks – some weighing as much as 320 kilograms (700 pounds) – that seem to have been dragged across the ground, leaving synchronized trails that can stretch for hundreds of meters.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time",
+          "title": "Research team’s original paper, gallery caption or university account",
+          "snippet": "What powerful force could be moving them? Researchers have investigated this question since the 1940s, but no one has seen the process in action – until now.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+          "title": "Research team’s original paper, gallery caption or university account",
+          "snippet": "Citation: Norris RD, Norris JM, Lorenz RD, Ray J, Jackson B (2014) Sliding Rocks on Racetrack Playa, Death Valley National Park: First Observation of Rocks in Motion. PLoS ONE 9(8):\n           e105948.\n        \n        https://doi.org/10.1371/journal.pone.0105948",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+          "title": "Research team’s original paper, gallery caption or university account",
+          "snippet": "Copyright: © 2014 Norris et al. This is an open-access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 1,
+      "results": [
+        {
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+          "title": "Research team’s original paper, gallery caption or university account",
+          "snippet": "To describe the meteorological conditions on the playa and the velocities and timing of rock motion we installed a weather station adjacent to Racetrack Playa, several time lapse camera systems overlooking the southeast corner of the playa [9] , and 15 GPS-instrumented rocks on the playa surface ( Fig. 3 ). We visited the playa 5–8 times a year to exchange battery packs and download weather data. The time lapse camera was set up to record conditions hourly between November and March, each year [9] . The weather station and GPS-instrumented rocks were installed under Wilderness research permits DEVA-65173, DEVA-2012-SCI-0021, DEVA-2011-SCI-0047 and DEVA-2010-SCI-0023 from Death Valley National Park. Time lapse cameras were installed under NPS studies DEVA-00169 and DEVA-00341.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+          "title": "Research team’s original paper, gallery caption or university account",
+          "snippet": "The GPS unit with its battery pack is inserted into a cavity bored into the top of the rock. The GPS continuously logs its position after a switch is triggered by the stone moving away from a magnet set in the playa. The surface of the playa is frozen in this image, but the ice had melted or was floating when the trail formed. Image by Mike Hartmann.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+          "title": "Research team’s original paper, gallery caption or university account",
+          "snippet": "Custom-built GPS loggers engineered by Interwoof were placed in limestone blocks of varying sizes and located on Racetrack Playa to the northeast of the largest concentration of natural stones ( Fig. 4 ). Instrument packages recorded their GPS location and logger temperature at 60 minute intervals, and were designed to record continuously (at one second intervals) once they were disengaged from a magnetic trigger buried in the playa surface under each rock. Limestone blocks were obtained from the Panamint Springs Member of the Permian-aged Darwin Canyon Formation in Darwin Canyon, California (N36.28936, W117.53727), and were modified using a concrete boring tool to create a cavity for the GPS logger. Table 1 summarizes rock data for those GPS-instrumented rocks that moved during the deployment. Some of these rocks had flooded instrument packages and consequently we have data for only their starting and ending positions. Three rocks fully recorded their initial movement positions and velocities; these data are reported in Table S2 . Two of these rocks moved again sometime after their initial movements (and after the GPS batteries had been depleted) and so developed total trail lengths longer than those shown in Table S2 .",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time",
+          "title": "Research team’s original paper, gallery caption or university account",
+          "snippet": "Because the stones can sit for a decade or more without moving, the researchers did not originally expect to see motion in person. Instead, they decided to monitor the rocks remotely by installing a high-resolution weather station capable of measuring gusts to one-second intervals and fitting 15 rocks with custom-built, motion-activated GPS units. (The National Park Service would not let them use native rocks, so they brought in similar rocks from an outside source.) The experiment was set up in winter 2011 with permission of the Park Service. Then – in what Ralph Lorenz of the Applied Physics Laboratory at the Johns Hopkins University, one of the paper’s authors, suspected would be  “the most boring experiment ever” – they waited for something to happen.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+          "title": "Research team’s original paper, gallery caption or university account",
+          "snippet": "Citation: Norris RD, Norris JM, Lorenz RD, Ray J, Jackson B (2014) Sliding Rocks on Racetrack Playa, Death Valley National Park: First Observation of Rocks in Motion. PLoS ONE 9(8):\n           e105948.\n        \n        https://doi.org/10.1371/journal.pone.0105948",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+          "title": "Research team’s original paper, gallery caption or university account",
+          "snippet": "Copyright: © 2014 Norris et al. This is an open-access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "results": [
+        {
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+          "title": "Research team’s original paper, gallery caption or university account",
+          "snippet": "Parts show: (a) thin windowpane ice over-riding a recently moved rock (January 9, 2014), (b) water creeping onto the low gradient northern shore of the pond during the December 20, 2013 rock movement (∼11:15 am), (c) ice windrows on the eastern shore of Racetrack Playa near the weather station (∼1 pm, December 20, 2013); ice panels are ∼2–3 mm thick and mixed with mud and rocks scoured from the pond bottom, (d) rock carving a wake through ice that is moving left to right; open rippled water in the foreground (January 9, 2014). Images have been cropped but not otherwise edited.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+          "title": "Research team’s original paper, gallery caption or university account",
+          "snippet": "A surprise is the thinness of ice involved in rock movement. Ice sheets 3–6 mm thick are insufficient to float rocks off the playa surface, as proposed in some models [8] , [11] , and, in any case, we observed that ice melts first around rocks. However, moving sheets of ice tens of meters in extent but only a few millimeters thick are clearly effective at moving rocks in their path. Forces on stones increase when multiple sheets of ice pile on the upstream side of a rock and increase the effective surface area of the rock exposed to stresses of wind and flowing water ( Fig. 8a ). These ice piles are capable of scouring large amounts of mud and rocks from the lake bed onto the shoreline, as is well known from temperate lakes and rivers [15] , [16] . Indeed, ice pile-ups (such as those documented from northern lakes [17] ) have created 30–50 cm high sediment mounds on much of the southeast and southwest shorelines where the playa elevation is lowest and ponds are most persistent ( Fig. 8c ).",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time",
+          "title": "Research team’s original paper, gallery caption or university account",
+          "snippet": "Their observations show that moving the rocks requires a rare combination of events. First, the playa fills with water, which must be deep enough to form floating ice during cold winter nights but shallow enough to expose the rocks. As nighttime temperatures plummet, the pond freezes to form thin sheets of “windowpane” ice, which must be thin enough to move freely but thick enough to maintain strength. On sunny days, the ice begins to melt and break up into large floating panels, which light winds drive across the playa, pushing rocks in front of them and leaving trails in the soft mud below the surface.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "results": [
+        {
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+          "title": "Research team’s original paper, gallery caption or university account",
+          "snippet": "The engraved trails of rocks on the nearly flat, dry mud surface of Racetrack Playa, Death Valley National Park, have excited speculation about the movement mechanism since the 1940s. Rock movement has been variously attributed to high winds, liquid water, ice, or ice flotation, but has not been previously observed in action. We recorded the first direct scientific observation of rock movements using GPS-instrumented rocks and photography, in conjunction with a weather station and time-lapse cameras. The largest observed rock movement involved >60 rocks on December 20, 2013 and some instrumented rocks moved up to 224 m between December 2013 and January 2014 in multiple move events. In contrast with previous hypotheses of powerful winds or thick ice floating rocks off the playa surface, the process of rock movement that we have observed occurs when the thin, 3 to 6 mm, “windowpane” ice sheet covering the playa pool begins to melt in late morning sun and breaks up under light winds of ∼4–5 m/s. Floating ice panels 10 s of meters in size push multiple rocks at low speeds of 2–5 m/min. along trajectories determined by the direction and velocity of the wind as well as that of the water flowing under the ice.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+          "title": "Research team’s original paper, gallery caption or university account",
+          "snippet": "View is looking north on December 20, 2013 at 3:15 pm. Steady, light wind, 4–5 m/s has blown water to the northeast exposing newly formed rock trails. Lower image shows overlay of lines to emphasize the congruent shape of adjacent rock trails as well as the proximity of rock trails to rocks that did not move. Image has not been enhanced.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+          "title": "Research team’s original paper, gallery caption or university account",
+          "snippet": "Ice movement produces rock trails that can be startlingly similar as seen in the December 20 event ( Fig 2 ). Rock trails 50–60 m apart show broadly similar turns and segment lengths between turns although they may differ in the details. However, some rocks also moved past stationary rocks and the total travel distance varied by tens of meters for initially adjacent rocks. These contrasts in rock behavior are consistent with observations that fractures in the ice can decouple the movement histories of rocks only tens of centimeters apart, while congruent movements spaced many 10 s of meters apart can sometimes occur. The floating ice sheets at breakup are initially very large, so congruent rock trails may reflect motion early in the move event before large ice panels become fragmented, as proposed by Reid et al. [2] . However, partly correlated movement can also occur in rocks pushed by adjacent ice sheets since forces can still be transmitted under compression across fractures, explaining the partly parallel rock trials observed by Messina and Stoffer [1] . Finally, the water depth is a factor controlling which rocks move and which do not. Ice was observed to float or slide over low profile rocks, which may remain stationary while other adjacent, higher-profile, rocks move. Therefore, low profile rocks may have shorter trails (or not move at all) while higher profile rocks remain engaged with floating ice as they move into deeper water.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "results": [
+        {
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+          "title": "Research team’s original paper, gallery caption or university account",
+          "snippet": "Parts show: (a) thin windowpane ice over-riding a recently moved rock (January 9, 2014), (b) water creeping onto the low gradient northern shore of the pond during the December 20, 2013 rock movement (∼11:15 am), (c) ice windrows on the eastern shore of Racetrack Playa near the weather station (∼1 pm, December 20, 2013); ice panels are ∼2–3 mm thick and mixed with mud and rocks scoured from the pond bottom, (d) rock carving a wake through ice that is moving left to right; open rippled water in the foreground (January 9, 2014). Images have been cropped but not otherwise edited.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+          "title": "Research team’s original paper, gallery caption or university account",
+          "snippet": "A surprise is the thinness of ice involved in rock movement. Ice sheets 3–6 mm thick are insufficient to float rocks off the playa surface, as proposed in some models [8] , [11] , and, in any case, we observed that ice melts first around rocks. However, moving sheets of ice tens of meters in extent but only a few millimeters thick are clearly effective at moving rocks in their path. Forces on stones increase when multiple sheets of ice pile on the upstream side of a rock and increase the effective surface area of the rock exposed to stresses of wind and flowing water ( Fig. 8a ). These ice piles are capable of scouring large amounts of mud and rocks from the lake bed onto the shoreline, as is well known from temperate lakes and rivers [15] , [16] . Indeed, ice pile-ups (such as those documented from northern lakes [17] ) have created 30–50 cm high sediment mounds on much of the southeast and southwest shorelines where the playa elevation is lowest and ponds are most persistent ( Fig. 8c ).",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time",
+          "title": "Research team’s original paper, gallery caption or university account",
+          "snippet": "Their observations show that moving the rocks requires a rare combination of events. First, the playa fills with water, which must be deep enough to form floating ice during cold winter nights but shallow enough to expose the rocks. As nighttime temperatures plummet, the pond freezes to form thin sheets of “windowpane” ice, which must be thin enough to move freely but thick enough to maintain strength. On sunny days, the ice begins to melt and break up into large floating panels, which light winds drive across the playa, pushing rocks in front of them and leaving trails in the soft mud below the surface.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "results": [
+        {
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+          "title": "Research team’s original paper, gallery caption or university account",
+          "snippet": "Image acquired with a handheld digital camera on January 9, 2014. Image on the left shows the wide-angle view; interior black frame indicates the view in other frames. In close-up frames, blue arrows show stationary rocks and red arrow—a rock in motion (moving from left to right). Total movement lasted ∼18 seconds. Dark, flat areas on the pond are panels of ∼3 mm thick ice surrounded by rippled water several centimeters deep. Ice thickness estimated from inshore ice panels. Broken ice panels accumulated on the upstream side of the moving rock in the last two images. Images have been cropped but not otherwise edited.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+          "title": "Research team’s original paper, gallery caption or university account",
+          "snippet": "Ice movement produces rock trails that can be startlingly similar as seen in the December 20 event ( Fig 2 ). Rock trails 50–60 m apart show broadly similar turns and segment lengths between turns although they may differ in the details. However, some rocks also moved past stationary rocks and the total travel distance varied by tens of meters for initially adjacent rocks. These contrasts in rock behavior are consistent with observations that fractures in the ice can decouple the movement histories of rocks only tens of centimeters apart, while congruent movements spaced many 10 s of meters apart can sometimes occur. The floating ice sheets at breakup are initially very large, so congruent rock trails may reflect motion early in the move event before large ice panels become fragmented, as proposed by Reid et al. [2] . However, partly correlated movement can also occur in rocks pushed by adjacent ice sheets since forces can still be transmitted under compression across fractures, explaining the partly parallel rock trials observed by Messina and Stoffer [1] . Finally, the water depth is a factor controlling which rocks move and which do not. Ice was observed to float or slide over low profile rocks, which may remain stationary while other adjacent, higher-profile, rocks move. Therefore, low profile rocks may have shorter trails (or not move at all) while higher profile rocks remain engaged with floating ice as they move into deeper water.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time",
+          "title": "Research team’s original paper, gallery caption or university account",
+          "snippet": "“It’s possible that tourists have actually seen this happening without realizing it,” said Jim Norris of the engineering firm Interwoof in Santa Barbara. “It is really tough to gauge that a rock is in motion if all the rocks around it are also moving.”",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+          "title": "Research team’s original paper, gallery caption or university account",
+          "snippet": "Citation: Norris RD, Norris JM, Lorenz RD, Ray J, Jackson B (2014) Sliding Rocks on Racetrack Playa, Death Valley National Park: First Observation of Rocks in Motion. PLoS ONE 9(8):\n           e105948.\n        \n        https://doi.org/10.1371/journal.pone.0105948",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+          "title": "Research team’s original paper, gallery caption or university account",
+          "snippet": "Copyright: © 2014 Norris et al. This is an open-access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    }
+  ],
+  "models": [
+    {
+      "stage": "revision",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "stage": "critic",
+      "model": "gemini-3-flash-preview"
+    },
+    {
+      "stage": "probe",
+      "model": "gemini-3-flash-preview"
+    },
+    {
+      "stage": "copy_editor",
+      "model": "gemini-3-flash-preview"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://npgallery.nps.gov/GetAsset/110b291c-4a86-4157-ab94-92e7fe19c19e/original.jpg",
+      "page": "https://npgallery.nps.gov/AssetDetail/110b291c-4a86-4157-ab94-92e7fe19c19e",
+      "title": "An unidentified person photographing a real boulder and its trail at Racetrack Playa in 2012. It is resting on the dry surface. This is not a photograph of the 2013 researchers observing motion.",
+      "photo_sha256": "cbb409e390822e3e1565405be2a1f2009eebed26bcef6f130e7ecefd4f99fca0",
+      "id": "0-0"
+    },
+    {
+      "url": "https://journals.plos.org/plosone/article/figure/image?download&size=original&id=10.1371/journal.pone.0105948.g004",
+      "page": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+      "title": "The researchers inserted a GPS logger and battery into a research rock. A magnet and a switch helped the logger detect movement. This image shows an instrumented stone and its trail; no claim all rocks had instruments.",
+      "photo_sha256": "dc0b99acfc4d120907ca6452456fa5093143721cdd84eeb58534548f80267d76",
+      "id": "1-0"
+    },
+    {
+      "url": "https://journals.plos.org/plosone/article/figure/image?download&size=original&id=10.1371/journal.pone.0105948.g008#panel-c",
+      "page": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+      "title": "At the eastern shore on December 20, 2013, thin broken ice piled up with mud and stone. The shallow pond froze at night and the morning sun broke the surface into floating panels.",
+      "photo_sha256": "946e83b45e0baacd4983fdbf0f55b942df629506eaf62c32acc653bd4ce1ce78",
+      "id": "2-0"
+    },
+    {
+      "url": "https://journals.plos.org/plosone/article/figure/image?download&size=original&id=10.1371/journal.pone.0105948.g002#upper-photograph",
+      "page": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+      "title": "The upper photograph from the research team overlooks exposed new trails on December 20. The study recorded more than 60 rocks moving in the largest observed event that day. The photograph shows trails, not 60 distinguishable rocks.",
+      "photo_sha256": "c03bebd3e92c4fd5d9526b548d1ec8231e1de4a4ece8df244dcad1692d946a0f",
+      "id": "3-0"
+    },
+    {
+      "url": "https://journals.plos.org/plosone/article/figure/image?download&size=original&id=10.1371/journal.pone.0105948.g008#panel-a",
+      "page": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+      "title": "On January 9, 2014, a thin ice sheet rode over a recently moved rock. Sliding panels pushed rocks through mud. The sheet did not need to lift them. This close-up documents the ice, not the instant the rock began moving.",
+      "photo_sha256": "9608150abcaae084a5181cad57e11157965d9c9bf477a4ed4a910cf9bb6f7018",
+      "id": "4-0"
+    },
+    {
+      "url": "https://journals.plos.org/plosone/article/figure/image?download&size=original&id=10.1371/journal.pone.0105948.g001#first-and-last-closeup",
+      "page": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+      "title": "Two original close-up frames paired from the research paper’s January 9 camera sequence. Fixed blue arrows identify stationary rocks. The red arrow follows a rock moving from left to right. Use the blue arrows to let viewers check that it really moved.",
+      "photo_sha256": "369f4d1151cdfc81d057be02b8135951cc457fd1216348666e22410aaae1772d",
+      "id": "5-0"
+    }
+  ],
+  "slide_sha256": [
+    "8ee4a3f97d295f58d57e80fab2caaf6109cee10000a8d65ef4f5ae06451d7d17",
+    "fce9f2a254900a1b3b941358c26aec6363bf234216ac80f676942fb1e1315cbb",
+    "85be95b0c7ae3ab01358cacc7b2a784ca608a3a059bf5b0df218790a756e26bb",
+    "594a1674f0cae0742a9fa707f4b8e6f665f5289734c6832dd20211f42fa1bcf8",
+    "8c1fa66c5dd7675cb32943e04a051e2a823cf6b7f20d6492cc9bccbea30c7273",
+    "5d9c57f477d7d0fc2d902d13c892c7f9c2d91c5aa5cc8e368d9440a477031de2",
+    "eea30134d2f2bc7d5b1fe3c7db1784432f4bc738f5fdb7c8caa9e6b38e9ae967"
+  ],
+  "primary_domains": [
+    "journals.plos.org",
+    "nps.gov",
+    "scripps.ucsd.edu"
+  ],
+  "supersedes": null
+}

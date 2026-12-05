@@ -1,0 +1,108 @@
+{
+  "a22bf9e72a7210efa0b2264f70e294af2ca89061600b383f1dfef29d11b03768": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "0-0",
+        "1-0",
+        "2-0",
+        "SKIP",
+        "4-0",
+        "5-0"
+      ],
+      "caption": "This sequence utilizes historical frames from the Boston City Archives to document the 1919 collapse and subsequent cleanup, acknowledging the archives for their historical account. Slide 3 is selected as it shows the structural damage and debris following the 1919 collapse resulting in a 21-death toll, while referencing the 1925 auditor's findings. Slide 3 is skipped to avoid redundant damage imagery. Modern recreations and stock imagery were omitted to maintain archival integrity. While the firehouse was damaged and its fireboat assisted in the cleanup, the specific vessels and individuals are not identified in these wide-angle damage assessments."
+    }
+  },
+  "901917cbe87af0b1f7101679b92bd43f62901de5588a6afa6b63384d99752be7": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "a fifty-foot tall molasses storage tank rose near railway tracks before a rupture sent a massive wave rushing through the crowded area.",
+        "tankers delivered shipments of molasses to be stored until sent to distilleries on train cars.",
+        "a devastating wave of molasses knocked a train off its tracks and crushed nearby buildings.",
+        "saltwater from a fireboat helped break down molasses during difficult cleanup efforts.",
+        "in 1925, an auditor reported that negligence by the tank owners was to blame for the collapse and a death toll of 21."
+      ],
+      "caption": "Historical archives document the 1919 collapse of a massive storage tank and subsequent cleanup efforts. A court-appointed auditor reported negligence in 1925 following a death toll of 21."
+    }
+  },
+  "609c3f53ae04223479fe0b7217e586db9577a1dd753594ef9c0d68ed0080f26c": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "A fifty-foot tall molasses storage tank rose near railway tracks before a rupture sent a massive wave rushing through the crowded area.",
+        "Tankers delivered shipments of molasses to be stored until sent to distilleries on train cars.",
+        "A devastating wave of molasses knocked a train off its tracks and crushed nearby buildings.",
+        "Saltwater from a fireboat helped break down molasses during difficult cleanup efforts.",
+        "In 1925, an auditor reported that negligence by the tank owners was to blame for the collapse and a death toll of 21."
+      ],
+      "caption": "Historical archives document the 1919 collapse of a massive storage tank and subsequent cleanup efforts. A court-appointed auditor reported negligence in 1925 following a death toll of 21."
+    }
+  },
+  "4e26e8787edd9ac645ba3567d2bb140d9ec18eb496f9fa7e753e03dd2317934a": {
+    "provider": {
+      "stage": "critic",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "parts": {
+        "stop": 6,
+        "spread": 5,
+        "follow": 5,
+        "fit": 6
+      },
+      "checks": {
+        "factual": true,
+        "readable": true,
+        "images_match": true,
+        "story": true,
+        "niche_fit": true,
+        "safe": true
+      },
+      "blocking": [],
+      "best": "Slide 2 effectively uses archival imagery to illustrate the destructive impact of the molasses wave on the elevated railway.",
+      "worst": "Slide 0's hook photograph is slightly static compared to the chaotic impact shots later in the deck.",
+      "proofs": [
+        {
+          "slide": 0,
+          "status": "supported",
+          "evidence_id": "1.1.1",
+          "reason": "The quote confirms a fifty-foot tall tank rose over the Boston Elevated Railroad tracks."
+        },
+        {
+          "slide": 1,
+          "status": "supported",
+          "evidence_id": "1.0.0",
+          "reason": "The quote supports that tankers delivered shipments to be stored until sent to distilleries on train cars."
+        },
+        {
+          "slide": 2,
+          "status": "supported",
+          "evidence_id": "2.1.1",
+          "reason": "The quote establishes that the wave knocked an elevated train off its tracks and crushed buildings."
+        },
+        {
+          "slide": 3,
+          "status": "supported",
+          "evidence_id": "3.0.2",
+          "reason": "The quote confirms that saltwater broke down molasses during cleanup efforts."
+        },
+        {
+          "slide": 4,
+          "status": "supported",
+          "evidence_id": "4.0.2",
+          "reason": "The quote verifies that in 1925 an auditor ruled negligence by the tank owners was to blame."
+        }
+      ]
+    }
+  }
+}

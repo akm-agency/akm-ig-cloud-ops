@@ -1,0 +1,107 @@
+{
+  "db11a84fde6db6dc2ce4999ddae2a9e7493b4b2dfad6c5e94bb37e2878054b06": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "0-0",
+        "1-0",
+        "2-0",
+        "3-0",
+        "4-0"
+      ],
+      "caption": "This documentary carousel explores the 1824 Urania's Mirror boxed set preserved at the University of Oklahoma, moving from individual illustrated constellation cards like Sagittarius, Capricorn, and Orion, to the original illustrated storage box and the companion instructional book."
+    }
+  },
+  "734e10bf3953764a41bf9dea1055e498c2584c2a0e1569b728dc3f8057584f8c": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "the sagittarius card used pinpricked star positions.",
+        "the capricorn engraving showed fish scales and a goat head.",
+        "the orion card matched a constellation figure.",
+        "an early advertisement credited the design to a lady.",
+        "a royal astronomical society librarian later identified reverend richard rouse bloxam."
+      ],
+      "caption": "historic astronomy cards featured pinpricked star positions. early advertisements stated the set was designed by a lady. a royal astronomical society librarian later identified reverend richard rouse bloxam."
+    }
+  },
+  "3a038223da1895ec510d42a5cf7f605965fd8b446f12a2845fd1b03a371a5950": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3-flash-preview"
+    },
+    "answer": {
+      "cards": [
+        "The Sagittarius card used pinpricked star positions.",
+        "The Capricorn engraving showed fish scales and a goat head.",
+        "The Orion card matched a constellation figure.",
+        "An early advertisement credited the design to a lady.",
+        "A Royal Astronomical Society librarian later identified Reverend Richard Rouse Bloxam."
+      ],
+      "caption": "Historic astronomy cards featured pinpricked star positions. Early advertisements stated the set was designed by a lady. A Royal Astronomical Society librarian later identified Reverend Richard Rouse Bloxam."
+    }
+  },
+  "6c92dd86e0ab50558e28b158c8545642f3c70f2dda44d6a54bc20aae524f08c2": {
+    "provider": {
+      "stage": "critic",
+      "model": "gemini-3-flash-preview"
+    },
+    "answer": {
+      "parts": {
+        "stop": 7,
+        "spread": 5,
+        "follow": 5,
+        "fit": 8
+      },
+      "checks": {
+        "factual": true,
+        "readable": true,
+        "images_match": true,
+        "story": true,
+        "niche_fit": true,
+        "safe": true
+      },
+      "blocking": [],
+      "best": "Slide 0 for the strong visual hook explaining the physical function of the historical cards.",
+      "worst": "Slide 2 for being somewhat repetitive in narrative structure compared to the preceding cards.",
+      "proofs": [
+        {
+          "slide": 0,
+          "status": "supported",
+          "evidence_id": "0.1.1",
+          "reason": "The source explicitly states the cards had pinpricked holes to mark the location of the bright stars, matching the Sagittarius card description."
+        },
+        {
+          "slide": 1,
+          "status": "supported",
+          "evidence_id": "1.1.2",
+          "reason": "The source confirms the cards featured constellation figures to teach star positions, and the image provided is the authentic 1824 engraving of Capricornus showing these specific features."
+        },
+        {
+          "slide": 2,
+          "status": "supported",
+          "evidence_id": "2.0.2",
+          "reason": "The source confirms the cards used constellation figures to teach star positions, matching the Orion illustration shown."
+        },
+        {
+          "slide": 3,
+          "status": "supported",
+          "evidence_id": "3.0.0",
+          "reason": "The source confirms an early advertisement attributed the invention of Urania's Mirror to a Lady, as stated on the slide."
+        },
+        {
+          "slide": 4,
+          "status": "supported",
+          "evidence_id": "4.1.1",
+          "reason": "The source confirms the RAS librarian identified Reverend Richard Rouse Bloxam as the author in 1994."
+        }
+      ]
+    }
+  }
+}

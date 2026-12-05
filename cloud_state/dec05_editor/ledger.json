@@ -2557,6 +2557,27 @@
         }
       ],
       "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T08:24:55+00:00",
+      "account": "cookskillchief",
+      "state": "declined",
+      "reason": "Visual QA declined: score 6.80, spread 6, follow 6; Slide 3 uses a static portrait of Julia Child that is less dynamically linked to the specific museum relocation story.",
+      "models": [
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "5416": [
@@ -2717,6 +2738,31 @@
         }
       ],
       "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T08:24:37+00:00",
+      "account": "dangerconstruction",
+      "state": "declined",
+      "reason": "Visual QA declined: score 5.40, spread 5, follow 5; Slide 0's hook photograph is slightly static compared to the chaotic impact shots later in the deck.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "5418": [
@@ -2825,6 +2871,27 @@
         }
       ],
       "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T08:24:46+00:00",
+      "account": "cookskillchief",
+      "state": "declined",
+      "reason": "Visual QA declined: score 6.20, spread 5, follow 5; Slide 3 uses a slightly generic capsule interior view that lacks direct visual specificity to the exact sandwich incident.",
+      "models": [
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "7995": [
@@ -2886,6 +2953,35 @@
         {
           "stage": "copy_editor",
           "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T08:21:38+00:00",
+      "account": "dangerconstruction",
+      "state": "declined",
+      "reason": "Independent post-critic fact check declined: The 1999 Cape Hatteras relocation preserved a historic landmark from encroaching tides. We begin with the tower before its move, examine builders' marks found on March 17, and follow the June 17 move where traffic cones tracked the first 10.5 feet on steel mats. A park-made sign ",
+      "models": [
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
         }
       ],
       "picture_selection": "by_image_id"
@@ -3436,6 +3532,39 @@
         }
       ],
       "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T08:24:14+00:00",
+      "account": "rocksfalls",
+      "state": "admitted",
+      "reason": "",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3-flash-preview"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "5424": [
@@ -3490,6 +3619,35 @@
           "stage": "copy_editor",
           "model": "gemini-3.1-flash-lite",
           "replayed_exact_input": "59890f2d9c3be938898413b0cd5c3d255a330318b98159bcf945c8ff45144eb4"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T08:22:51+00:00",
+      "account": "wrestlingmomentsus",
+      "state": "admitted",
+      "reason": "",
+      "models": [
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
         },
         {
           "stage": "copy_editor",
@@ -3642,6 +3800,31 @@
         }
       ],
       "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T08:22:33+00:00",
+      "account": "privatehoroscope",
+      "state": "declined",
+      "reason": "Visual QA declined: score 5.90, spread 5, follow 5; Slide 2 for being somewhat repetitive in narrative structure compared to the preceding cards.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3-flash-preview"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "188826648984706": [
@@ -3686,6 +3869,31 @@
         {
           "stage": "critic",
           "model": "gemini-3.6-flash"
+        }
+      ],
+      "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T08:24:26+00:00",
+      "account": "anesthesiareactiontopeople",
+      "state": "declined",
+      "reason": "Visual QA declined: score 3.20, spread 3, follow 3; Content mismatch: making glass prosthetic eyes does not match the account niche of anesthesia reactions and consciousness switching off.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
         }
       ],
       "picture_selection": "by_image_id"

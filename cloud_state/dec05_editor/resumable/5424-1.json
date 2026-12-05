@@ -1,0 +1,126 @@
+{
+  "246c33bcc87b336ef3b485a30dd59a56defc932e94b5e56d5f0642cf684b1e5f": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "mark henry defended the world heavyweight championship against big show.",
+        "the ring collapsed at the conclusion of the match, resulting in a no contest.",
+        "the next match proceeded in the damaged ring between john cena and alberto del rio.",
+        "the miz and r-truth interfered during the match to attack john cena.",
+        "alberto del rio retained the wwe championship following the interference."
+      ],
+      "caption": "Mark Henry defended the World Heavyweight Championship against Big Show in a match that ended in a no contest due to a ring collapse. The subsequent WWE Championship match between John Cena and Alberto Del Rio proceeded in the damaged ring. Alberto Del Rio retained his title after interference from The Miz and R-Truth."
+    }
+  },
+  "72ad33e9d565a6e8240ebc6ca7b95b8083358537613eafffb31e9adbaa5f5ae1": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "Mark Henry defended the World Heavyweight Championship against Big Show.",
+        "The ring collapsed at the conclusion of the match, resulting in a no contest.",
+        "The next match proceeded in the damaged ring between John Cena and Alberto Del Rio.",
+        "The Miz and R-Truth interfered during the match to attack John Cena.",
+        "Alberto Del Rio retained the WWE Championship following the interference."
+      ],
+      "caption": "Mark Henry defended the World Heavyweight Championship against Big Show in a match that ended in a no contest due to a ring collapse. The subsequent WWE Championship match between John Cena and Alberto Del Rio proceeded in the damaged ring. Alberto Del Rio retained his title after interference from The Miz and R-Truth."
+    }
+  },
+  "ae948cb9352bc73262c19f438319dd4c6574ed7458c5f714debf7520b03edb2c": {
+    "provider": {
+      "stage": "critic",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "parts": {
+        "stop": 8,
+        "spread": 7,
+        "follow": 7,
+        "fit": 9
+      },
+      "checks": {
+        "factual": true,
+        "readable": true,
+        "images_match": true,
+        "story": true,
+        "niche_fit": true,
+        "safe": true
+      },
+      "blocking": [],
+      "best": "Slide 2, as it effectively bridges the two distinct championship matches by highlighting the shared, damaged environment.",
+      "worst": "Slide 0, as it is a generic cover photo that does not immediately convey the specific 'ring collapse' event as effectively as the later action.",
+      "proofs": [
+        {
+          "slide": 0,
+          "status": "supported",
+          "evidence_id": "0.0.1",
+          "reason": "Confirms the World Heavyweight Championship match between Mark Henry and Big Show ended in a no contest due to a ring collapse.",
+          "url": "https://www.wwe.com/shows/vengeance/2011/henry-show",
+          "quote": "1 contender Big Show ended in a shocking no contest, when the ring collapsed in the climatic conclusion of their mammoth clash of the titans. ( PHOTOS | WATCH | EXCLUSIVE POST-MATCH REFEREE INTERVIEW )"
+        },
+        {
+          "slide": 1,
+          "status": "supported",
+          "evidence_id": "1.0.1",
+          "reason": "Confirms the ring collapse occurred at the conclusion of the match.",
+          "url": "https://www.wwe.com/shows/vengeance/2011/henry-show",
+          "quote": "1 contender Big Show ended in a shocking no contest, when the ring collapsed in the climatic conclusion of their mammoth clash of the titans. ( PHOTOS | WATCH | EXCLUSIVE POST-MATCH REFEREE INTERVIEW )"
+        },
+        {
+          "slide": 2,
+          "status": "supported",
+          "evidence_id": "2.0.1",
+          "reason": "Confirms the subsequent match between Cena and Del Rio took place in the ring destroyed in the prior contest.",
+          "url": "https://www.wwe.com/shows/vengeance/john-cena-vs-alberto-del-rio",
+          "quote": "Forced to rumble in a dilapidated ring that World Heavyweight Champion Mark Henry and Big Show destroyed in the prior contest, ( PHOTOS ) Cena and Del Rio didn’t waste any time trading chinlocks and armdrags in the squared circle."
+        },
+        {
+          "slide": 3,
+          "status": "supported",
+          "evidence_id": "3.1.1",
+          "reason": "Confirms The Miz and R-Truth interfered during the Last Man Standing match.",
+          "url": "https://www.wwe.com/shows/vengeance/john-cena-vs-alberto-del-rio",
+          "quote": "Brutally assaulted by The Miz and R-Truth during his vicious Last Man Standing Match with WWE Champion Alberto Del Rio, the Superstar had his potential 11th World Championship reign stolen from him by the devious duo as they smashed the Cenation leader, allowing The Mexican Aristocrat to take advantage of his wounded challenger and retain his title. ( PHOTOS )"
+        },
+        {
+          "slide": 4,
+          "status": "supported",
+          "evidence_id": "4.1.1",
+          "reason": "Confirms Alberto Del Rio retained his title following the interference.",
+          "url": "https://www.wwe.com/shows/vengeance/john-cena-vs-alberto-del-rio",
+          "quote": "Brutally assaulted by The Miz and R-Truth during his vicious Last Man Standing Match with WWE Champion Alberto Del Rio, the Superstar had his potential 11th World Championship reign stolen from him by the devious duo as they smashed the Cenation leader, allowing The Mexican Aristocrat to take advantage of his wounded challenger and retain his title. ( PHOTOS )"
+        }
+      ]
+    }
+  },
+  "71609efbbeaa3c03953763405f4fa31ccb021d2f428677b8c749209ec9c045d1": {
+    "provider": {
+      "stage": "probe",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "ok": true
+    }
+  },
+  "8caa6131faff1da531447aa96e772291ce6dc498324d038ddcd2b324676e5586": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "0|PASS|0.0.1|Mark Henry and Big Show participated in a match for the World Heavyweight Championship",
+        "1|PASS|1.0.1|The ring collapsed resulting in a no contest",
+        "2|PASS|2.0.1|John Cena and Alberto Del Rio competed in the damaged ring",
+        "3|PASS|3.1.1|The Miz and R-Truth interfered and attacked John Cena",
+        "4|PASS|4.1.1|Alberto Del Rio retained the WWE Championship following interference"
+      ],
+      "caption": "caption|PASS|0.0.1,2.0.1,3.1.1|Mark Henry and Big Show had a no contest match due to ring collapse, John Cena and Alberto Del Rio competed in the damaged ring, and Alberto Del Rio retained his title after interference from The Miz and R-Truth"
+    }
+  }
+}

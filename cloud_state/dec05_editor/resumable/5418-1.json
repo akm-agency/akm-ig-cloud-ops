@@ -1,0 +1,91 @@
+{
+  "87e4948dd1c15cff7242790e2672b0b895a7f22f8fc74686f93ed4684fb8b1e5": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "official menus featured packaged items like beef pot roast and toasted bread cubes",
+        "transcript records the astronaut asking where the smuggled sandwich came from",
+        "two spacesuited crew members are seen inside their capsule window",
+        "later packaging included sealed items such as beef sandwiches",
+        "technical figures illustrate typical mission food containers"
+      ],
+      "caption": "Official menus featured items like toasted bread cubes. A transcript records an astronaut asking where the smuggled sandwich came from. Later packaging included sealed items such as beef sandwiches."
+    }
+  },
+  "7da1a0df59b6632c53f498819b5293ed8efbe89f653c93f9be51a81cc6599755": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "Official menus featured packaged items like beef pot roast and toasted bread cubes",
+        "Transcript records the astronaut asking where the smuggled sandwich came from",
+        "Two spacesuited crew members are seen inside their capsule window",
+        "Later packaging included sealed items such as beef sandwiches",
+        "Technical figures illustrate typical mission food containers"
+      ],
+      "caption": "Official menus featured items like toasted bread cubes. A transcript records an astronaut asking where the smuggled sandwich came from. Later packaging included sealed items such as beef sandwiches."
+    }
+  },
+  "a4d46e3ffeb1336209ebb6ad45f4e84aea0e919171eec41b1538f94ce6032d69": {
+    "provider": {
+      "stage": "critic",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "parts": {
+        "stop": 8,
+        "spread": 5,
+        "follow": 5,
+        "fit": 8
+      },
+      "checks": {
+        "factual": true,
+        "readable": true,
+        "images_match": true,
+        "story": true,
+        "niche_fit": true,
+        "safe": true
+      },
+      "blocking": [],
+      "best": "Slide 1 uses an engaging archival transcript excerpt to immediately hook the reader into the story.",
+      "worst": "Slide 3 uses a slightly generic capsule interior view that lacks direct visual specificity to the exact sandwich incident.",
+      "proofs": [
+        {
+          "slide": 0,
+          "status": "supported",
+          "evidence_id": "0.0.0",
+          "reason": "Directly supports that official food packets for the Gemini-3 flight included items like toasted bread cubes."
+        },
+        {
+          "slide": 1,
+          "status": "supported",
+          "evidence_id": "1.0.1",
+          "reason": "Directly supports the transcript dialogue regarding the corned beef sandwich."
+        },
+        {
+          "slide": 2,
+          "status": "supported",
+          "evidence_id": "2.1.2",
+          "reason": "Directly supports the image showing the crew in their capsule prior to launch."
+        },
+        {
+          "slide": 3,
+          "status": "supported",
+          "evidence_id": "3.0.0",
+          "reason": "Directly supports that later packages included items such as beef sandwiches."
+        },
+        {
+          "slide": 4,
+          "status": "supported",
+          "evidence_id": "4.2.0",
+          "reason": "Directly supports that technical figures illustrate typical Gemini mission foods in containers."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "time": "2026-12-05T08:23:20+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 7,
+      "follow": 7,
+      "fit": 9
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 5: Provides the direct visual evidence of motion using the arrow system described in the caption.",
+    "worst": "Slide 2: Visually less compelling than the slides showing the actual trails or the mechanism close-up.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.1",
+        "reason": "Confirms a person photographing a rock and trail on the dry playa surface.",
+        "url": "https://npgallery.nps.gov/AssetDetail/110b291c-4a86-4157-ab94-92e7fe19c19e",
+        "quote": "A person is squatting and taking a picture of a small boulder with tracks behind it."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.3.1",
+        "reason": "Confirms researchers used non-native (custom) stones fitted with GPS units.",
+        "url": "https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time",
+        "quote": "Instead, they decided to monitor the rocks remotely by installing a high-resolution weather station capable of measuring gusts to one-second intervals and fitting 15 rocks with custom-built, motion-activated GPS units. (The National Park Service would not let them use native rocks, so they brought in similar rocks from an outside source.) The experiment was set up in winter 2011 with permission of the Park Service."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.2.2",
+        "reason": "Confirms the formation of thin 'windowpane' ice sheets on the pond.",
+        "url": "https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time",
+        "quote": "As nighttime temperatures plummet, the pond freezes to form thin sheets of “windowpane” ice, which must be thin enough to move freely but thick enough to maintain strength."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.5",
+        "reason": "Confirms large ice panels push multiple rocks under wind influence.",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+        "quote": "Floating ice panels 10 s of meters in size push multiple rocks at low speeds of 2–5 m/min. along trajectories determined by the direction and velocity of the wind as well as that of the water flowing under the ice."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.1.1",
+        "reason": "Confirms ice was too thin to float rocks, meaning they stayed on the bottom.",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+        "quote": "Ice sheets 3–6 mm thick are insufficient to float rocks off the playa surface, as proposed in some models [8] , [11] , and, in any case, we observed that ice melts first around rocks."
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "5.0.2",
+        "reason": "Confirms the use of red and blue arrows in frames to distinguish moving from stationary rocks.",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+        "quote": "In close-up frames, blue arrows show stationary rocks and red arrow—a rock in motion (moving from left to right)."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "photos": [
+    {
+      "url": "https://npgallery.nps.gov/GetAsset/110b291c-4a86-4157-ab94-92e7fe19c19e/original.jpg",
+      "page": "https://npgallery.nps.gov/AssetDetail/110b291c-4a86-4157-ab94-92e7fe19c19e",
+      "title": "An unidentified person photographing a real boulder and its trail at Racetrack Playa in 2012. It is resting on the dry surface. This is not a photograph of the 2013 researchers observing motion.",
+      "photo_sha256": "cbb409e390822e3e1565405be2a1f2009eebed26bcef6f130e7ecefd4f99fca0",
+      "id": "0-0"
+    },
+    {
+      "url": "https://journals.plos.org/plosone/article/figure/image?download&size=original&id=10.1371/journal.pone.0105948.g004",
+      "page": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+      "title": "The researchers inserted a GPS logger and battery into a research rock. A magnet and a switch helped the logger detect movement. This image shows an instrumented stone and its trail; no claim all rocks had instruments.",
+      "photo_sha256": "dc0b99acfc4d120907ca6452456fa5093143721cdd84eeb58534548f80267d76",
+      "id": "1-0"
+    },
+    {
+      "url": "https://journals.plos.org/plosone/article/figure/image?download&size=original&id=10.1371/journal.pone.0105948.g008#panel-c",
+      "page": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+      "title": "At the eastern shore on December 20, 2013, thin broken ice piled up with mud and stone. The shallow pond froze at night and the morning sun broke the surface into floating panels.",
+      "photo_sha256": "946e83b45e0baacd4983fdbf0f55b942df629506eaf62c32acc653bd4ce1ce78",
+      "id": "2-0"
+    },
+    {
+      "url": "https://journals.plos.org/plosone/article/figure/image?download&size=original&id=10.1371/journal.pone.0105948.g002#upper-photograph",
+      "page": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+      "title": "The upper photograph from the research team overlooks exposed new trails on December 20. The study recorded more than 60 rocks moving in the largest observed event that day. The photograph shows trails, not 60 distinguishable rocks.",
+      "photo_sha256": "c03bebd3e92c4fd5d9526b548d1ec8231e1de4a4ece8df244dcad1692d946a0f",
+      "id": "3-0"
+    },
+    {
+      "url": "https://journals.plos.org/plosone/article/figure/image?download&size=original&id=10.1371/journal.pone.0105948.g008#panel-a",
+      "page": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+      "title": "On January 9, 2014, a thin ice sheet rode over a recently moved rock. Sliding panels pushed rocks through mud. The sheet did not need to lift them. This close-up documents the ice, not the instant the rock began moving.",
+      "photo_sha256": "9608150abcaae084a5181cad57e11157965d9c9bf477a4ed4a910cf9bb6f7018",
+      "id": "4-0"
+    },
+    {
+      "url": "https://journals.plos.org/plosone/article/figure/image?download&size=original&id=10.1371/journal.pone.0105948.g001#first-and-last-closeup",
+      "page": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+      "title": "Two original close-up frames paired from the research paper’s January 9 camera sequence. Fixed blue arrows identify stationary rocks. The red arrow follows a rock moving from left to right. Use the blue arrows to let viewers check that it really moved.",
+      "photo_sha256": "369f4d1151cdfc81d057be02b8135951cc457fd1216348666e22410aaae1772d",
+      "id": "5-0"
+    }
+  ],
+  "text": [
+    "Unidentified visitors photographed dry trails at the playa long before direct observation.",
+    "Researchers installed GPS loggers inside custom stones to track movement.",
+    "Shallow winter ponds froze at night and formed thin floating ice panels.",
+    "Light winds drove large ice sheets that pushed multiple rocks across the mud.",
+    "Thin ice sheets slid over stones without lifting them off the bottom.",
+    "Fixed blue arrows and a red arrow prove motion in sequential frames."
+  ],
+  "caption": "Light winds drove floating ice panels over a shallow pond, pushing stones through soft mud without lifting them. Researchers reported the first direct observations of these moving rocks. Viewers can check the red arrow relative to the fixed blue ones.\n\nPhotos: NPS and Norris et al., PLOS ONE (cropped and paired). doi.org/10.1371/journal.pone.0105948 · creativecommons.org/licenses/by/4.0/"
+}

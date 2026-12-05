@@ -1,0 +1,154 @@
+{
+  "253ae1b3b6a766cf972b07cd702249c99e8069c6077471b457ee47f1bd28c3c6": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "0-0",
+        "1-0",
+        "2-0",
+        "3-0",
+        "4-0",
+        "5-0"
+      ],
+      "caption": "Direct photographic evidence from the Racetrack Playa study captures the precise conditions of rock movement, showing an unidentified visitor in 2012, GPS-instrumented study rocks, floating ice panels driven by light winds, exposed trails from the December 20, 2013 event, a thin ice sheet over mud, and sequenced camera frames with stationary blue arrows and a moving red arrow."
+    }
+  },
+  "a296b046712a460c9316657c58d6b5ffc628886de1e49a397d6cf5881444867f": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "unidentified visitors photographed dry trails at the playa long before direct observation.",
+        "researchers installed gps loggers inside custom stones to track movement.",
+        "shallow winter ponds froze at night and formed thin floating ice panels.",
+        "light winds drove large ice sheets that pushed multiple rocks across the mud.",
+        "thin ice sheets slid over stones without lifting them off the bottom.",
+        "fixed blue arrows and a red arrow prove motion in sequential frames."
+      ],
+      "caption": "light winds drove floating ice panels over a shallow pond, pushing stones through soft mud without lifting them. researchers reported the first direct observations of these moving rocks. viewers can check the red arrow relative to the fixed blue ones."
+    }
+  },
+  "78745804833dc73a95071d5d6912c79eacd44f2a57bad208f0ffb6a81e1bc3d9": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "Unidentified visitors photographed dry trails at the playa long before direct observation.",
+        "Researchers installed GPS loggers inside custom stones to track movement.",
+        "Shallow winter ponds froze at night and formed thin floating ice panels.",
+        "Light winds drove large ice sheets that pushed multiple rocks across the mud.",
+        "Thin ice sheets slid over stones without lifting them off the bottom.",
+        "Fixed blue arrows and a red arrow prove motion in sequential frames."
+      ],
+      "caption": "Light winds drove floating ice panels over a shallow pond, pushing stones through soft mud without lifting them. Researchers reported the first direct observations of these moving rocks. Viewers can check the red arrow relative to the fixed blue ones."
+    }
+  },
+  "f40d67039fedb040c259b8a468d9dd863537d6b6caeb43eb089ecfd6d7d53a2d": {
+    "provider": {
+      "stage": "critic",
+      "model": "gemini-3-flash-preview"
+    },
+    "answer": {
+      "parts": {
+        "stop": 8,
+        "spread": 7,
+        "follow": 7,
+        "fit": 9
+      },
+      "checks": {
+        "factual": true,
+        "readable": true,
+        "images_match": true,
+        "story": true,
+        "niche_fit": true,
+        "safe": true
+      },
+      "blocking": [],
+      "best": "Slide 5: Provides the direct visual evidence of motion using the arrow system described in the caption.",
+      "worst": "Slide 2: Visually less compelling than the slides showing the actual trails or the mechanism close-up.",
+      "proofs": [
+        {
+          "slide": 0,
+          "status": "supported",
+          "evidence_id": "0.0.1",
+          "reason": "Confirms a person photographing a rock and trail on the dry playa surface.",
+          "url": "https://npgallery.nps.gov/AssetDetail/110b291c-4a86-4157-ab94-92e7fe19c19e",
+          "quote": "A person is squatting and taking a picture of a small boulder with tracks behind it."
+        },
+        {
+          "slide": 1,
+          "status": "supported",
+          "evidence_id": "1.3.1",
+          "reason": "Confirms researchers used non-native (custom) stones fitted with GPS units.",
+          "url": "https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time",
+          "quote": "Instead, they decided to monitor the rocks remotely by installing a high-resolution weather station capable of measuring gusts to one-second intervals and fitting 15 rocks with custom-built, motion-activated GPS units. (The National Park Service would not let them use native rocks, so they brought in similar rocks from an outside source.) The experiment was set up in winter 2011 with permission of the Park Service."
+        },
+        {
+          "slide": 2,
+          "status": "supported",
+          "evidence_id": "2.2.2",
+          "reason": "Confirms the formation of thin 'windowpane' ice sheets on the pond.",
+          "url": "https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time",
+          "quote": "As nighttime temperatures plummet, the pond freezes to form thin sheets of “windowpane” ice, which must be thin enough to move freely but thick enough to maintain strength."
+        },
+        {
+          "slide": 3,
+          "status": "supported",
+          "evidence_id": "3.0.5",
+          "reason": "Confirms large ice panels push multiple rocks under wind influence.",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+          "quote": "Floating ice panels 10 s of meters in size push multiple rocks at low speeds of 2–5 m/min. along trajectories determined by the direction and velocity of the wind as well as that of the water flowing under the ice."
+        },
+        {
+          "slide": 4,
+          "status": "supported",
+          "evidence_id": "4.1.1",
+          "reason": "Confirms ice was too thin to float rocks, meaning they stayed on the bottom.",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+          "quote": "Ice sheets 3–6 mm thick are insufficient to float rocks off the playa surface, as proposed in some models [8] , [11] , and, in any case, we observed that ice melts first around rocks."
+        },
+        {
+          "slide": 5,
+          "status": "supported",
+          "evidence_id": "5.0.2",
+          "reason": "Confirms the use of red and blue arrows in frames to distinguish moving from stationary rocks.",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+          "quote": "In close-up frames, blue arrows show stationary rocks and red arrow—a rock in motion (moving from left to right)."
+        }
+      ]
+    }
+  },
+  "d63ab8584e4adb7876a94f77e89671d7a6b3945e0f6b5d3ecc7a9a1630d42b08": {
+    "provider": {
+      "stage": "probe",
+      "model": "gemini-3-flash-preview"
+    },
+    "answer": {
+      "ok": true
+    }
+  },
+  "7a315a002a226e4d3fe31ebf9d105a1e0370796f73499f5d241a11b83d983178": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3-flash-preview"
+    },
+    "answer": {
+      "cards": [
+        "0|PASS|0.0.1, 0.2.1, 5.2.0|1 person (subject) photographed 1 boulder; visitors photographed trails.",
+        "1|PASS|1.0.0, 1.2.3, 1.3.1|15 GPS units (subjects); researchers installed loggers.",
+        "2|PASS|2.2.1, 2.2.2, 2.2.3|1 pond (subject); temperatures froze ponds.",
+        "3|PASS|3.0.4, 3.0.5, 2.2.3|4-5 meters per second (outcomes), 10s of meters (outcomes), multiple rocks (subjects); winds drove sheets.",
+        "4|PASS|4.1.1, 3.2.7, 4.2.3|3-6 millimeters (outcomes); ice sheets slid over stones.",
+        "5|PASS|5.0.2, 5.0.6|1 red arrow (subject), multiple blue arrows (subjects); arrows prove motion."
+      ],
+      "caption": "caption|PASS|0.3.0, 2.2.3, 3.0.2, 4.1.1, 5.0.2|4-5 meters per second (outcomes); winds drove panels, researchers reported observations, viewers check arrows."
+    }
+  }
+}

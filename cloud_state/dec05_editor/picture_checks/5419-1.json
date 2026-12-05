@@ -1,0 +1,68 @@
+{
+  "time": "2026-12-05T08:24:29+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "SKIP",
+      "4-0",
+      "5-0"
+    ],
+    "caption": "This sequence utilizes historical frames from the Boston City Archives to document the 1919 collapse and subsequent cleanup, acknowledging the archives for their historical account. Slide 3 is selected as it shows the structural damage and debris following the 1919 collapse resulting in a 21-death toll, while referencing the 1925 auditor's findings. Slide 3 is skipped to avoid redundant damage imagery. Modern recreations and stock imagery were omitted to maintain archival integrity. While the firehouse was damaged and its fireboat assisted in the cleanup, the specific vessels and individuals are not identified in these wide-angle damage assessments."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "molasses tank viewed from elevated railroad (1916, ber photograph collection, 9800 018, boston city archives)",
+        "page": "https://content.boston.gov/news/100-years-ago-today-molasses-crashes-through-bostons-north-end"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "purity distilling company train car, november 1916 (ber photograph collection, 9800 018)",
+        "page": "https://content.boston.gov/news/100-years-ago-today-molasses-crashes-through-bostons-north-end"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "molasses flood destruction, january 15, 1919 (boston elevated railway photographs (9800 018), boston city archives)",
+        "page": "https://content.boston.gov/news/100-years-ago-today-molasses-crashes-through-bostons-north-end"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "molasses flood destruction, 1919 (ber photograph collection, 9800 018, boston city archives)",
+        "page": "https://content.boston.gov/news/100-years-ago-today-molasses-crashes-through-bostons-north-end"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "molasses flood destruction and cleanup, january 20, 1919 (ber photograph collection, 9800 018, boston city archives)",
+        "page": "https://content.boston.gov/news/100-years-ago-today-molasses-crashes-through-bostons-north-end"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "molasses flood destruction, 1919 (ber photograph collection, 9800 018, boston city archives)",
+        "page": "https://content.boston.gov/news/100-years-ago-today-molasses-crashes-through-bostons-north-end"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "2d1eb9d05440a672d2931da9fefdc2326af16322206b16011573d1270e10374f",
+    "1-0": "d5725de1a02dac16bb41a20d3549219f81b15bc28a828c3f141e1628fc1504b6",
+    "2-0": "af2996d5e11220015d1b644e0b19c4d04a22f3f6cc9ce8a0c0f9ee79512dede6",
+    "3-0": "40455a1acba74bd15847f917fe61e90af0ab752b43f8dd670ce5a0544e9a685d",
+    "4-0": "cf5e08487f886180b6a1f6d8e844842a954ccd9bc10b83f56c0844a61a887896",
+    "5-0": "9262fa48c79531422aaabefe16dac854d3b0ea510c8d7ee76b3cdd24bae347df"
+  },
+  "replayed_exact_photo_selection": null
+}

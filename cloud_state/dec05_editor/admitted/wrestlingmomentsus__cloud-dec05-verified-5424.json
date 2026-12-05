@@ -1,0 +1,32 @@
+{
+  "account": "wrestlingmomentsus",
+  "slug": "cloud-dec05-verified-5424",
+  "content_sha256": "6f4d76e9199054a0bdaf8569052860c9d827aaf6ba348ed671f4ef58bb15d436",
+  "caption_sha256": "05e6d703a57b83865ad0367986bfe87eefa60fb3c9fbaa6031117aa5e095f834",
+  "slide_sha256": [
+    "cd3a644d3390f7896cce0197f2516949f1493b214f7418412ad442d8cc39ef71",
+    "392e42ffc782e0cac8877fdb0a90d33a88115eb083d1e4a5f70b8597d89acc92",
+    "fe7f9c283412f12dfdee23689c6b98c384ce06622a38aa4f0a002f2ec98ab328",
+    "eea1f5fadc4ffffcf1a7e8ac2ebcdde4a63b13c6733a45a93e647a0d223b2cac",
+    "2cf87736d9b813ecf92cb21a0c4962d8b9164720689ed5748c7ab8a4c00fdfe0",
+    "88144b04e723d764652c0ed19ba69c85ca20ac473fab858e570813c325cee513"
+  ],
+  "score": 7.5,
+  "parts": {
+    "stop": 8,
+    "spread": 7,
+    "follow": 7,
+    "fit": 9
+  },
+  "sources": [
+    "https://www.wwe.com/shows/vengeance/2011/henry-show",
+    "https://www.wwe.com/shows/vengeance/john-cena-vs-alberto-del-rio"
+  ],
+  "critic_model": "gemini-3.1-flash-lite",
+  "fact_model": "gemini-3.1-flash-lite",
+  "fact_verified": true,
+  "qualified_at": "2026-12-05T08:22:51+00:00",
+  "edition": "2026-12-05",
+  "approval_status": "required",
+  "attribution_path": "cloud_state/dec05_editor/attribution/5424-1.json"
+}

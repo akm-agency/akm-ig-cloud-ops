@@ -1,0 +1,68 @@
+{
+  "time": "2026-12-05T08:20:06+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "1-0",
+      "2-0",
+      "3-0",
+      "4-0",
+      "0-0",
+      "5-0"
+    ],
+    "caption": "The 1999 Cape Hatteras relocation preserved a historic landmark from encroaching tides. We begin with the tower's precarious position in January, examine the original builders' marks revealed in March, and follow the June move where traffic cones tracked the first 10½ feet of progress on steel mats. A park-made sign marked the route, and a 2015 aerial view confirms the successful inland preservation."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "The real yellow L/H crossing sign and the lighthouse on its supporting beams. NPS employees made the sign for the entrance road during the June 1999 move. It has the two letters and a picture, not the full phrase written out.",
+        "page": "https://npgallery.nps.gov/AssetDetail/dae5abca-1dd8-b71b-0be2-c6b075bb3f2e"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "The Atlantic and the tower from shore on January 3, 1999. Erosion brought the coast closer to the brick lighthouse that had been completed in 1870.",
+        "page": "https://npgallery.nps.gov/AssetDetail/5d17371a-1dd8-b71c-07a4-72f92dfeaed8"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Markings on an actual stone removed from the base March 17. NPS credits the original builders in 1869 or 1870. Do not read illegible text or invent a name or a message.",
+        "page": "https://npgallery.nps.gov/AssetDetail/c85ec888-1dd8-b71c-075c-209f7c305271"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "A traffic cone in front of the lighthouse support, June 17. Workers used cones as a reference to see the tower move. The FIRST DAY’S total was 10½ feet.",
+        "page": "https://npgallery.nps.gov/AssetDetail/db0c3422-1dd8-b71b-0b62-27cbaeb7a4db"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Aerial photograph of the upright tower on the move on June 24. The crew moved it along steel mats. The 2,900-foot figure describes the full journey, not distance on this date.",
+        "page": "https://npgallery.nps.gov/AssetDetail/dac4b209-1dd8-b71b-0b8a-acd1ffe5e12d"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "The 2015 aerial image shows the route inland and the lighthouse at its new spot. It reached its new foundation July 9, 1999; the light resumed work November 13, 1999. The new site preserved how the station buildings were positioned relative to each other. This is not a picture of the light turning on.",
+        "page": "https://www.nps.gov/articles/change-cape-hatteras-lighthouse-landscape.htm"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "3bb25ed8938265e85c2d7ebc3ad79de278c486d385ebeed3aa6e4cd05b86fda2",
+    "1-0": "dea196e3510823235c031cd49301c8e7d4b41dc1f65def57016bfe0cd8df766e",
+    "2-0": "2a0714917ae27c53c3da129726b67a41308714f2535acd3aa752a7e345ac25f3",
+    "3-0": "9f5ebefc10d24ae38b26f7f9e69acec74f576b333cad7356efa0176a697eb078",
+    "4-0": "daddcb3fbe8e313b46a323cb7f5ec987617b90f02bf61c5e278b5e9bd398c842",
+    "5-0": "5c71d4d6b562138cebd37ecc3e6f81ba691987e61b5de436e58f301fff403718"
+  },
+  "replayed_exact_photo_selection": 0
+}

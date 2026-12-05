@@ -1,0 +1,243 @@
+{
+  "parts": {
+    "stop": 8,
+    "spread": 7,
+    "follow": 7,
+    "fit": 9
+  },
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true,
+    "safe": true
+  },
+  "blocking": [],
+  "best": "Slide 5: Provides the direct visual evidence of motion using the arrow system described in the caption.",
+  "worst": "Slide 2: Visually less compelling than the slides showing the actual trails or the mechanism close-up.",
+  "proofs": [
+    {
+      "slide": 0,
+      "status": "supported",
+      "evidence_id": "0.0.1",
+      "reason": "Confirms a person photographing a rock and trail on the dry playa surface.",
+      "url": "https://npgallery.nps.gov/AssetDetail/110b291c-4a86-4157-ab94-92e7fe19c19e",
+      "quote": "A person is squatting and taking a picture of a small boulder with tracks behind it."
+    },
+    {
+      "slide": 1,
+      "status": "supported",
+      "evidence_id": "1.3.1",
+      "reason": "Confirms researchers used non-native (custom) stones fitted with GPS units.",
+      "url": "https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time",
+      "quote": "Instead, they decided to monitor the rocks remotely by installing a high-resolution weather station capable of measuring gusts to one-second intervals and fitting 15 rocks with custom-built, motion-activated GPS units. (The National Park Service would not let them use native rocks, so they brought in similar rocks from an outside source.) The experiment was set up in winter 2011 with permission of the Park Service."
+    },
+    {
+      "slide": 2,
+      "status": "supported",
+      "evidence_id": "2.2.2",
+      "reason": "Confirms the formation of thin 'windowpane' ice sheets on the pond.",
+      "url": "https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time",
+      "quote": "As nighttime temperatures plummet, the pond freezes to form thin sheets of “windowpane” ice, which must be thin enough to move freely but thick enough to maintain strength."
+    },
+    {
+      "slide": 3,
+      "status": "supported",
+      "evidence_id": "3.0.5",
+      "reason": "Confirms large ice panels push multiple rocks under wind influence.",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+      "quote": "Floating ice panels 10 s of meters in size push multiple rocks at low speeds of 2–5 m/min. along trajectories determined by the direction and velocity of the wind as well as that of the water flowing under the ice."
+    },
+    {
+      "slide": 4,
+      "status": "supported",
+      "evidence_id": "4.1.1",
+      "reason": "Confirms ice was too thin to float rocks, meaning they stayed on the bottom.",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+      "quote": "Ice sheets 3–6 mm thick are insufficient to float rocks off the playa surface, as proposed in some models [8] , [11] , and, in any case, we observed that ice melts first around rocks."
+    },
+    {
+      "slide": 5,
+      "status": "supported",
+      "evidence_id": "5.0.2",
+      "reason": "Confirms the use of red and blue arrows in frames to distinguish moving from stationary rocks.",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+      "quote": "In close-up frames, blue arrows show stationary rocks and red arrow—a rock in motion (moving from left to right)."
+    }
+  ],
+  "score": 7.5,
+  "raw_score": 7.5,
+  "verdict": "ready",
+  "review_stage": "finished_carousel",
+  "model": "gemini-3-flash-preview",
+  "content_sha256": "521082ca97ba9d81587f21ca2e573ee75359af5a69e34d9d21da2f1116b4bc9c",
+  "independent_fact_audit": {
+    "ok": true
+  },
+  "source_attribution": {
+    "ok": true,
+    "model": "gemini-3-flash-preview",
+    "rows": [
+      {
+        "slot": "0",
+        "text": "Unidentified visitors photographed dry trails at the playa long before direct observation.",
+        "rationale": "1 person (subject) photographed 1 boulder; visitors photographed trails.",
+        "sources": [
+          {
+            "slide": 0,
+            "url": "https://npgallery.nps.gov/AssetDetail/110b291c-4a86-4157-ab94-92e7fe19c19e",
+            "quote": "A person is squatting and taking a picture of a small boulder with tracks behind it."
+          },
+          {
+            "slide": 0,
+            "url": "https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time",
+            "quote": "Researchers have investigated this question since the 1940s, but no one has seen the process in action – until now."
+          },
+          {
+            "slide": 5,
+            "url": "https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time",
+            "quote": "“It’s possible that tourists have actually seen this happening without realizing it,” said Jim Norris of the engineering firm Interwoof in Santa Barbara."
+          }
+        ]
+      },
+      {
+        "slot": "1",
+        "text": "Researchers installed GPS loggers inside custom stones to track movement.",
+        "rationale": "15 GPS units (subjects); researchers installed loggers.",
+        "sources": [
+          {
+            "slide": 1,
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+            "quote": "To describe the meteorological conditions on the playa and the velocities and timing of rock motion we installed a weather station adjacent to Racetrack Playa, several time lapse camera systems overlooking the southeast corner of the playa [9] , and 15 GPS-instrumented rocks on the playa surface ( Fig."
+          },
+          {
+            "slide": 1,
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+            "quote": "Limestone blocks were obtained from the Panamint Springs Member of the Permian-aged Darwin Canyon Formation in Darwin Canyon, California (N36.28936, W117.53727), and were modified using a concrete boring tool to create a cavity for the GPS logger."
+          },
+          {
+            "slide": 1,
+            "url": "https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time",
+            "quote": "Instead, they decided to monitor the rocks remotely by installing a high-resolution weather station capable of measuring gusts to one-second intervals and fitting 15 rocks with custom-built, motion-activated GPS units. (The National Park Service would not let them use native rocks, so they brought in similar rocks from an outside source.) The experiment was set up in winter 2011 with permission of the Park Service."
+          }
+        ]
+      },
+      {
+        "slot": "2",
+        "text": "Shallow winter ponds froze at night and formed thin floating ice panels.",
+        "rationale": "1 pond (subject); temperatures froze ponds.",
+        "sources": [
+          {
+            "slide": 2,
+            "url": "https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time",
+            "quote": "First, the playa fills with water, which must be deep enough to form floating ice during cold winter nights but shallow enough to expose the rocks."
+          },
+          {
+            "slide": 2,
+            "url": "https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time",
+            "quote": "As nighttime temperatures plummet, the pond freezes to form thin sheets of “windowpane” ice, which must be thin enough to move freely but thick enough to maintain strength."
+          },
+          {
+            "slide": 2,
+            "url": "https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time",
+            "quote": "On sunny days, the ice begins to melt and break up into large floating panels, which light winds drive across the playa, pushing rocks in front of them and leaving trails in the soft mud below the surface."
+          }
+        ]
+      },
+      {
+        "slot": "3",
+        "text": "Light winds drove large ice sheets that pushed multiple rocks across the mud.",
+        "rationale": "4-5 meters per second (outcomes), 10s of meters (outcomes), multiple rocks (subjects); winds drove sheets.",
+        "sources": [
+          {
+            "slide": 3,
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+            "quote": "In contrast with previous hypotheses of powerful winds or thick ice floating rocks off the playa surface, the process of rock movement that we have observed occurs when the thin, 3 to 6 mm, “windowpane” ice sheet covering the playa pool begins to melt in late morning sun and breaks up under light winds of ∼4–5 m/s."
+          },
+          {
+            "slide": 3,
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+            "quote": "Floating ice panels 10 s of meters in size push multiple rocks at low speeds of 2–5 m/min. along trajectories determined by the direction and velocity of the wind as well as that of the water flowing under the ice."
+          },
+          {
+            "slide": 2,
+            "url": "https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time",
+            "quote": "On sunny days, the ice begins to melt and break up into large floating panels, which light winds drive across the playa, pushing rocks in front of them and leaving trails in the soft mud below the surface."
+          }
+        ]
+      },
+      {
+        "slot": "4",
+        "text": "Thin ice sheets slid over stones without lifting them off the bottom.",
+        "rationale": "3-6 millimeters (outcomes); ice sheets slid over stones.",
+        "sources": [
+          {
+            "slide": 4,
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+            "quote": "Ice sheets 3–6 mm thick are insufficient to float rocks off the playa surface, as proposed in some models [8] , [11] , and, in any case, we observed that ice melts first around rocks."
+          },
+          {
+            "slide": 3,
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+            "quote": "Ice was observed to float or slide over low profile rocks, which may remain stationary while other adjacent, higher-profile, rocks move."
+          },
+          {
+            "slide": 4,
+            "url": "https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time",
+            "quote": "On sunny days, the ice begins to melt and break up into large floating panels, which light winds drive across the playa, pushing rocks in front of them and leaving trails in the soft mud below the surface."
+          }
+        ]
+      },
+      {
+        "slot": "5",
+        "text": "Fixed blue arrows and a red arrow prove motion in sequential frames.",
+        "rationale": "1 red arrow (subject), multiple blue arrows (subjects); arrows prove motion.",
+        "sources": [
+          {
+            "slide": 5,
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+            "quote": "In close-up frames, blue arrows show stationary rocks and red arrow—a rock in motion (moving from left to right)."
+          },
+          {
+            "slide": 5,
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+            "quote": "Broken ice panels accumulated on the upstream side of the moving rock in the last two images."
+          }
+        ]
+      },
+      {
+        "slot": "caption",
+        "text": "Light winds drove floating ice panels over a shallow pond, pushing stones through soft mud without lifting them. Researchers reported the first direct observations of these moving rocks. Viewers can check the red arrow relative to the fixed blue ones.\n\nPhotos: NPS and Norris et al., PLOS ONE (cropped and paired). doi.org/10.1371/journal.pone.0105948 · creativecommons.org/licenses/by/4.0/",
+        "rationale": "4-5 meters per second (outcomes); winds drove panels, researchers reported observations, viewers check arrows.",
+        "sources": [
+          {
+            "slide": 0,
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+            "quote": "Citation: Norris RD, Norris JM, Lorenz RD, Ray J, Jackson B (2014) Sliding Rocks on Racetrack Playa, Death Valley National Park: First Observation of Rocks in Motion."
+          },
+          {
+            "slide": 2,
+            "url": "https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time",
+            "quote": "On sunny days, the ice begins to melt and break up into large floating panels, which light winds drive across the playa, pushing rocks in front of them and leaving trails in the soft mud below the surface."
+          },
+          {
+            "slide": 3,
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+            "quote": "We recorded the first direct scientific observation of rock movements using GPS-instrumented rocks and photography, in conjunction with a weather station and time-lapse cameras."
+          },
+          {
+            "slide": 4,
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+            "quote": "Ice sheets 3–6 mm thick are insufficient to float rocks off the playa surface, as proposed in some models [8] , [11] , and, in any case, we observed that ice melts first around rocks."
+          },
+          {
+            "slide": 5,
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948",
+            "quote": "In close-up frames, blue arrows show stationary rocks and red arrow—a rock in motion (moving from left to right)."
+          }
+        ]
+      }
+    ]
+  }
+}

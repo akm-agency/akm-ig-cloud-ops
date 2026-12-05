@@ -1,0 +1,99 @@
+{
+  "37b1cefe64f820c025eab05eddc2e6bd89eb060f1e84d3f6c1d35cccd89c21e6": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "what if the copper wall went to a cultural center in napa while the kitchen went elsewhere",
+        "paul outlined each pot in black marker so anyone using the kitchen could put things away properly",
+        "julia donated her kitchen to the museum",
+        "after copia closed the family offered the pots and pans to the smithsonian",
+        "the museum unveiled the original blue pegboard hung with thirty copper pots and pans",
+        "the thirty pots and pans rejoined the exhibition"
+      ],
+      "caption": "Julia Child donated her kitchen in 2001 while her thirty French copper pots and pans were lent to Napa. After COPIA closed in 2008, her family offered the cookware to the Smithsonian. The original blue-painted pegboard and copper cookware were unveiled together in July 2009."
+    }
+  },
+  "d05656ae22d56358390957f162b360376fd8d91fd5b7f4ef8d8bd873d6053c2b": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "What if the copper wall went to a cultural center in Napa while the kitchen went elsewhere",
+        "Paul outlined each pot in black marker so anyone using the kitchen could put things away properly",
+        "Julia donated her kitchen to the museum",
+        "After COPIA closed the family offered the pots and pans to the Smithsonian",
+        "The museum unveiled the original blue pegboard hung with thirty copper pots and pans",
+        "The thirty pots and pans rejoined the exhibition"
+      ],
+      "caption": "Julia Child donated her kitchen in 2001 while her thirty French copper pots and pans were lent to Napa. After COPIA closed in 2008, her family offered the cookware to the Smithsonian. The original blue-painted pegboard and copper cookware were unveiled together in July 2009."
+    }
+  },
+  "89eb302d6d68f79a9b228b5aa8fb253a08ad7279c894727a0be7610e4e976998": {
+    "provider": {
+      "stage": "critic",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "parts": {
+        "stop": 8,
+        "spread": 6,
+        "follow": 6,
+        "fit": 8
+      },
+      "checks": {
+        "factual": true,
+        "readable": true,
+        "images_match": true,
+        "story": true,
+        "niche_fit": true,
+        "safe": true
+      },
+      "blocking": [],
+      "best": "Slide 1 precisely captures Paul Child's tracing method with a clear, well-framed visual detail of the pegboard.",
+      "worst": "Slide 3 uses a static portrait of Julia Child that is less dynamically linked to the specific museum relocation story.",
+      "proofs": [
+        {
+          "slide": 0,
+          "status": "supported",
+          "evidence_id": "0.0.0",
+          "reason": "Source passage confirms the wall of pots was lent to a California cultural institution prior to the 2001 museum gift."
+        },
+        {
+          "slide": 1,
+          "status": "supported",
+          "evidence_id": "1.1.0",
+          "reason": "Source passage confirms Paul outlined each pot in black marker on the pegboard for proper storage."
+        },
+        {
+          "slide": 2,
+          "status": "supported",
+          "evidence_id": "2.0.0",
+          "reason": "Source passage establishes Julia donated her Cambridge kitchen to the museum in 2001."
+        },
+        {
+          "slide": 3,
+          "status": "supported",
+          "evidence_id": "3.0.0",
+          "reason": "Source passage confirms COPIA closed in 2008 and the family offered the pots and pans to the Smithsonian."
+        },
+        {
+          "slide": 4,
+          "status": "supported",
+          "evidence_id": "4.2.0",
+          "reason": "Source passage confirms the museum unveiled the original blue-painted pegboard hung with 30 gleaming French copper pots and pans."
+        },
+        {
+          "slide": 5,
+          "status": "supported",
+          "evidence_id": "5.0.0",
+          "reason": "Source passage corroborates the complete display of the 30 pots and pans rejoining the exhibition."
+        }
+      ]
+    }
+  }
+}

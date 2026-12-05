@@ -1,0 +1,34 @@
+{
+  "account": "rocksfalls",
+  "slug": "cloud-dec05-verified-7994",
+  "content_sha256": "521082ca97ba9d81587f21ca2e573ee75359af5a69e34d9d21da2f1116b4bc9c",
+  "caption_sha256": "f6504fbaec1eae86836a45d91c9f5b12b8f09ad4f4d975f04e5a13db7c25b03e",
+  "slide_sha256": [
+    "8ee4a3f97d295f58d57e80fab2caaf6109cee10000a8d65ef4f5ae06451d7d17",
+    "fce9f2a254900a1b3b941358c26aec6363bf234216ac80f676942fb1e1315cbb",
+    "85be95b0c7ae3ab01358cacc7b2a784ca608a3a059bf5b0df218790a756e26bb",
+    "594a1674f0cae0742a9fa707f4b8e6f665f5289734c6832dd20211f42fa1bcf8",
+    "8c1fa66c5dd7675cb32943e04a051e2a823cf6b7f20d6492cc9bccbea30c7273",
+    "5d9c57f477d7d0fc2d902d13c892c7f9c2d91c5aa5cc8e368d9440a477031de2",
+    "eea30134d2f2bc7d5b1fe3c7db1784432f4bc738f5fdb7c8caa9e6b38e9ae967"
+  ],
+  "score": 7.5,
+  "parts": {
+    "stop": 8,
+    "spread": 7,
+    "follow": 7,
+    "fit": 9
+  },
+  "sources": [
+    "https://npgallery.nps.gov/AssetDetail/110b291c-4a86-4157-ab94-92e7fe19c19e",
+    "https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time",
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948"
+  ],
+  "critic_model": "gemini-3-flash-preview",
+  "fact_model": "gemini-3-flash-preview",
+  "fact_verified": true,
+  "qualified_at": "2026-12-05T08:24:14+00:00",
+  "edition": "2026-12-05",
+  "approval_status": "required",
+  "attribution_path": "cloud_state/dec05_editor/attribution/7994-1.json"
+}

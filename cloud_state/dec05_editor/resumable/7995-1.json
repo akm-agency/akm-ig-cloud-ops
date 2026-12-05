@@ -1,0 +1,133 @@
+{
+  "d52a683cb78b7f1daa96b2223d7ed77ddfadcd1c5720c8b0e253011184914a4a": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "erosion brought the atlantic ocean close to the brick lighthouse completed in 1870",
+        "some stone removed from the base had markings from the builders in 1869 or 1870",
+        "traffic cones were placed in front of the lighthouse and it moved 10½ feet on the first day",
+        "the upright tower moved along the beach on steel mats",
+        "a yellow sign made by park employees was placed at the end of the entrance road",
+        "an aerial image shows the route inland and the lighthouse at its new spot"
+      ],
+      "caption": "The 1999 Cape Hatteras relocation preserved a historic landmark from encroaching tides. The tower moved inland on steel mats, tracked by traffic cones and guided by a park-made sign. An aerial view confirms the successful inland preservation."
+    }
+  },
+  "63305f66c19f1a0d0e7402601c8984eb71274bc43ff06e838810ffb01dd5b7d0": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "Erosion brought the Atlantic Ocean close to the brick lighthouse completed in 1870",
+        "Some stone removed from the base had markings from the builders in 1869 or 1870",
+        "Traffic cones were placed in front of the lighthouse and it moved 10½ feet on the first day",
+        "The upright tower moved along the beach on steel mats",
+        "A yellow sign made by park employees was placed at the end of the entrance road",
+        "An aerial image shows the route inland and the lighthouse at its new spot"
+      ],
+      "caption": "The 1999 Cape Hatteras relocation preserved a historic landmark from encroaching tides. The tower moved inland on steel mats, tracked by traffic cones and guided by a park-made sign. An aerial view confirms the successful inland preservation."
+    }
+  },
+  "95371867a822e195e3da86c55d0dd13355152bf1e9c44d411994af48e0a6b5b8": {
+    "provider": {
+      "stage": "critic",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "parts": {
+        "stop": 9,
+        "spread": 9,
+        "follow": 8,
+        "fit": 10
+      },
+      "checks": {
+        "factual": true,
+        "readable": true,
+        "images_match": true,
+        "story": true,
+        "niche_fit": true,
+        "safe": true
+      },
+      "blocking": [],
+      "best": "Slide 4 featuring the custom L/H park sign next to the lighthouse, providing a strong visual hook and unique subject for sharing.",
+      "worst": "Slide 5 with the aerial overview, which is slightly less visually dramatic than the ground-level shots.",
+      "proofs": [
+        {
+          "slide": 0,
+          "status": "supported",
+          "evidence_id": "0.1.0",
+          "reason": "The text and image accurately reflect that the Cape Hatteras lighthouse was completed in 1870 and threatened by ocean erosion.",
+          "url": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm",
+          "quote": "When completed in 1870, the Cape Hatteras lighthouse was located a safe 1,500 feet from the ocean."
+        },
+        {
+          "slide": 1,
+          "status": "supported",
+          "evidence_id": "1.0.0",
+          "reason": "Directly supports the markings found on stone removed from the base showing builders' dates from 1869 or 1870.",
+          "url": "https://npgallery.nps.gov/AssetDetail/c85ec888-1dd8-b71c-075c-209f7c305271",
+          "quote": "On March 17th, 1999 some of the stone removed from the base of the Cape Hatteras Lighthouse had markings from the builders of the lighthouse—a message from 1869 or 1870!"
+        },
+        {
+          "slide": 2,
+          "status": "supported",
+          "evidence_id": "2.0.0",
+          "reason": "Establishes that traffic cones were placed in front of the lighthouse and it moved 10 1/2 feet on the first day.",
+          "url": "https://npgallery.nps.gov/AssetDetail/db0c3422-1dd8-b71b-0b62-27cbaeb7a4db",
+          "quote": "June 17, 1999: In order to see the lighthouse move, traffic cones were placed in front of it."
+        },
+        {
+          "slide": 3,
+          "status": "supported",
+          "evidence_id": "3.3.0",
+          "reason": "Confirms the lighthouse moving down the beach along steel mats on June 24, 1999.",
+          "url": "https://www.nps.gov/articles/change-cape-hatteras-lighthouse-landscape.htm",
+          "quote": "Driving the lighthouse along the beach to its new location on June 24, 1999."
+        },
+        {
+          "slide": 4,
+          "status": "supported",
+          "evidence_id": "4.0.0",
+          "reason": "Verifies that the sign was made by National Park Service employees and placed at the end of the entrance road.",
+          "url": "https://npgallery.nps.gov/AssetDetail/dae5abca-1dd8-b71b-0be2-c6b075bb3f2e",
+          "quote": "June 25, 1999: This sign was made by National Park Service employees and placed at the end of the entrance road."
+        },
+        {
+          "slide": 5,
+          "status": "supported",
+          "evidence_id": "5.3.0",
+          "reason": "Matches the aerial perspective showing the route carved out and the lighthouse at its new location.",
+          "url": "https://www.nps.gov/articles/change-cape-hatteras-lighthouse-landscape.htm",
+          "quote": "The pathway along which the lighthouse was moved was carved out of the existing trees and shrubs that grow on the sand flats."
+        }
+      ]
+    }
+  },
+  "f10812692f3807191fdc93b6838800c31b63b6c1c0b9c2f906865fc3eae9e33a": {
+    "provider": {
+      "stage": "probe",
+      "model": "gemini-3-flash-preview"
+    },
+    "answer": {
+      "ok": false
+    }
+  },
+  "576fc86e60c2f4b5db389ce3770e798d55b4d32ab6512fbf1babd44df4471851": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "The draft claims the move began in January, but primary evidence shows the tower began its move on steel mats starting on June 17, 1999.",
+        "The draft asserts the sign photo shows construction elements, whereas NPS records state on June 25, 1999, park employees placed the sign at the end of the entrance road."
+      ],
+      "caption": "The 1999 Cape Hatteras relocation preserved a historic landmark from encroaching tides. We begin with the tower before its move, examine builders' marks found on March 17, and follow the June 17 move where traffic cones tracked the first 10.5 feet on steel mats. A park-made sign marks the entrance road, and a 2015 aerial view confirms the preserved inland route."
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "time": "2026-12-05T08:22:33+00:00",
+  "critic": {
+    "parts": {
+      "stop": 7,
+      "spread": 5,
+      "follow": 5,
+      "fit": 8
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 0 for the strong visual hook explaining the physical function of the historical cards.",
+    "worst": "Slide 2 for being somewhat repetitive in narrative structure compared to the preceding cards.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.1.1",
+        "reason": "The source explicitly states the cards had pinpricked holes to mark the location of the bright stars, matching the Sagittarius card description.",
+        "url": "https://www.ras.ac.uk/library/treasures-of-the-ras/2428-treasures-of-the-ras-urania-s-mirror",
+        "quote": "The cards had pinpricked holes to mark the location of the bright stars."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.1.2",
+        "reason": "The source confirms the cards featured constellation figures to teach star positions, and the image provided is the authentic 1824 engraving of Capricornus showing these specific features.",
+        "url": "https://galileo.ou.edu/exhibits/uranias-mirror-familiar-treatise-astronomy.html",
+        "quote": "Holes punched in the positions of major stars allow one to hold any card up to a light and compare the star pattern with the constellation figure."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.2",
+        "reason": "The source confirms the cards used constellation figures to teach star positions, matching the Orion illustration shown.",
+        "url": "https://galileo.ou.edu/exhibits/uranias-mirror-familiar-treatise-astronomy.html",
+        "quote": "Holes punched in the positions of major stars allow one to hold any card up to a light and compare the star pattern with the constellation figure."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.0",
+        "reason": "The source confirms an early advertisement attributed the invention of Urania's Mirror to a Lady, as stated on the slide.",
+        "url": "https://americanhistory.si.edu/collections/object/nmah_1460911",
+        "quote": "An early advertisement noted that Urania’s Mirror was the invention of a Lady, and each constellation was represented “in a picturesque and striking manner.”"
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.1.1",
+        "reason": "The source confirms the RAS librarian identified Reverend Richard Rouse Bloxam as the author in 1994.",
+        "url": "https://www.ras.ac.uk/library/treasures-of-the-ras/2428-treasures-of-the-ras-urania-s-mirror",
+        "quote": "In 1994 Peter Hingley, then Librarian at the RAS, identified the author as Reverend Richard Rouse Bloxam."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "photos": [
+    {
+      "url": "https://galileo.ou.edu/sites/default/files/Aspin-1825-Sagittarius.jpg",
+      "page": "https://galileo.ou.edu/exhibits/uranias-mirror-familiar-treatise-astronomy.html",
+      "title": "The Sagittarius and Corona Australis engraving from the university: the set used illustrated figures to teach the positions of constellations.",
+      "photo_sha256": "5dc57526aae34cd67bd4e8946a92bd411c313b76abf6a819bd878f4d98394100",
+      "id": "0-0"
+    },
+    {
+      "url": "https://galileo.ou.edu/sites/default/files/Aspin-1825-Capricorn.jpg",
+      "page": "https://galileo.ou.edu/exhibits/uranias-mirror-familiar-treatise-astronomy.html",
+      "title": "The university’s Capricorn engraving. In the catalogued second edition, the sizes of the holes represented relative stellar magnitude. Do not assert which edition OU holds.",
+      "photo_sha256": "b5fffa58bc453be118d85c91c25b1f15806846f3c7513b092f90ed88a4616877",
+      "id": "1-0"
+    },
+    {
+      "url": "https://galileo.ou.edu/sites/default/files/Aspin-1825-Orion.jpg",
+      "page": "https://galileo.ou.edu/exhibits/uranias-mirror-familiar-treatise-astronomy.html",
+      "title": "The Orion card from the university. The star positions in the deck were actually pinpricked into the cards.",
+      "photo_sha256": "d9311b15f7e55e1c8a9dee3eac54d503788c84a53116a561a391bd7fc1206401",
+      "id": "2-0"
+    },
+    {
+      "url": "https://galileo.ou.edu/sites/default/files/Aspin-1825-0box.jpg",
+      "page": "https://galileo.ou.edu/exhibits/uranias-mirror-familiar-treatise-astronomy.html",
+      "title": "The original Urania’s Mirror box from the University of Oklahoma, with its period lettering and illustrated allegory.",
+      "photo_sha256": "22faffcce88143114914d64fc330b9d5f471a00063f05a5392c83ec749d94596",
+      "id": "3-0"
+    },
+    {
+      "url": "https://galileo.ou.edu/sites/default/files/Aspin-1825-2.jpg",
+      "page": "https://galileo.ou.edu/exhibits/uranias-mirror-familiar-treatise-astronomy.html",
+      "title": "The companion book reproduced by the university. Its author Jehoshaphat Aspin and the Reverend named for the card design were different people. The Royal Astronomical Society says its librarian identified Richard Rouse Bloxam in 1994.",
+      "photo_sha256": "d1604be9f1f8127060007725acb0483f6d0b6ca24e93a1b68285adc519d10a7e",
+      "id": "4-0"
+    }
+  ],
+  "text": [
+    "The Sagittarius card used pinpricked star positions.",
+    "The Capricorn engraving showed fish scales and a goat head.",
+    "The Orion card matched a constellation figure.",
+    "An early advertisement credited the design to a lady.",
+    "A Royal Astronomical Society librarian later identified Reverend Richard Rouse Bloxam."
+  ],
+  "caption": "Historic astronomy cards featured pinpricked star positions. Early advertisements stated the set was designed by a lady. A Royal Astronomical Society librarian later identified Reverend Richard Rouse Bloxam."
+}
