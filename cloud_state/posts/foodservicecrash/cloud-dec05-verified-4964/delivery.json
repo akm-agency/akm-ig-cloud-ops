@@ -5,5 +5,13 @@
   "comment": "Owner authorized the Dec 5 campaign in Codex. Exact rendered version passed the independent editorial and fact checks, live history comparison and two-per-account limit.",
   "by": "AKM Dec 5 editorial campaign (owner instruction in Codex)",
   "slot": "2026-12-05 04:48",
-  "updated": "2026-12-05T01:50:20.677786+00:00"
+  "updated": "2026-12-05T01:50:59.129971+00:00",
+  "attempt": {
+    "container": "17948638284364228",
+    "at": "2026-12-05T01:50:59.129959+00:00",
+    "caption": "When Coca-Cola launched a new formula, their consumer hotline staff grew from a dozen to 180 to handle the backlash. Despite taste tests favoring the new drink, the public demanded the original. After 79 days, the company brought back the classic formula.",
+    "decision_at": "2026-12-05T04:47:17.176826+03:00",
+    "version": "85aedeb9c49f9f33fd697d90c2d428cb3557cfa9af1df151c6e0a668ca209970"
+  },
+  "notice": "Meta проверяет отправку. Повторная публикация заблокирована"
 }
