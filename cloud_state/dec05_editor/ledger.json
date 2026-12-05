@@ -1984,6 +1984,19 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "time": "2026-12-05T02:01:44+00:00",
+      "account": "anesthesiareactiontopeople",
+      "state": "declined",
+      "reason": "Picture editor selected more than one image from the same row",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "5409": [
