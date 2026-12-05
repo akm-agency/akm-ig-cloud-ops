@@ -1,11 +1,11 @@
 {
-  "status": "approved",
+  "status": "published",
   "caption": "The ten-foot hoop height originated from the gymnasium balcony rail where peach baskets were first mounted. Early play required manual retrieval of the ball from the basket. These rules were later shared globally via a college magazine.",
   "decision_at": "2026-12-05T03:23:51.608766+03:00",
   "comment": "Owner authorized the Dec 5 campaign in Codex. Exact rendered version passed the independent editorial and fact checks, live history comparison and two-per-account limit.",
   "by": "AKM Dec 5 editorial campaign (owner instruction in Codex)",
   "slot": "2026-12-05 03:24",
-  "updated": "2026-12-05T00:25:11.321162+00:00",
+  "updated": "2026-12-05T00:25:17.273366+00:00",
   "attempt": {
     "container": "17971483161207460",
     "at": "2026-12-05T00:25:11.321149+00:00",
@@ -13,5 +13,7 @@
     "decision_at": "2026-12-05T03:23:51.608766+03:00",
     "version": "87da2364cac0988d31df2c4c9f53e3b6734a6db07d9dc30776e3283b12e86f83"
   },
-  "notice": "Meta проверяет отправку. Повторная публикация заблокирована"
+  "notice": null,
+  "media_id": "17922594060537107",
+  "published_at": "2026-12-05T00:25:17.273345+00:00"
 }
