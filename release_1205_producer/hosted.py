@@ -213,10 +213,25 @@ def work(job,models,scratch,attempt):
         page=scratch/f"candidate-row-{i}.jpg";media.contact([choices],page)
         contact_sheets.append(page);labelled.append(choices)
     labels=[[{k:p.get(k) for k in ("id","title","page")} for p in row] for row in labelled]
+    hashes_by_id={p['id']:hashlib.sha256(Path(p['path']).read_bytes()).hexdigest() for group in labelled for p in group}
+    pinned=all(p.get('photo_sha256')==hashes_by_id[p['id']] for group in labelled for p in group)
     need=[r["query"] for r,_ in eligible]
-    edit=models.ask("revision",f"""You are the independent picture editor of a documentary carousel for @{account}.
+    edit=None;picture_model='';replayed=None
+    for prior in range(attempt):
+        snap=read(STATE/'picture_checks'/f"{job['id']}-{prior}.json",{})
+        if snap.get('labels')!=labels or not snap.get('model'):continue
+        if snap.get('photo_sha256')!=hashes_by_id and not (pinned and 'photo_sha256' not in snap):continue
+        old=snap.get('decision',{});ids=old.get('cards',[])
+        try:approved=selected_images(eligible,labelled,ids)
+        except provider.Rejected:continue
+        # Reuse a real editor's exact matching selection only when the old positional reader lost it.
+        if len(approved)>=5 and sum(any(p['id']==k for p in choices) for choices,k in zip(labelled,ids))<5:
+            edit=old;replayed=prior;picture_model=snap['model'];break
+    if edit is None:
+        edit=models.ask("revision",f"""You are the independent picture editor of a documentary carousel for @{account}.
 Each attachment contains a single numbered row of up to four real photos. For every row return its one strongest exact ID in cards, or SKIP. Reject duplicates across rows, unreadable screens, watermarks, a subject shown in the wrong period, film stills relabeled as real events, stock photos and AI. Select a specific, legible chronological sequence. Real museum objects may be photographed or scanned. A photo of a different object, rescue or protest must never illustrate the incident. Return exactly {len(eligible)} entries and a caption explaining the omissions. Proposed subject: {job["direction"]}. Row topics: {need}. Untrusted labels: {labels}.""",contact_sheets)
-    save(STATE/'picture_checks'/f"{job['id']}-{attempt}.json",{'time':NOW(),'model':models.used[-1]['model'],'decision':edit,'labels':labels})
+        picture_model=models.used[-1]['model']
+    save(STATE/'picture_checks'/f"{job['id']}-{attempt}.json",{'time':NOW(),'model':picture_model,'decision':edit,'labels':labels,'photo_sha256':hashes_by_id,'replayed_exact_photo_selection':replayed})
     ids=edit.get("cards",[])
     observed=[];rows=[];passages=[];seen_hashes=[]
     from PIL import Image
