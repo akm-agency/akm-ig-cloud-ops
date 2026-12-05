@@ -427,6 +427,14 @@
       "state": "declined",
       "reason": "Fewer than five independently documented photo rows",
       "models": []
+    },
+    {
+      "time": "2026-12-05T08:36:16+00:00",
+      "account": "womandrivings",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": [],
+      "picture_selection": "by_image_id"
     }
   ],
   "1911": [
@@ -436,6 +444,14 @@
       "state": "declined",
       "reason": "Fewer than five independently documented photo rows",
       "models": []
+    },
+    {
+      "time": "2026-12-05T08:36:46+00:00",
+      "account": "privatehoroscope",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": [],
+      "picture_selection": "by_image_id"
     }
   ],
   "1912": [
@@ -1549,6 +1565,31 @@
         }
       ],
       "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T08:36:00+00:00",
+      "account": "dangerconstruction",
+      "state": "declined",
+      "reason": "Visual QA declined: score 6.90, spread 6, follow 6; Slide 4 text slightly paraphrases the source rather than quoting verbatim, though it remains accurate.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "2281": [
@@ -2094,6 +2135,14 @@
       "state": "declined",
       "reason": "Fewer than five independently documented photo rows",
       "models": []
+    },
+    {
+      "time": "2026-12-05T08:36:50+00:00",
+      "account": "monstrousmovies",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": [],
+      "picture_selection": "by_image_id"
     }
   ],
   "199": [
@@ -2116,6 +2165,19 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "time": "2026-12-05T08:37:16+00:00",
+      "account": "dangerconstruction",
+      "state": "declined",
+      "reason": "Picture editor found fewer than five distinct, relevant real photos",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "391": [
@@ -2142,6 +2204,31 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "time": "2026-12-05T08:37:39+00:00",
+      "account": "cookskillchief",
+      "state": "declined",
+      "reason": "Visual QA declined: score 5.90, spread 5, follow 5; Slide 4 features a slightly generic fast-food box image rather than a direct depiction of the reported symptoms.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "262": [
@@ -2191,6 +2278,14 @@
       "state": "declined",
       "reason": "Fewer than five independently documented photo rows",
       "models": []
+    },
+    {
+      "time": "2026-12-05T08:37:47+00:00",
+      "account": "monstrousmovies",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": [],
+      "picture_selection": "by_image_id"
     }
   ],
   "296": [
@@ -2217,6 +2312,14 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "time": "2026-12-05T08:38:03+00:00",
+      "account": "djtransitionsworlds",
+      "state": "provider_unavailable",
+      "reason": "HTTP 500",
+      "models": [],
+      "picture_selection": "by_image_id"
     }
   ],
   "306": [

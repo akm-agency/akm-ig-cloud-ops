@@ -1,0 +1,116 @@
+{
+  "6002c1520b67522d070d29ea9ea6aa7479b327e45eab6948acec5b6fa24ef39f": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.5-flash"
+    },
+    "answer": {
+      "cards": [
+        "0-0",
+        "1-0",
+        "2-0",
+        "3-0",
+        "4-0",
+        "5-0"
+      ],
+      "caption": "The principal keeper's quarters moved ahead of the Cape Hatteras Lighthouse to a new site. Sea water washed around the base of the structure during strong storms before the 1999 move. The cleared path spanned 2,900 feet. Foundation stones now remain next to the lighthouse as part of the Keepers' Amphitheater."
+    }
+  },
+  "1930d0800ce08e19368e280eb0ac3070f7ab97d9d4054c02074dc7a1a74a8d91": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "the principal keeper's quarters moves ahead of the lighthouse to a new site.",
+        "overview of the new site, move path, and old location.",
+        "the atlantic ocean had encroached on the base of the structure.",
+        "during strong storms, sea water would wash around the base of the structure.",
+        "the move path spanned 2,900 feet with quarters in place.",
+        "foundation stones remain next to the lighthouse as part of the keepers' amphitheater."
+      ],
+      "caption": "The principal keeper's quarters moved ahead of the Cape Hatteras Lighthouse to a new site. Sea water previously washed around the base of the structure during strong storms. Foundation stones now remain next to the original location as part of the keepers' amphitheater."
+    }
+  },
+  "4286b9dcb4e2de8b94024ef821e086f7913a9a873dfae661bfdcdd8b1bcc2ea9": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "The principal keeper's quarters moves ahead of the lighthouse to a new site.",
+        "Overview of the new site, move path, and old location.",
+        "The Atlantic Ocean had encroached on the base of the structure.",
+        "During strong storms, sea water would wash around the base of the structure.",
+        "The move path spanned 2,900 feet with quarters in place.",
+        "Foundation stones remain next to the lighthouse as part of the keepers' amphitheater."
+      ],
+      "caption": "The principal keeper's quarters moved ahead of the Cape Hatteras Lighthouse to a new site. Sea water previously washed around the base of the structure during strong storms. Foundation stones now remain next to the original location as part of the keepers' amphitheater."
+    }
+  },
+  "24ddd87f0cf528b57d7fe8762c06f91c5509ff240a9a2f5cd174cb99c057dccc": {
+    "provider": {
+      "stage": "critic",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "parts": {
+        "stop": 8,
+        "spread": 6,
+        "follow": 6,
+        "fit": 9
+      },
+      "checks": {
+        "factual": true,
+        "readable": true,
+        "images_match": true,
+        "story": true,
+        "niche_fit": true,
+        "safe": true
+      },
+      "blocking": [],
+      "best": "Slide 5 effectively highlights the historical detail of the remaining foundation stones used as an amphitheater.",
+      "worst": "Slide 4 text slightly paraphrases the source rather than quoting verbatim, though it remains accurate.",
+      "proofs": [
+        {
+          "slide": 0,
+          "status": "supported",
+          "evidence_id": "0.0.0",
+          "reason": "The Principal Keeper's Quarters moves ahead of the Cape Hatteras Lighthouse to the new site."
+        },
+        {
+          "slide": 1,
+          "status": "supported",
+          "evidence_id": "1.0.0",
+          "reason": "Overview of the new site, the move path, and the old location of the Cape Hatteras Lighthouse on April 6, 1999."
+        },
+        {
+          "slide": 2,
+          "status": "supported",
+          "evidence_id": "2.0.0",
+          "reason": "Prior to its move in 1999, the Atlantic Ocean had encroached on the base of the Cape Hatteras Lighthouse."
+        },
+        {
+          "slide": 3,
+          "status": "supported",
+          "evidence_id": "3.0.1",
+          "reason": "During strong storms, sea water would wash around the base of the structure."
+        },
+        {
+          "slide": 4,
+          "status": "supported",
+          "evidence_id": "4.0.0",
+          "reason": "The move path spanned 2,900 feet."
+        },
+        {
+          "slide": 5,
+          "status": "supported",
+          "evidence_id": "5.0.1",
+          "reason": "The foundation stones are now next to the lighthouse as part of the Keepers' Amphitheater."
+        }
+      ]
+    }
+  }
+}

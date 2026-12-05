@@ -1,0 +1,68 @@
+{
+  "time": "2026-12-05T08:35:52+00:00",
+  "model": "gemini-3.5-flash",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "3-0",
+      "4-0",
+      "5-0"
+    ],
+    "caption": "The principal keeper's quarters moved ahead of the Cape Hatteras Lighthouse to a new site. Sea water washed around the base of the structure during strong storms before the 1999 move. The cleared path spanned 2,900 feet. Foundation stones now remain next to the lighthouse as part of the Keepers' Amphitheater."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "The Principal Keeper's Quarters moves ahead of the Cape Hatteras Lighthouse to the new site. NPS Photo",
+        "page": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Overview of the new site, the move path, and the old location of the Cape Hatteras Lighthouse on April 6, 1999. NPS",
+        "page": "https://www.nps.gov/articles/change-cape-hatteras-lighthouse-landscape.htm"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Prior to its move in 1999, the Atlantic Ocean had encroached on the base of the Cape Hatteras Lighthouse. NPS Photo",
+        "page": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "This aerial photograph shows how close the lighthouse was to the sea. During strong storms, sea water would wash around the base of the structure. The cleared path for moving the lighthouse is in the background NPS Photo",
+        "page": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "The move path spanned 2,900 feet. In the new location (bottom right) the keepers' quarters are already in place before the lighthouse move. NPS Photo",
+        "page": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "Cape Hatteras Lighthouse viewed from its original location. The foundation stones are now next to the lighthouse as part of the Keepers' Amphitheater. NPS Photo",
+        "page": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "0ecbd55186dc3c5c5778be0715ff8802079a7e6822262e032318a6e60d743860",
+    "1-0": "be44668932660acc3ec2e21ce028b8e68109b8d15c1eb8ad27e648b6606d26b4",
+    "2-0": "896293179036d6ad3b86c6e80816cea4fbd157ed1c335f0e77276a841399fd5d",
+    "3-0": "6a25b9e4ce2f72e8bf6a45c784b9b7f01b0ff06d16670e3db565ba5aeeee3003",
+    "4-0": "fdcff4474b85ac271915dc0ed47ad5262e5d6887e5345e170855a2de176ba266",
+    "5-0": "8123b5a0552e3770f37279339490916e76459bbfecc6a97c8f36c032e6d888f2"
+  },
+  "replayed_exact_photo_selection": null
+}

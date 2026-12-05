@@ -1,0 +1,203 @@
+{
+  "time": "2026-12-05T08:37:16+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "decision": {
+    "cards": [
+      "SKIP",
+      "SKIP",
+      "SKIP",
+      "SKIP",
+      "SKIP",
+      "SKIP",
+      "SKIP"
+    ],
+    "caption": "All proposed attachments have been carefully reviewed against the stringent editorial, chronological, and quality criteria for the Tacoma Narrows Bridge sequence. Omissions were strictly enforced to eliminate duplicate collapse scenes, generic or misidentified portraits, modern stock photography, and non-archival media, ensuring the final carousel maintains absolute historical accuracy."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Science history: The Tacoma Narrows Bridge collapses, forcing a complete  rethink in structural engineering — Nov. 7, 1940 | Live Science",
+        "page": "https://www.livescience.com/technology/engineering/science-history-the-tacoma-narrows-bridge-collapses-forcing-a-complete-rethink-in-structural-engineering-nov-7-1940"
+      },
+      {
+        "id": "0-1",
+        "title": "Why did the Tacoma Narrows Bridge collapse? | Museum of Failure",
+        "page": "https://www.museumoffailure.com/exhibits/tacoma-narrows-bridge-galloping-gertie"
+      },
+      {
+        "id": "0-2",
+        "title": "Tacoma Narrows Bridge collapses | November 7, 1940 | HISTORY",
+        "page": "https://www.history.com/this-day-in-history/november-7/tacoma-narrows-bridge-collapses"
+      },
+      {
+        "id": "0-3",
+        "title": "How a doomed bridge became the Pacific Northwest's most unlikely reef |  National Geographic",
+        "page": "https://www.nationalgeographic.com/history/article/tacoma-narrows-bridge-collapse-artificial-reef"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Leon Moisseiff - IMDb",
+        "page": "https://www.imdb.com/name/nm12318385/"
+      },
+      {
+        "id": "1-1",
+        "title": "The Engineering That Built the World (TV Mini Series 2021) - Full cast &  crew - IMDb",
+        "page": "https://www.imdb.com/title/tt14357624/fullcredits/"
+      },
+      {
+        "id": "1-2",
+        "title": "The Engineering That Built the World (TV Mini Series 2021) - Full cast &  crew - IMDb",
+        "page": "https://www.imdb.com/title/tt14357624/fullcredits/"
+      },
+      {
+        "id": "1-3",
+        "title": "Disasters Engineered\" Tacoma Narrows and Hurricane Katrina (TV Episode  2019) - IMDb",
+        "page": "https://www.imdb.com/title/tt11105792/"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Tacoma Narrows Bridge history",
+        "page": "https://www.wsdot.wa.gov/tnbhistory/"
+      },
+      {
+        "id": "2-1",
+        "title": "Tacoma Narrows Bridge | Collapse, Disaster, Length, History, & Facts |  Britannica",
+        "page": "https://www.britannica.com/topic/Tacoma-Narrows-Bridge"
+      },
+      {
+        "id": "2-2",
+        "title": "Tacoma Narrows Bridge collapses | November 7, 1940 | HISTORY",
+        "page": "https://www.history.com/this-day-in-history/november-7/tacoma-narrows-bridge-collapses"
+      },
+      {
+        "id": "2-3",
+        "title": "Tacoma Narrows Bridge - Wikipedia",
+        "page": "https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Archival photos reveal the destruction of the Tacoma Narrows Bridge -  MyNorthwest.com",
+        "page": "https://mynorthwest.com/chokepoints/tacoma-narrows-bridge-5/4297290"
+      },
+      {
+        "id": "3-1",
+        "title": "All Over The Map: 'Galloping Gertie' name is shrouded in mystery -  MyNorthwest.com",
+        "page": "https://mynorthwest.com/local/galloping-gertie-tacoma-narrows-bridge/1386688"
+      },
+      {
+        "id": "3-2",
+        "title": "From the archives: Photos reveal the destruction of the Tacoma Narrows  Bridge",
+        "page": "https://www.yahoo.com/news/science/articles/archival-photos-reveal-destruction-tacoma-181608045.html"
+      },
+      {
+        "id": "3-3",
+        "title": "Vintage audio from 1940 Tacoma Narrows Bridge collapse - MyNorthwest.com",
+        "page": "https://mynorthwest.com/history/vintage-audio-from-1940-tacoma-narrows-bridge-collapse/2291625"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Tacoma Narrows Bridge collapses on November 7, 1940. - HistoryLink.org",
+        "page": "https://www.historylink.org/file/5048"
+      },
+      {
+        "id": "4-1",
+        "title": "Tacoma Narrows Bridge - Wikipedia",
+        "page": "https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge"
+      },
+      {
+        "id": "4-2",
+        "title": "11 of the Biggest Structural Failures in History - Business Insider",
+        "page": "https://www.businessinsider.com/biggest-structural-failures-disasters-history-2019-11"
+      },
+      {
+        "id": "4-3",
+        "title": "Moby-Dick and the Metaphysics of the Hunted Reader | by Boris (Bruce)  Kriger | Medium",
+        "page": "https://medium.com/@krigerbruce/moby-dick-and-the-metaphysics-of-the-hunted-reader-59f9a40a2b04"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "Nov. 7, 1940: Tacoma's 'Galloping Gertie' bridge spectacularly collapsed",
+        "page": "https://komonews.com/weather/seattle-weather-history/77-years-ago-tuesday-tacomas-galloping-gertie-bridge-spectacularly-collapsed"
+      },
+      {
+        "id": "5-1",
+        "title": "Nov. 7, 1940: Tacoma's 'Galloping Gertie' bridge spectacularly collapsed",
+        "page": "https://kcby.com/news/local/77-years-ago-tuesday-tacomas-galloping-gertie-bridge-spectacularly-collapsed"
+      },
+      {
+        "id": "5-2",
+        "title": "Tacoma Narrows Bridge collapses on November 7, 1940. - HistoryLink.org",
+        "page": "https://www.historylink.org/file/5048"
+      },
+      {
+        "id": "5-3",
+        "title": "Nov. 7, 1940: Tacoma's 'Galloping Gertie' bridge spectacularly collapsed",
+        "page": "https://kcby.com/news/local/77-years-ago-tuesday-tacomas-galloping-gertie-bridge-spectacularly-collapsed"
+      }
+    ],
+    [
+      {
+        "id": "6-0",
+        "title": "Tacoma Narrows Bridge collapses on November 7, 1940. - HistoryLink.org",
+        "page": "https://www.historylink.org/file/5048"
+      },
+      {
+        "id": "6-1",
+        "title": "Tacoma Narrows Bridge collapses on November 7, 1940. - HistoryLink.org",
+        "page": "https://www.historylink.org/file/5048"
+      },
+      {
+        "id": "6-2",
+        "title": "WSHS video",
+        "page": "https://www.historylink.org/file/5048"
+      },
+      {
+        "id": "6-3",
+        "title": "Photographer Howard Clifford narrowly escapes the collapse of the Tacoma  Narrows Bridge on November 7, 1940. - HistoryLink.org",
+        "page": "https://www.historylink.org/File/23342"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "3f570a2f1d6a250d14492a095c7ccd22a6166c82de27c19a090623910b6858ae",
+    "0-1": "863313138d5b29e3be6b83583fa286f08e9095bd8e24c3193fd88acbb51cac18",
+    "0-2": "a667fb33892c890cef84cecd566c1d5b80442a6b16fbf74ff6d2dcf9245ab307",
+    "0-3": "601c6a29dd8dfd38c24e7dc58a43782b5f9850bb0e19e1a8b79673823e8bb72f",
+    "1-0": "4adf5d34b21ffcdf572882d73647f0ac3bdc9484c185433c5aae79cece4df657",
+    "1-1": "7f38c1cd4f485b2901bbc04399eb448b693eb71670ea75051c7c8ca9b66d7595",
+    "1-2": "12a13e0be066126eb3c26462b6325836ea9bab18d49b9a9702e59ee29475dca8",
+    "1-3": "19281f3614915871b42a543005fd735c836b9e00e571bb34bc473fa828f0c63d",
+    "2-0": "89a2668d6c10e63817fe8faef6195b70e0ca30770fb7d777f83c959ccd833bf0",
+    "2-1": "2b91ddeadde2c538f41a6cf2fcd0d8bce67e9967e7cbd0bcc1a6dbfcd7ecaa37",
+    "2-2": "307c6b3ed5f0ac7ae4f243b567f4af8595c19878956fd9e645d50f39085c2ab5",
+    "2-3": "b240817971d03102594a1efaa59b30f8fa4f9eac58b76b68885ced1f156d5747",
+    "3-0": "677f75a35c149e377e1eda3052d9d716991b9a7b6aab30813daa9187c7720248",
+    "3-1": "d225faaf5ec19c82c45391a5c1ab525d783d0505ca343db7f5f45c8672e7dee8",
+    "3-2": "975d81e0ec9b0761d650e1b038804ab0692982840b35958a3205d0f3191e198f",
+    "3-3": "258bac237e2fa3e02074c7048013b24a87ea8f5b8c040efd57fff95bb2687466",
+    "4-0": "f7ff27009a82bc8dd78ec68ae03946d6bfb91d38729476a2d80c2c560c9e8dd9",
+    "4-1": "f05d23bad2e0f299a780ea399dd930c5102bc2e725f8d888a731280b1a4b901f",
+    "4-2": "f4239202ea9fb67788fb5bdf6927f85b614b444606344a68d4681f87c9d8c4ad",
+    "4-3": "b5f13037c2740f00bb08ad3b9663a305b66ca4a4425d362da8fa6c6999d143a7",
+    "5-0": "9dbf2aad82e6982732ed711130357d9004477b407eb50972bf43f8916ac2f92f",
+    "5-1": "e479b243186b798d3d2b12961eaed6cc062b9f840e1a2f6693961223706f571c",
+    "5-2": "f7ff27009a82bc8dd78ec68ae03946d6bfb91d38729476a2d80c2c560c9e8dd9",
+    "5-3": "517321d6681de6e7227d372c8a6bda23826059e2620e4ea610870ad678df43ea",
+    "6-0": "ee05bf5bb3b4ec25ec5ee83d6c3298ac98c2406c22c728f9862f9a5f3f58536b",
+    "6-1": "f7ff27009a82bc8dd78ec68ae03946d6bfb91d38729476a2d80c2c560c9e8dd9",
+    "6-2": "beb8ae9ced6d47c24415b861c9cb16e30cb18f9d1e6a90632b85a403af846d95",
+    "6-3": "8fe4938a032db826fb43fc898e84347f57e92e8d488c5802c0a2c2c1cf3516e9"
+  },
+  "replayed_exact_photo_selection": null
+}

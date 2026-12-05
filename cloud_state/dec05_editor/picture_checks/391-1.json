@@ -1,0 +1,203 @@
+{
+  "time": "2026-12-05T08:37:33+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-1",
+      "2-1",
+      "3-0",
+      "SKIP",
+      "SKIP",
+      "6-3"
+    ],
+    "caption": "The carousel documents the 2015 Halloween Whopper launch, its Japanese predecessor, the viral social media reaction, and the gastroenterologist's hypothesis. Rows 4 and 5 were skipped due to irrelevant or unprofessional imagery regarding toilet paper and generic food coloring bottles."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Burger King introduces Halloween Whopper with black bun",
+        "page": "https://www.sfgate.com/news/article/Burger-King-introduces-Halloween-Whopper-with-6534594.php"
+      },
+      {
+        "id": "0-1",
+        "title": "Burger King unleashes black Halloween Whopper—and it's frighteningly good",
+        "page": "https://www.today.com/food/burger-king-unleashes-black-halloween-whopper-it-s-frighteningly-good-t46656"
+      },
+      {
+        "id": "0-2",
+        "title": "Burger King Rolls Out Black Buns for Halloween Whopper",
+        "page": "https://www.sacurrent.com/food-drink/burger-king-rolls-out-black-buns-for-halloween-whopper-2473659/"
+      },
+      {
+        "id": "0-3",
+        "title": "Burger King unleashes black Halloween Whopper—and it's frighteningly good",
+        "page": "https://www.today.com/food/burger-king-unleashes-black-halloween-whopper-it-s-frighteningly-good-t46656"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Burger King Japan Unveils Black Burger",
+        "page": "https://time.com/3327567/burger-king-black-burger/"
+      },
+      {
+        "id": "1-1",
+        "title": "Char-grilled? Burger King releases 'black burger' in Japan",
+        "page": "https://www.cnbc.com/2014/09/11/char-grilled-burger-king-releases-black-burger-in-japan.html"
+      },
+      {
+        "id": "1-2",
+        "title": "Burger King introduces black burger with charcoal cheese in Japan",
+        "page": "https://www.telegraph.co.uk/news/newstopics/howaboutthat/11089015/Burger-King-black-burger-launches-in-Japan.html"
+      },
+      {
+        "id": "1-3",
+        "title": "Red is the new black (burger) as Burger King rolls out sandwiches with  crimson buns and cheese | SoraNews24 —Japan News—",
+        "page": "https://soranews24.com/2015/06/18/red-is-the-new-black-burger-as-burger-king-rolls-out-sandwiches-with-crimson-buns-and-cheese/"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Burger King's Halloween Whopper Has An Unexpected Ingredient",
+        "page": "https://www.mashed.com/1035335/burger-kings-halloween-whopper-has-an-unexpected-ingredient/"
+      },
+      {
+        "id": "2-1",
+        "title": "Burger King Halloween Whopper 2022: Spicy Ghost Pepper Whopper now on menu",
+        "page": "https://www.axios.com/2022/10/11/burger-king-ghost-pepper-whopper-halloween"
+      },
+      {
+        "id": "2-2",
+        "title": "Burger King rolls out black burger for Halloween | Fox News",
+        "page": "https://www.foxnews.com/food-drink/burger-king-rolls-out-black-burger-for-halloween"
+      },
+      {
+        "id": "2-3",
+        "title": "Trick or… Heat? Burger King Welcomes “Spooky Season” With Two  Ghost-Inspired Menu Additions",
+        "page": "https://news.bk.com/blog-posts/trick-or-heat-burger-king-welcomes-spooky-season-with-two-ghost-inspired-menu-additions"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Trying to conquer Burger King's Halloween Whopper - The Diamondback",
+        "page": "https://dbknews.com/2016/08/12/article_8d6dbd5a-6c7b-11e5-8d1f-771d00f7e2ef-html/"
+      },
+      {
+        "id": "3-1",
+        "title": "Here's What Burger King's New Black Whopper for Halloween Tastes Like -  TheStreet",
+        "page": "https://www.thestreet.com/investing/burger-king-bringing-its-infamous-all-black-whopper-to-the-u-s-13301873"
+      },
+      {
+        "id": "3-2",
+        "title": "Burger King teams with A1 to unleash a spooky black Halloween Whopper |  Food and Drink Digital",
+        "page": "https://fooddigital.com/franchising/burger-king-teams-a1-unleash-spooky-black-halloween-whopper"
+      },
+      {
+        "id": "3-3",
+        "title": "Burger King heats up Halloween with Ghost Pepper Whopper on a colorful bun  - pennlive.com",
+        "page": "https://www.pennlive.com/life/2022/10/burger-king-heats-up-halloween-with-ghost-pepper-whopper-on-a-colorful-bun.html"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Charmin Ultra Strong Toilet Paper 16 Mega XL Rolls, 330 Sheets Per Roll",
+        "page": "https://www.walmart.com/ip/Charmin-Ultra-Strong-Toilet-Paper-16-Mega-XL-Rolls-330-Sheets-Per-Roll/13951563631"
+      },
+      {
+        "id": "4-1",
+        "title": "Charmin Ultra Strong Toilet Paper 16 Mega XL Rolls, 330 Sheets Per Roll",
+        "page": "https://www.walmart.com/ip/Charmin-Ultra-Strong-Toilet-Paper-16-Mega-XL-Rolls-330-Sheets-Per-Roll/13951563631"
+      },
+      {
+        "id": "4-2",
+        "title": "Charmin Ultra Strong Toilet Paper 16 Mega XL Rolls, 330 Sheets Per Roll",
+        "page": "https://www.walmart.com/ip/Charmin-Ultra-Strong-Toilet-Paper-16-Mega-XL-Rolls-330-Sheets-Per-Roll/13951563631"
+      },
+      {
+        "id": "4-3",
+        "title": "Charmin Ultra Strong Toilet Paper 16 Mega XL Rolls, 330 Sheets Per Roll",
+        "page": "https://www.walmart.com/ip/Charmin-Ultra-Strong-Toilet-Paper-16-Mega-XL-Rolls-330-Sheets-Per-Roll/13951563631"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "3-Piece Color Right Concentrated Food Coloring Set, 1.9 fl. oz. (Blue,  Yellow, Orange) - Wilton",
+        "page": "https://wilton.com/3-piece-color-right-concentrated-food-coloring-set-1-9-fl-oz-blue-yellow-orange/191007579/"
+      },
+      {
+        "id": "5-1",
+        "title": "Wilton COLOR RIGHT 3-pc CONCENTRATED FOOD COLORING Blue Yellow Orange  DECORATION",
+        "page": "https://www.ebay.com/itm/265719727158"
+      },
+      {
+        "id": "5-2",
+        "title": "Wilton 3-Piece Color Right Concentrated Food Coloring Set, 1.92 oz. (Red, Blue, Pink)",
+        "page": "https://business.walmart.com/ip/Wilton-3-Piece-Color-Right-Concentrated-Food-Coloring-Set-1-92-oz-Red-Blue-Pink/52668778"
+      },
+      {
+        "id": "5-3",
+        "title": "Wilton 3-Piece Color Right Concentrated Food Coloring Set, 1.92 oz. (Blue, Yellow, Orange)",
+        "page": "https://www.walmart.com/ip/Wilton-3-Piece-Color-Right-Concentrated-Food-Coloring-Set-1-92-oz-Blue-Yellow-Orange/52668777"
+      }
+    ],
+    [
+      {
+        "id": "6-0",
+        "title": "Idk if im late but, I love this packaging. They use to just wrap it in a bk  paper. Now it comes in its own box with a burger cut paper :",
+        "page": "https://www.reddit.com/r/BurgerKing/comments/1rc5h1k/idk_if_im_late_but_i_love_this_packaging_they_use/"
+      },
+      {
+        "id": "6-1",
+        "title": "Idk if im late but, I love this packaging. They use to just wrap it in a bk  paper. Now it comes in its own box with a burger cut paper : r/BurgerKing",
+        "page": "https://www.reddit.com/r/BurgerKing/comments/1rc5h1k/idk_if_im_late_but_i_love_this_packaging_they_use/"
+      },
+      {
+        "id": "6-2",
+        "title": "This burgerking is using Subway paper to wrap it's burgers. :  r/mildlyinteresting",
+        "page": "https://www.reddit.com/r/mildlyinteresting/comments/5yv7uo/this_burgerking_is_using_subway_paper_to_wrap_its/"
+      },
+      {
+        "id": "6-3",
+        "title": "Holy crap, it's true !! : r/BurgerKing",
+        "page": "https://www.reddit.com/r/BurgerKing/comments/1te4dss/holy_crap_its_true/"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "dceb456d06d8202a6d01aa48922ea91805b0f3d2e989de30cda6bab08dd5d1ad",
+    "0-1": "d14ecbd3302d05659b7b6716ea99c65e21d15cd51ff38f4b333b9bd98595bd9c",
+    "0-2": "6f168cfee18b4c303d8566add061b5019b440ca3a630645411e14115bd00a028",
+    "0-3": "16e07f7c98131468266fa9ac77a7863edf1367bf29bd1a593c7ce91c7e6c66c1",
+    "1-0": "bab9530b5697145a84944d871d9771d1cf34a3c2e2471661e742ccb1fb827e08",
+    "1-1": "cad0cfcf9dcc1c18c419288bded20f0957994eb604553a4106737b83a85fdf6b",
+    "1-2": "03f2dc06ef5a7c56c10d2a0ba782dac833e493401f3f911a59c90bbce04db4f9",
+    "1-3": "48ba703612edbcc73d9c7802c7f5fa96172082dac7995d51fe20ecac759e986b",
+    "2-0": "c5df900f5a8619a2c17a233ae6229d6debd590c6dec1d13086d1a9662f5ff968",
+    "2-1": "2cc11b9bdb51b4979342c5df5a2a7b7e6cb45df51843d2181608b830773e9174",
+    "2-2": "3bab9776ac7ef52d7ef652b1a8bfb9912dd63c393b42e4e4a0996830a438003f",
+    "2-3": "e056f266dc764b31ecb4944025a40383958862442b9e0ca40fedeca6c05c158e",
+    "3-0": "b3ea65665f3ed9a08ef9b39426ee6c947d1d1e9e104d906cc05c69b41978d1c1",
+    "3-1": "38b928cf61215a9c7998179db59464636037e621e813d7c210740cd60ef3b037",
+    "3-2": "d8fbd264fe90aee9ece80776ba225f7576b40ab570df82f353debdb303fc7ea1",
+    "3-3": "ad28e227c07a37979e3f3d6ab35d2809ca8553a4739105785682e57a1da666b5",
+    "4-0": "ee8ccc066e04bbfcf0f8b3b2f35edc407ad3f648bf11aaa9f187db1a42dc31ae",
+    "4-1": "a4cb947832134f8aadcceb8ba2c425f5908bd2edc72d6fade86cbb04f2eb327d",
+    "4-2": "d8e0063d38ad2b7348efb10b5159bf3a5eefb6ff8cba00124d38fce3c7ff42eb",
+    "4-3": "fe479cac68283183d9217d6ebc4bb7409a0f8a044093523303abb7b1d8f62c03",
+    "5-0": "3131c0f4b4a419300ffe6cb7752ef6f5fd3b1d9f88d1dacc56b3cfb9de3f8de4",
+    "5-1": "47c82c5b5e57901303fba37fafcfbd5d61ade2b05202789f0625a63c0fa2d467",
+    "5-2": "deebcbbb8bc81ffbee6c6fbe67c92f65f939a80bfbcc8476b71d0a394fc8c65a",
+    "5-3": "65c94867ec54cd788afea59210554b57dad3636557db85c399923673a66948e1",
+    "6-0": "9b866aa2bab3cd5e52e141afcd6879bb5e00b73f5147738a42c5c42c7b2ec926",
+    "6-1": "cc740571eacfb5fe63e88b24464853f82d1cf78591aaabf073a942562a163ba9",
+    "6-2": "026e136bf4014861ad3f7f23dc56ce99954fdc073a22c38c35c728d8638ef839",
+    "6-3": "7d7ce20f0721397b7e39fa72fdbd6cf6130e0b4307473f3f72c30a0f02d0eaf0"
+  },
+  "replayed_exact_photo_selection": null
+}

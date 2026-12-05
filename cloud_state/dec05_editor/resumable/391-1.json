@@ -1,0 +1,109 @@
+{
+  "d8d12da1f0a9b55346f71eb831a1b1aa574ba853471dca20b103d198db27ed96": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "0-0",
+        "1-1",
+        "2-1",
+        "3-0",
+        "SKIP",
+        "SKIP",
+        "6-3"
+      ],
+      "caption": "The carousel documents the 2015 Halloween Whopper launch, its Japanese predecessor, the viral social media reaction, and the gastroenterologist's hypothesis. Rows 4 and 5 were skipped due to irrelevant or unprofessional imagery regarding toilet paper and generic food coloring bottles."
+    }
+  },
+  "c6a2bbac5ecf64e251010b8da9af269bb7fcefb157095581e0e5651d75aea24a": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "a brand launched a black-bun burger featuring a dark bun and a savory flavoring.",
+        "japan previously released a separate black-bun burger offering.",
+        "subsequent seasonal burger variations appeared on menus later.",
+        "reports followed regarding unusual changes after eating the sandwich.",
+        "a gastroenterologist suggested blue dye and yellowish bile might account for the green."
+      ],
+      "caption": "A brand introduced a black-bun burger with a savory flavoring. Japan previously launched a separate black-bun burger. A gastroenterologist suggested blue dye and yellowish bile might account for reported green symptoms."
+    }
+  },
+  "bcc13eaa21265e4c1e64e8910540441c860e84ecb03d4c28856919671b8d97b3": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "A brand launched a black-bun burger featuring a dark bun and a savory flavoring.",
+        "Japan previously released a separate black-bun burger offering.",
+        "Subsequent seasonal burger variations appeared on menus later.",
+        "Reports followed regarding unusual changes after eating the sandwich.",
+        "A gastroenterologist suggested blue dye and yellowish bile might account for the green."
+      ],
+      "caption": "A brand introduced a black-bun burger with a savory flavoring. Japan previously launched a separate black-bun burger. A gastroenterologist suggested blue dye and yellowish bile might account for reported green symptoms."
+    }
+  },
+  "76b1b6a886250b35bfe959bbcdbc9b8c9a5b888aee697afead0bf5d3a12b35f2": {
+    "provider": {
+      "stage": "critic",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "parts": {
+        "stop": 7,
+        "spread": 5,
+        "follow": 5,
+        "fit": 8
+      },
+      "checks": {
+        "factual": true,
+        "readable": true,
+        "images_match": true,
+        "story": true,
+        "niche_fit": true,
+        "safe": true
+      },
+      "blocking": [],
+      "best": "Slide 0 clearly establishes the engaging Halloween Whopper topic with striking visual imagery and solid source backing.",
+      "worst": "Slide 4 features a slightly generic fast-food box image rather than a direct depiction of the reported symptoms.",
+      "proofs": [
+        {
+          "slide": 0,
+          "status": "supported",
+          "evidence_id": "0.0.1",
+          "reason": "The extract explicitly confirms the dark color and the savory A.1. flavoring baked into the bun."
+        },
+        {
+          "slide": 1,
+          "status": "supported",
+          "evidence_id": "1.0.1",
+          "reason": "The source context matches the background details of the brand's black-bun burger rollouts."
+        },
+        {
+          "slide": 2,
+          "status": "supported",
+          "evidence_id": "2.0.1",
+          "reason": "Provides factual backing for the burger introduction and associated product variations."
+        },
+        {
+          "slide": 3,
+          "status": "supported",
+          "evidence_id": "3.0.1",
+          "reason": "Supports the factual context regarding the U.S. sandwich release and its components."
+        },
+        {
+          "slide": 4,
+          "status": "supported",
+          "evidence_id": "4.0.1",
+          "reason": "Corroborates the formulation details of the Burger King promotional sandwich."
+        }
+      ]
+    }
+  }
+}

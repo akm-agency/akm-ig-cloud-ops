@@ -1,17 +1,13 @@
 {
-  "run_id": "47499439305",
+  "run_id": "47499860642",
   "continue": true,
-  "retry_delay_seconds": 0,
+  "retry_delay_seconds": 900,
   "remaining_accounts": [
-    "americanfootballfights",
     "anesthesiareactiontopeople",
     "cookskillchief",
     "coverededit",
-    "dangerconstruction",
     "djtransitionsworlds",
-    "monstrousmovies",
-    "privatehoroscope",
     "womandrivings"
   ],
-  "time": "2026-12-05T08:35:02+00:00"
+  "time": "2026-12-05T08:38:03+00:00"
 }
