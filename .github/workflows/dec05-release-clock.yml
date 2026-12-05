@@ -1,0 +1,23 @@
+name: Резервный таймер выпуска до 14:00 Каира 5 декабря
+on:
+  workflow_dispatch:
+permissions:
+  actions: write
+  contents: read
+concurrency:
+  group: dec05-reserve-clock
+  cancel-in-progress: false
+jobs:
+  wake:
+    runs-on: ubuntu-slim
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            campaign_clock_20261205
+      - name: Проверить расписание и разбудить штатных издателей
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -u campaign_clock_20261205/wake.py
