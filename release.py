@@ -216,9 +216,7 @@ def main():
     available=group(list(tasks),gate)
     try:
         url=None
-        if available:
-            try:url=asset(token,revision,r)
-            except RuntimeError:url=checked_meta_source(acl[available[0]],r)
+        if available:url=asset(token,revision,r)
     except RuntimeError:
         state["lease"]=None
         ledger.checkpoint("ожидание исходника")
@@ -235,12 +233,13 @@ def main():
         if not waiting or paused or now()>=deadline:break
         if attempt or any(tasks[n].get("status")=="processing" for n in waiting):time.sleep(18)
         def ready(name,rec,a):
-            code=meta(a,"GET",rec["container_id"],{"fields":"status_code"})["status_code"]
+            info=meta(a,"GET",rec["container_id"],{"fields":"status_code,status"})
+            code=info["status_code"]
             rec["container_status"]=code
             if code=="PUBLISHED":
                 lookup(name,rec,a);return False
             if code in {"ERROR","EXPIRED"}:
-                rec["error"]="Container "+code
+                rec["error"]="Container "+code+" "+re.sub(r"https?://\S+","[URL]",info.get("status",""))[:240]
                 if not rec.get("intent_cairo"):
                     rec.setdefault("failed_containers",[]).append(rec.pop("container_id"))
                     rec["status"]="pending"
