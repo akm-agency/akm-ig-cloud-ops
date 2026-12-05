@@ -1,0 +1,126 @@
+{
+  "time": "2026-12-05T01:21:11+00:00",
+  "model": "gemini-3.5-flash",
+  "decision": {
+    "cards": [
+      "SKIP",
+      "SKIP",
+      "SKIP",
+      "SKIP",
+      "4-2"
+    ],
+    "caption": "The proposed brief explores historical playing card decks designed to serve as celestial constellation atlases. Rows 0, 1, 2, and 3 are skipped because they contain modern commercial playing card decks (such as the Bicycle Constellation series), stock astronomical photography, software interface screenshots, and modern oracle decks rather than authentic historical artifacts. Row 4 selection 4-2 is retained as it illustrates Charles Hodges' 1828 constellation cards, a documented 19th-century deck where playing card suits were combined with engraved celestial maps."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Constellation Playing Cards - Riffle Shuffle Playing Card Co",
+        "page": "https://www.riffleshuffle.com/products/constellation-playing-cards"
+      },
+      {
+        "id": "0-1",
+        "title": "FRAMED UNCUT BICYCLE BOCOPO LEO CONSTELLATION PLAYING CARDS SHEET SET STARS  | eBay",
+        "page": "https://www.ebay.com/itm/304031020694"
+      },
+      {
+        "id": "0-2",
+        "title": "FRAMED UNCUT BICYCLE BOCOPO LEO CONSTELLATION PLAYING CARDS SHEET SET STARS  | eBay",
+        "page": "https://www.ebay.com/itm/304031020694"
+      },
+      {
+        "id": "0-3",
+        "title": "Bicycle Constellation Series Part 2 Deck Review - YouTube",
+        "page": "https://www.youtube.com/watch?v=LtUPqmVvFFg"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Touring the Treats of Taurus Using Mobile Astronomy Apps | Space",
+        "page": "https://www.space.com/35066-touring-taurus-mobile-astronomy-apps.html"
+      },
+      {
+        "id": "1-1",
+        "title": "Astral Atlas Astrology Study Deck of 54 Oracle Cards and Guidebook - Etsy",
+        "page": "https://www.etsy.com/listing/1493737426/astral-atlas-astrology-study-deck-of-54"
+      },
+      {
+        "id": "1-2",
+        "title": "Atlas (27 Tauri): Star System, Name, Constellation, Location | Star Facts",
+        "page": "https://www.star-facts.com/atlas/"
+      },
+      {
+        "id": "1-3",
+        "title": "Constellation Playing Cards - Riffle Shuffle Playing Card Co",
+        "page": "https://www.riffleshuffle.com/products/constellation-playing-cards"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Bicycle Constellation Series: Pisces Playing Cards by USPCC | eBay",
+        "page": "https://www.ebay.com/itm/374782051518"
+      },
+      {
+        "id": "2-1",
+        "title": "Pisces Playing Cards | Vanishing Inc. Magic",
+        "page": "https://www.vanishingincmagic.com/playing-cards/pisces-playing-cards/"
+      },
+      {
+        "id": "2-2",
+        "title": "Bicycle Constellation Series (Pisces) Playing Cards Deck Brand New Sealed",
+        "page": "https://www.ebay.com/itm/183242819146"
+      },
+      {
+        "id": "2-3",
+        "title": "Bicycle Constellation Series (Pisces) Playing Cards Deck Brand New Sealed |  eBay",
+        "page": "https://www.ebay.com/itm/183242819146"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "The Singularity Deck Second Edition: Stars Suit - MTRoss Design |  DriveThruRPG",
+        "page": "https://www.drivethrurpg.com/fr/product/242783/the-singularity-deck-second-edition-stars-suit"
+      },
+      {
+        "id": "3-1",
+        "title": "Starlight / Stargazer 12 Deck Set plus Bonus Bicycle Asteroid Deck | eBay",
+        "page": "https://www.ebay.com/itm/376104164392"
+      },
+      {
+        "id": "3-2",
+        "title": "The Constellation Playing Cards Gold & Purple – Cardvo",
+        "page": "https://cardvo.com/products/the-constellation-playing-cards?srsltid=AY6E962s00WTGVRfRbHvgYQ7Df9lDRWC-M5DctPbTnIY-wcGJ1JSBpgB"
+      },
+      {
+        "id": "3-3",
+        "title": "The Constellation Playing Cards Gold & Purple – Cardvo",
+        "page": "https://cardvo.com/products/the-constellation-playing-cards?srsltid=AY6E962QB_zo2XMC5N4NfKXE5UylfGDKwsOMx95di0lNJg60axKGdZdc"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Bicycle Constellation Series: Aquarius Playing Cards by USPCC",
+        "page": "https://www.x-decks.com/product/bicycle-constellation-series-aquarius-playing-cards/?srsltid=AY6E963rLh_cJpiQwG4iIdseGrmTdpONQyRjYvcVP63QUYHtgfpzAH65"
+      },
+      {
+        "id": "4-1",
+        "title": "Constellation Playing Cards - Riffle Shuffle Playing Card Co",
+        "page": "https://www.riffleshuffle.com/products/constellation-playing-cards"
+      },
+      {
+        "id": "4-2",
+        "title": "Hodges' Constellations — Charles Hodges' Constellation cards — The World of Playing  Cards",
+        "page": "https://www.wopc.co.uk/uk/hodges/constellations"
+      },
+      {
+        "id": "4-3",
+        "title": "Solokid Constellation Series V2 Playing Cards by Solokid Playing Card Co. –  52Kards",
+        "page": "https://shop.52kards.com/products/solokid-constellation-series-v2-playing-cards-by-solokid-playing-card-co?srsltid=AY6E963zTnxD7dcpcrmC1dBjwouhFLuUghWiILHlFgF9rnNup4_GOQSf"
+      }
+    ]
+  ]
+}

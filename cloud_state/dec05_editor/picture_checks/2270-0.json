@@ -1,0 +1,106 @@
+{
+  "time": "2026-12-05T01:22:07+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "0-2",
+      "1-2",
+      "2-1",
+      "4-3"
+    ],
+    "caption": "What changed hands at the 1997 Survivor Series? This sequence tracks the entrance of Bret Hart, the promotional material for the championship match, the controversial in-ring conclusion, the role of referee Earl Hebner, and the event's lasting legacy. Omissions were made to avoid duplicate imagery, non-event stock photos, and low-resolution promotional posters."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Bret Hart opens up about the infamous 'Montreal Screwjob'",
+        "page": "https://www.si.com/extra-mustard/2014/11/19/bret-hart-opens-about-infamous-montreal-screwjob"
+      },
+      {
+        "id": "0-1",
+        "title": "Bret Hart Says Survivor Series 1997 Match Had 25 Minutes Left After  Screwjob | 411MANIA | Wrestling News, WWE & AEW Results",
+        "page": "https://411mania.com/wrestling/bret-hart-survivor-series-1997-match-25-minutes-left-screwjob/"
+      },
+      {
+        "id": "0-2",
+        "title": "Bret Hart vs Shawn Michaels THE MONTREAL SCREWJOB Survivor Series 1997",
+        "page": "https://www.youtube.com/watch?v=3saLaazdSIQ"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Montreal Screwjob 20 years later: What role did Vince McMahon play?",
+        "page": "https://fansided.com/2017/11/17/wwe-montreal-screwjob-vince-mcmahon-role/"
+      },
+      {
+        "id": "1-1",
+        "title": "The Montréal Screwjob: How Bret Hart's Betrayal Changed Wrestling Forever",
+        "page": "https://pineconediaries.substack.com/p/the-montreal-screwjob-bret-hart"
+      },
+      {
+        "id": "1-2",
+        "title": "20 years ago wrestling had its biggest controversy: The Montreal Screwjob |  SB Nation",
+        "page": "https://www.sbnation.com/lookit/2017/11/9/16627960/montreal-screwjob-20th-anniversary-bret-hart-shawn-michaels-wwe"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "TNA Title Changes Hands After Referee Earl Hebner Refuses To Repeat Montreal  Screwjob",
+        "page": "https://www.wrestlinginc.com/1627011/tna-title-changes-hands-referee-earl-hebner-refuses-repeat-montreal-screwjob/"
+      },
+      {
+        "id": "2-1",
+        "title": "14 Things Fans Should Know About Legendary Referee Earl Hebner",
+        "page": "https://www.thesportster.com/facts-things-trivia-legendary-referee-earl-hebner-wwe/"
+      },
+      {
+        "id": "2-2",
+        "title": "14 Things Fans Should Know About Legendary Referee Earl Hebner",
+        "page": "https://www.thesportster.com/facts-things-trivia-legendary-referee-earl-hebner-wwe/"
+      },
+      {
+        "id": "2-3",
+        "title": "Earl Hebner | Pro Wrestling | Fandom",
+        "page": "https://prowrestling.fandom.com/wiki/Earl_Hebner"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "The Infamous Montreal Screwjob Explained",
+        "page": "https://www.wrestlinginc.com/1461124/infamous-wwe-montreal-screwjob-explained/"
+      },
+      {
+        "id": "3-1",
+        "title": "WWE Survivor Series 1997 results, retro live blog: Montreal Screwjob |  Cageside Seats",
+        "page": "https://www.cagesideseats.com/wwe/2015/11/7/9673606/wwe-survivor-series-1997-results-retro-live-blog-montreal-screwjob"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Survivor Series 1997 Montreal Screw Wrestling Poster Shawn Michaels Vs Bret  Hart | eBay",
+        "page": "https://www.ebay.com/itm/354019938396"
+      },
+      {
+        "id": "4-1",
+        "title": "Survivor Series (TV Special 1997) - IMDb",
+        "page": "https://www.imdb.com/title/tt0264067/"
+      },
+      {
+        "id": "4-2",
+        "title": "Survivor Series 1997 Montreal Screw Job Wrestling Poster – ZanzibarLand",
+        "page": "https://www.zanzibarlandshop.com/products/survivor-series-1997-montreal-screw-job-wrestling-poster?srsltid=AY6E963dSdUuxPQQHdDk4cVQ4dZTdqN6O_LlSGBgAdJ22q1F0Yozc6Q4"
+      },
+      {
+        "id": "4-3",
+        "title": "The 1997 Survivor Series poster is unique : r/AttitudeEra",
+        "page": "https://www.reddit.com/r/AttitudeEra/comments/lc05x5/the_1997_survivor_series_poster_is_unique/"
+      }
+    ]
+  ]
+}

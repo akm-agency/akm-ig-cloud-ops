@@ -1,0 +1,81 @@
+{
+  "time": "2026-12-05T01:23:57+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "3-2",
+      "4-0"
+    ],
+    "caption": "How did Victorian engineering enable the bascules of Tower Bridge to rise? This sequence traces the bridge from its 1890s construction to the preserved steam-powered machinery and the subterranean chambers that once facilitated its movement. Duplicate images of the engine rooms and bascule chambers were omitted to maintain a unique chronological narrative."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Historic photograph of Tower Bridge under construction in London, showing incomplete steel framework, cranes, and boats on the River Thames.",
+        "page": "https://www.towerbridge.org.uk/stories/timeline-the-construction-of-tower-bridge"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "A brightly painted Victorian-era steam engine inside the Tower Bridge Engine Rooms in London.",
+        "page": "https://www.towerbridge.org.uk/stories/how-did-the-engine-rooms-work"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Close-up of steam engine components in the Engine Rooms at Tower Bridge. Brass-coloured machinery is illuminated in green.",
+        "page": "https://www.towerbridge.org.uk/stories/how-did-the-engine-rooms-work"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Tower Bridge - HistoricBridges.org",
+        "page": "https://historicbridges.org/bridges/browser/?bridgebrowser=unitedkingdom/towerbridge/"
+      },
+      {
+        "id": "3-1",
+        "title": "How does Tower Bridge work? - Tower Bridge",
+        "page": "https://www.towerbridge.org.uk/stories/how-does-tower-bridge-work"
+      },
+      {
+        "id": "3-2",
+        "title": "A Look Inside The Bascule Chamber Of Tower Bridge - Living London History",
+        "page": "https://livinglondonhistory.com/a-look-inside-the-bascule-chamber-of-tower-bridge/"
+      },
+      {
+        "id": "3-3",
+        "title": "A Look Inside The Bascule Chamber Of Tower Bridge - Living London History",
+        "page": "https://livinglondonhistory.com/a-look-inside-the-bascule-chamber-of-tower-bridge/"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Inside London's Iconic Tower Bridge. - Leighton Travels!",
+        "page": "https://leightontravels.com/2021/11/02/inside-londons-iconic-tower-bridge/"
+      },
+      {
+        "id": "4-1",
+        "title": "The Tower Bridge Part 3: The Inner Workings – Phoebe Darqueling",
+        "page": "https://phoebedarqueling.com/2015/01/07/the-tower-bridge-part-3-the-inner-workings/"
+      },
+      {
+        "id": "4-2",
+        "title": "The Tower Bridge Part 3: The Inner Workings – Phoebe Darqueling",
+        "page": "https://phoebedarqueling.com/2015/01/07/the-tower-bridge-part-3-the-inner-workings/"
+      },
+      {
+        "id": "4-3",
+        "title": "How did the Engine Rooms work? - Tower Bridge",
+        "page": "https://www.towerbridge.org.uk/stories/how-did-the-engine-rooms-work"
+      }
+    ]
+  ]
+}

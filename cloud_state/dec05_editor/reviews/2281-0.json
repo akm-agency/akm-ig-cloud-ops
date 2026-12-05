@@ -1,0 +1,108 @@
+{
+  "time": "2026-12-05T01:24:26+00:00",
+  "critic": {
+    "parts": {
+      "stop": 6,
+      "spread": 4,
+      "follow": 4,
+      "fit": 5
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 2, as it provides a clear, high-quality visual of the historic machinery that aligns with the niche's focus on the 'wild' side of engineering.",
+    "worst": "Slide 3, as the image of the bascule chamber is visually dark and lacks the immediate impact of the machinery shots.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.0",
+        "reason": "The image and caption accurately reflect the historic construction phase of Tower Bridge.",
+        "url": "https://www.towerbridge.org.uk/stories/timeline-the-construction-of-tower-bridge",
+        "quote": "Historic photograph of Tower Bridge under construction in London, showing incomplete steel framework, cranes, and boats on the River Thames."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.0",
+        "reason": "The image shows the Victorian-era steam engine as described in the source.",
+        "url": "https://www.towerbridge.org.uk/stories/how-did-the-engine-rooms-work",
+        "quote": "A brightly painted Victorian-era steam engine inside the Tower Bridge Engine Rooms in London."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.1",
+        "reason": "The image shows the brass-colored machinery components described in the source.",
+        "url": "https://www.towerbridge.org.uk/stories/how-did-the-engine-rooms-work",
+        "quote": "Brass-coloured machinery is illuminated in green."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.1.4",
+        "reason": "The source confirms the use of large cogs to operate the bascules.",
+        "url": "https://www.towerbridge.org.uk/stories/how-does-tower-bridge-work",
+        "quote": "The hard work of opening and closing the Bridge is left to eight large cogs."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.2.0",
+        "reason": "The image shows the modern control cabin infrastructure mentioned in the source.",
+        "url": "https://www.towerbridge.org.uk/stories/bridge-driver",
+        "quote": "modern Tower Bridge control room standing over a panel of controls."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "id": "0-0",
+      "url": "https://www.towerbridge.org.uk/uploads/Historic/_card_image_2x/4491/Tower-Hill-View.webp?v=1768305789",
+      "title": "Historic photograph of Tower Bridge under construction in London, showing incomplete steel framework, cranes, and boats on the River Thames.",
+      "page": "https://www.towerbridge.org.uk/stories/timeline-the-construction-of-tower-bridge"
+    },
+    {
+      "id": "1-0",
+      "url": "https://www.towerbridge.org.uk/uploads/_video_poster/9417/Website-Asset-1.webp?v=1768307702",
+      "title": "A brightly painted Victorian-era steam engine inside the Tower Bridge Engine Rooms in London.",
+      "page": "https://www.towerbridge.org.uk/stories/how-did-the-engine-rooms-work"
+    },
+    {
+      "id": "2-0",
+      "url": "https://www.towerbridge.org.uk/uploads/_video_poster/9420/Website-Asset-2_2025-11-04-102349_ktck.webp?v=1768307702",
+      "title": "Close-up of steam engine components in the Engine Rooms at Tower Bridge. Brass-coloured machinery is illuminated in green.",
+      "page": "https://www.towerbridge.org.uk/stories/how-did-the-engine-rooms-work"
+    },
+    {
+      "title": "A Look Inside The Bascule Chamber Of Tower Bridge - Living London History",
+      "url": "https://i0.wp.com/livinglondonhistory.com/wp-content/uploads/2023/10/IMG_4197.jpg?fit=1024%2C768&ssl=1",
+      "page": "https://livinglondonhistory.com/a-look-inside-the-bascule-chamber-of-tower-bridge/",
+      "id": "3-2"
+    },
+    {
+      "title": "Inside London's Iconic Tower Bridge. - Leighton Travels!",
+      "url": "https://i0.wp.com/leightontravels.com/wp-content/uploads/2021/10/Control-cabin-Tower-Bridge-London-.jpg?resize=616%2C477&ssl=1",
+      "page": "https://leightontravels.com/2021/11/02/inside-londons-iconic-tower-bridge/",
+      "id": "4-0"
+    }
+  ],
+  "text": [
+    "London's iconic bridge began as a skeleton of steel and steam.",
+    "Victorian engines once provided the raw power to lift the road.",
+    "Brass components and heavy pistons drove the hydraulic system.",
+    "Deep in the bascule chamber, massive cogs rotate to clear the way.",
+    "Today, a modern control cabin manages the bridge's daily lift."
+  ],
+  "caption": "Tower Bridge was originally powered by steam and hydraulic engines to raise its bascules. While electric pumps now manage the movement, the historic machinery remains a testament to Victorian engineering. The bridge opens over 500 times a year."
+}
