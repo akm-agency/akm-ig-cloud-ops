@@ -216,4 +216,24 @@
 
     coverededit__cloud-stock-fbb9dfef5bf4340b17ef@02bc63b00656a69de2f7f0de3581d01c1364b1bbd40c092d1f6358452f9ef6a5.07474d06cc03cd7ede2b9a88
 
-<!-- posts-tree 73e2810713665db288118311e7be71e694468dae -->
+### @privatehoroscope · ZODIAC SIGNS AS YOUR UNHINGED COFFEE ORDER
+
+Исходный балл критика **9.1** · балл очереди **9.1** · API · 2026-12-05 03:05 МСК
+
+[Обложка](../cloud_state/posts/privatehoroscope/cloud-stock-d16723ad8f14f3a7bc76/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/privatehoroscope/cloud-stock-d16723ad8f14f3a7bc76/slides/01.jpg) · [2](../cloud_state/posts/privatehoroscope/cloud-stock-d16723ad8f14f3a7bc76/slides/02.jpg) · [3](../cloud_state/posts/privatehoroscope/cloud-stock-d16723ad8f14f3a7bc76/slides/03.jpg) · [4](../cloud_state/posts/privatehoroscope/cloud-stock-d16723ad8f14f3a7bc76/slides/04.jpg) · [5](../cloud_state/posts/privatehoroscope/cloud-stock-d16723ad8f14f3a7bc76/slides/05.jpg) · [6](../cloud_state/posts/privatehoroscope/cloud-stock-d16723ad8f14f3a7bc76/slides/06.jpg) · [7](../cloud_state/posts/privatehoroscope/cloud-stock-d16723ad8f14f3a7bc76/slides/07.jpg) · [8](../cloud_state/posts/privatehoroscope/cloud-stock-d16723ad8f14f3a7bc76/slides/08.jpg)
+
+**Подпись**
+
+    Tag your favorite caffeinated menace in the comments.
+    
+    Some signs are trying to function on pure spite and ice, while others treat a simple morning latte like an emotional trial.
+    
+    Which order matches your current survival strategy?
+    
+    Follow → @privatehoroscope
+
+**Код версии для формы решения**
+
+    privatehoroscope__cloud-stock-d16723ad8f14f3a7bc76@2d7a6df798da61198f1af7cddc8cfdfd62f61cebb07374e090cac4af8737bd88.cd51975bde5538f786ab4975
+
+<!-- posts-tree e4c18d1b870dce5c837b5291133197eb29cb3d23 -->
