@@ -116,5 +116,17 @@
     "cloud_version": "bf6a0f2a56f7c85b8bbe72e937cc0a42257802ec156f3f387a92a3b268ce77b7",
     "slot": "2026-12-05 04:27",
     "cloud_edit_at": null
+  },
+  "djtransitionsworlds__cloud-dec05-verified-5407": {
+    "by": "AKM Dec 5 editorial campaign (owner instruction in Codex)",
+    "at": "2026-12-05T04:38:18.784048+03:00",
+    "campaign": "feed-2026-12-05",
+    "campaign_run": "47462581622",
+    "admission_digest": "b0d2e94a7464efff97e4e78acbc099884359c58d1fada6f20d0f7325859a4fbd",
+    "decision": "approved",
+    "comment": "Owner authorized the Dec 5 campaign in Codex. Exact rendered version passed the independent editorial and fact checks, live history comparison and two-per-account limit.",
+    "cloud_version": "77a9188a1dff5969d0e881aba284e55f997d5b6b708432110b12a82141a573e4",
+    "slot": "2026-12-05 04:39",
+    "cloud_edit_at": null
   }
 }
