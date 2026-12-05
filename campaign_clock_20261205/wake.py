@@ -9,7 +9,8 @@ import urllib.request
 
 UTC = dt.timezone.utc
 FIRST = dt.datetime(2026, 12, 4, 23, tzinfo=UTC)
-END = dt.datetime(2026, 12, 5, 12, tzinfo=UTC)
+AD_END = dt.datetime(2026, 12, 5, 12, tzinfo=UTC)
+END = dt.datetime(2026, 12, 5, 21, tzinfo=UTC)  # The feed publisher closes at midnight Moscow time.
 SLOTS = [FIRST + dt.timedelta(minutes=105 * i) for i in range(8)]
 SELF = "dec05-release-clock.yml"
 AD = "ad-release-20261205.yml"
@@ -53,7 +54,10 @@ def date_of(run):
 
 def check(now):
     slot = max(s for s in SLOTS if s <= now)
-    for name, age in ((AD, 16), (FEED, 21), (EDITOR, 37)):
+    workflows = [(FEED, 21), (EDITOR, 37)]
+    if now < AD_END:
+        workflows.insert(0, (AD, 16))
+    for name, age in workflows:
         try:
             records = recent_runs(name)
             threshold = now - dt.timedelta(minutes=age)
@@ -72,13 +76,16 @@ def main():
     now = dt.datetime.now(UTC)
     if FIRST <= now < END:
         try:
-            for name, minutes in ((AD, 38), (FEED, 38), (EDITOR, 78)):
+            regular = [(FEED, 38), (EDITOR, 78)]
+            if now < AD_END:
+                regular.insert(0, (AD, 38))
+            for name, minutes in regular:
                 events = recent_runs(name, event="schedule")
                 good = [r for r in events if r["conclusion"] == "success" and date_of(r) >= now - dt.timedelta(minutes=minutes)]
                 if len(good) < 2:
                     break
             else:
-                print("All three regular schedules delivered two recent successful runs; reserve released.", flush=True)
+                print("The active regular schedules each delivered two recent successful runs; reserve released.", flush=True)
                 return
         except (urllib.error.URLError, TimeoutError):
             pass
@@ -91,7 +98,7 @@ def main():
         if time.monotonic() >= until:
             kick(SELF)
             return
-        upcoming = [s.timestamp() - time.time() for s in SLOTS + [END] if s > now]
+        upcoming = [s.timestamp() - time.time() for s in SLOTS + [AD_END, END] if s > now]
         time.sleep(max(2, min([140, max(2, until - time.monotonic())] + upcoming)))
 
 
