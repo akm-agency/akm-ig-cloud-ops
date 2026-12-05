@@ -28,26 +28,6 @@
 
     chiefchefskills__cloud-stock-eced56f0e8153dac9c6c@928263ae1c2347bca6c0411f7f099148051c7fa4514536c86ad2c7b2d3f00c04.12b23c19caf8993b4d21714e
 
-### @dangerconstruction · 6 DEADLY FLAWS THAT DOOMED ST. FRANCIS DAM
-
-Исходный балл критика **8.0** · балл очереди **8.0** · API
-
-[Обложка](../cloud_state/posts/dangerconstruction/cloud-stock-cf617b6166a497e2a78c/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/dangerconstruction/cloud-stock-cf617b6166a497e2a78c/slides/01.jpg) · [2](../cloud_state/posts/dangerconstruction/cloud-stock-cf617b6166a497e2a78c/slides/02.jpg) · [3](../cloud_state/posts/dangerconstruction/cloud-stock-cf617b6166a497e2a78c/slides/03.jpg) · [4](../cloud_state/posts/dangerconstruction/cloud-stock-cf617b6166a497e2a78c/slides/04.jpg) · [5](../cloud_state/posts/dangerconstruction/cloud-stock-cf617b6166a497e2a78c/slides/05.jpg) · [6](../cloud_state/posts/dangerconstruction/cloud-stock-cf617b6166a497e2a78c/slides/06.jpg) · [7](../cloud_state/posts/dangerconstruction/cloud-stock-cf617b6166a497e2a78c/slides/07.jpg) · [8](../cloud_state/posts/dangerconstruction/cloud-stock-cf617b6166a497e2a78c/slides/08.jpg)
-
-**Подпись**
-
-    Heads up: ignoring geology on a massive build always ends in a body count.
-    
-    In March 1928, the St. Francis Dam collapsed just hours after inspection, obliterating towns in Santa Clara River Valley and killing over 400 people.
-    
-    Would you trust an engineer who built without steel?
-    
-    Follow → @dangerconstruction
-
-**Код версии для формы решения**
-
-    dangerconstruction__cloud-stock-cf617b6166a497e2a78c@b5ed46e8314f12c40bd188855667df9077e7ffbbec867634498d3bd1192cef95.100870f3c85aab6115ac0bae
-
 ### @dangerworksplanet · 6 CULT HORROR SETS THAT WERE ACTUALLY CURSED
 
 Исходный балл критика **8.0** · балл очереди **8.0** · ручная публикация
@@ -176,6 +156,38 @@
 
     rockclimbermoments__cloud-dec05-verified-3965@48942175d3fb45e3479990c168175e9b4584f916254d47d5d9b66b13fa3bec5a.936c66b32f43ba44a5ff92aa
 
+### @rockclimbermoments · Fay Fuller stood on fake studio ice, but she was the first known woman to reach the summit of Mount Rainier in 1890.
+
+Исходный балл критика **7.4** · балл очереди **7.4** · API
+
+[Обложка](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-7996/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-7996/slides/01.jpg) · [2](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-7996/slides/02.jpg) · [3](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-7996/slides/03.jpg) · [4](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-7996/slides/04.jpg) · [5](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-7996/slides/05.jpg) · [6](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-7996/slides/06.jpg) · [7](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-7996/slides/07.jpg)
+
+**Подпись**
+
+    Fay Fuller became the first known woman to summit Mount Rainier in 1890. She wore boys' calfskin shoes for the climb and spent an unplanned night in the summit ice caves. Her legacy is now preserved through historical artifacts and textile art.
+    
+    Images: National Park Service, Washington State Historical Society and Mark Frye (quilt by Rachel Brumer).
+
+**Код версии для формы решения**
+
+    rockclimbermoments__cloud-dec05-verified-7996@68da825b7b4dfd91ca7dd389944f61d14c2839de0adbe017e8583e4ff879f1ad.b81f37c49787e41b3d686749
+
+### @rocksfalls · Unidentified visitors photographed dry trails at the playa long before direct observation.
+
+Исходный балл критика **7.5** · балл очереди **7.5** · API
+
+[Обложка](../cloud_state/posts/rocksfalls/cloud-dec05-verified-7994/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/rocksfalls/cloud-dec05-verified-7994/slides/01.jpg) · [2](../cloud_state/posts/rocksfalls/cloud-dec05-verified-7994/slides/02.jpg) · [3](../cloud_state/posts/rocksfalls/cloud-dec05-verified-7994/slides/03.jpg) · [4](../cloud_state/posts/rocksfalls/cloud-dec05-verified-7994/slides/04.jpg) · [5](../cloud_state/posts/rocksfalls/cloud-dec05-verified-7994/slides/05.jpg) · [6](../cloud_state/posts/rocksfalls/cloud-dec05-verified-7994/slides/06.jpg) · [7](../cloud_state/posts/rocksfalls/cloud-dec05-verified-7994/slides/07.jpg)
+
+**Подпись**
+
+    Light winds drove floating ice panels over a shallow pond, pushing stones through soft mud without lifting them. Researchers reported the first direct observations of these moving rocks. Viewers can check the red arrow relative to the fixed blue ones.
+    
+    Photos: NPS and Norris et al., PLOS ONE (cropped and paired). doi.org/10.1371/journal.pone.0105948 · creativecommons.org/licenses/by/4.0/
+
+**Код версии для формы решения**
+
+    rocksfalls__cloud-dec05-verified-7994@5634f199dcfc1b1a97d93d1b809486ab5bea3e7c443ab78d26480f89273b24db.71497a005adc7084778ba8fe
+
 ### @scaryridesus · THE WOODEN COASTER THAT HAD ITS LOOP CUT OFF
 
 Исходный балл критика **7.9** · балл очереди **7.9** · ручная публикация
@@ -240,9 +252,45 @@
 
     spottedhollywood__cloud-dec05-verified-3963@20d660e0ba42c9ed8bf60f6c533c1778cb7aa04abdaccfd177a8df9630c94f03.6819c4fbf7e116db7da42754
 
+### @wrestlingmomentsus · Mark Henry defended the World Heavyweight Championship against Big Show.
+
+Исходный балл критика **7.5** · балл очереди **7.5** · API
+
+[Обложка](../cloud_state/posts/wrestlingmomentsus/cloud-dec05-verified-5424/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/wrestlingmomentsus/cloud-dec05-verified-5424/slides/01.jpg) · [2](../cloud_state/posts/wrestlingmomentsus/cloud-dec05-verified-5424/slides/02.jpg) · [3](../cloud_state/posts/wrestlingmomentsus/cloud-dec05-verified-5424/slides/03.jpg) · [4](../cloud_state/posts/wrestlingmomentsus/cloud-dec05-verified-5424/slides/04.jpg) · [5](../cloud_state/posts/wrestlingmomentsus/cloud-dec05-verified-5424/slides/05.jpg) · [6](../cloud_state/posts/wrestlingmomentsus/cloud-dec05-verified-5424/slides/06.jpg)
+
+**Подпись**
+
+    Mark Henry defended the World Heavyweight Championship against Big Show in a match that ended in a no contest due to a ring collapse. The subsequent WWE Championship match between John Cena and Alberto Del Rio proceeded in the damaged ring. Alberto Del Rio retained his title after interference from The Miz and R-Truth.
+
+**Код версии для формы решения**
+
+    wrestlingmomentsus__cloud-dec05-verified-5424@aa3395c22008c846e66de394a17557508f0ffa40aff5a7f89bd672ecfd831c0b.0138bbe3920bbedd1c264894
+
+## Одобрены
+
+### @dangerconstruction · 6 DEADLY FLAWS THAT DOOMED ST. FRANCIS DAM
+
+Исходный балл критика **8.0** · балл очереди **8.0** · API · 2026-12-07 01:05 МСК
+
+[Обложка](../cloud_state/posts/dangerconstruction/cloud-stock-cf617b6166a497e2a78c/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/dangerconstruction/cloud-stock-cf617b6166a497e2a78c/slides/01.jpg) · [2](../cloud_state/posts/dangerconstruction/cloud-stock-cf617b6166a497e2a78c/slides/02.jpg) · [3](../cloud_state/posts/dangerconstruction/cloud-stock-cf617b6166a497e2a78c/slides/03.jpg) · [4](../cloud_state/posts/dangerconstruction/cloud-stock-cf617b6166a497e2a78c/slides/04.jpg) · [5](../cloud_state/posts/dangerconstruction/cloud-stock-cf617b6166a497e2a78c/slides/05.jpg) · [6](../cloud_state/posts/dangerconstruction/cloud-stock-cf617b6166a497e2a78c/slides/06.jpg) · [7](../cloud_state/posts/dangerconstruction/cloud-stock-cf617b6166a497e2a78c/slides/07.jpg) · [8](../cloud_state/posts/dangerconstruction/cloud-stock-cf617b6166a497e2a78c/slides/08.jpg)
+
+**Подпись**
+
+    Heads up: ignoring geology on a massive build always ends in a body count.
+    
+    In March 1928, the St. Francis Dam collapsed just hours after inspection, obliterating towns in Santa Clara River Valley and killing over 400 people.
+    
+    Would you trust an engineer who built without steel?
+    
+    Follow → @dangerconstruction
+
+**Код версии для формы решения**
+
+    dangerconstruction__cloud-stock-cf617b6166a497e2a78c@b5ed46e8314f12c40bd188855667df9077e7ffbbec867634498d3bd1192cef95.100870f3c85aab6115ac0bae
+
 ### @wrestlingmomentsus · 6 REAL BACKSTAGE FIGHTS THAT WOULD NEVER FLY TODAY
 
-Исходный балл критика **8.0** · балл очереди **8.0** · API
+Исходный балл критика **8.0** · балл очереди **8.0** · API · 2026-12-06 21:05 МСК
 
 [Обложка](../cloud_state/posts/wrestlingmomentsus/cloud-stock-08d1ff32331b35649e6a/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/wrestlingmomentsus/cloud-stock-08d1ff32331b35649e6a/slides/01.jpg) · [2](../cloud_state/posts/wrestlingmomentsus/cloud-stock-08d1ff32331b35649e6a/slides/02.jpg) · [3](../cloud_state/posts/wrestlingmomentsus/cloud-stock-08d1ff32331b35649e6a/slides/03.jpg) · [4](../cloud_state/posts/wrestlingmomentsus/cloud-stock-08d1ff32331b35649e6a/slides/04.jpg) · [5](../cloud_state/posts/wrestlingmomentsus/cloud-stock-08d1ff32331b35649e6a/slides/05.jpg) · [6](../cloud_state/posts/wrestlingmomentsus/cloud-stock-08d1ff32331b35649e6a/slides/06.jpg) · [7](../cloud_state/posts/wrestlingmomentsus/cloud-stock-08d1ff32331b35649e6a/slides/07.jpg) · [8](../cloud_state/posts/wrestlingmomentsus/cloud-stock-08d1ff32331b35649e6a/slides/08.jpg)
 
@@ -260,8 +308,4 @@
 
     wrestlingmomentsus__cloud-stock-08d1ff32331b35649e6a@9544daef1e98172735a41fd04c87fe58e27c1bc4baf7d030631a5c245f95fcda.8dad25476b3775e60c0e41f5
 
-## Одобрены
-
-Пока пусто.
-
-<!-- posts-tree 1978c5b03a17f6e9595a1704d30ca3efa12b6941 -->
+<!-- posts-tree 0ed6a30c9bd95c9c2af61a6f6b7cf23ea6d74c98 -->
