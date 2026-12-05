@@ -1,9 +1,6 @@
 {
   "campaign": "ad-reels-20261205",
-  "lease": {
-    "worker": "3cec3e32050549318336ff3e2f55de9c",
-    "until": "2026-12-05T08:12:27.315523+02:00"
-  },
+  "lease": null,
   "jobs": {
     "americanfootballfights/590739": {
       "status": "confirmed",
@@ -1324,7 +1321,7 @@
       "message": 590758
     }
   },
-  "updated_cairo": "2026-12-05T08:03:47+02:00",
+  "updated_cairo": "2026-12-05T08:03:48+02:00",
   "identities": {
     "monstrousmovies": {
       "at": "2026-12-05T08:00:36+02:00",
