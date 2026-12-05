@@ -263,14 +263,15 @@
       "verified_cairo": "2026-12-05T02:47:10+02:00"
     },
     "cookskillchief/590741": {
-      "status": "processing",
+      "status": "publishing",
       "account": "cookskillchief",
       "message": 590741,
       "quota": 2,
       "container_id": "17920028787514493",
       "created_cairo": "2026-12-05T04:30:43+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-05T04:33:14+02:00"
     },
     "cookskillchief/590742": {
       "status": "pending",
@@ -703,14 +704,15 @@
       "verified_cairo": "2026-12-05T02:47:29+02:00"
     },
     "privatehoroscope/590741": {
-      "status": "processing",
+      "status": "publishing",
       "account": "privatehoroscope",
       "message": 590741,
       "quota": 3,
       "container_id": "18490096687114130",
       "created_cairo": "2026-12-05T04:30:46+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-05T04:33:14+02:00"
     },
     "privatehoroscope/590742": {
       "status": "pending",
@@ -846,14 +848,15 @@
       "verified_cairo": "2026-12-05T02:47:34+02:00"
     },
     "rocksfalls/590741": {
-      "status": "processing",
+      "status": "publishing",
       "account": "rocksfalls",
       "message": 590741,
       "quota": 3,
       "container_id": "17955056262344963",
       "created_cairo": "2026-12-05T04:30:47+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-05T04:33:14+02:00"
     },
     "rocksfalls/590742": {
       "status": "pending",
@@ -915,14 +918,15 @@
       "verified_cairo": "2026-12-05T02:47:33+02:00"
     },
     "womandrivings/590741": {
-      "status": "processing",
+      "status": "publishing",
       "account": "womandrivings",
       "message": 590741,
       "quota": 3,
       "container_id": "17957061798341771",
       "created_cairo": "2026-12-05T04:30:47+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-05T04:33:14+02:00"
     },
     "womandrivings/590742": {
       "status": "pending",
@@ -1024,7 +1028,7 @@
       "message": 590758
     }
   },
-  "updated_cairo": "2026-12-05T04:32:22+02:00",
+  "updated_cairo": "2026-12-05T04:33:14+02:00",
   "identities": {
     "monstrousmovies": {
       "at": "2026-12-05T04:30:36+02:00",
