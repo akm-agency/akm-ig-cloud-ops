@@ -234,13 +234,21 @@ def run():
     jobs=json.loads(gzip.decompress(catalog.read_bytes())) if catalog.is_file() else read(HERE/"jobs.json",[])
     for supplemental in sorted((HERE/"extra").glob("*.json")):
         jobs.extend(read(supplemental,[]))
+    if (HERE/'catalog_refill.py').is_file():
+        from catalog_refill import assignments
+        jobs.extend(assignments({j['account']:j['channel'] for j in jobs}))
+    if len({str(j['id']) for j in jobs})!=len(jobs):raise ValueError('Duplicate assigned release ID')
     STATE.mkdir(parents=True,exist_ok=True)
     ledger=read(STATE/"ledger.json",{})
     selected=os.getenv("DEC05_ACCOUNT","all")
     chosen_accounts={"basketballmomentsus","americanfootballfights"} if selected=="sports" else {selected}
     maximum=int(os.getenv("DEC05_LIMIT","3"))
     decisions=decisions_at_start();accounts={r['username'].lower():r for r in json.loads(os.getenv('META_ACCOUNTS_JSON','[]'))};feeds={}
-    order=lambda j:(0 if j.get('release_priority') else 1,len(ledger.get(str(j["id"]),[])))
+    def order(j):
+        prior=ledger.get(str(j['id']),[])
+        active=any(e['state']!='provider_unavailable' for e in prior)
+        admitted=any(record.get('account')==j['account'] and record['state']=='admitted' for rows in ledger.values() for record in rows)
+        return (active,not j.get('release_priority'),admitted,not 2200<=int(j['id'])<=2312,len(prior))
     for job in sorted(jobs,key=order):
         k=str(job["id"]); history=ledger.get(k,[])
         outcomes=[e for e in history if e["state"]!="provider_unavailable"]
