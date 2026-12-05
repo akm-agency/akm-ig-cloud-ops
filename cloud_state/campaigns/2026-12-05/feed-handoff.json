@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05T04:14:08.310838+00:00",
+  "as_of": "2026-12-05T04:15:56.533325+00:00",
   "operator": "Codex, current Dec 5 workspace",
   "scope": "Two strong editorial feed carousels per account on December 5. The eight advertising Reels are a separate campaign.",
   "accounts": [
@@ -288,9 +288,18 @@
       "slot": "2026-12-05 07:14",
       "cloud_version": "23945313421294583648063f4ea05a4f8626cf108b5faab78259d7dd98a154b8",
       "delivery": {
-        "status": "ready"
+        "status": "published",
+        "media_id": "18121017611001670",
+        "permalink": "https://www.instagram.com/p/DgjZeZEjocm/",
+        "published_at": "2026-12-05T04:15:27+0000"
       },
-      "folder": "cloud_state/posts/cookskillchief/cloud-dec05-verified-5414"
+      "folder": "cloud_state/posts/cookskillchief/cloud-dec05-verified-5414",
+      "graph_receipt": {
+        "media_id": "18121017611001670",
+        "permalink": "https://www.instagram.com/p/DgjZeZEjocm/",
+        "timestamp": "2026-12-05T04:15:27+0000",
+        "slides": 6
+      }
     }
   },
   "cloud_workflows": {
@@ -426,8 +435,8 @@
   "source_accounts_feed_snapshot": "All 14 owned feeds read for last 31 days; all 3 additional public profiles read through Business Discovery.",
   "notes": "Do not take all prior candidates marked ready at face value. Seven old display_name fields literally contain None; use verified live name or username on images.",
   "editorial_counts": {
-    "confirmed_publications": 14,
-    "confirmed_qualified": 13,
+    "confirmed_publications": 15,
+    "confirmed_qualified": 14,
     "published_with_material_error": 1
   },
   "post_publication_vetoes": {
