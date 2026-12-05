@@ -8,6 +8,26 @@
 
 ## Ожидают решения
 
+### @basketballmomentsus · 6 NBA SNEAKERS BANNED BY THE LEAGUE
+
+Исходный балл критика **8.4** · балл очереди **8.4** · API
+
+[Обложка](../cloud_state/posts/basketballmomentsus/cloud-stock-b46621b17f374993f115/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/basketballmomentsus/cloud-stock-b46621b17f374993f115/slides/01.jpg) · [2](../cloud_state/posts/basketballmomentsus/cloud-stock-b46621b17f374993f115/slides/02.jpg) · [3](../cloud_state/posts/basketballmomentsus/cloud-stock-b46621b17f374993f115/slides/03.jpg) · [4](../cloud_state/posts/basketballmomentsus/cloud-stock-b46621b17f374993f115/slides/04.jpg) · [5](../cloud_state/posts/basketballmomentsus/cloud-stock-b46621b17f374993f115/slides/05.jpg) · [6](../cloud_state/posts/basketballmomentsus/cloud-stock-b46621b17f374993f115/slides/06.jpg) · [7](../cloud_state/posts/basketballmomentsus/cloud-stock-b46621b17f374993f115/slides/07.jpg) · [8](../cloud_state/posts/basketballmomentsus/cloud-stock-b46621b17f374993f115/slides/08.jpg)
+
+**Подпись**
+
+    Some shoes became legends precisely because the league tried to erase them from the hardwood.
+    
+    When the front office threatened fines, players doubled down and made the silhouettes cultural icons forever.
+    
+    Which of these banned pairs would you still rock on the court today?
+    
+    Follow → @basketballmomentsus
+
+**Код версии для формы решения**
+
+    basketballmomentsus__cloud-stock-b46621b17f374993f115@eb2a2248bd8be593cd27ebd264fc7479c0364edf2c17b1187f02aeb4246afdfe.50768a30f36a9bae11ccc1f5
+
 ### @chiefchefskills · SOME EVERYDAY BREAKFASTS SPIKE BLOOD SUGAR QUICKLY.
 
 Исходный балл критика **8.8** · балл очереди **8.8** · ручная публикация
@@ -28,6 +48,86 @@
 
     chiefchefskills__cloud-stock-eced56f0e8153dac9c6c@928263ae1c2347bca6c0411f7f099148051c7fa4514536c86ad2c7b2d3f00c04.12b23c19caf8993b4d21714e
 
+### @chiefchefskills · 6 DIET SODAS PULLED FOR SECRET REASONS
+
+Исходный балл критика **7.4** · балл очереди **7.4** · ручная публикация
+
+[Обложка](../cloud_state/posts/chiefchefskills/cloud-stock-1d1d1a97544132cbdb7f/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/chiefchefskills/cloud-stock-1d1d1a97544132cbdb7f/slides/01.jpg) · [2](../cloud_state/posts/chiefchefskills/cloud-stock-1d1d1a97544132cbdb7f/slides/02.jpg) · [3](../cloud_state/posts/chiefchefskills/cloud-stock-1d1d1a97544132cbdb7f/slides/03.jpg) · [4](../cloud_state/posts/chiefchefskills/cloud-stock-1d1d1a97544132cbdb7f/slides/04.jpg) · [5](../cloud_state/posts/chiefchefskills/cloud-stock-1d1d1a97544132cbdb7f/slides/05.jpg) · [6](../cloud_state/posts/chiefchefskills/cloud-stock-1d1d1a97544132cbdb7f/slides/06.jpg) · [7](../cloud_state/posts/chiefchefskills/cloud-stock-1d1d1a97544132cbdb7f/slides/07.jpg) · [8](../cloud_state/posts/chiefchefskills/cloud-stock-1d1d1a97544132cbdb7f/slides/08.jpg)
+
+**Подпись**
+
+    Ever wonder why certain iconic diet drinks completely disappeared from grocery store aisles overnight?
+    
+    Behind every discontinued can lies a strict regulatory crackdown, a failed safety study, or an overwhelming public health warning that forced manufacturers to pull the plug.
+    
+    Which of these vanished drinks do you actually remember tasting?
+    
+    Follow → @chiefchefskills
+
+**Код версии для формы решения**
+
+    chiefchefskills__cloud-stock-1d1d1a97544132cbdb7f@8fdbecaa948f253a6609b383cf38f32857de85c323f3284f16f171162a6d4f33.c1847c72693e442038e4f874
+
+### @coverededit · 6 ORDINARY ITEMS BANNED IN ENTIRE COUNTRIES
+
+Исходный балл критика **8.7** · балл очереди **8.7** · API
+
+[Обложка](../cloud_state/posts/coverededit/cloud-stock-ebd8bc421ea106b0c7ff/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/coverededit/cloud-stock-ebd8bc421ea106b0c7ff/slides/01.jpg) · [2](../cloud_state/posts/coverededit/cloud-stock-ebd8bc421ea106b0c7ff/slides/02.jpg) · [3](../cloud_state/posts/coverededit/cloud-stock-ebd8bc421ea106b0c7ff/slides/03.jpg) · [4](../cloud_state/posts/coverededit/cloud-stock-ebd8bc421ea106b0c7ff/slides/04.jpg) · [5](../cloud_state/posts/coverededit/cloud-stock-ebd8bc421ea106b0c7ff/slides/05.jpg) · [6](../cloud_state/posts/coverededit/cloud-stock-ebd8bc421ea106b0c7ff/slides/06.jpg) · [7](../cloud_state/posts/coverededit/cloud-stock-ebd8bc421ea106b0c7ff/slides/07.jpg) · [8](../cloud_state/posts/coverededit/cloud-stock-ebd8bc421ea106b0c7ff/slides/08.jpg)
+
+**Подпись**
+
+    Packing your usual travel bag can land you in serious trouble if you cross the wrong border.
+    
+    From outlawed gum in Singapore to strict clothing rules in Malaysia, governments have banned surprisingly ordinary items.
+    
+    Which of these banned items would ruin your vacation fastest?
+    
+    Follow → @coverededit
+
+**Код версии для формы решения**
+
+    coverededit__cloud-stock-ebd8bc421ea106b0c7ff@84f506f7eca97c36f1c5bd45f5d1c7951d83517474e32f6969fbb1254b2fa13a.709d5a4985552dad1c8de7f6
+
+### @dangerconstruction · 6 DEADLY TUNNEL DISASTERS OSHA WOULD BAN TODAY
+
+Исходный балл критика **8.4** · балл очереди **8.4** · API
+
+[Обложка](../cloud_state/posts/dangerconstruction/cloud-stock-d70b5e76b6b624872fe6/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/dangerconstruction/cloud-stock-d70b5e76b6b624872fe6/slides/01.jpg) · [2](../cloud_state/posts/dangerconstruction/cloud-stock-d70b5e76b6b624872fe6/slides/02.jpg) · [3](../cloud_state/posts/dangerconstruction/cloud-stock-d70b5e76b6b624872fe6/slides/03.jpg) · [4](../cloud_state/posts/dangerconstruction/cloud-stock-d70b5e76b6b624872fe6/slides/04.jpg) · [5](../cloud_state/posts/dangerconstruction/cloud-stock-d70b5e76b6b624872fe6/slides/05.jpg) · [6](../cloud_state/posts/dangerconstruction/cloud-stock-d70b5e76b6b624872fe6/slides/06.jpg) · [7](../cloud_state/posts/dangerconstruction/cloud-stock-d70b5e76b6b624872fe6/slides/07.jpg) · [8](../cloud_state/posts/dangerconstruction/cloud-stock-d70b5e76b6b624872fe6/slides/08.jpg)
+
+**Подпись**
+
+    Underground construction used to be a graveyard shift where safety protocols were completely ignored.
+    
+    From compressed air blowouts to fatal cave-ins, early civil engineers treated human labor as endlessly replaceable disposable parts.
+    
+    Would you step foot inside a shift knowing the shoring was never inspected?
+    
+    Follow → @dangerconstruction
+
+**Код версии для формы решения**
+
+    dangerconstruction__cloud-stock-d70b5e76b6b624872fe6@b93abaf9af196c3a3bc3596f53d7599e2a99fb80bb3d89b751cdc2786fe214c0.404bbc8ecfc462a3fcf0f842
+
+### @dangerconstruction · 6 RIG DISASTERS THAT WOULD NEVER FLY TODAY
+
+Исходный балл критика **9.0** · балл очереди **9.0** · API
+
+[Обложка](../cloud_state/posts/dangerconstruction/cloud-stock-7513e9e4fc518e6162bf/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/dangerconstruction/cloud-stock-7513e9e4fc518e6162bf/slides/01.jpg) · [2](../cloud_state/posts/dangerconstruction/cloud-stock-7513e9e4fc518e6162bf/slides/02.jpg) · [3](../cloud_state/posts/dangerconstruction/cloud-stock-7513e9e4fc518e6162bf/slides/03.jpg) · [4](../cloud_state/posts/dangerconstruction/cloud-stock-7513e9e4fc518e6162bf/slides/04.jpg) · [5](../cloud_state/posts/dangerconstruction/cloud-stock-7513e9e4fc518e6162bf/slides/05.jpg) · [6](../cloud_state/posts/dangerconstruction/cloud-stock-7513e9e4fc518e6162bf/slides/06.jpg) · [7](../cloud_state/posts/dangerconstruction/cloud-stock-7513e9e4fc518e6162bf/slides/07.jpg) · [8](../cloud_state/posts/dangerconstruction/cloud-stock-7513e9e4fc518e6162bf/slides/08.jpg)
+
+**Подпись**
+
+    Offshore engineering relies on brutal math, but history shows what happens when safety margins fail under extreme pressure.
+    
+    From North Sea gales to sudden ballast failures, these massive structures tested the limits of human design and left lasting marks on maritime safety laws.
+    
+    Would you step foot on an isolated rig miles offshore knowing what can go wrong?
+    
+    Follow → @dangerconstruction
+
+**Код версии для формы решения**
+
+    dangerconstruction__cloud-stock-7513e9e4fc518e6162bf@84d9b33fb174f1ac6c6288337308296213629b5ee43be0dab19df0f87a8526b4.17a950b2d93325b176b49ec9
+
 ### @dangerworksplanet · 6 CULT HORROR SETS THAT WERE ACTUALLY CURSED
 
 Исходный балл критика **8.0** · балл очереди **8.0** · ручная публикация
@@ -47,6 +147,46 @@
 **Код версии для формы решения**
 
     dangerworksplanet__cloud-stock-58872bf77005acb3397a@47d30731e0ef782c4f7a02cbff7e667df3111fd93ab0e361a5f814c94f549931.1362d6dec653ead328ca3eb8
+
+### @dangerworksplanet · 6 CULT HORROR MOVIES WITH REAL ACCIDENTS
+
+Исходный балл критика **7.8** · балл очереди **7.8** · ручная публикация
+
+[Обложка](../cloud_state/posts/dangerworksplanet/cloud-stock-466bf8b631832ca861c8/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/dangerworksplanet/cloud-stock-466bf8b631832ca861c8/slides/01.jpg) · [2](../cloud_state/posts/dangerworksplanet/cloud-stock-466bf8b631832ca861c8/slides/02.jpg) · [3](../cloud_state/posts/dangerworksplanet/cloud-stock-466bf8b631832ca861c8/slides/03.jpg) · [4](../cloud_state/posts/dangerworksplanet/cloud-stock-466bf8b631832ca861c8/slides/04.jpg) · [5](../cloud_state/posts/dangerworksplanet/cloud-stock-466bf8b631832ca861c8/slides/05.jpg) · [6](../cloud_state/posts/dangerworksplanet/cloud-stock-466bf8b631832ca861c8/slides/06.jpg) · [7](../cloud_state/posts/dangerworksplanet/cloud-stock-466bf8b631832ca861c8/slides/07.jpg) · [8](../cloud_state/posts/dangerworksplanet/cloud-stock-466bf8b631832ca861c8/slides/08.jpg)
+
+**Подпись**
+
+    Classic horror films often relied on extreme practical effects, but the physical toll behind the camera rarely made the final cut.
+    
+    From unexpected medical crises to dangerous stunt coordination, these six productions pushed actors and crew past safe limits.
+    
+    Which of these behind-the-scenes incidents surprises you the most?
+    
+    Follow → @dangerworksplanet
+
+**Код версии для формы решения**
+
+    dangerworksplanet__cloud-stock-466bf8b631832ca861c8@bfc611130a75f0c405e4ff5c2c6843111f3f98c6e1e8358979e74d4bfbe93a89.8fedec977df8c896bd50fdc0
+
+### @fempulseofficial · 6 HOSPITAL RULES THAT WOULD NEVER FLY TODAY
+
+Исходный балл критика **9.1** · балл очереди **9.1** · ручная публикация
+
+[Обложка](../cloud_state/posts/fempulseofficial/cloud-stock-fbbc5c969c4fd244e835/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/fempulseofficial/cloud-stock-fbbc5c969c4fd244e835/slides/01.jpg) · [2](../cloud_state/posts/fempulseofficial/cloud-stock-fbbc5c969c4fd244e835/slides/02.jpg) · [3](../cloud_state/posts/fempulseofficial/cloud-stock-fbbc5c969c4fd244e835/slides/03.jpg) · [4](../cloud_state/posts/fempulseofficial/cloud-stock-fbbc5c969c4fd244e835/slides/04.jpg) · [5](../cloud_state/posts/fempulseofficial/cloud-stock-fbbc5c969c4fd244e835/slides/05.jpg) · [6](../cloud_state/posts/fempulseofficial/cloud-stock-fbbc5c969c4fd244e835/slides/06.jpg) · [7](../cloud_state/posts/fempulseofficial/cloud-stock-fbbc5c969c4fd244e835/slides/07.jpg) · [8](../cloud_state/posts/fempulseofficial/cloud-stock-fbbc5c969c4fd244e835/slides/08.jpg)
+
+**Подпись**
+
+    My grandmother still refuses to talk about what maternity wards looked like in 1965.
+    
+    For decades, hospital protocols treated women as passive patients rather than participants in their own birth experiences. Restraints, chemical amnesia, and zero fluid policies weren't mistakes—they were standard textbook rules enforced across every major American hospital.
+    
+    Which of these outdated practices shocked you the most?
+    
+    Follow → @fempulseofficial
+
+**Код версии для формы решения**
+
+    fempulseofficial__cloud-stock-fbbc5c969c4fd244e835@a990c615c30d72507e2847075cb2be4582c5726aeb04b5bad6b679a87a731622.ee1bb33760acf209f85a5aea
 
 ### @firstandlastdrink · CAFFEINATED ALCOHOL HIT HARDER THAN EXPECTED
 
@@ -121,6 +261,66 @@
 **Код версии для формы решения**
 
     insectpanic__cloud-dec05-verified-2962@f849f4d0f9b4453f9de36672367490dbe9ff94f6848cc9348202ac03aab2e5b9.474a989ad531efacc8cebccb
+
+### @insectpanic · 6 HIDDEN BEDROOM PESTS FOUND IN OLD MATTRESSES
+
+Исходный балл критика **9.1** · балл очереди **9.1** · ручная публикация
+
+[Обложка](../cloud_state/posts/insectpanic/cloud-stock-1bf6d41be827f1b41ad1/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/insectpanic/cloud-stock-1bf6d41be827f1b41ad1/slides/01.jpg) · [2](../cloud_state/posts/insectpanic/cloud-stock-1bf6d41be827f1b41ad1/slides/02.jpg) · [3](../cloud_state/posts/insectpanic/cloud-stock-1bf6d41be827f1b41ad1/slides/03.jpg) · [4](../cloud_state/posts/insectpanic/cloud-stock-1bf6d41be827f1b41ad1/slides/04.jpg) · [5](../cloud_state/posts/insectpanic/cloud-stock-1bf6d41be827f1b41ad1/slides/05.jpg) · [6](../cloud_state/posts/insectpanic/cloud-stock-1bf6d41be827f1b41ad1/slides/06.jpg) · [7](../cloud_state/posts/insectpanic/cloud-stock-1bf6d41be827f1b41ad1/slides/07.jpg) · [8](../cloud_state/posts/insectpanic/cloud-stock-1bf6d41be827f1b41ad1/slides/08.jpg)
+
+**Подпись**
+
+    Your bed is not as empty as you think at night.
+    
+    From resilient bloodsuckers surviving in historic archives to microscopic arachnids feeding on skin flakes, our sleeping quarters host an entire hidden ecosystem.
+    
+    Which of these uninvited guests worries you the most?
+    
+    Follow → @insectpanic
+
+**Код версии для формы решения**
+
+    insectpanic__cloud-stock-1bf6d41be827f1b41ad1@ea1cc50bcb51d1e9ebfe31845a0d3412830dfbd66bb12b0d4aee5cf1368198fd.b09d678bd9cb5bed6cea0024
+
+### @mensbeingshappy · 6 MOVIE PROPS THAT WERE ACTUALLY REAL
+
+Исходный балл критика **8.6** · балл очереди **8.6** · ручная публикация
+
+[Обложка](../cloud_state/posts/mensbeingshappy/cloud-stock-fff09172a1b0df0c7ebb/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/mensbeingshappy/cloud-stock-fff09172a1b0df0c7ebb/slides/01.jpg) · [2](../cloud_state/posts/mensbeingshappy/cloud-stock-fff09172a1b0df0c7ebb/slides/02.jpg) · [3](../cloud_state/posts/mensbeingshappy/cloud-stock-fff09172a1b0df0c7ebb/slides/03.jpg) · [4](../cloud_state/posts/mensbeingshappy/cloud-stock-fff09172a1b0df0c7ebb/slides/04.jpg) · [5](../cloud_state/posts/mensbeingshappy/cloud-stock-fff09172a1b0df0c7ebb/slides/05.jpg) · [6](../cloud_state/posts/mensbeingshappy/cloud-stock-fff09172a1b0df0c7ebb/slides/06.jpg) · [7](../cloud_state/posts/mensbeingshappy/cloud-stock-fff09172a1b0df0c7ebb/slides/07.jpg) · [8](../cloud_state/posts/mensbeingshappy/cloud-stock-fff09172a1b0df0c7ebb/slides/08.jpg)
+
+**Подпись**
+
+    When a movie feels a little too real, there is usually a very dangerous reason behind it.
+    
+    Directors in the 20th century routinely skipped lightweight plastic props in favor of genuine historical artifacts, live animals, and actual heavy steel because CGI did not exist yet.
+    
+    Which of these movie secrets surprised you the most?
+    
+    Follow → @mensbeingshappy
+
+**Код версии для формы решения**
+
+    mensbeingshappy__cloud-stock-fff09172a1b0df0c7ebb@46c9b7ac072fd6607a62958a5621ee8688db288229d8bcd28294e02e85ba403c.1b5669c0f1191bb08e283ca3
+
+### @monstrousmovies · 6 MOVIE STUNTS THAT WOULD NEVER FLY TODAY
+
+Исходный балл критика **8.0** · балл очереди **8.0** · API
+
+[Обложка](../cloud_state/posts/monstrousmovies/cloud-stock-d3d6c73a217a00b40843/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/monstrousmovies/cloud-stock-d3d6c73a217a00b40843/slides/01.jpg) · [2](../cloud_state/posts/monstrousmovies/cloud-stock-d3d6c73a217a00b40843/slides/02.jpg) · [3](../cloud_state/posts/monstrousmovies/cloud-stock-d3d6c73a217a00b40843/slides/03.jpg) · [4](../cloud_state/posts/monstrousmovies/cloud-stock-d3d6c73a217a00b40843/slides/04.jpg) · [5](../cloud_state/posts/monstrousmovies/cloud-stock-d3d6c73a217a00b40843/slides/05.jpg) · [6](../cloud_state/posts/monstrousmovies/cloud-stock-d3d6c73a217a00b40843/slides/06.jpg) · [7](../cloud_state/posts/monstrousmovies/cloud-stock-d3d6c73a217a00b40843/slides/07.jpg) · [8](../cloud_state/posts/monstrousmovies/cloud-stock-d3d6c73a217a00b40843/slides/08.jpg)
+
+**Подпись**
+
+    Hollywood history is built on invisible hazards that modern union rules and strict safety protocols would instantly shut down today.
+    
+    From unannounced live ammunition to filming directly downwind of atomic test fallout, classic sets operated with absolute disregard for human safety.
+    
+    Which of these historical movie set disasters shocks you the most?
+    
+    Follow → @monstrousmovies
+
+**Код версии для формы решения**
+
+    monstrousmovies__cloud-stock-d3d6c73a217a00b40843@421ec00aa0fa061228c7f98f1180ecdbb2f8bc2961b5c0680640417799af7874.45867e3546f5c30042c0759f
 
 ### @nightcreepyvideo · 6 UNEXPLAINED DETAILS FROM THE DYATLOV PASS FILE
 
@@ -210,6 +410,26 @@
 
     scaryridesus__cloud-stock-7805685c39f2a4c4b722@15da51756e945b27702fd3b14bc9be8b4d4a3cbd986417b99cd956fd58a0e122.94453339afa5eb014b7c6ad8
 
+### @scaryshowcases · 6 HORROR SET ACCIDENTS KEPT SECRET
+
+Исходный балл критика **8.0** · балл очереди **8.0** · ручная публикация
+
+[Обложка](../cloud_state/posts/scaryshowcases/cloud-stock-4b46fc56aabc9ce70a23/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/scaryshowcases/cloud-stock-4b46fc56aabc9ce70a23/slides/01.jpg) · [2](../cloud_state/posts/scaryshowcases/cloud-stock-4b46fc56aabc9ce70a23/slides/02.jpg) · [3](../cloud_state/posts/scaryshowcases/cloud-stock-4b46fc56aabc9ce70a23/slides/03.jpg) · [4](../cloud_state/posts/scaryshowcases/cloud-stock-4b46fc56aabc9ce70a23/slides/04.jpg) · [5](../cloud_state/posts/scaryshowcases/cloud-stock-4b46fc56aabc9ce70a23/slides/05.jpg) · [6](../cloud_state/posts/scaryshowcases/cloud-stock-4b46fc56aabc9ce70a23/slides/06.jpg) · [7](../cloud_state/posts/scaryshowcases/cloud-stock-4b46fc56aabc9ce70a23/slides/07.jpg) · [8](../cloud_state/posts/scaryshowcases/cloud-stock-4b46fc56aabc9ce70a23/slides/08.jpg)
+
+**Подпись**
+
+    Some films carried a heavy toll long before cameras stopped rolling.
+    
+    Directors chased realism at any cost, leaving behind injuries and tragedies that studio executives scrambled to cover up before the premieres.
+    
+    Which of these behind-the-scenes disasters changes how you watch the film?
+    
+    Follow → @scaryshowcases
+
+**Код версии для формы решения**
+
+    scaryshowcases__cloud-stock-4b46fc56aabc9ce70a23@95394cd9dd0e35ae0d4371e060e00dab6fa8c86cd6b6eeac4b3c6d7473b7ca09.0754ccb1e7de10111956b0cb
+
 ### @spottedhollywood · The future of Los Angeles was built by hand in New Zealand.
 
 Исходный балл критика **8.4** · балл очереди **8.4** · ручная публикация
@@ -251,20 +471,6 @@
 **Код версии для формы решения**
 
     spottedhollywood__cloud-dec05-verified-3963@20d660e0ba42c9ed8bf60f6c533c1778cb7aa04abdaccfd177a8df9630c94f03.6819c4fbf7e116db7da42754
-
-### @wrestlingmomentsus · Mark Henry defended the World Heavyweight Championship against Big Show.
-
-Исходный балл критика **7.5** · балл очереди **7.5** · API
-
-[Обложка](../cloud_state/posts/wrestlingmomentsus/cloud-dec05-verified-5424/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/wrestlingmomentsus/cloud-dec05-verified-5424/slides/01.jpg) · [2](../cloud_state/posts/wrestlingmomentsus/cloud-dec05-verified-5424/slides/02.jpg) · [3](../cloud_state/posts/wrestlingmomentsus/cloud-dec05-verified-5424/slides/03.jpg) · [4](../cloud_state/posts/wrestlingmomentsus/cloud-dec05-verified-5424/slides/04.jpg) · [5](../cloud_state/posts/wrestlingmomentsus/cloud-dec05-verified-5424/slides/05.jpg) · [6](../cloud_state/posts/wrestlingmomentsus/cloud-dec05-verified-5424/slides/06.jpg)
-
-**Подпись**
-
-    Mark Henry defended the World Heavyweight Championship against Big Show in a match that ended in a no contest due to a ring collapse. The subsequent WWE Championship match between John Cena and Alberto Del Rio proceeded in the damaged ring. Alberto Del Rio retained his title after interference from The Miz and R-Truth.
-
-**Код версии для формы решения**
-
-    wrestlingmomentsus__cloud-dec05-verified-5424@aa3395c22008c846e66de394a17557508f0ffa40aff5a7f89bd672ecfd831c0b.0138bbe3920bbedd1c264894
 
 ## Одобрены
 
@@ -308,4 +514,4 @@
 
     wrestlingmomentsus__cloud-stock-08d1ff32331b35649e6a@9544daef1e98172735a41fd04c87fe58e27c1bc4baf7d030631a5c245f95fcda.8dad25476b3775e60c0e41f5
 
-<!-- posts-tree 0ed6a30c9bd95c9c2af61a6f6b7cf23ea6d74c98 -->
+<!-- posts-tree 3804b17df04b3c429db93615157a3efc02cee7ef -->
