@@ -1,268 +1,333 @@
 {
- "as_of": "2026-12-05T01:22:51.419739+00:00",
- "operator": "Codex, current Dec 5 workspace",
- "scope": "Two strong editorial feed carousels per account on December 5. The eight advertising Reels are a separate campaign.",
- "accounts": [
-  "americanfootballfights",
-  "anesthesiareactiontopeople",
-  "basketballmomentsus",
-  "boysmomentsus",
-  "cookskillchief",
-  "coverededit",
-  "dangerconstruction",
-  "djtransitionsworlds",
-  "foodservicecrash",
-  "insectpanic",
-  "monstrousmovies",
-  "privatehoroscope",
-  "rockclimbermoments",
-  "rocksfalls",
-  "spottedhollywood",
-  "womandrivings",
-  "wrestlingmomentsus"
- ],
- "owned_accounts": [
-  "americanfootballfights",
-  "anesthesiareactiontopeople",
-  "basketballmomentsus",
-  "cookskillchief",
-  "coverededit",
-  "dangerconstruction",
-  "djtransitionsworlds",
-  "foodservicecrash",
-  "monstrousmovies",
-  "privatehoroscope",
-  "rockclimbermoments",
-  "rocksfalls",
-  "womandrivings",
-  "wrestlingmomentsus"
- ],
- "no_publishing_assignment": [
-  "boysmomentsus",
-  "insectpanic",
-  "spottedhollywood"
- ],
- "content_rules": "Owner explicitly approved publishing strong reviewed versions today. No new logins. Inspect literal on-image headline, principal numbers, causality and image identity against archival sources. Require total score, follow and spread each >=7, unique supporting photos, review on the final actual JPEGs. Search 30 days in the same IG account and both review inboxes. Do not publish reviewed-but-stale, rejected, previously published or duplicate home/cloud copies. A draft/approval is not a published receipt. Use an already writable account integration and no human-approved credential changes.",
- "versions": {
-  "basketballmomentsus__cloud-dec05-verified-1953": {
-   "slot": "2026-12-05 03:24",
-   "cloud_version": "87da2364cac0988d31df2c4c9f53e3b6734a6db07d9dc30776e3283b12e86f83",
-   "delivery": {
-    "status": "published",
-    "media_id": "17922594060537107",
-    "permalink": "https://www.instagram.com/p/Dgi_Hu1lvG_/",
-    "published_at": "2026-12-05T00:25:13+0000"
-   },
-   "folder": "cloud_state/posts/basketballmomentsus/cloud-dec05-verified-1953"
+  "as_of": "2026-12-05T01:29:37.846134+00:00",
+  "operator": "Codex, current Dec 5 workspace",
+  "scope": "Two strong editorial feed carousels per account on December 5. The eight advertising Reels are a separate campaign.",
+  "accounts": [
+    "americanfootballfights",
+    "anesthesiareactiontopeople",
+    "basketballmomentsus",
+    "boysmomentsus",
+    "cookskillchief",
+    "coverededit",
+    "dangerconstruction",
+    "djtransitionsworlds",
+    "foodservicecrash",
+    "insectpanic",
+    "monstrousmovies",
+    "privatehoroscope",
+    "rockclimbermoments",
+    "rocksfalls",
+    "spottedhollywood",
+    "womandrivings",
+    "wrestlingmomentsus"
+  ],
+  "owned_accounts": [
+    "americanfootballfights",
+    "anesthesiareactiontopeople",
+    "basketballmomentsus",
+    "cookskillchief",
+    "coverededit",
+    "dangerconstruction",
+    "djtransitionsworlds",
+    "foodservicecrash",
+    "monstrousmovies",
+    "privatehoroscope",
+    "rockclimbermoments",
+    "rocksfalls",
+    "womandrivings",
+    "wrestlingmomentsus"
+  ],
+  "no_publishing_assignment": [
+    "boysmomentsus",
+    "insectpanic",
+    "spottedhollywood"
+  ],
+  "content_rules": "Owner explicitly approved publishing strong reviewed versions today. No new logins. Inspect literal on-image headline, principal numbers, causality and image identity against archival sources. Require total score, follow and spread each >=7, unique supporting photos, review on the final actual JPEGs. Search 30 days in the same IG account and both review inboxes. Do not publish reviewed-but-stale, rejected, previously published or duplicate home/cloud copies. A draft/approval is not a published receipt. Use an already writable account integration and no human-approved credential changes.",
+  "versions": {
+    "basketballmomentsus__cloud-dec05-verified-1953": {
+      "slot": "2026-12-05 03:24",
+      "cloud_version": "87da2364cac0988d31df2c4c9f53e3b6734a6db07d9dc30776e3283b12e86f83",
+      "delivery": {
+        "status": "published",
+        "media_id": "17922594060537107",
+        "permalink": "https://www.instagram.com/p/Dgi_Hu1lvG_/",
+        "published_at": "2026-12-05T00:25:13+0000"
+      },
+      "folder": "cloud_state/posts/basketballmomentsus/cloud-dec05-verified-1953",
+      "graph_receipt": {
+        "media_id": "17922594060537107",
+        "permalink": "https://www.instagram.com/p/Dgi_Hu1lvG_/",
+        "timestamp": "2026-12-05T00:25:13+0000",
+        "slides": 6
+      }
+    },
+    "coverededit__cloud-stock-fbb9dfef5bf4340b17ef": {
+      "slot": "2026-12-05 03:05",
+      "cloud_version": "02bc63b00656a69de2f7f0de3581d01c1364b1bbd40c092d1f6358452f9ef6a5",
+      "delivery": {
+        "status": "published",
+        "media_id": "18113821078934717",
+        "permalink": "https://www.instagram.com/p/Dgi9ACxiWPN/",
+        "published_at": "2026-12-05T00:06:41+0000"
+      },
+      "folder": "cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef",
+      "graph_receipt": {
+        "media_id": "18113821078934717",
+        "permalink": "https://www.instagram.com/p/Dgi9ACxiWPN/",
+        "timestamp": "2026-12-05T00:06:41+0000",
+        "slides": 9
+      }
+    },
+    "dangerconstruction__cloud-dec05-st-francis-section-v2": {
+      "slot": "2026-12-05 02:55",
+      "cloud_version": "c1ac0d7d28be1893760b3d94fd3e6add5c5b3444118cff338511241e3aed9aca",
+      "delivery": {
+        "status": "published",
+        "media_id": "18041474630658804",
+        "permalink": "https://www.instagram.com/p/Dgi71UbDFLT/",
+        "published_at": "2026-12-04T23:56:26+0000"
+      },
+      "folder": "cloud_state/posts/dangerconstruction/cloud-dec05-st-francis-section-v2",
+      "graph_receipt": {
+        "media_id": "18041474630658804",
+        "permalink": "https://www.instagram.com/p/Dgi71UbDFLT/",
+        "timestamp": "2026-12-04T23:56:26+0000",
+        "slides": 7
+      }
+    },
+    "privatehoroscope__cloud-stock-d16723ad8f14f3a7bc76": {
+      "slot": "2026-12-05 03:05",
+      "cloud_version": "2d7a6df798da61198f1af7cddc8cfdfd62f61cebb07374e090cac4af8737bd88",
+      "delivery": {
+        "status": "published",
+        "media_id": "17982550251149446",
+        "permalink": "https://www.instagram.com/p/Dgi-syhjbAp/",
+        "published_at": "2026-12-05T00:21:28+0000"
+      },
+      "folder": "cloud_state/posts/privatehoroscope/cloud-stock-d16723ad8f14f3a7bc76",
+      "graph_receipt": {
+        "media_id": "17982550251149446",
+        "permalink": "https://www.instagram.com/p/Dgi-syhjbAp/",
+        "timestamp": "2026-12-05T00:21:28+0000",
+        "slides": 8
+      }
+    },
+    "rocksfalls__cloud-dec05-verified-1914": {
+      "slot": "2026-12-05 03:35",
+      "cloud_version": "30dc7fca480534dba235f39dce1e76fe4fcfecfecb9a02b91b125e649aeb8eab",
+      "delivery": {
+        "status": "published",
+        "media_id": "18142646068654934",
+        "permalink": "https://www.instagram.com/p/DgjAbTmD8hP/",
+        "published_at": "2026-12-05T00:36:37+0000"
+      },
+      "folder": "cloud_state/posts/rocksfalls/cloud-dec05-verified-1914",
+      "graph_receipt": {
+        "media_id": "18142646068654934",
+        "permalink": "https://www.instagram.com/p/DgjAbTmD8hP/",
+        "timestamp": "2026-12-05T00:36:37+0000",
+        "slides": 6
+      }
+    },
+    "wrestlingmomentsus__cloud-dec05-verified-5401": {
+      "slot": "2026-12-05 04:00",
+      "cloud_version": "e8c95d1fca3211196219f907899486e556ae253b76a4dba7d8ef282d417a3b0a",
+      "delivery": {
+        "status": "published",
+        "media_id": "18000297219065290",
+        "permalink": "https://www.instagram.com/p/DgjDSPhmqKE/",
+        "published_at": "2026-12-05T01:01:40+0000"
+      },
+      "folder": "cloud_state/posts/wrestlingmomentsus/cloud-dec05-verified-5401",
+      "graph_receipt": {
+        "media_id": "18000297219065290",
+        "permalink": "https://www.instagram.com/p/DgjDSPhmqKE/",
+        "timestamp": "2026-12-05T01:01:40+0000",
+        "slides": 7
+      }
+    },
+    "rockclimbermoments__cloud-dec05-verified-4965": {
+      "slot": "2026-12-05 04:03",
+      "cloud_version": "cead72009355bd6bbf47c1087e15cf61a0d59361c7bb6d4e059998be603d541a",
+      "delivery": {
+        "status": "published",
+        "media_id": "18139387237787993",
+        "permalink": "https://www.instagram.com/p/DgjDmxMGvoH/",
+        "published_at": "2026-12-05T01:04:26+0000"
+      },
+      "folder": "cloud_state/posts/rockclimbermoments/cloud-dec05-verified-4965",
+      "graph_receipt": {
+        "media_id": "18139387237787993",
+        "permalink": "https://www.instagram.com/p/DgjDmxMGvoH/",
+        "timestamp": "2026-12-05T01:04:26+0000",
+        "slides": 6
+      }
+    },
+    "monstrousmovies__cloud-dec05-verified-5404": {
+      "slot": "2026-12-05 04:19",
+      "cloud_version": "13be969350c077bb33934d5f2713e0df19c2bbf1d0b9feaeb6e2bf8608e6bd89",
+      "delivery": {
+        "status": "published",
+        "media_id": "18273600844307335",
+        "permalink": "https://www.instagram.com/p/DgjFiCIGitg/",
+        "published_at": "2026-12-05T01:21:20+0000"
+      },
+      "folder": "cloud_state/posts/monstrousmovies/cloud-dec05-verified-5404",
+      "graph_receipt": {
+        "media_id": "18273600844307335",
+        "permalink": "https://www.instagram.com/p/DgjFiCIGitg/",
+        "timestamp": "2026-12-05T01:21:20+0000",
+        "slides": 7
+      }
+    },
+    "womandrivings__cloud-dec05-verified-5403": {
+      "slot": "2026-12-05 04:27",
+      "cloud_version": "bf6a0f2a56f7c85b8bbe72e937cc0a42257802ec156f3f387a92a3b268ce77b7",
+      "delivery": {
+        "status": "published",
+        "media_id": "18108359162361099",
+        "permalink": "https://www.instagram.com/p/DgjGWiKlkeG/",
+        "published_at": "2026-12-05T01:28:25+0000"
+      },
+      "folder": "cloud_state/posts/womandrivings/cloud-dec05-verified-5403",
+      "graph_receipt": {
+        "media_id": "18108359162361099",
+        "permalink": "https://www.instagram.com/p/DgjGWiKlkeG/",
+        "timestamp": "2026-12-05T01:28:25+0000",
+        "slides": 6
+      }
+    }
   },
-  "coverededit__cloud-stock-fbb9dfef5bf4340b17ef": {
-   "slot": "2026-12-05 03:05",
-   "cloud_version": "02bc63b00656a69de2f7f0de3581d01c1364b1bbd40c092d1f6358452f9ef6a5",
-   "delivery": {
-    "status": "published",
-    "media_id": "18113821078934717",
-    "permalink": "https://www.instagram.com/p/Dgi9ACxiWPN/",
-    "published_at": "2026-12-05T00:06:41+0000"
-   },
-   "folder": "cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef"
+  "cloud_workflows": {
+    "production": "dec05-editor.yml",
+    "approval_then_publishing": "feed-dec05-release.yml",
+    "publisher": "production.yml (job=publisher)"
   },
-  "dangerconstruction__cloud-dec05-st-francis-section-v2": {
-   "slot": "2026-12-05 02:55",
-   "cloud_version": "c1ac0d7d28be1893760b3d94fd3e6add5c5b3444118cff338511241e3aed9aca",
-   "delivery": {
-    "status": "published",
-    "media_id": "18041474630658804",
-    "permalink": "https://www.instagram.com/p/Dgi71UbDFLT/",
-    "published_at": "2026-12-04T23:56:26+0000"
-   },
-   "folder": "cloud_state/posts/dangerconstruction/cloud-dec05-st-francis-section-v2"
+  "manual_delivery": "Only an actual Instagram media ID and permalink count as published. Independently verified, downloadable handoffs are listed below.",
+  "manual_packages": {
+    "boysmomentsus": [
+      {
+        "name": "boysmomentsus-1901.zip",
+        "url": "https://github.com/akm-agency/akm-ig-cloud-ops/blob/main/release_1205_producer/manual-zips/boysmomentsus-1901.zip",
+        "size": 1286840,
+        "git_blob": "47f15dd319e29be953b21294b157dd2488089ba7"
+      },
+      {
+        "name": "boysmomentsus-1902.zip",
+        "url": "https://github.com/akm-agency/akm-ig-cloud-ops/blob/main/release_1205_producer/manual-zips/boysmomentsus-1902.zip",
+        "size": 777903,
+        "git_blob": "5ab58cb5e8b36323afc7e33fbdee2d3175c9f9f0"
+      }
+    ],
+    "insectpanic": [
+      {
+        "name": "insectpanic-2962.zip",
+        "url": "https://github.com/akm-agency/akm-ig-cloud-ops/blob/main/release_1205_producer/manual-zips/insectpanic-2962.zip",
+        "size": 1511271,
+        "git_blob": "e0c453126f11c0fd519a35ceeeb1132edee581eb"
+      },
+      {
+        "name": "insectpanic-352.zip",
+        "url": "https://github.com/akm-agency/akm-ig-cloud-ops/blob/main/release_1205_producer/manual-zips/insectpanic-352.zip",
+        "size": 1590581,
+        "git_blob": "2bad3da678ad78c2250a11787588822109d717fc"
+      }
+    ],
+    "spottedhollywood": [
+      {
+        "name": "spottedhollywood-3961.zip",
+        "url": "https://github.com/akm-agency/akm-ig-cloud-ops/blob/main/release_1205_producer/manual-zips/spottedhollywood-3961.zip",
+        "size": 1348556,
+        "git_blob": "cc51eb74170d0b6c44cf5b395063ccf5a68271bb"
+      },
+      {
+        "name": "spottedhollywood-3963.zip",
+        "url": "https://github.com/akm-agency/akm-ig-cloud-ops/blob/main/release_1205_producer/manual-zips/spottedhollywood-3963.zip",
+        "size": 1374339,
+        "git_blob": "30ee11e93df053a42934e8bc17b5cd68c06e1f13"
+      }
+    ]
   },
-  "privatehoroscope__cloud-stock-d16723ad8f14f3a7bc76": {
-   "slot": "2026-12-05 03:05",
-   "cloud_version": "2d7a6df798da61198f1af7cddc8cfdfd62f61cebb07374e090cac4af8737bd88",
-   "delivery": {
-    "status": "published",
-    "media_id": "17982550251149446",
-    "permalink": "https://www.instagram.com/p/Dgi-syhjbAp/",
-    "published_at": "2026-12-05T00:21:28+0000"
-   },
-   "folder": "cloud_state/posts/privatehoroscope/cloud-stock-d16723ad8f14f3a7bc76"
+  "skip_current_versions": {
+    "ig1202g-323": "Old cover inaccurately erased entire California valley; private inbox unapproved. Revised human edit cloud-dec05-st-francis-section-v2 has new version.",
+    "ig1202g-319": "Historic WWE timeline contains false dates and events.",
+    "ig1202g-324": "Recent fast food menu story substantially duplicates the prior rundown. Contains unsupported legal causality.",
+    "ig1202g-176": "Insect story already published: DgF4bDMjROm.",
+    "ig1202g-312": "Smithsonian freezing reference explicitly describes limited archival use; doesn't substantiate routine whole-uniform freezing.",
+    "ig1202g-90": "Scientific extremes including silverfish living months without moisture unsupported.",
+    "cloud-dec05-verified-1951": "Canonical private rework. The double pass did not erase a 14-point deficit; the onside-kick ordering in the rejected version is wrong.",
+    "cloud-dec05-verified-2961": "Superseded Blade Runner miniatures version. The corrected separately verified manual package is spottedhollywood-3961.zip.",
+    "dec05-archive-391": "Former version claimed as proven blue dye plus bile mechanism. Needs corrected finished-version review.",
+    "ig1202g-305": "Historical NBA claim about Shaq causing creation of breakaway rims false. Do not revive."
   },
-  "rocksfalls__cloud-dec05-verified-1914": {
-   "slot": "2026-12-05 03:35",
-   "cloud_version": "30dc7fca480534dba235f39dce1e76fe4fcfecfecb9a02b91b125e649aeb8eab",
-   "delivery": {
-    "status": "published",
-    "media_id": "18142646068654934",
-    "permalink": "https://www.instagram.com/p/DgjAbTmD8hP/",
-    "published_at": "2026-12-05T00:36:37+0000"
-   },
-   "folder": "cloud_state/posts/rocksfalls/cloud-dec05-verified-1914"
-  },
-  "wrestlingmomentsus__cloud-dec05-verified-5401": {
-   "slot": "2026-12-05 04:00",
-   "cloud_version": "e8c95d1fca3211196219f907899486e556ae253b76a4dba7d8ef282d417a3b0a",
-   "delivery": {
-    "status": "published",
-    "media_id": "18000297219065290",
-    "permalink": "https://www.instagram.com/p/DgjDSPhmqKE/",
-    "published_at": "2026-12-05T01:01:40+0000"
-   },
-   "folder": "cloud_state/posts/wrestlingmomentsus/cloud-dec05-verified-5401"
-  },
-  "rockclimbermoments__cloud-dec05-verified-4965": {
-   "slot": "2026-12-05 04:03",
-   "cloud_version": "cead72009355bd6bbf47c1087e15cf61a0d59361c7bb6d4e059998be603d541a",
-   "delivery": {
-    "status": "published",
-    "media_id": "18139387237787993",
-    "permalink": "https://www.instagram.com/p/DgjDmxMGvoH/",
-    "published_at": "2026-12-05T01:04:26+0000"
-   },
-   "folder": "cloud_state/posts/rockclimbermoments/cloud-dec05-verified-4965"
-  },
-  "monstrousmovies__cloud-dec05-verified-5404": {
-   "slot": "2026-12-05 04:19",
-   "cloud_version": "13be969350c077bb33934d5f2713e0df19c2bbf1d0b9feaeb6e2bf8608e6bd89",
-   "delivery": {
-    "status": "published",
-    "media_id": "18273600844307335",
-    "permalink": "https://www.instagram.com/p/DgjFiCIGitg/",
-    "published_at": "2026-12-05T01:21:20+0000"
-   },
-   "folder": "cloud_state/posts/monstrousmovies/cloud-dec05-verified-5404"
-  }
- },
- "cloud_workflows": {
-  "production": "dec05-editor.yml",
-  "approval_then_publishing": "feed-dec05-release.yml",
-  "publisher": "production.yml (job=publisher)"
- },
- "manual_delivery": "Only an actual Instagram media ID and permalink count as published. Independently verified, downloadable handoffs are listed below.",
- "manual_packages": {
-  "boysmomentsus": [
-   {
-    "name": "boysmomentsus-1901.zip",
-    "url": "https://github.com/akm-agency/akm-ig-cloud-ops/blob/main/release_1205_producer/manual-zips/boysmomentsus-1901.zip",
-    "size": 1286840,
-    "git_blob": "47f15dd319e29be953b21294b157dd2488089ba7"
-   },
-   {
-    "name": "boysmomentsus-1902.zip",
-    "url": "https://github.com/akm-agency/akm-ig-cloud-ops/blob/main/release_1205_producer/manual-zips/boysmomentsus-1902.zip",
-    "size": 777903,
-    "git_blob": "5ab58cb5e8b36323afc7e33fbdee2d3175c9f9f0"
-   }
+  "already_in_graph": [
+    [
+      60,
+      "privatehoroscope",
+      "17987392427906028",
+      "https://www.instagram.com/p/Dgd5_yFjLJ5/"
+    ],
+    [
+      48,
+      "djtransitionsworlds",
+      "17933158482425932",
+      "https://www.instagram.com/p/Dgd-ltHjGzo/"
+    ],
+    [
+      98,
+      "wrestlingmomentsus",
+      "18123848053968358",
+      "https://www.instagram.com/p/Dgd9PD4ijIu/"
+    ],
+    [
+      58,
+      "monstrousmovies",
+      "18129958243898058",
+      "https://www.instagram.com/p/Dgd737xkSsC/"
+    ],
+    [
+      99,
+      "anesthesiareactiontopeople",
+      "17976026721075699",
+      "https://www.instagram.com/p/Dgd4GQ3oeCf/"
+    ],
+    [
+      39,
+      "basketballmomentsus",
+      "17897620689436925",
+      "https://www.instagram.com/p/Dgd2yHDDT-I/"
+    ],
+    [
+      131,
+      "womandrivings",
+      "18123763729995898",
+      "https://www.instagram.com/p/Dgd03rbGyLs/"
+    ],
+    [
+      11,
+      "coverededit",
+      "18021213248745531",
+      "https://www.instagram.com/p/DgdzB4njKF7/"
+    ],
+    [
+      69,
+      "americanfootballfights",
+      "18123014084082274",
+      "https://www.instagram.com/p/Dgdn_WujYM3/"
+    ],
+    [
+      189,
+      "rocksfalls",
+      "17930203152431915",
+      "https://www.instagram.com/p/DgdxF6GD-9X/"
+    ],
+    [
+      52,
+      "rocksfalls",
+      "17954339118057650",
+      "https://www.instagram.com/p/DgeHKMnJYJA/"
+    ]
   ],
-  "insectpanic": [
-   {
-    "name": "insectpanic-2962.zip",
-    "url": "https://github.com/akm-agency/akm-ig-cloud-ops/blob/main/release_1205_producer/manual-zips/insectpanic-2962.zip",
-    "size": 1511271,
-    "git_blob": "e0c453126f11c0fd519a35ceeeb1132edee581eb"
-   },
-   {
-    "name": "insectpanic-352.zip",
-    "url": "https://github.com/akm-agency/akm-ig-cloud-ops/blob/main/release_1205_producer/manual-zips/insectpanic-352.zip",
-    "size": 1590581,
-    "git_blob": "2bad3da678ad78c2250a11787588822109d717fc"
-   }
-  ],
-  "spottedhollywood": [
-   {
-    "name": "spottedhollywood-3961.zip",
-    "url": "https://github.com/akm-agency/akm-ig-cloud-ops/blob/main/release_1205_producer/manual-zips/spottedhollywood-3961.zip",
-    "size": 1348556,
-    "git_blob": "cc51eb74170d0b6c44cf5b395063ccf5a68271bb"
-   },
-   {
-    "name": "spottedhollywood-3963.zip",
-    "url": "https://github.com/akm-agency/akm-ig-cloud-ops/blob/main/release_1205_producer/manual-zips/spottedhollywood-3963.zip",
-    "size": 1374339,
-    "git_blob": "30ee11e93df053a42934e8bc17b5cd68c06e1f13"
-   }
-  ]
- },
- "skip_current_versions": {
-  "ig1202g-323": "Old cover inaccurately erased entire California valley; private inbox unapproved. Revised human edit cloud-dec05-st-francis-section-v2 has new version.",
-  "ig1202g-319": "Historic WWE timeline contains false dates and events.",
-  "ig1202g-324": "Recent fast food menu story substantially duplicates the prior rundown. Contains unsupported legal causality.",
-  "ig1202g-176": "Insect story already published: DgF4bDMjROm.",
-  "ig1202g-312": "Smithsonian freezing reference explicitly describes limited archival use; doesn't substantiate routine whole-uniform freezing.",
-  "ig1202g-90": "Scientific extremes including silverfish living months without moisture unsupported.",
-  "cloud-dec05-verified-1951": "Canonical private rework. The double pass did not erase a 14-point deficit; the onside-kick ordering in the rejected version is wrong.",
-  "cloud-dec05-verified-2961": "Superseded Blade Runner miniatures version. The corrected separately verified manual package is spottedhollywood-3961.zip.",
-  "dec05-archive-391": "Former version claimed as proven blue dye plus bile mechanism. Needs corrected finished-version review.",
-  "ig1202g-305": "Historical NBA claim about Shaq causing creation of breakaway rims false. Do not revive."
- },
- "already_in_graph": [
-  [
-   60,
-   "privatehoroscope",
-   "17987392427906028",
-   "https://www.instagram.com/p/Dgd5_yFjLJ5/"
-  ],
-  [
-   48,
-   "djtransitionsworlds",
-   "17933158482425932",
-   "https://www.instagram.com/p/Dgd-ltHjGzo/"
-  ],
-  [
-   98,
-   "wrestlingmomentsus",
-   "18123848053968358",
-   "https://www.instagram.com/p/Dgd9PD4ijIu/"
-  ],
-  [
-   58,
-   "monstrousmovies",
-   "18129958243898058",
-   "https://www.instagram.com/p/Dgd737xkSsC/"
-  ],
-  [
-   99,
-   "anesthesiareactiontopeople",
-   "17976026721075699",
-   "https://www.instagram.com/p/Dgd4GQ3oeCf/"
-  ],
-  [
-   39,
-   "basketballmomentsus",
-   "17897620689436925",
-   "https://www.instagram.com/p/Dgd2yHDDT-I/"
-  ],
-  [
-   131,
-   "womandrivings",
-   "18123763729995898",
-   "https://www.instagram.com/p/Dgd03rbGyLs/"
-  ],
-  [
-   11,
-   "coverededit",
-   "18021213248745531",
-   "https://www.instagram.com/p/DgdzB4njKF7/"
-  ],
-  [
-   69,
-   "americanfootballfights",
-   "18123014084082274",
-   "https://www.instagram.com/p/Dgdn_WujYM3/"
-  ],
-  [
-   189,
-   "rocksfalls",
-   "17930203152431915",
-   "https://www.instagram.com/p/DgdxF6GD-9X/"
-  ],
-  [
-   52,
-   "rocksfalls",
-   "17954339118057650",
-   "https://www.instagram.com/p/DgeHKMnJYJA/"
-  ]
- ],
- "source_accounts_feed_snapshot": "All 14 owned feeds read for last 31 days; all 3 additional public profiles read through Business Discovery.",
- "notes": "Do not take all prior candidates marked ready at face value. Seven old display_name fields literally contain None; use verified live name or username on images."
+  "source_accounts_feed_snapshot": "All 14 owned feeds read for last 31 days; all 3 additional public profiles read through Business Discovery.",
+  "notes": "Do not take all prior candidates marked ready at face value. Seven old display_name fields literally contain None; use verified live name or username on images."
 }
