@@ -186,6 +186,7 @@ def work(job,models,scratch,attempt):
         except (OSError,ValueError,provider.Unavailable) as error:
             print('Institutional image lookup temporarily unavailable',type(error).__name__,flush=True)
     chan=job["channel"]; originals=job["rows"]; domains=job["primary_domains"]
+    template_hashes=[row['photos'][0].get('photo_sha256') if len(row.get('photos',[]))==1 else None for row in originals]
     pack=HERE/"packs"/(str(job["id"])+".zip")
     if pack.exists():
         with zipfile.ZipFile(pack) as archive:
@@ -269,6 +270,19 @@ Caption 80–260 characters, maximum three sentences, strictly restating the ver
 Each card ≤140 chars. The last branded FOLLOW page is supplied separately. JSON cards (list of strings), caption.
 Account @{account}, audience data {json.dumps(context,ensure_ascii=False)[:7000]}. Assignment {job["direction"]}.
 Photo labels: {json.dumps(photo_origins,ensure_ascii=False)}. Source excerpts: {json.dumps(passages,ensure_ascii=False)}"""
+    prototype=job.get('frozen_cards')
+    prototype_caption=job.get('frozen_caption')
+    actual_hashes=[hashes_by_id[p['id']] for p in observed]
+    choice_file=STATE/'resumable'/f"{job['id']}-{attempt}-draft.json"
+    if (actual_hashes==template_hashes and isinstance(prototype,list) and len(prototype)==len(rows)
+            and all(isinstance(card,str) and card.strip() for card in prototype) and isinstance(prototype_caption,str) and prototype_caption.strip()):
+        choice=read(choice_file,{})
+        if 'use_draft' not in choice:
+            old_writer=any(record.get('provider',{}).get('stage')=='copy_editor' for record in getattr(models,'records',{}).values())
+            choice={'use_draft':not old_writer and not (STATE/'reviews'/f"{job['id']}-{attempt}.json").is_file()}
+            save(choice_file,choice)
+        if choice['use_draft']:
+            prompt+='\nAn editor drafted the following example against these exact images in their current order. Use it for the observed details and story beats. You remain the author of the final cards and caption. Edit for accurate, natural speech and narrative tension. Independently verify the draft against the original sources. Do not add claims to make it sound more dramatic. Draft: '+json.dumps({'cards':prototype,'caption':prototype_caption},ensure_ascii=False)
     w=models.ask("copy_editor",prompt,[sheet])
     writer_record=dict(models.used[-1])
     texts,cap=w.get("cards"),w.get("caption")
@@ -395,10 +409,13 @@ def run():
     def order(j):
         prior=ledger.get(str(j['id']),[])
         active=any(e['state']!='provider_unavailable' for e in prior)
-        admitted=any(record.get('account')==j['account'] and record['state']=='admitted' for rows in ledger.values() for record in rows)
         confirmed_photos=sum(bool(row.get('sources') and any(p.get('url') or p.get('path') for p in row.get('photos',[]))) for row in j['rows'])
         priority=j.get('release_priority') or int(j['id'])==2350 or int(j['id'])>=2300 and confirmed_photos>=5
-        return (active,not priority,admitted,not 2200<=int(j['id'])<=2312,len(prior))
+        partial=prior[-1] if prior and prior[-1]['state']=='provider_unavailable' else {}
+        last=datetime.fromisoformat(partial['time']).timestamp() if partial.get('time') else 0
+        cooling=len(prior)>=2 and (datetime.now(timezone.utc).timestamp()-last)<900
+        stages=len({r.get('stage') for r in partial.get('models',[])})
+        return (cooling,active,not priority,quota(j['account']),-stages,not 2200<=int(j['id'])<=2312,len(prior))
     for job in sorted(jobs,key=order):
         if datetime.now(MSK).date().isoformat()!=DATE:break
         k=str(job["id"]); history=ledger.get(k,[])
