@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-05T00:38:49.896894+00:00",
+ "as_of": "2026-12-05T00:55:52.259679+00:00",
  "operator": "Codex, current Dec 5 workspace",
  "scope": "Two strong editorial feed carousels per account on December 5. The eight advertising Reels are a separate campaign.",
  "accounts": [
@@ -100,6 +100,50 @@
    "folder": "cloud_state/posts/rocksfalls/cloud-dec05-verified-1914"
   }
  },
+ "cloud_workflows": {
+  "production": "dec05-editor.yml",
+  "approval_then_publishing": "feed-dec05-release.yml",
+  "publisher": "production.yml (job=publisher)"
+ },
+ "manual_delivery": "Only an actual Instagram media ID and permalink count as published. Independently verified, downloadable handoffs are listed below.",
+ "manual_packages": {
+  "boysmomentsus": [
+   {
+    "name": "boysmomentsus-1901.zip",
+    "url": "https://github.com/akm-agency/akm-ig-cloud-ops/blob/main/release_1205_producer/manual-zips/boysmomentsus-1901.zip",
+    "size": 1286840,
+    "git_blob": "47f15dd319e29be953b21294b157dd2488089ba7"
+   },
+   {
+    "name": "boysmomentsus-1902.zip",
+    "url": "https://github.com/akm-agency/akm-ig-cloud-ops/blob/main/release_1205_producer/manual-zips/boysmomentsus-1902.zip",
+    "size": 777903,
+    "git_blob": "5ab58cb5e8b36323afc7e33fbdee2d3175c9f9f0"
+   }
+  ],
+  "insectpanic": [
+   {
+    "name": "insectpanic-2962.zip",
+    "url": "https://github.com/akm-agency/akm-ig-cloud-ops/blob/main/release_1205_producer/manual-zips/insectpanic-2962.zip",
+    "size": 1511271,
+    "git_blob": "e0c453126f11c0fd519a35ceeeb1132edee581eb"
+   },
+   {
+    "name": "insectpanic-352.zip",
+    "url": "https://github.com/akm-agency/akm-ig-cloud-ops/blob/main/release_1205_producer/manual-zips/insectpanic-352.zip",
+    "size": 1590581,
+    "git_blob": "2bad3da678ad78c2250a11787588822109d717fc"
+   }
+  ],
+  "spottedhollywood": [
+   {
+    "name": "spottedhollywood-3961.zip",
+    "url": "https://github.com/akm-agency/akm-ig-cloud-ops/blob/main/release_1205_producer/manual-zips/spottedhollywood-3961.zip",
+    "size": 1348556,
+    "git_blob": "cc51eb74170d0b6c44cf5b395063ccf5a68271bb"
+   }
+  ]
+ },
  "skip_current_versions": {
   "ig1202g-323": "Old cover inaccurately erased entire California valley; private inbox unapproved. Revised human edit cloud-dec05-st-francis-section-v2 has new version.",
   "ig1202g-319": "Historic WWE timeline contains false dates and events.",
@@ -107,6 +151,8 @@
   "ig1202g-176": "Insect story already published: DgF4bDMjROm.",
   "ig1202g-312": "Smithsonian freezing reference explicitly describes limited archival use; doesn't substantiate routine whole-uniform freezing.",
   "ig1202g-90": "Scientific extremes including silverfish living months without moisture unsupported.",
+  "cloud-dec05-verified-1951": "Canonical private rework. The double pass did not erase a 14-point deficit; the onside-kick ordering in the rejected version is wrong.",
+  "cloud-dec05-verified-2961": "Superseded Blade Runner miniatures version. The corrected separately verified manual package is spottedhollywood-3961.zip.",
   "dec05-archive-391": "Former version claimed as proven blue dye plus bile mechanism. Needs corrected finished-version review.",
   "ig1202g-305": "Historical NBA claim about Shaq causing creation of breakaway rims false. Do not revive."
  },
