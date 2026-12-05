@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-05T02:46:25+00:00",
+  "time": "2026-12-05T03:49:08+00:00",
   "critic": {
     "parts": {
       "stop": 8,
@@ -71,7 +71,8 @@
   },
   "writer": {
     "stage": "copy_editor",
-    "model": "gemini-3.1-flash-lite"
+    "model": "gemini-3.1-flash-lite",
+    "replayed_exact_input": "7787bdf9cb3869c55e1831220c56c1a14aec59bf0bc0c1e0a138c1f4753ec13f"
   },
   "photos": [
     {

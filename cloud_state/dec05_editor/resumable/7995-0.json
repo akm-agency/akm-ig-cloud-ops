@@ -78,39 +78,77 @@
           "slide": 0,
           "status": "supported",
           "evidence_id": "0.0.0",
-          "reason": "The NPS source confirms the 1999 move and the encroachment of the Atlantic Ocean."
+          "reason": "The NPS source confirms the 1999 move and the encroachment of the Atlantic Ocean.",
+          "url": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm",
+          "quote": "Prior to its move in 1999, the Atlantic Ocean had encroached on the base of the Cape Hatteras Lighthouse."
         },
         {
           "slide": 1,
           "status": "supported",
           "evidence_id": "1.0.0",
-          "reason": "The NPS asset confirms the discovery of builder markings on March 17, 1999."
+          "reason": "The NPS asset confirms the discovery of builder markings on March 17, 1999.",
+          "url": "https://npgallery.nps.gov/AssetDetail/c85ec888-1dd8-b71c-075c-209f7c305271",
+          "quote": "On March 17th, 1999 some of the stone removed from the base of the Cape Hatteras Lighthouse had markings from the builders of the lighthouse—a message from 1869 or 1870!"
         },
         {
           "slide": 2,
           "status": "supported",
           "evidence_id": "2.0.0",
-          "reason": "The NPS asset confirms traffic cones were used as references and the 10.5-foot movement on the first day."
+          "reason": "The NPS asset confirms traffic cones were used as references and the 10.5-foot movement on the first day.",
+          "url": "https://npgallery.nps.gov/AssetDetail/db0c3422-1dd8-b71b-0b62-27cbaeb7a4db",
+          "quote": "June 17, 1999: In order to see the lighthouse move, traffic cones were placed in front of it."
         },
         {
           "slide": 3,
           "status": "supported",
           "evidence_id": "3.3.0",
-          "reason": "The NPS article confirms the June 24, 1999 date for the lighthouse being driven along the beach."
+          "reason": "The NPS article confirms the June 24, 1999 date for the lighthouse being driven along the beach.",
+          "url": "https://www.nps.gov/articles/change-cape-hatteras-lighthouse-landscape.htm",
+          "quote": "Driving the lighthouse along the beach to its new location on June 24, 1999."
         },
         {
           "slide": 4,
           "status": "supported",
           "evidence_id": "4.0.0",
-          "reason": "The NPS asset confirms the sign was made by park employees and placed on June 25, 1999."
+          "reason": "The NPS asset confirms the sign was made by park employees and placed on June 25, 1999.",
+          "url": "https://npgallery.nps.gov/AssetDetail/dae5abca-1dd8-b71b-0be2-c6b075bb3f2e",
+          "quote": "June 25, 1999: This sign was made by National Park Service employees and placed at the end of the entrance road."
         },
         {
           "slide": 5,
           "status": "supported",
           "evidence_id": "5.1.0",
-          "reason": "The NPS source confirms the light station resumed duties on November 13, 1999."
+          "reason": "The NPS source confirms the light station resumed duties on November 13, 1999.",
+          "url": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm",
+          "quote": "The Cape Hatteras Lighthouse, sentinel of the perilous Diamond Shoals, where the Gulf Stream meets the Labrador Current, witness to the tragic sinking and triumphant rescues claimed by the \"Graveyard of the Atlantic,\" resumed its duties on November 13, 1999 and continues to do so to this day."
         }
       ]
+    }
+  },
+  "3d34ae2c0bfc28ef7b4baaf49e889c828b271ecb04295e9730c06450b404c980": {
+    "provider": {
+      "stage": "probe",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "ok": true
+    }
+  },
+  "edd50a3b45fd913d2e8a7e40551fdaccedb466c7e625bb3f390eb3d28a558b2c": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "0|PASS|0.0.0|2,900 feet is the distance the lighthouse was moved, ocean forced the retreat",
+        "1|PASS|1.0.0|1869 or 1870 are the years of the markings, builders left the markings",
+        "2|PASS|2.0.1|10.5 feet is the distance moved, lighthouse moved on June 17",
+        "3|PASS|3.2.0|steel mats were used for the journey, lighthouse traveled to a new foundation",
+        "4|FAIL|N/A|N/A",
+        "5|PASS|5.1.0,5.0.2|November 13, 1999 is the date, light station resumed duties, buildings were preserved"
+      ],
+      "caption": "caption|PASS|0.0.0,2.2.0,2.0.0,3.2.0,5.1.0|2,900 feet is the distance moved, 1999 is the year, workers used traffic cones, lighthouse moved on steel mats, light station resumed operations in November"
     }
   }
 }

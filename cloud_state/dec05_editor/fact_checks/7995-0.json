@@ -1,0 +1,10 @@
+{
+  "time": "2026-12-05T03:49:17+00:00",
+  "decision": {
+    "ok": false
+  },
+  "findings": {
+    "caption": "Specific source attribution declined: 4|FAIL|N/A|N/A"
+  },
+  "model": "gemini-3.5-flash-lite"
+}
