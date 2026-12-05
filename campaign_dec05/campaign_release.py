@@ -11,7 +11,7 @@ import urllib.request
 from qualified import ROOT, DATE, MSK, PUBLIC, Job, Meta, Radar, ReviewInbox, get_key, read, review, recent, evaluate, instant
 from transport import checkpoint
 from review.inbox import LEDGER, merged_maps
-from review.cli import submit
+from review.cli import mark as qualified_mark,submit
 from editor import provider
 
 APPROVER="AKM Dec 5 editorial campaign (owner instruction in Codex)"
@@ -36,6 +36,41 @@ def publish_due():
     with urllib.request.urlopen(req,timeout=30) as res:print("Existing publisher started",res.status,flush=True)
 
 
+def rescue_expired(jobs,keys,public,radar,maps):
+    """Move only this campaign's own already-approved, unsent versions to a fresh slot."""
+    handoff=ROOT/"cloud_state/campaigns/2026-12-05/feed-handoff.json"
+    previously=(read(handoff) if handoff.exists() else {}).get("versions",{})
+    selected=[]
+    for job in jobs:
+        account=job.doc["account"];d=maps["decisions"].get(job.key) or {}
+        if account not in keys or d.get("decision")!="approved" or d.get("cloud_version")!=job.version:continue
+        source=previously.get(job.key,{})
+        if d.get("campaign")!="feed-2026-12-05" and (d.get("review_run") not in {"47448166756","47449883839","47451314638"} or source.get("cloud_version")!=job.version):continue
+        if maps["edits"].get(job.key) or job.state.get("media_id") or job.state.get("attempt") or job.state.get("status")=="published":continue
+        now=dt.datetime.now(MSK);slot=d.get("slot","")
+        if not slot.startswith(DATE) or now-instant(slot).replace(tzinfo=MSK)<dt.timedelta(minutes=60):continue
+        meta=Meta(keys[account]);meta.verify_account();rows=recent(meta)
+        cap=job.doc["caption"].strip()
+        feed=[r for r in rows if r.get("media_type")=="CAROUSEL_ALBUM"]
+        if any((r.get("caption") or "").strip()==cap for r in feed):continue
+        if sum(instant(r["timestamp"]).astimezone(MSK).date().isoformat()==DATE for r in feed)>=2:continue
+        if any(now-instant(r["timestamp"])<dt.timedelta(hours=3,minutes=1) for r in feed):continue
+        if any(other.key!=job.key and other.doc["account"]==account and other.state.get("attempt") and not other.state.get("media_id") and other.state.get("status")!="published" for other in jobs):continue
+        fresh=radar.inbox()
+        if fresh["decisions"].get(job.key)!=d or fresh["edits"].get(job.key):continue
+        ledger=ROOT/LEDGER;local=read(ledger) if ledger.exists() else {}
+        if local!=radar.ledger:continue
+        now=dt.datetime.now(MSK);at=(now+dt.timedelta(minutes=1)).replace(second=0,microsecond=0)
+        if at.date().isoformat()!=DATE:continue
+        event={"by":APPROVER,"at":now.isoformat(),"campaign":"feed-2026-12-05","campaign_run":os.environ["GITHUB_RUN_ID"],"original_approval":d.get("original_approval") or d["at"]}
+        args={"action":"approve","post_version":qualified_mark(job,None),"slot_msk":at.strftime("%Y-%m-%d %H:%M"),"comment":"Same reviewed December 5 version; previous slot expired before a recorded Meta publish attempt."}
+        updated=submit(jobs,public.inbox(),local,args,event,now)
+        checkpoint(ROOT,ledger,updated);selected.append(at)
+        print("Renewed expired approved slot",job.key,args["slot_msk"],flush=True)
+        maps=radar.inbox()
+    return selected
+
+
 def run():
     if dt.datetime.now(MSK).date().isoformat()!=DATE:return
     if os.environ.get("GITHUB_REPOSITORY")!="akm-agency/akm-ig-cloud-ops" or os.environ.get("GITHUB_REF")!="refs/heads/main":raise ValueError("Private main only")
@@ -55,10 +90,11 @@ def run():
             today=dt.datetime.now(MSK)
             due=any((maps["decisions"].get(j.key) or {}).get("decision")=="approved" and
                     str((maps["decisions"].get(j.key) or {}).get("slot","")).startswith(DATE)
-                    and dt.timedelta(0)<=today-instant(maps["decisions"][j.key]["slot"]).replace(tzinfo=MSK)<dt.timedelta(minutes=58)
+                    and (j.state.get("attempt") or dt.timedelta(0)<=today-instant(maps["decisions"][j.key]["slot"]).replace(tzinfo=MSK)<dt.timedelta(minutes=59))
                     and not j.state.get("media_id") and j.state.get("status")!="published" for j in jobs)
             if due: publish_due()
-            checked_accounts=set(); approved=[]; pending=0
+            checked_accounts=set(); approved=rescue_expired(jobs,keys,public,radar,maps); pending=0
+            maps=radar.inbox()
             for receipt,job in tickets:
                 if not job or len(approved)>=4:continue
                 account=job.doc["account"]
