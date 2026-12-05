@@ -22,7 +22,7 @@ save,read=provider.save,provider.read
 NOW=lambda:datetime.now(timezone.utc).isoformat(timespec="seconds")
 STATE=ROOT/"cloud_state/dec05_editor"
 MANUAL={"insectpanic","spottedhollywood","boysmomentsus"}
-SUPERSEDED={'1951','2951','1952','2952','2350'}
+SUPERSEDED={'1951','2951','1952','2952','2350','3964','5404'}
 DATE='2026-12-05'
 MSK=timezone(timedelta(hours=3))
 
@@ -90,6 +90,24 @@ def today_graph(account,accounts):
         if not r.get('paging',{}).get('next'):return found
         nxt=r['paging']['cursors']['after']
         if nxt==after:raise ValueError('Graph pagination stalled')
+        after=nxt
+
+
+def recent_captions(account,accounts):
+    if account not in accounts:return []
+    from meta import Meta
+    m=Meta(accounts[account]);m.verify_account();found=[];after=None
+    cutoff=datetime.fromisoformat(DATE).replace(tzinfo=MSK)-timedelta(days=30)
+    while True:
+        args={'limit':60,'fields':'timestamp,caption'}
+        if after:args['after']=after
+        result=m.get(m.user+'/media',**args)
+        for item in result['data']:
+            if datetime.fromisoformat(item['timestamp'].replace('Z','+00:00'))<cutoff:return found
+            if item.get('caption'):found.append(item['caption'][:500])
+        if not result.get('paging',{}).get('next'):return found
+        nxt=result['paging']['cursors']['after']
+        if nxt==after:raise ValueError('History pagination stalled')
         after=nxt
 
 
@@ -257,6 +275,8 @@ def run():
     if (HERE/'catalog_refill.py').is_file():
         from catalog_refill import assignments
         jobs.extend(assignments({j['account']:j['channel'] for j in jobs}))
+    for found in sorted((STATE/'discovered').glob('*.json')):
+        jobs.append(read(found,{}))
     if len({str(j['id']) for j in jobs})!=len(jobs):raise ValueError('Duplicate assigned release ID')
     STATE.mkdir(parents=True,exist_ok=True)
     ledger=read(STATE/"ledger.json",{})
@@ -266,6 +286,43 @@ def run():
     maximum=int(os.getenv("DEC05_LIMIT","3"))
     decisions=decisions_at_start();accounts={r['username'].lower():r for r in json.loads(os.getenv('META_ACCOUNTS_JSON','[]'))};feeds={}
     made_progress=False;provider_blocked=False
+    def quota(account):
+        if account not in feeds:
+            try:feeds[account]=today_graph(account,accounts)
+            except Exception as error:
+                print(account,'Live feed temporarily unavailable; using confirmed private deliveries',type(error).__name__,flush=True);feeds[account]=set()
+        return counted(account,decisions,feeds[account])
+    discovery=None;attempts=read(STATE/'archive_searches.json',{})
+    if selected=='all' and (HERE/'discover_galleries.py').is_file():
+        import discover_galleries as discovery
+        channels={j['account']:j['channel'] for j in jobs}
+        # Prioritize accounts where every initial brief has had a real attempt. Run one additional bounded search per pass.
+        choices=[]
+        for acc in channels:
+            available=discovery.available(acc,attempts)
+            if not available or quota(acc)>=2:continue
+            pending=any(j['account']==acc and str(j['id']) not in SUPERSEDED and not any(h['state']!='provider_unavailable' for h in ledger.get(str(j['id']),[])) for j in jobs)
+            if not pending:choices.append((sum(k.startswith(acc+'|') for k in attempts),acc,available[0]))
+        if choices:
+            _,acc,(domain,query)=min(choices);models=provider.Models(STATE)
+            previous={discovery.page_key(str(source.get('url',''))) for j in jobs if j['account']==acc for r in j['rows'] for source in r.get('sources',[])}
+            try:
+                fresh=discovery.discover(acc,channels[acc],domain,query,previous,media,models)
+                if fresh:
+                    old_titles=[j['topic'] for j in jobs if j['account']==acc]
+                    try:old_titles+=recent_captions(acc,accounts)
+                    except Exception as e:raise provider.Unavailable('Recent feed is temporarily unavailable for archive discovery') from e
+                    if not discovery.distinct(fresh,old_titles,models):fresh=None
+                if fresh:
+                    if any(str(j['id'])==str(fresh['id']) for j in jobs):raise ValueError('Archive discovery ID collision')
+                    save(STATE/'discovered'/f"{fresh['id']}.json",fresh);jobs.append(fresh)
+                attempts[acc+'|'+query]={'time':NOW(),'id':fresh['id'] if fresh else None,'model':models.used}
+                save(STATE/'archive_searches.json',attempts);made_progress=True
+                print(acc,'archive discovery',fresh['id'] if fresh else 'insufficient primary photo feature',flush=True)
+            except provider.Unavailable as e:
+                print(acc,'archive discovery temporarily unavailable',str(e)[:130],flush=True)
+            except (provider.Rejected,ValueError,OSError) as e:
+                attempts[acc+'|'+query]={'time':NOW(),'reason':str(e)[:240]};save(STATE/'archive_searches.json',attempts);made_progress=True
     def order(j):
         prior=ledger.get(str(j['id']),[])
         active=any(e['state']!='provider_unavailable' for e in prior)
@@ -290,11 +347,7 @@ def run():
             job['direction']+=' This is a revision. Address these documented defects using the archive; do not relax any pass criterion. '+json.dumps(notes,ensure_ascii=False)[:1750]
         # Avoid additional work once two editions from this release exist on the account.
         account=job['account']
-        if account not in feeds:
-            try:feeds[account]=today_graph(account,accounts)
-            except Exception as error:
-                print(account,'Live feed temporarily unavailable; using confirmed private deliveries',type(error).__name__,flush=True);feeds[account]=set()
-        if counted(account,decisions,feeds[account])>=2:continue
+        if quota(account)>=2:continue
         models=provider.Models(STATE)
         try:
             with tempfile.TemporaryDirectory(dir=ROOT) as scratch:
@@ -314,7 +367,9 @@ def run():
         k=str(job['id']);acc=job['account'];history=ledger.get(k,[])
         if k in SUPERSEDED or any(e['state'] in {'admitted','already_admitted'} for e in history):continue
         if sum(e['state']!='provider_unavailable' for e in history)>=2:continue
-        if counted(acc,decisions,feeds.get(acc,set()))<2:remaining.add(acc)
+        if quota(acc)<2:remaining.add(acc)
+    if discovery:
+        remaining.update(acc for acc in discovery.SEARCHES if discovery.available(acc,attempts) and quota(acc)<2)
     save(continuation,{'run_id':run_id,'continue':bool(remaining and made_progress and not provider_blocked and datetime.now(MSK).date().isoformat()==DATE),'remaining_accounts':sorted(remaining),'time':NOW()})
 
 if __name__=="__main__": run()
