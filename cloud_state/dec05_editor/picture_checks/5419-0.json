@@ -1,6 +1,6 @@
 {
-  "time": "2026-12-05T02:36:28+00:00",
-  "model": "gemini-3.1-flash-lite",
+  "time": "2026-12-05T04:07:44+00:00",
+  "model": "gemini-3-flash-preview",
   "decision": {
     "cards": [
       "0-0",
@@ -10,7 +10,7 @@
       "4-0",
       "5-0"
     ],
-    "caption": "The Boston City Archives document the 1919 collapse, the subsequent cleanup, and the structural context of the molasses tank. These images provide a chronological account of the disaster that claimed 21 lives, leading to the 1925 auditor's finding of corporate negligence. No images were omitted as all provided rows contain distinct, relevant historical records."
+    "caption": "This sequence utilizes historical frames from the Boston City Archives to document the 1919 collapse and subsequent cleanup. Modern recreations, speculative illustrations, and stock imagery were omitted to maintain archival integrity. While the firehouse was damaged and its fireboat assisted in the cleanup, the specific vessels and individuals are not identified in these wide-angle damage assessments."
   },
   "labels": [
     [

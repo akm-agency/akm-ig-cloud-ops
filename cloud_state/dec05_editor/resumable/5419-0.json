@@ -1,0 +1,36 @@
+{
+  "635e53aee3f56b2ce252bd3cdd9a03c40d2a8d52feb84dc198b693cdabf8a598": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3-flash-preview"
+    },
+    "answer": {
+      "cards": [
+        "0-0",
+        "1-0",
+        "2-0",
+        "3-0",
+        "4-0",
+        "5-0"
+      ],
+      "caption": "This sequence utilizes historical frames from the Boston City Archives to document the 1919 collapse and subsequent cleanup. Modern recreations, speculative illustrations, and stock imagery were omitted to maintain archival integrity. While the firehouse was damaged and its fireboat assisted in the cleanup, the specific vessels and individuals are not identified in these wide-angle damage assessments."
+    }
+  },
+  "e8d2ddf8c7042bbe4e9c8a58486bce39f127db10ac32628ad2e5bd8fb6a3005c": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "The tank leaked, so the company painted it brown to hide the oozing molasses from local residents.",
+        "Industrial shipments arrived by ship and were pumped into the tank before being loaded onto rail cars.",
+        "In 1919, the tank ruptured, sending a massive wave through the North End that knocked a train off its tracks.",
+        "The flood destroyed buildings and killed 21 people, including a firefighter from the local firehouse.",
+        "Cleanup was difficult until crews used saltwater to break down the molasses, aided by a fireboat.",
+        "In 1925, an auditor ruled that owner negligence caused the collapse, leading to new industry regulations."
+      ],
+      "caption": "Boston City Archives report that the tank leaked before its 1919 rupture. The disaster killed 21 people and prompted a 1925 finding of owner negligence. These archival photos show the site before and after the structural failure."
+    }
+  }
+}

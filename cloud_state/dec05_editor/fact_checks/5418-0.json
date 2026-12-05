@@ -1,0 +1,10 @@
+{
+  "time": "2026-12-05T04:07:34+00:00",
+  "decision": {
+    "ok": false
+  },
+  "findings": {
+    "caption": "Wrong primary-source row for 0"
+  },
+  "model": "gemini-3.1-flash-lite"
+}

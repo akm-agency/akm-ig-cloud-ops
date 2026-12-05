@@ -2544,6 +2544,23 @@
         }
       ],
       "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T04:07:48+00:00",
+      "account": "dangerconstruction",
+      "state": "provider_unavailable",
+      "reason": "Gemini unavailable, reserve gate closed: gemini-3.1-flash-lite HTTP 429, gemini-3.6-flash HTTP 429, gemini-3.5-flash HTTP 429, gemini-3.5-flash-lite HTTP 429, gemini-3-flash-preview HTTP 429",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "5418": [
@@ -2617,6 +2634,38 @@
           "stage": "critic",
           "model": "gemini-3.1-flash-lite",
           "replayed_exact_input": "07fb324f792342a7aadb8a236d070b2490b250916be6bac66f26cefbb5a38689"
+        }
+      ],
+      "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T04:07:34+00:00",
+      "account": "cookskillchief",
+      "state": "declined",
+      "reason": "Wrong primary-source row for 0",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite",
+          "replayed_exact_input": "2a1db9f3d4d22934df7da5b8967ca63df5b38f919f0b78beb60f32cffb137021"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite",
+          "replayed_exact_input": "e8e90bd0646ee76dafa561b5d6d981ceefda255425b673f32084c2a20693153e"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite",
+          "replayed_exact_input": "07fb324f792342a7aadb8a236d070b2490b250916be6bac66f26cefbb5a38689"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
         }
       ],
       "picture_selection": "by_image_id"

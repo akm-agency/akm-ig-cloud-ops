@@ -59,33 +59,68 @@
           "slide": 0,
           "status": "supported",
           "evidence_id": "0.0.0",
-          "reason": "The slide correctly identifies the food packets shown as Gemini III mission items."
+          "reason": "The slide correctly identifies the food packets shown as Gemini III mission items.",
+          "url": "https://images-api.nasa.gov/search?nasa_id=s65-10971",
+          "quote": "S65-10971 (March 1965 ) --- Food packets for use on the Gemini-3 flight including dehydrated beef pot roast, bacon and egg bites, toasted bread cubes, orange juice and a wet wipe."
         },
         {
           "slide": 1,
           "status": "supported",
           "evidence_id": "1.0.1",
-          "reason": "The transcript excerpt confirms the specific dialogue regarding the corned beef sandwich."
+          "reason": "The transcript excerpt confirms the specific dialogue regarding the corned beef sandwich.",
+          "url": "https://ccspacemuseum.org/wp-content/uploads/2025_3-Trajectories-Newsletter.pdf#page=3",
+          "quote": "Young: Corn beef sandwich."
         },
         {
           "slide": 2,
           "status": "supported",
           "evidence_id": "2.0.0",
-          "reason": "The slide accurately states the date and mission of the corned beef sandwich smuggling."
+          "reason": "The slide accurately states the date and mission of the corned beef sandwich smuggling.",
+          "url": "https://www.nasa.gov/missions/gemini/contraband-corned-beef-and-the-early-days-of-space-biology-the-gemini-iii-mission/",
+          "quote": "The first corned beef sandwich to orbit Earth was smuggled aboard Gemini III on March 23, 1965."
         },
         {
           "slide": 3,
           "status": "supported",
           "evidence_id": "3.0.1",
-          "reason": "The slide correctly identifies the contents of the Gemini food packages."
+          "reason": "The slide correctly identifies the contents of the Gemini food packages.",
+          "url": "https://images-api.nasa.gov/search?nasa_id=s65-24895",
+          "quote": "Packages include beef and gravy, peaches, strawberry cereal cubes and beef sandwiches."
         },
         {
           "slide": 4,
           "status": "supported",
           "evidence_id": "4.2.0",
-          "reason": "The slide correctly cites the technical report regarding typical Gemini mission food containers."
+          "reason": "The slide correctly cites the technical report regarding typical Gemini mission food containers.",
+          "url": "https://ntrs.nasa.gov/api/citations/19690012845/downloads/19690012845.pdf#page=10",
+          "quote": "Figure 1. - Typical Gemini mission foods, in containers, and overwrapped."
         }
       ]
+    }
+  },
+  "36203c7c36ba28c4ac6043a395fcca5f59c844731f0b096c4ff571d6b8f04c02": {
+    "provider": {
+      "stage": "probe",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "ok": true
+    }
+  },
+  "9e04ab03545db27383165d7e1f3642a7e5638ca3e1073c7b19f81125c403fa34": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "0|PASS|1.1.0|The first corned beef sandwich to orbit Earth was smuggled aboard Gemini III on March 23, 1965.",
+        "1|PASS|1.1.0,1.1.1,1.1.3|John Young smuggled a sandwich aboard Gemini III, which caused a surprise.",
+        "2|PASS|1.1.3|Grissom stowed the sandwich to prevent breadcrumbs from floating into instruments or eyes.",
+        "3|PASS|0.1.1|NASA developed gel-coated food cubes to prevent crumb mess.",
+        "4|PASS|0.1.1,0.1.2|Pro chefs and NASA planners define flight-ready meals by containment and texture."
+      ],
+      "caption": "caption|PASS|1.1.0,1.1.3,0.1.1|In 1965, John Young smuggled a sandwich on Gemini III; the crumbs forced Grissom to stow it; NASA developed gel-coated food to prevent loose particles."
     }
   }
 }
