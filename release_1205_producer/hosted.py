@@ -22,6 +22,7 @@ save,read=provider.save,provider.read
 NOW=lambda:datetime.now(timezone.utc).isoformat(timespec="seconds")
 STATE=ROOT/"cloud_state/dec05_editor"
 MANUAL={"insectpanic","spottedhollywood","boysmomentsus"}
+SUPERSEDED={'1951','2951','1952','2952','2350'}
 DATE='2026-12-05'
 MSK=timezone(timedelta(hours=3))
 
@@ -245,6 +246,8 @@ Texts {json.dumps(texts)}. Caption {cap}. Editor guardrails {job['direction']}. 
 
 def run():
     import tempfile
+    continuation=STATE/'continuation.json';run_id=os.getenv('GITHUB_RUN_ID','')
+    save(continuation,{'run_id':run_id,'continue':False,'time':NOW()})
     if datetime.now(MSK).date().isoformat()!=DATE:
         print('The dated editorial shift has ended.',flush=True);return
     catalog=HERE/"jobs.json.gz"
@@ -262,6 +265,7 @@ def run():
     chosen_accounts={"basketballmomentsus","americanfootballfights"} if selected=="sports" else {selected}
     maximum=int(os.getenv("DEC05_LIMIT","3"))
     decisions=decisions_at_start();accounts={r['username'].lower():r for r in json.loads(os.getenv('META_ACCOUNTS_JSON','[]'))};feeds={}
+    made_progress=False;provider_blocked=False
     def order(j):
         prior=ledger.get(str(j['id']),[])
         active=any(e['state']!='provider_unavailable' for e in prior)
@@ -273,7 +277,7 @@ def run():
         if datetime.now(MSK).date().isoformat()!=DATE:break
         k=str(job["id"]); history=ledger.get(k,[])
         if wanted_id is not None and k!=wanted_id:continue
-        if k in {'1951','2951','1952','2952','2350'}:continue
+        if k in SUPERSEDED:continue
         outcomes=[e for e in history if e["state"]!="provider_unavailable"]
         if not maximum or (wanted_id is None and "all" not in chosen_accounts and job["account"] not in chosen_accounts): continue
         if len(outcomes)>=2 or any(e["state"] in ("admitted","already_admitted") for e in history): continue
@@ -301,8 +305,16 @@ def run():
             state="declined";reason=str(e)
         history.append({"time":NOW(),"account":job["account"],"state":state,"reason":reason[:550],"models":models.used})
         ledger[k]=history;save(STATE/"ledger.json",ledger)
+        made_progress=made_progress or state!='provider_unavailable'
         print(job["account"],k,state,reason[:200],flush=True)
         maximum-=1
-        if state=="provider_unavailable" and "reserve gate closed" in reason: break
+        if state=="provider_unavailable":provider_blocked=True;break
+    remaining=set()
+    for job in jobs:
+        k=str(job['id']);acc=job['account'];history=ledger.get(k,[])
+        if k in SUPERSEDED or any(e['state'] in {'admitted','already_admitted'} for e in history):continue
+        if sum(e['state']!='provider_unavailable' for e in history)>=2:continue
+        if counted(acc,decisions,feeds.get(acc,set()))<2:remaining.add(acc)
+    save(continuation,{'run_id':run_id,'continue':bool(remaining and made_progress and not provider_blocked and datetime.now(MSK).date().isoformat()==DATE),'remaining_accounts':sorted(remaining),'time':NOW()})
 
 if __name__=="__main__": run()
