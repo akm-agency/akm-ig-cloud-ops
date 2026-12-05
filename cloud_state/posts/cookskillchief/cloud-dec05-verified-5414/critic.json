@@ -1,0 +1,163 @@
+{
+  "parts": {
+    "stop": 8,
+    "spread": 7,
+    "follow": 7,
+    "fit": 9
+  },
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true,
+    "safe": true
+  },
+  "blocking": [],
+  "best": "Slide 4, as it provides a fascinating, specific historical origin story for the craft that aligns perfectly with the channel's 'myth-busting' and 'secrets' niche.",
+  "worst": "Slide 2, as the description of trimming excess resin is a standard manufacturing step that lacks the 'secret' or 'myth' intrigue found in the other slides.",
+  "proofs": [
+    {
+      "slide": 0,
+      "status": "supported",
+      "evidence_id": "0.1.0",
+      "reason": "The source confirms the existence of noodle bowls with unsupported chopsticks appearing to lift noodles.",
+      "url": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+      "quote": "Bowls of noodles with unsupported chopstics appearing to lift noodles from the bowl"
+    },
+    {
+      "slide": 1,
+      "status": "supported",
+      "evidence_id": "1.2.0",
+      "reason": "The source explicitly confirms the use of white resin poured into a mould for a monaka wafer sweet.",
+      "url": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+      "quote": "White resin is poured into a mould of a 'monaka' bean paste-filled wafer sweet."
+    },
+    {
+      "slide": 2,
+      "status": "supported",
+      "evidence_id": "2.0.0",
+      "reason": "The source confirms that excess resin is removed from a replica monaka sweet wafer.",
+      "url": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+      "quote": "Excess resin is removed from a replica 'monaka' sweet wafer"
+    },
+    {
+      "slide": 3,
+      "status": "supported",
+      "evidence_id": "3.1.0",
+      "reason": "The source confirms that colour is added to a replica monaka wafer sweet using an airbrush.",
+      "url": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+      "quote": "Colour is added to a replica 'monaka' wafer sweet using an airbrush."
+    },
+    {
+      "slide": 4,
+      "status": "supported",
+      "evidence_id": "4.0.4",
+      "reason": "The source confirms the maker succeeded in replicating the wrinkled texture on the surface of an omelette his wife had just made.",
+      "url": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+      "quote": "He even succeeded in replicating the wrinkled texture on the surface of an omelette his wife had just made in the kitchen."
+    }
+  ],
+  "score": 7.5,
+  "raw_score": 7.5,
+  "verdict": "ready",
+  "review_stage": "finished_carousel",
+  "model": "gemini-3.1-flash-lite",
+  "content_sha256": "fe24f4b590649024696d25aa9f37b2ae7dfc8f3cebe0fbcf9f0b4c017a5dd598",
+  "independent_fact_audit": {
+    "ok": true
+  },
+  "source_attribution": {
+    "ok": true,
+    "model": "gemini-3.1-flash-lite",
+    "rows": [
+      {
+        "slot": "0",
+        "text": "Nobody is holding those chopsticks. The noodles stay in midair because you are looking at a hyper-realistic food replica.",
+        "rationale": "no subjects holding chopsticks, noodles appear to lift due to replica",
+        "sources": [
+          {
+            "slide": 0,
+            "url": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+            "quote": "Bowls of noodles with unsupported chopstics appearing to lift noodles from the bowl"
+          }
+        ]
+      },
+      {
+        "slot": "1",
+        "text": "To get a wafer this convincing, a restaurant can send the maker real food to mold. Here, liquid resin is poured into the silicon cast.",
+        "rationale": "restaurant supplies food for mold, liquid resin is poured into silicon cast",
+        "sources": [
+          {
+            "slide": 1,
+            "url": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+            "quote": "For mould-making, real examples of components of the dish to be reproduced, often supplied direct by the client food seller, are arranged in a box and silicon is poured over them, setting overnight to become the mould."
+          },
+          {
+            "slide": 1,
+            "url": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+            "quote": "Coloured liquid vinyl resin (PVC) is then poured into the moulds and heated in an oven, hardening the resin which is then removed from the mould."
+          }
+        ]
+      },
+      {
+        "slot": "2",
+        "text": "The copy comes out with something the real wafer never had. That is excess resin being trimmed off by hand after the casting process.",
+        "rationale": "excess resin is removed from replica wafer",
+        "sources": [
+          {
+            "slide": 2,
+            "url": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+            "quote": "Excess resin is removed from a replica 'monaka' sweet wafer"
+          }
+        ]
+      },
+      {
+        "slot": "3",
+        "text": "Even the toasted color is painted on. A maker uses an airbrush to finish the surface of this replica monaka wafer sweet.",
+        "rationale": "maker uses airbrush to add color to replica wafer",
+        "sources": [
+          {
+            "slide": 3,
+            "url": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+            "quote": "Colour is added to a replica 'monaka' wafer sweet using an airbrush."
+          }
+        ]
+      },
+      {
+        "slot": "4",
+        "text": "The wrinkles get copied, too. A maker once reproduced the surface of an omelette his wife had just cooked to create a prototype.",
+        "rationale": "Iwasaki replicated the surface of an omelette his wife made",
+        "sources": [
+          {
+            "slide": 4,
+            "url": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+            "quote": "He even succeeded in replicating the wrinkled texture on the surface of an omelette his wife had just made in the kitchen."
+          }
+        ]
+      },
+      {
+        "slot": "caption",
+        "text": "Food replicas are made to order, often using real ingredients as molds to ensure they faithfully represent a restaurant's dish. From resin casting to hand-painted details, these models are designed to look genuinely delicious.",
+        "rationale": "food replicas are made to order using real food molds, hand-painted to look delicious",
+        "sources": [
+          {
+            "slide": 1,
+            "url": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+            "quote": "Food replicas are made to order at small factories around Japan, rather than being manufactured in bulk, ensuring they reflect as faithfully as possible the dish as it is made and served at the client restaurant."
+          },
+          {
+            "slide": 1,
+            "url": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+            "quote": "For mould-making, real examples of components of the dish to be reproduced, often supplied direct by the client food seller, are arranged in a box and silicon is poured over them, setting overnight to become the mould."
+          },
+          {
+            "slide": 1,
+            "url": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+            "quote": "The models are next coloured by hand, using airbrushes, stencils and paint brushes, a step that is crucial to the creation of a product that looks genuinely delicious and ‘sells’ the dish."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -2575,6 +2575,27 @@
       "reason": "Gemini unavailable, reserve gate closed: gemini-3.6-flash HTTP 429, gemini-3.5-flash HTTP 429, gemini-3.5-flash-lite HTTP 429, gemini-3-flash-preview HTTP 429, gemini-3.1-flash-lite HTTP 429",
       "models": [],
       "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T03:31:17+00:00",
+      "account": "cookskillchief",
+      "state": "provider_unavailable",
+      "reason": "Gemini unavailable, reserve gate closed: gemini-3.1-flash-lite HTTP 429, gemini-3.6-flash HTTP 429, gemini-3.5-flash HTTP 429, gemini-3.5-flash-lite HTTP 429, gemini-3-flash-preview HTTP 429",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "7995": [
@@ -2665,6 +2686,62 @@
           "stage": "copy_editor",
           "model": "gemini-3.1-flash-lite",
           "replayed_exact_input": "c70ab5475a49548b5274ad2f5a088dba3529ed4a31e16b2d0a41e6b88a484d71"
+        }
+      ],
+      "picture_selection": "by_image_id"
+    }
+  ],
+  "5421": [
+    {
+      "time": "2026-12-05T03:30:52+00:00",
+      "account": "foodservicecrash",
+      "state": "declined",
+      "reason": "Picture editor found fewer than five distinct, relevant real photos",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
+    }
+  ],
+  "5415": [
+    {
+      "time": "2026-12-05T03:30:52+00:00",
+      "account": "foodservicecrash",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": [],
+      "picture_selection": "by_image_id"
+    }
+  ],
+  "5414": [
+    {
+      "time": "2026-12-05T03:31:08+00:00",
+      "account": "cookskillchief",
+      "state": "admitted",
+      "reason": "",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
         }
       ],
       "picture_selection": "by_image_id"

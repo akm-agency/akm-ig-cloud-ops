@@ -1,0 +1,31 @@
+{
+  "account": "cookskillchief",
+  "slug": "cloud-dec05-verified-5414",
+  "content_sha256": "fe24f4b590649024696d25aa9f37b2ae7dfc8f3cebe0fbcf9f0b4c017a5dd598",
+  "caption_sha256": "8a29df8604865c59b75f188eed836583ddc05d65e1f124340780b9d1c810bdc2",
+  "slide_sha256": [
+    "abcee176d1206d5da6b2f3f2d54e3fde54b52c0f9621011f2c41d46c384fc413",
+    "4c1a76fd119a684a4510ae4af005990e31ef373f7d2c640541559829da68a0cd",
+    "6b6902eb01181606d52ad661c05916774777521da3120cd06f409124e4d5d465",
+    "b291be8a8e3c4e576f2984848e85fa3a96c0d72565916faf1b4cb352444092b6",
+    "8480749c1f06fcc2b61fed3db005fc00ec4c62ef7f3b595c1aab40dd9abfca88",
+    "7ea1665836c7f7bb4f575aa0ee00844d06187e118776f6f86888ff2277fa8ac7"
+  ],
+  "score": 7.5,
+  "parts": {
+    "stop": 8,
+    "spread": 7,
+    "follow": 7,
+    "fit": 9
+  },
+  "sources": [
+    "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/"
+  ],
+  "critic_model": "gemini-3.1-flash-lite",
+  "fact_model": "gemini-3.1-flash-lite",
+  "fact_verified": true,
+  "qualified_at": "2026-12-05T03:31:08+00:00",
+  "edition": "2026-12-05",
+  "approval_status": "required",
+  "attribution_path": "cloud_state/dec05_editor/attribution/5414-0.json"
+}

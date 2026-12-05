@@ -1,0 +1,18 @@
+{
+  "08643f220bfb204bda76bd1c7b684af201255a5ff7b988ff98e8dbe177f3295a": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "0-0",
+        "2-0",
+        "3-0",
+        "4-0",
+        "SKIP"
+      ],
+      "caption": "The carousel illustrates the mechanical and human choreography of the Automat. Row 1-0 was omitted as it depicts a general dining room rather than the specific interaction between hands and machinery requested."
+    }
+  }
+}

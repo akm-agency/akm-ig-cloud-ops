@@ -1,0 +1,91 @@
+{
+  "2a1db9f3d4d22934df7da5b8967ca63df5b38f919f0b78beb60f32cffb137021": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "3-0",
+        "1-0",
+        "2-0",
+        "0-0",
+        "4-0"
+      ],
+      "caption": "This sequence documents the Gemini III food kit, the famous transcript of the corned beef incident, the capsule environment, and the technical contrast between approved gel-coated cubes and the later beef sandwich packaging. No images were omitted."
+    }
+  },
+  "e8e90bd0646ee76dafa561b5d6d981ceefda255425b673f32084c2a20693153e": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "The first corned beef sandwich in orbit was not on the menu.",
+        "A smuggled rye sandwich caused a mid-flight surprise.",
+        "Loose crumbs in zero gravity pose a real risk to instruments.",
+        "Official space food uses gel coatings to prevent floating debris.",
+        "Pro chefs know that texture and containment define flight-ready meals."
+      ],
+      "caption": "In 1965, astronaut John Young smuggled a corned beef sandwich aboard Gemini III. The rye bread shed crumbs, forcing the crew to stow the contraband to protect the capsule's instruments. NASA later developed gel-coated food cubes to ensure no loose particles could interfere with flight systems."
+    }
+  },
+  "07fb324f792342a7aadb8a236d070b2490b250916be6bac66f26cefbb5a38689": {
+    "provider": {
+      "stage": "critic",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "parts": {
+        "stop": 8,
+        "spread": 7,
+        "follow": 7,
+        "fit": 9
+      },
+      "checks": {
+        "factual": true,
+        "readable": true,
+        "images_match": true,
+        "story": true,
+        "niche_fit": true,
+        "safe": true
+      },
+      "blocking": [],
+      "best": "Slide 1, which effectively uses a transcript excerpt to humanize the historical anecdote.",
+      "worst": "Slide 3, as the image of astronauts in the capsule is generic and does not depict the specific sandwich incident.",
+      "proofs": [
+        {
+          "slide": 0,
+          "status": "supported",
+          "evidence_id": "0.0.0",
+          "reason": "The slide correctly identifies the food packets shown as Gemini III mission items."
+        },
+        {
+          "slide": 1,
+          "status": "supported",
+          "evidence_id": "1.0.1",
+          "reason": "The transcript excerpt confirms the specific dialogue regarding the corned beef sandwich."
+        },
+        {
+          "slide": 2,
+          "status": "supported",
+          "evidence_id": "2.0.0",
+          "reason": "The slide accurately states the date and mission of the corned beef sandwich smuggling."
+        },
+        {
+          "slide": 3,
+          "status": "supported",
+          "evidence_id": "3.0.1",
+          "reason": "The slide correctly identifies the contents of the Gemini food packages."
+        },
+        {
+          "slide": 4,
+          "status": "supported",
+          "evidence_id": "4.2.0",
+          "reason": "The slide correctly cites the technical report regarding typical Gemini mission food containers."
+        }
+      ]
+    }
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-05T02:37:19+00:00",
+  "time": "2026-12-05T03:31:17+00:00",
   "critic": {
     "parts": {
       "stop": 8,
@@ -16,38 +16,38 @@
       "safe": true
     },
     "blocking": [],
-    "best": "Slide 1, as it provides the direct transcript excerpt that anchors the historical narrative in a primary source.",
-    "worst": "Slide 3, as the image is a generic technical report figure that does not document the specific Gemini III incident described.",
+    "best": "Slide 1, which effectively uses a transcript excerpt to humanize the historical anecdote.",
+    "worst": "Slide 3, as the image of astronauts in the capsule is generic and does not depict the specific sandwich incident.",
     "proofs": [
       {
         "slide": 0,
         "status": "supported",
-        "evidence_id": "0.1.1",
-        "reason": "Confirms the use of gel-coated food to prevent crumb debris.",
-        "url": "https://www.nasa.gov/missions/gemini/contraband-corned-beef-and-the-early-days-of-space-biology-the-gemini-iii-mission/",
-        "quote": "That box contained items like cubed food covered in a layer of gel, preventing the kind of crumb mess that quickly became obvious with the sandwich."
+        "evidence_id": "0.0.0",
+        "reason": "The slide correctly identifies the food packets shown as Gemini III mission items.",
+        "url": "https://images-api.nasa.gov/search?nasa_id=s65-10971",
+        "quote": "S65-10971 (March 1965 ) --- Food packets for use on the Gemini-3 flight including dehydrated beef pot roast, bacon and egg bites, toasted bread cubes, orange juice and a wet wipe."
       },
       {
         "slide": 1,
         "status": "supported",
         "evidence_id": "1.0.1",
-        "reason": "Verifies the transcript excerpt of the sandwich discovery.",
+        "reason": "The transcript excerpt confirms the specific dialogue regarding the corned beef sandwich.",
         "url": "https://ccspacemuseum.org/wp-content/uploads/2025_3-Trajectories-Newsletter.pdf#page=3",
         "quote": "Young: Corn beef sandwich."
       },
       {
         "slide": 2,
         "status": "supported",
-        "evidence_id": "2.0.3",
-        "reason": "Confirms the risk of crumbs floating into instruments.",
+        "evidence_id": "2.0.0",
+        "reason": "The slide accurately states the date and mission of the corned beef sandwich smuggling.",
         "url": "https://www.nasa.gov/missions/gemini/contraband-corned-beef-and-the-early-days-of-space-biology-the-gemini-iii-mission/",
-        "quote": "The exchange over the sandwich lasted less than a minute and ended with Grissom putting the unfinished sandwich away in his own spacesuit pocket so the breadcrumbs that were breaking off would be less likely to float behind an instrument panel or into one of the astronaut’s eyes."
+        "quote": "The first corned beef sandwich to orbit Earth was smuggled aboard Gemini III on March 23, 1965."
       },
       {
         "slide": 3,
         "status": "supported",
         "evidence_id": "3.0.1",
-        "reason": "Identifies the contents of the Gemini food packages.",
+        "reason": "The slide correctly identifies the contents of the Gemini food packages.",
         "url": "https://images-api.nasa.gov/search?nasa_id=s65-24895",
         "quote": "Packages include beef and gravy, peaches, strawberry cereal cubes and beef sandwiches."
       },
@@ -55,7 +55,7 @@
         "slide": 4,
         "status": "supported",
         "evidence_id": "4.2.0",
-        "reason": "Identifies the technical figure as typical mission food.",
+        "reason": "The slide correctly cites the technical report regarding typical Gemini mission food containers.",
         "url": "https://ntrs.nasa.gov/api/citations/19690012845/downloads/19690012845.pdf#page=10",
         "quote": "Figure 1. - Typical Gemini mission foods, in containers, and overwrapped."
       }
@@ -103,11 +103,11 @@
     }
   ],
   "text": [
-    "The first sandwich in orbit was a surprise stowaway.",
-    "A smuggled corned beef on rye broke flight protocol.",
-    "Floating crumbs posed a real risk to the cabin instruments.",
-    "Official rations used gel coatings to prevent such debris.",
-    "Pro cooking means knowing why the menu is strictly engineered."
+    "The first corned beef sandwich in orbit was not on the menu.",
+    "A smuggled rye sandwich caused a mid-flight surprise.",
+    "Loose crumbs in zero gravity pose a real risk to instruments.",
+    "Official space food uses gel coatings to prevent floating debris.",
+    "Pro chefs know that texture and containment define flight-ready meals."
   ],
-  "caption": "In 1965, astronaut John Young smuggled a corned beef sandwich onto Gemini III. The rye bread shed crumbs that threatened the spacecraft's sensitive instruments, leading the crew to quickly stow the contraband. NASA mission food was specifically designed with gel-coated cubes to prevent this exact hazard."
+  "caption": "In 1965, astronaut John Young smuggled a corned beef sandwich aboard Gemini III. The rye bread shed crumbs, forcing the crew to stow the contraband to protect the capsule's instruments. NASA later developed gel-coated food cubes to ensure no loose particles could interfere with flight systems."
 }

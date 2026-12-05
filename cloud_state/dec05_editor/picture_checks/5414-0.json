@@ -1,0 +1,59 @@
+{
+  "time": "2026-12-05T03:30:55+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "3-0",
+      "4-0"
+    ],
+    "caption": "This sequence documents the specialized craftsmanship behind Japanese food replicas, from the structural engineering of floating noodles to the resin-casting, trimming, and airbrushing of a monaka wafer. The final image shows a replica omelette, a testament to the meticulous replication of surface textures like those famously captured by Takizō Iwasaki."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Bowls of noodles with unsupported chopstics appearing to lift noodles from the bowl",
+        "page": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "White resin is poured into a mould of a 'monaka' bean paste-filled wafer sweet.",
+        "page": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Excess resin is removed from a replica 'monaka' sweet wafer",
+        "page": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Colour is added to a replica 'monaka' wafer sweet using an airbrush.",
+        "page": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "A food replica omelette, with tomato sauce.",
+        "page": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "85d2132374cb39e1e6d48463dedc41473774d78933b99185fe7724fe269b93ae",
+    "1-0": "b4b84baba190092f8cbf46e43a5c828b371ae5ad709e8604780f660d6e221b81",
+    "2-0": "47065f3a0ec2ac8768e97d7a74a4f03155e557db5f03fdd27f5927c769074b1a",
+    "3-0": "4d556e1775400a73f7cdfd0324ce61a567731e0dcbad90cb2cae9109f018b2b7",
+    "4-0": "e2e78ce533afd0ceb38f8960b5cb36371288779363d322b698c6840620741c49"
+  },
+  "replayed_exact_photo_selection": null
+}

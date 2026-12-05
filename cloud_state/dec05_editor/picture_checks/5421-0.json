@@ -1,0 +1,59 @@
+{
+  "time": "2026-12-05T03:30:52+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "2-0",
+      "3-0",
+      "4-0",
+      "SKIP"
+    ],
+    "caption": "The carousel illustrates the mechanical and human choreography of the Automat. Row 1-0 was omitted as it depicts a general dining room rather than the specific interaction between hands and machinery requested."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Photograph of change sliding across the cashier’s counter on the company’s nickel throwers archive page.",
+        "page": "https://hornandhardart.com/blogs/blog/nickel-throwers-hornandhardart"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Inside a Horn & Hardart dining room with tables and walls lined with service units; part of the company’s historical photo collection.",
+        "page": "https://hornandhardart.com/pages/our-story"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "A surviving bank of food windows used in the company’s original mechanical demonstration.",
+        "page": "https://hornandhardart.com/blogs/blog/how-an-automat-works"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "An archival photograph of a customer using one of the Automat’s dolphin-head coffee spouts.",
+        "page": "https://hornandhardart.com/pages/our-story"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Company archive photograph of the stainless-steel carafes behind the wall of the coffee dispensers.",
+        "page": "https://hornandhardart.com/blogs/blog/how-coffee-was-served-at-the-automat"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "758bd29e9380df00684a09181d36f679cea0f005c76675d8dad666bdace114e9",
+    "1-0": "1508c292897ca1bf0e9855967a0dc837823f4eeb59669f138841161822b0ad96",
+    "2-0": "b1cffe7c325c0ba7d599fa1bd8327c94dbebe0b894881a76482f61c6c5f93abd",
+    "3-0": "88a9361d7425a77043b876521122501699807b97e5a6cf0c37471efcdd62c7c3",
+    "4-0": "346e4bc66b8f177dc8adb2bcaa84e95e2cfaeb733821d33f3838529ee5136bf6"
+  },
+  "replayed_exact_photo_selection": null
+}

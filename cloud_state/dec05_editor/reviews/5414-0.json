@@ -1,0 +1,113 @@
+{
+  "time": "2026-12-05T03:31:03+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 7,
+      "follow": 7,
+      "fit": 9
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 4, as it provides a fascinating, specific historical origin story for the craft that aligns perfectly with the channel's 'myth-busting' and 'secrets' niche.",
+    "worst": "Slide 2, as the description of trimming excess resin is a standard manufacturing step that lacks the 'secret' or 'myth' intrigue found in the other slides.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.1.0",
+        "reason": "The source confirms the existence of noodle bowls with unsupported chopsticks appearing to lift noodles.",
+        "url": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+        "quote": "Bowls of noodles with unsupported chopstics appearing to lift noodles from the bowl"
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.2.0",
+        "reason": "The source explicitly confirms the use of white resin poured into a mould for a monaka wafer sweet.",
+        "url": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+        "quote": "White resin is poured into a mould of a 'monaka' bean paste-filled wafer sweet."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.0",
+        "reason": "The source confirms that excess resin is removed from a replica monaka sweet wafer.",
+        "url": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+        "quote": "Excess resin is removed from a replica 'monaka' sweet wafer"
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.1.0",
+        "reason": "The source confirms that colour is added to a replica monaka wafer sweet using an airbrush.",
+        "url": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+        "quote": "Colour is added to a replica 'monaka' wafer sweet using an airbrush."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.0.4",
+        "reason": "The source confirms the maker succeeded in replicating the wrinkled texture on the surface of an omelette his wife had just made.",
+        "url": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+        "quote": "He even succeeded in replicating the wrinkled texture on the surface of an omelette his wife had just made in the kitchen."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "page": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+      "url": "https://assets.japanhouselondon.uk/production/uploads/2024/09/2024_0803_2103.jpg",
+      "title": "Bowls of noodles with unsupported chopstics appearing to lift noodles from the bowl",
+      "photo_sha256": "85d2132374cb39e1e6d48463dedc41473774d78933b99185fe7724fe269b93ae",
+      "id": "0-0"
+    },
+    {
+      "page": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+      "url": "https://assets.japanhouselondon.uk/production/uploads/2024/09/Creating-a-replica-_monaka_-_bean-paste-filled-wafer-sweet_-using-a-mould-1.jpg",
+      "title": "White resin is poured into a mould of a 'monaka' bean paste-filled wafer sweet.",
+      "photo_sha256": "b4b84baba190092f8cbf46e43a5c828b371ae5ad709e8604780f660d6e221b81",
+      "id": "1-0"
+    },
+    {
+      "page": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+      "url": "https://assets.japanhouselondon.uk/production/uploads/2024/09/Removing-the-burrs-from-a-food-replica.jpg",
+      "title": "Excess resin is removed from a replica 'monaka' sweet wafer",
+      "photo_sha256": "47065f3a0ec2ac8768e97d7a74a4f03155e557db5f03fdd27f5927c769074b1a",
+      "id": "2-0"
+    },
+    {
+      "page": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+      "url": "https://assets.japanhouselondon.uk/production/uploads/2024/09/Using-an-airbrush-to-add-colour-to-a-replica-_monoka_-_bean-paste-filled-wafer-sweet_.jpg",
+      "title": "Colour is added to a replica 'monaka' wafer sweet using an airbrush.",
+      "photo_sha256": "4d556e1775400a73f7cdfd0324ce61a567731e0dcbad90cb2cae9109f018b2b7",
+      "id": "3-0"
+    },
+    {
+      "page": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+      "url": "https://assets.japanhouselondon.uk/production/uploads/2024/09/Legacy-of-Food-Replicas_-Talk-by-Iwasaki-Tsuyoshi-.jpg",
+      "title": "A food replica omelette, with tomato sauce.",
+      "photo_sha256": "e2e78ce533afd0ceb38f8960b5cb36371288779363d322b698c6840620741c49",
+      "id": "4-0"
+    }
+  ],
+  "text": [
+    "Nobody is holding those chopsticks. The noodles stay in midair because you are looking at a hyper-realistic food replica.",
+    "To get a wafer this convincing, a restaurant can send the maker real food to mold. Here, liquid resin is poured into the silicon cast.",
+    "The copy comes out with something the real wafer never had. That is excess resin being trimmed off by hand after the casting process.",
+    "Even the toasted color is painted on. A maker uses an airbrush to finish the surface of this replica monaka wafer sweet.",
+    "The wrinkles get copied, too. A maker once reproduced the surface of an omelette his wife had just cooked to create a prototype."
+  ],
+  "caption": "Food replicas are made to order, often using real ingredients as molds to ensure they faithfully represent a restaurant's dish. From resin casting to hand-painted details, these models are designed to look genuinely delicious."
+}
