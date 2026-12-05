@@ -1,0 +1,139 @@
+{
+  "account": "basketballmomentsus",
+  "slug": "cloud-dec05-verified-1954",
+  "version": "a21f98acd1e32ccfa443a0f484352fc650a75096b74ad4e2afd59f31d445303b",
+  "checked_at": "2026-12-05T03:29:17.657003+00:00",
+  "audit": {
+    "ok": true,
+    "segments": [
+      {
+        "index": 0,
+        "ok": true,
+        "claims": [
+          {
+            "claim": "The chase-down block defined game seven.",
+            "url": "https://www.nba.com/news/history-top-moments-cavaliers-erase-3-1-deficit-2016-finals",
+            "quote": "Instantly iconic plays from James (an unbelievable chase-down block on Iguodala)",
+            "ok": true
+          }
+        ],
+        "numbers": []
+      },
+      {
+        "index": 1,
+        "ok": true,
+        "claims": [
+          {
+            "claim": "The team faced a three-to-one deficit.",
+            "url": "https://www.nba.com/news/history-top-moments-warriors-cavaliers-four-straight-finals",
+            "quote": "With a 3-1 series lead, the Warriors were one win away from repeating as champions.",
+            "ok": true
+          }
+        ],
+        "numbers": []
+      },
+      {
+        "index": 2,
+        "ok": true,
+        "claims": [
+          {
+            "claim": "LeBron James and Kyrie Irving each scored forty-one points.",
+            "url": "https://www.nba.com/news/history-top-moments-warriors-cavaliers-four-straight-finals",
+            "quote": "a legendary performance from James and Irving, who each scored 41 points.",
+            "ok": true
+          }
+        ],
+        "numbers": [
+          {
+            "literal": "forty-one",
+            "claimed_role": "points scored by player",
+            "source_role": "points scored by player",
+            "role_agrees": true
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "ok": true,
+        "claims": [
+          {
+            "claim": "A game six win forced the series to a final showdown.",
+            "url": "https://www.nba.com/news/history-top-moments-warriors-cavaliers-four-straight-finals",
+            "quote": "Green returned in Game 6, but Cleveland won and sent the series to a classic Game 7 in Oakland.",
+            "ok": true
+          }
+        ],
+        "numbers": []
+      },
+      {
+        "index": 4,
+        "ok": true,
+        "claims": [
+          {
+            "claim": "The cavaliers became the first to erase a finals deficit.",
+            "url": "https://www.nba.com/news/history-top-moments-cavaliers-erase-3-1-deficit-2016-finals",
+            "quote": "The Cavs top the Warriors in a Game 7 thriller, becoming the first NBA team to erase a 3-1 Finals deficit.",
+            "ok": true
+          }
+        ],
+        "numbers": []
+      },
+      {
+        "index": 5,
+        "ok": true,
+        "claims": [
+          {
+            "claim": "LeBron James and Kyrie Irving each scored 41 points to keep the Cavaliers alive after trailing 3-1 in the 2016 Finals.",
+            "url": "https://www.nba.com/news/history-top-moments-warriors-cavaliers-four-straight-finals",
+            "quote": "a legendary performance from James and Irving, who each scored 41 points.",
+            "ok": true
+          },
+          {
+            "claim": "Following a Game 6 victory, the team secured the title in Game 7, becoming the first to erase a 3-1 deficit in Finals history.",
+            "url": "https://www.nba.com/news/history-top-moments-cavaliers-erase-3-1-deficit-2016-finals",
+            "quote": "The Cavs top the Warriors in a Game 7 thriller, becoming the first NBA team to erase a 3-1 Finals deficit.",
+            "ok": true
+          }
+        ],
+        "numbers": [
+          {
+            "literal": "41",
+            "claimed_role": "points scored",
+            "source_role": "points scored",
+            "role_agrees": true
+          },
+          {
+            "literal": "3",
+            "claimed_role": "deficit games",
+            "source_role": "deficit games",
+            "role_agrees": true
+          },
+          {
+            "literal": "1",
+            "claimed_role": "deficit games",
+            "source_role": "deficit games",
+            "role_agrees": true
+          },
+          {
+            "literal": "2016",
+            "claimed_role": "year",
+            "source_role": "year",
+            "role_agrees": true
+          },
+          {
+            "literal": "6",
+            "claimed_role": "game number",
+            "source_role": "game number",
+            "role_agrees": true
+          },
+          {
+            "literal": "7",
+            "claimed_role": "game number",
+            "source_role": "game number",
+            "role_agrees": true
+          }
+        ]
+      }
+    ]
+  }
+}
