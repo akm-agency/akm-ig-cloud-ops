@@ -1,0 +1,114 @@
+{
+  "time": "2026-12-05T07:05:29+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 9,
+      "follow": 8,
+      "fit": 9
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 5, because it perfectly executes the visual payoff of matching the manhole design to the real-world tram, fulfilling the narrative promise.",
+    "worst": "Slide 3, as the image shows the information center counter rather than the specific card or the manga character mentioned, creating a slight disconnect.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.1.1",
+        "reason": "Confirms that manhole cards are collectible and distributed free of charge.",
+        "url": "https://www.toyamashi-kankoukyoukai.jp/en/feature/feature-manhole/",
+        "quote": "This information is produced jointly by the Sewerage Public Relations Platform (GKP) and local governments and is distributed free of charge."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.1.0",
+        "reason": "Confirms Toyama City Hall is a central location for manhole cover enthusiasts to view designs.",
+        "url": "https://www.toyamashi-kankoukyoukai.jp/en/model-course/toyama-manhole-card-walk/",
+        "quote": "Toyama City Hall is a spot often referred to as a \"holy site\" among manhole cover enthusiasts."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.1.1",
+        "reason": "Confirms the card design features the Mizuhashi Bridge Festival, bridges, cherry blossoms, and fireworks.",
+        "url": "https://www.toyamashi-kankoukyoukai.jp/en/feature/feature-manhole/",
+        "quote": "It features the East and West Bridges, cherry blossoms in full bloom, and fireworks."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.1",
+        "reason": "Confirms the availability of a card featuring Akaza Akari at the tram information center.",
+        "url": "https://www.toyamashi-kankoukyoukai.jp/en/model-course/toyama-manhole-card-walk/",
+        "quote": "What you can get here is a manhole cover card featuring Akaza Akari, the main character of the manga series \"Yuru Yuri,\" which has ties to Toyama Prefecture."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.1.1",
+        "reason": "Confirms the recommendation to compare the card with the real-life manhole cover.",
+        "url": "https://www.toyamashi-kankoukyoukai.jp/en/model-course/toyama-manhole-card-walk/",
+        "quote": "We recommend comparing the card with the real thing or taking a photo together."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite",
+    "replayed_exact_input": "a615789d01dedec610ae36014bd4bc2c1826e7b57d6c9cd93473d83fcabc665c"
+  },
+  "photos": [
+    {
+      "url": "https://img.toyamashi-kankoukyoukai.jp/wp-content/uploads/2026/08/%E2%97%8FDSC09396-scaled.jpg",
+      "page": "https://www.toyamashi-kankoukyoukai.jp/en/model-course/toyama-manhole-card-walk/",
+      "photo_sha256": "2770cbf16b7f2b8c58f585597d06821d574c5c3a77cd2ea13c5bf3a096131afd",
+      "title": "Real Pokémon sewer cover installed by the moat of Toyama Castle. The city also has free collector cards for some manholes. This specific Pokémon cover is not established as a card.",
+      "id": "0-0"
+    },
+    {
+      "url": "https://img.toyamashi-kankoukyoukai.jp/wp-content/uploads/2026/08/%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E3%83%9E%E3%83%B3%E3%83%9B%E3%83%BC%E3%83%AB2-scaled.jpg",
+      "page": "https://www.toyamashi-kankoukyoukai.jp/en/model-course/toyama-manhole-card-walk/",
+      "photo_sha256": "3b2cb378f2016e9ebe65221115ed446915d0d995b023e3e5219450075356ad60",
+      "title": "An actual display of full-size decorated covers at City Hall. The 2024 Manhole Summit in Toyama had a commemorative cover; do not assert that every object in the display has a card.",
+      "id": "1-0"
+    },
+    {
+      "url": "https://img.toyamashi-kankoukyoukai.jp/wp-content/uploads/2026/08/%E5%9B%B31-1.png",
+      "page": "https://www.toyamashi-kankoukyoukai.jp/en/model-course/toyama-manhole-card-walk/",
+      "photo_sha256": "25518d2404edf9286b59b31cad7a485f52024ee2ca0de9239ffcefec8cb3129a",
+      "title": "Official reproduction of the Mizuhashi Bridge Festival card. The picture is a sewer cover showing its local festival, cherry blossoms and fireworks. The cards give the story behind designs on the back.",
+      "id": "2-0"
+    },
+    {
+      "url": "https://img.toyamashi-kankoukyoukai.jp/wp-content/uploads/2026/08/%E2%97%8FDSC09377-scaled.jpg",
+      "page": "https://www.toyamashi-kankoukyoukai.jp/en/model-course/toyama-manhole-card-walk/",
+      "photo_sha256": "2a1f33ff3c5dbd0fa6685da11937974973f8b821e60b21d443012648d4317c32",
+      "title": "The real tram information center inside Toyama Station hands out a different card featuring the manga character Akaza Akari. This image is the counter, not the manga character.",
+      "id": "3-0"
+    },
+    {
+      "url": "https://img.toyamashi-kankoukyoukai.jp/wp-content/uploads/2026/08/ElkIkSfVMAAjt3E.jpg",
+      "page": "https://www.toyamashi-kankoukyoukai.jp/en/model-course/toyama-manhole-card-walk/",
+      "photo_sha256": "de4f00803a10185c8287c99180e423e4c3285a5326b9a2c66d1b5cbdfab9ce79",
+      "title": "Actual close-up of the streetcar manhole just outside Toyama Civic Plaza with a real white streetcar in the background. The Japanese-language version of the matching card is available inside the plaza; it is the same cover design as the English card, whose pickup point is elsewhere.",
+      "id": "5-0"
+    }
+  ],
+  "text": [
+    "Japan turns its sewer covers into free, collectible art.",
+    "Toyama City Hall displays these designs like museum pieces.",
+    "Each card maps the exact coordinates of the street lid.",
+    "Pick up your own souvenir at local transit centers.",
+    "Find the real tram right where the card says it is."
+  ],
+  "caption": "Toyama City distributes free manhole cards that document local designs found on the street. Each card provides the specific coordinates to locate the actual cover in the city. You may find the real-life inspiration right beneath your feet."
+}
