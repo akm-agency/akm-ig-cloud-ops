@@ -164,5 +164,17 @@
     "cloud_version": "8289a339b3ad48108091790200113aeba8c26b3ef9696ffeac3fe669f4bf8cc7",
     "slot": "2026-12-05 04:48",
     "cloud_edit_at": null
+  },
+  "basketballmomentsus__cloud-dec05-verified-1954": {
+    "by": "AKM Dec 5 editorial campaign (owner instruction in Codex)",
+    "at": "2026-12-05T06:29:22.574470+03:00",
+    "campaign": "feed-2026-12-05",
+    "campaign_run": "47473471305",
+    "admission_digest": "1c0b7fa5a6383e503294318931d7effa871c1e8cccc8631e5338a38d8e93f5d8",
+    "decision": "approved",
+    "comment": "Owner authorized the Dec 5 campaign in Codex. Exact rendered version passed the independent editorial and fact checks, live history comparison and two-per-account limit.",
+    "cloud_version": "a21f98acd1e32ccfa443a0f484352fc650a75096b74ad4e2afd59f31d445303b",
+    "slot": "2026-12-05 06:30",
+    "cloud_edit_at": null
   }
 }
