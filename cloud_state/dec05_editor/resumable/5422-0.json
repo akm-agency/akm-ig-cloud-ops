@@ -1,0 +1,18 @@
+{
+  "c9b4221aae258fa399d7ed4d60c918c9ccc8e6edc550a0bf7b7f230d3710f3d5": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "4-0",
+        "1-0",
+        "2-0",
+        "3-0",
+        "0-0"
+      ],
+      "caption": "Dorothy Levitt’s 1909 handbook, informed by six years of daily driving, advocated for practical material culture. She suggested carrying a hand mirror to monitor traffic and using hairpins for mechanical tasks like clearing carburettor jets. The selected images illustrate her driving attire, the car's storage, and maintenance, though no surviving photograph depicts her holding the mirror."
+    }
+  }
+}
