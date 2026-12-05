@@ -1,0 +1,286 @@
+[
+  {
+    "account": "rocksfalls",
+    "id": 1914,
+    "topic": "Why Thistle's roofs came ashore without their houses",
+    "channel": {
+      "display_name": "rocksfalls",
+      "floor": 7,
+      "face": {
+        "origin": "Rockfalls, landslides and wild moments: nature caught in motion and the raw power of the Earth.",
+        "promise": "Real rockfalls, landslides and raw Earth events, each told as a bold claim with a twist and a scientific explanation of why nature does this.",
+        "who": "Mostly men (78%) aged 25–54 (73%), US-led (33%) and English-speaking, with GB, CA, DE and IT at 5–7% each. Santiago is an anomaly of unknown cause. Interests beyond engagement are unknown.",
+        "never": [
+          "Cute animals, pets or generic 'unbelievable facts' listicles",
+          "Practical tips, safety habits, red flags, self-tests, checklists or generic psychology",
+          "Conspiracy, MKUltra or dark-secrets angles, and pop-culture, movies, Elon or party news",
+          "Invented numbers or thresholds with no source",
+          "Question covers ('CAN YOU PASS...') or emoji-led hooks (✨🐾🤯)",
+          "Stock-photo covers, black empty slides, small infographic text or changing the hero between slides",
+          "Ads back-to-back with a hit, or more than one every 3 days"
+        ],
+        "pillars": [
+          {
+            "name": "Rockfalls & Landslides: the moment it breaks",
+            "share": 0.25,
+            "origin": true,
+            "mechanic": "spreader",
+            "examples": [
+              "The landslide that threw a 524 m tsunami wave: what the rock was doing for 10,000 years before it fell",
+              "Why the most dangerous cliffs often look the calmest right before they fail",
+              "Rocks that slide on their own across a dry lake bed: the explanation scientists took decades to prove"
+            ]
+          },
+          {
+            "name": "Earth's Raw Power: nature in motion",
+            "share": 0.25,
+            "origin": true,
+            "mechanic": "spreader",
+            "examples": [
+              "The ground in this city is sinking faster than the sea is rising: the measured numbers",
+              "Why Uranus rains diamonds while Earth's own mountains are quietly collapsing",
+              "Volcano, glacier and sinkhole footage that scientists call 'impossible to predict'"
+            ]
+          },
+          {
+            "name": "Bible & Ancient Mysteries in the Earth",
+            "share": 0.2,
+            "origin": false,
+            "mechanic": "converter",
+            "examples": [
+              "Noah's Ark site 'confirmed' after 4,300 years: what the boat-shaped rock really is",
+              "The oldest flood description is older than the Bible: the clay tablet",
+              "Biblically accurate seraphim: what the text says (Part 1/3)"
+            ]
+          },
+          {
+            "name": "Body vs. Nature: surprising body science",
+            "share": 0.2,
+            "origin": false,
+            "mechanic": "converter",
+            "examples": [
+              "What 40 years of sun does to skin and tattoos: real photo comparisons",
+              "The vitamin PABA and gray hair: what the study measured, and what it didn't",
+              "Why your body reacts to heights and falling rock before you think"
+            ]
+          },
+          {
+            "name": "Intimacy as biology (studies only)",
+            "share": 0.1,
+            "origin": false,
+            "mechanic": "spreader",
+            "examples": [
+              "57% of couples who sleep naked report being happier: the study behind the number",
+              "A study found that sleep position predicts relationship satisfaction"
+            ]
+          }
+        ]
+      },
+      "examples": {
+        "historical_examples": [],
+        "recent_tests": [
+          {
+            "headline": "5 EARTH RELICS THAT LOOK FORGED",
+            "link": "https://www.instagram.com/p/DgRXKkJDWTA/",
+            "reach": 291,
+            "shares": 1,
+            "follows": 0,
+            "age_h": 153.2,
+            "reach_vs_same_age_mean": 0.261,
+            "baseline_n": 20
+          },
+          {
+            "headline": "KAIKŌURA QUAKE LIFTED A REEF OUT OF THE SEA",
+            "link": "https://www.instagram.com/p/DgbII0DFMjs/",
+            "reach": 1646,
+            "shares": 2,
+            "follows": 0,
+            "age_h": 62.2,
+            "reach_vs_same_age_mean": 1.53,
+            "baseline_n": 24
+          },
+          {
+            "headline": "THE 1963 MOUNTAIN COLLAPSE THAT OVERTOPPED A DAM",
+            "link": "https://www.instagram.com/p/DgdxF6GD-9X/",
+            "reach": 834,
+            "shares": 0,
+            "follows": 0,
+            "age_h": 37.6,
+            "reach_vs_same_age_mean": 0.845,
+            "baseline_n": 24
+          },
+          {
+            "headline": "6 MASSIVE CLIFF COLLAPSES THAT SHOOK THE EARTH",
+            "link": "https://www.instagram.com/p/DgeHKMnJYJA/",
+            "reach": 1162,
+            "shares": 0,
+            "follows": 0,
+            "age_h": 34.4,
+            "reach_vs_same_age_mean": 1.198,
+            "baseline_n": 22
+          }
+        ]
+      },
+      "playbook": "# @rocksfalls — плейбук\n\n40,8 тыс. подписчиков. Аудитория США 18–44 (паспорт сети). Формат — карусели «шок-факт» в шаблоне сети.\nДанные: Graph API, 63 поста 24.09–02.11.2026. Обновляет аналитик, каждое правило — с цифрами.\n\n## Состояние на 03.11\n| Период | Постов | Медиана охвата | Подписки | Репосты |\n|---|---|---|---|---|\n| 24–30.09 | 6 | 6 340 | 284 | 16 504 |\n| 01–15.10 | 8 | 2 970 | 62 | 190 |\n| 16–31.10 | 46 | 533 | 0 | 118 |\n| 01–02.11 | 3 | 153 | 0 | 0 |\nДиагноз: темп ×6 на безликих «фактах о животных» → алгоритм перестал показывать аккаунт. Задача — вернуть охват.\n\n## Работает\n- **Интим-наука с репостами (разгон).** «Deep throat may actually train your breathing» — 214 465 охвата, 12 931 репост\n  (60/1000), 182 подписки. «57% of couples who sleep naked are happier» — 93 668 охвата, 3 497 репостов, 46 подписок.\n- **Библия и тайны истории (конверсия).** «Oldest biblical description of angels» — 3 578 охвата, 44 подписки (12,3/1000).\n  «Noah's Ark 100% confirmed» — 8 397 охвата, 26 подписок. «Dr. Karla Turner…» — 3 690 охвата.\n- **Будущее/технологии с громким именем.** «Elon Musk's 10-year timeline» — 2 997 охвата, 30 подписок (10/1000).\n- **Тело-лайфхак с «научным» обещанием.** «Vitamin B10 restored gray hair» — 6 212 охвата, 15 подписок.\n\n## Не работает\n- Безликие «facts about animals / blood / world» с подписью «Subscribe for fascinating facts» — охват 90–700, 0 подписок.\n- Рекламные посты (@Crowncoinscasino, @dot.cards) — охват есть, подписок 0. Не чаще 1 в 3 дня, не подряд с хитом.\n\n## Правила на раскачку (03.11 → 17.11)\n- 1–2 поста в день. День 1–3: только разгоняющие (интим-наука, тело). Конвертирующий — после поста с ≥ 2× медианы.\n- Обложка — лицо или пара с эмоцией. Последний слайд — «Send this to…».\n- Серии для конверсии: «Biblically accurate… Part 1/3». Черновик `posts/rocksfalls/1103_bible-creatures` переделать\n  в серию (обложка-лицо серафима крупно, слайды короче).\n\n## Уроки конвейера (обновлено 13.11 11:00, learn.py — не править руками)\nСредняя оценка критика по форматам: {'hit': 6.9, 'series': 6.4, 'keyword': 5.7, 'gain': 6.5, 'old': 5.8, 'converter': 7.1, 'winner': 8.5, 'spreader': 8.6, 'origin': 9.5}; слабые места: [('images', 5.4), ('save', 5.7), ('follow', 5.7)]; постов с реальными итогами: 16.\n\nДелать:\n- Ставить реальные фото события/катастрофы вместо ИИ и стока: Norway 3.32x, Karrat 3.28x, Sodom 1.57x reach.\n- Держать одного героя/лицо от обложки до финала: смена лиц рвёт нарратив в 1103_, bible-creatures, kissing-science.\n- В финале давать конкретный следующий выпуск или адресата отправки, а не «Follow to learn more»: 1111_karrat, 1111_hokkaido, 1111_noah.\n- Одна мысль и одна крупная цифра на слайд, детали в caption: 1103_bible, 1103_why-men, 1104_day-2.\n- Обложка должна показывать главный объект обещания и угрозу крупно: Norway 3.32x, Karrat 3.28x, Sodom 1.57x.\n- Серийные тесты с личным результатом держать: 1103_1-7-40 дал 2.95x reach и 3 репоста.\n- Обещание обложки выполнять сразу: тест ставить вторым слайдом, иначе 1104_comment-body дал 0.4x reach.\n\nНе делать:\n- Не публиковать чёрные/пустые слайды и ИИ-подмену реальных людей/событий: Anthropic, 1104_a-person, 1104_breath, 1111_a-city.\n- Не выдумывать цифры и пороги без источника: 15/30 см, 43.7% для всех, +25% causal — реджект/правки.\n- Не выпускать обложку не по заголовку и без повода подписаться: Anthropic rework, 1112_6-islands, 1112_vajont.\n- Не уходить в конспирологию и не свою нишу: conspiracy дал 0.2x reach, Anthropic помечен «не по нише канала».\n- Не ставить женщин или абстрактный сток в мужском тесте: 1103_1-7-40 slide6, 1104_day-2 slide2, 1104_hearing slide3.\n- Не использовать общие CTA «send to that friend»: нужен конкретный адресат, иначе 1111_noah, 1111_hokkaido, 1112_6-islands теряют повод подписки.\n\nФорматы: Держать origin/converter/winner/spreader (score 9.5/7.1/8.5/8.6) и серии-тесты с одним героем; урезать keyword/old (5.7/5.8) и конспирологию.\nОбложки: Обложка: реальный кадр события + крупная цифра/угроза + лицо или эмоция, без ИИ, мелкого текста и несоответствия заголовку.\n",
+      "formula": {
+        "engines": [
+          "insider_named",
+          "debate"
+        ],
+        "voice": "named disaster with a number, told as a scene: place, year, size",
+        "do": [
+          "v0049 VIEWS (Graph 20.11, 30 days): one named earth event as a scene x1.41 views (Frank Slide 1903 5,239; the 9-day seismic hum 4,094; Dickson Fjord 3,721; Hokkaido 6,117 landslides 3,224); a body-taboo spreader can work once in 5 posts (s*x keeps working 2 days: 3,263)",
+          "v0048 AWE, NOT DEATH (likes 19.11): the cover sells something the EARTH did that looks unreal - 'looks fake', 'still moving', 'hummed for 9 days', '6,117 landslides from one quake'. Death tolls go to the caption, never the cover: 'A CALM LAKE K*LLED 1,746' got 1 like, 'THE 1920 QUAKE K*LLED 200,000' 10, Brooklyn '8 DEAD' 1; the awe covers got 32-41 likes on the same page",
+          "v0048 COVER PHOTO: a vivid colour photo (aerial or close) where the rock, scar, slide or wave itself fills the frame - red earth scars of Hokkaido, the grey river of rock at Frank, a canyon road. Never a black-and-white archive, a calm lake, an artifact or a building facade on the cover; archive photos go on inner slides",
+          "v0048 FAMILIAR HOOK: tie the landform to something everyone knows when it is true - the GTA VI canyon road (1,637 reach, 38 likes, the most liked RF post in 2 weeks), a famous film, a famous place (Yosemite, Grand Canyon, Dover cliffs). The earth stays the subject",
+          "v0045: ONE named event as a scene (place, date, number, human detail) + its cost or twist; lists of named things with a verdict second",
+          "one named event with a hard number on the cover (35,000,000 m³, 90 m wave)",
+          "'X wasn't Y — it Z' myth flip about a named landform",
+          "a named slide/landslide that buried a town, told minute by minute with one survivor detail (100 SECONDS BURIED A TOWN — Frank 1903: 4:10 AM, a baby thrown onto a hay pile — reach x5.1 in 22 h, the best RF post)",
+          "a named disaster with its date and volume on the cover, real photos of that exact place on every slide (OSO 2014 x2.9; all 3 RF hits of 15–16.11 had zero AI frames)"
+        ],
+        "dont": [
+          "v0049: relationship/self-test posts on RF - x0.56 views; high views per person (2.3+) = only followers swipe, no spread",
+          "v0048: death-toll covers ('K*LLED 1,746', '8 DEAD'), black-and-white or calm-water cover photos, Bible/ancient-text topics (NOAH'S FLOOD 119 reach, 2 likes), building collapses with no rock in the frame",
+          "v0045: \"you/your\" explainers, self-tests, \"which one are you\", relationship advice, plain named facts with no verdict, obscure names",
+          "self-tests and 'check your wrist' posts",
+          "body/relationship topics",
+          "biblical-mystery 'ark found' topics — 538-FOOT 'ARK' x0.87, weaker than any named disaster"
+        ],
+        "evidence": [
+          "v0048 (Graph 19.11, reach/likes): 100 SECONDS BURIED A TOWN 2788/41; THIS LANDSLIDE LOOKS FAKE 2096/32; 6,117 LANDSLIDES 1714/35; GTA VI ROAD 1637/38 | A CALM LAKE K*LLED 1,746 450/1; 30 MILLION M3 - LITUYA (b/w photo) 597/6; 1920 QUAKE K*LLED 200,000 915/10; NOAH'S FLOOD 119/2; BROOKLYN 8 DEAD 177/1 after 3 h. Page: +15 follows / -66 unfollows in 7 days",
+          "FJORDS WEREN'T CARVED BY ICE — reach 1 923, best",
+          "35,000,000 M³ FELL — THE WAVE ROSE 90 METRES — reach 1 801",
+          "CHECK YOUR WRIST: 14% DON'T HAVE THIS — reach 180, worst",
+          "100 SECONDS BURIED A TOWN. STILL MOVING — reach 2 246 in 22 h (x5.1 of the pre-03.11 norm)",
+          "10 MILLION CUBIC YARDS OF HILL (Oso) — reach 1 275 in 19 h (x2.9)",
+          "6 ISLANDS FELL INTO THE SEA — reach 561 in 24 h (x1.3)",
+          "538-FOOT 'ARK' FOUND — reach 386 in 15 h (x0.87)",
+          "v0045 (140 posts, 19.11): 100 SECONDS BURIED A TOWN. STILL MOVING x4.14; FJORDS WEREN'T CARVED BY ICE. THEY COLLAPSED. x3.63; CAN YOU PASS THIS 10-SECOND HEARING TEST? x0.50; CHECK YOUR WRIST: 14% DON'T HAVE THIS x0.38",
+          "v0049 views 30 d: median 1,186 views / 620 reach / 1.99 per person; AI stories x1.41, self-tests x0.56, network posts x0.86"
+        ]
+      }
+    },
+    "direction": "A single Utah Geological Survey archival story from Thistle in 1983. A detached roof became a raft, the schoolhouse can be seen before and after, and the railway had to drill through rock. Follow this numbered sequence strictly. A photo of a roof on the shoreline is a later view, not an image of a roof moving. Use NO figures, causes or identities outside the supplied archival captions. Open with a roof that became a raft. The photo shows the roof left along the former shoreline; do not claim that this still shows it afloat. The landslide formed a dam. The survey image marks the shorelines of the backed-up lake. Show the old red schoolhouse photographed just before the rising lake inundated it in 1983. Show the school's ruins in the later archival view. Make the before/after in the two images explicit. The apparently intact house was buried to the eaves. A very short-lived lake left a great depth of sediment in this area. The rail grade disappeared under the landslide. The tunnel visible in this later photo took its place.",
+    "recipient": "A friend who rides the railway or likes spotting traces of vanished towns in the landscape.",
+    "primary_domains": [
+      "geology.utah.gov"
+    ],
+    "rows": [
+      {
+        "query": "Open with a roof that became a raft. The photo shows the roof left along the former shoreline; do not claim that this still shows it afloat.",
+        "sources": [
+          {
+            "url": "https://geology.utah.gov/map-pub/survey-notes/geosights/thistle-landslide/",
+            "title": "Utah Geological Survey, GeoSights on Thistle",
+            "snippet": "With the rise of “Thistle Lake,” roofs became rafts, now randomly strewn along the former shoreline. Located on the east side of U.S. Route 89, just south of Thistle’s old red schoolhouse ruins.",
+            "contiguous_archive_passage": true
+          }
+        ],
+        "photos": [
+          {
+            "id": "6",
+            "url": "https://geology.utah.gov/wp-content/uploads/ThistleLS6.jpg",
+            "page": "https://geology.utah.gov/map-pub/survey-notes/geosights/thistle-landslide/",
+            "title": "With the rise of “Thistle Lake,” roofs became rafts, now randomly strewn along the former shoreline. Located on the east side of U.S. Route 89, just south of Thistle’s old red schoolhouse ruins."
+          }
+        ]
+      },
+      {
+        "query": "The landslide formed a dam. The survey image marks the shorelines of the backed-up lake.",
+        "sources": [
+          {
+            "url": "https://geology.utah.gov/map-pub/survey-notes/geosights/thistle-landslide/",
+            "title": "Utah Geological Survey, GeoSights on Thistle",
+            "snippet": "Landslide dam (yellow) and shorelines (blue) of “Thistle Lake.” View to the north from U.S. Route 89.",
+            "contiguous_archive_passage": true
+          }
+        ],
+        "photos": [
+          {
+            "id": "8",
+            "url": "https://geology.utah.gov/wp-content/uploads/ThistleLS8-1030x533.jpg",
+            "page": "https://geology.utah.gov/map-pub/survey-notes/geosights/thistle-landslide/",
+            "title": "Landslide dam (yellow) and shorelines (blue) of “Thistle Lake.” View to the north from U.S. Route 89."
+          }
+        ]
+      },
+      {
+        "query": "Show the old red schoolhouse photographed just before the rising lake inundated it in 1983.",
+        "sources": [
+          {
+            "url": "https://geology.utah.gov/map-pub/survey-notes/geosights/thistle-landslide/",
+            "title": "Utah Geological Survey, GeoSights on Thistle",
+            "snippet": "Thistle’s old red schoolhouse (circa 1893) just before inundation by “Thistle Lake” in 1983.",
+            "contiguous_archive_passage": true
+          }
+        ],
+        "photos": [
+          {
+            "id": "4",
+            "url": "https://geology.utah.gov/wp-content/uploads/ThistleLS4.jpg",
+            "page": "https://geology.utah.gov/map-pub/survey-notes/geosights/thistle-landslide/",
+            "title": "Thistle’s old red schoolhouse (circa 1893) just before inundation by “Thistle Lake” in 1983."
+          }
+        ]
+      },
+      {
+        "query": "Show the school's ruins in the later archival view. Make the before/after in the two images explicit.",
+        "sources": [
+          {
+            "url": "https://geology.utah.gov/map-pub/survey-notes/geosights/thistle-landslide/",
+            "title": "Utah Geological Survey, GeoSights on Thistle",
+            "snippet": "Today ’s remnants of Thistle’s old red schoolhouse.",
+            "contiguous_archive_passage": true
+          }
+        ],
+        "photos": [
+          {
+            "id": "5",
+            "url": "https://geology.utah.gov/wp-content/uploads/ThistleLS5.jpg",
+            "page": "https://geology.utah.gov/map-pub/survey-notes/geosights/thistle-landslide/",
+            "title": "Today ’s remnants of Thistle’s old red schoolhouse."
+          }
+        ]
+      },
+      {
+        "query": "The apparently intact house was buried to the eaves. A very short-lived lake left a great depth of sediment in this area.",
+        "sources": [
+          {
+            "url": "https://geology.utah.gov/map-pub/survey-notes/geosights/thistle-landslide/",
+            "title": "Utah Geological Survey, GeoSights on Thistle",
+            "snippet": "Though apparently intact, this house was buried to the eaves while inundated by “Thistle Lake” and recently re-flooded by Thistle Creek. Over 15 feet of sediment was locally deposited during the brief five months that the lake existed. Located on the west side of U.S. Route 89, just south of Thistle’s old red schoolhouse ruins.",
+            "contiguous_archive_passage": true
+          }
+        ],
+        "photos": [
+          {
+            "id": "7",
+            "url": "https://geology.utah.gov/wp-content/uploads/ThistleLS7.jpg",
+            "page": "https://geology.utah.gov/map-pub/survey-notes/geosights/thistle-landslide/",
+            "title": "Though apparently intact, this house was buried to the eaves while inundated by “Thistle Lake” and recently re-flooded by Thistle Creek. Over 15 feet of sediment was locally deposited during the brief five months that the lake existed. Located on the west side of U.S. Route 89, just south of Thistle’s old red schoolhouse ruins."
+          }
+        ]
+      },
+      {
+        "query": "The rail grade disappeared under the landslide. The tunnel visible in this later photo took its place.",
+        "sources": [
+          {
+            "url": "https://geology.utah.gov/map-pub/survey-notes/geosights/thistle-landslide/",
+            "title": "Utah Geological Survey, GeoSights on Thistle",
+            "snippet": "Thistle landslide, February 2005. View to the west from pullout on U.S. Route 6/89. Note railroad tunnel at bottom center (constructed after the landslide buried the original railroad grade).",
+            "contiguous_archive_passage": true
+          }
+        ],
+        "photos": [
+          {
+            "id": "2",
+            "url": "https://geology.utah.gov/wp-content/uploads/ThistleLS2.jpg",
+            "page": "https://geology.utah.gov/map-pub/survey-notes/geosights/thistle-landslide/",
+            "title": "Thistle landslide, February 2005. View to the west from pullout on U.S. Route 6/89. Note railroad tunnel at bottom center (constructed after the landslide buried the original railroad grade)."
+          }
+        ]
+      }
+    ]
+  }
+]
