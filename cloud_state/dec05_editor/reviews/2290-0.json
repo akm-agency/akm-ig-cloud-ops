@@ -1,0 +1,108 @@
+{
+  "time": "2026-12-05T01:27:45+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 7,
+      "follow": 7,
+      "fit": 9
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 3, as it provides a concrete, verifiable example of cultural exchange through architecture that encourages sharing.",
+    "worst": "Slide 4, as the caption is slightly redundant given the previous slides and lacks a strong narrative hook.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.2.0",
+        "reason": "Confirms Hector Guimard designed the iconic metro entrances.",
+        "url": "https://www.ratp.fr/en/discover/heritage/hector-guimard",
+        "quote": "The architect Hector Guimard, a master of Art Nouveau, designed the iconic metro entrances …"
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.1.0",
+        "reason": "Confirms Guimard designed the iconic metro entrances.",
+        "url": "https://www.ratp.fr/en/discover/heritage/hector-guimard",
+        "quote": "The architect Hector Guimard, a master of Art Nouveau, designed the iconic metro entrances that bear his name, true symbols of the Paris metro."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.0",
+        "reason": "Confirms the modular nature and popularity of the gates.",
+        "url": "https://www.moma.org/collection/works/2393",
+        "quote": "While Parisians were at first hesitant in their response to Guimard’s use of a vocabulary associated with luxury jewelry and domestic furnishings, the Métro gates, installed throughout the city, effectively brought the Art Nouveau style into the realm of popular culture."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "1.4.0",
+        "reason": "Confirms the installation of the Art Nouveau entrance in Montreal.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.2.0",
+        "reason": "Confirms the emblematic nature of the station entrances.",
+        "url": "https://www.ratp.fr/en/discover/heritage/unusual-metro-entrances",
+        "quote": "The station entrances designed by Hector Guimard in the early 20th century are emblematic of the Paris metro."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "title": "Did you know? This is the last of Hector Guimard's original Type B metro  station aediculae. - Sortiraparis.com",
+      "url": "https://cdn.sortiraparis.com/images/80/101562/863748-le-dernier-edicule-de-type-b-d-hector-guimard-metro-porte-dauphine.jpg",
+      "page": "https://www.sortiraparis.com/en/what-to-visit-in-paris/history-heritage/articles/290538-did-you-know-this-is-hector-guimard-s-last-original-type-b-metro-station-aedicule",
+      "id": "0-1"
+    },
+    {
+      "title": "Paris Metropolitan Art Nouveau Subway Sign Photography, Parisian  Underground, Vintage Wall Art, Home Decor, Pale Yellow : Guimard Goes Metro  - Etsy",
+      "url": "https://i.etsystatic.com/8840911/r/il/76012a/719999704/il_570xN.719999704_phd2.jpg",
+      "page": "https://www.etsy.com/listing/220702603/paris-metropolitan-art-nouveau-subway",
+      "id": "1-1"
+    },
+    {
+      "title": "The decorative secrets of Paris metro entrances | Un jour de plus à Paris",
+      "url": "https://www.unjourdeplusaparis.com/wp-content/uploads/2021/04/balustrade-edicule-guimard.jpg",
+      "page": "https://www.unjourdeplusaparis.com/en/paris-insolite/decor-bouches-de-metro-guimard-paris",
+      "id": "2-1"
+    },
+    {
+      "title": "Parisian metro entrance in Montreal: see and visit this place",
+      "url": "https://s3.eu-west-1.amazonaws.com/ryo-prod-public-398019065442/medium_09_bouche_du_metro_parisien_pic_29436e5ff7.jpg",
+      "page": "https://ryo.co/en/destinations/canada/places/parisian-metro-entrance/",
+      "id": "3-1"
+    },
+    {
+      "title": "Paris Metro Entryway in Chicago, IL",
+      "url": "https://d32q37k5f6yh2c.cloudfront.net/media/70/70c025032ac551de1ad1fd4c0370f05a_thumb",
+      "page": "https://publicartarchive.org/art/Paris-Metro-Entryway/83fcedc7",
+      "id": "4-3"
+    }
+  ],
+  "text": [
+    "A Parisian metro entrance traveled across the ocean.",
+    "Hector Guimard designed these iconic Art Nouveau gates.",
+    "His modular ironwork became a symbol of the city.",
+    "One original structure now stands in Montreal.",
+    "Another replica greets visitors in Chicago."
+  ],
+  "caption": "Architect Hector Guimard designed iconic Art Nouveau entrances for the Paris Métro. These modular structures became symbols of the city, yet some have been installed in other countries, including a notable example in Montreal."
+}

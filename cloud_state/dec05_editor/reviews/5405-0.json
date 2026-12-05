@@ -1,0 +1,129 @@
+{
+  "time": "2026-12-05T01:25:34+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 7,
+      "follow": 6,
+      "fit": 9
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 0, because it immediately establishes the unique visual hook of the transparent trunk, which perfectly aligns with the niche interest in automotive oddities.",
+    "worst": "Slide 5, as it is a generic front-facing shot that lacks the 'transparent' visual payoff established in the earlier slides.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.0",
+        "reason": "The passage confirms that wires and a spare wheel are visible through the trunk.",
+        "url": "https://www.ngjc.us/Newsletters/SEPT-11.pdf#page=4",
+        "quote": "Wires and a spare wheel can be seen through the trunk of the car"
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.0",
+        "reason": "The passage confirms the collaboration between GM and Rohm & Haas to build the transparent car for the World's Fair.",
+        "url": "https://rmsothebys.com/auctions/sj11/lots/r102-1939-pontiac-plexiglas-deluxe-six-ghost-car/",
+        "quote": "On the chassis of a 1939 Pontiac Deluxe Six, GM collaborated with Rohm & Haas, the chemical company that had recently developed Plexiglas."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.3",
+        "reason": "The passage confirms the copper wash on structural metal and chrome-plated hardware.",
+        "url": "https://rmsothebys.com/auctions/sj11/lots/r102-1939-pontiac-plexiglas-deluxe-six-ghost-car/",
+        "quote": "The structural metal underneath was given a copper wash, and all hardware, including the dashboard, was chrome plated."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.5",
+        "reason": "The passage confirms the $25,000 build cost and the chrome-plated dashboard.",
+        "url": "https://rmsothebys.com/auctions/sj11/lots/r102-1939-pontiac-plexiglas-deluxe-six-ghost-car/",
+        "quote": "It reportedly cost $25,000 to build – an astronomical figure in those days."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.0.5",
+        "reason": "The passage confirms the 86-mile odometer reading and the original U.S. Royal white tires.",
+        "url": "https://rmsothebys.com/auctions/sj11/lots/r102-1939-pontiac-plexiglas-deluxe-six-ghost-car/",
+        "quote": "The odometer currently reads 86 miles."
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "5.0.0",
+        "reason": "The passage confirms the car's status as a structurally sound example of early automotive plastics.",
+        "url": "https://rmsothebys.com/auctions/sj11/lots/r102-1939-pontiac-plexiglas-deluxe-six-ghost-car/",
+        "quote": "The car is in a remarkable state of preservation, a testament to the longevity of Plexiglas in an era when automotive plastics tended to self-destruct within a few years."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3-flash-preview"
+  },
+  "photos": [
+    {
+      "url": "https://cdn.rmsothebys.com/8/a/c/a/6/f/8aca6fe08e8087a1d731d650d206192596d26b5d.webp",
+      "page": "https://rmsothebys.com/auctions/sj11/lots/r102-1939-pontiac-plexiglas-deluxe-six-ghost-car/",
+      "title": "Rear body panel and the spare wheel fully visible behind it. Aaron Summerfield ©2011 Courtesy of RM Auctions",
+      "photo_sha256": "0ea8553b7ea365708908fd0b365fcfee2dd94ec3d72b3787e5322272a769f62e",
+      "id": "0-0"
+    },
+    {
+      "url": "https://cdn.rmsothebys.com/c/9/5/f/c/7/c95fc76549b8a5b614845343447c848a87081a07.webp",
+      "page": "https://rmsothebys.com/auctions/sj11/lots/r102-1939-pontiac-plexiglas-deluxe-six-ghost-car/",
+      "title": "The complete transparent 1939 Pontiac Deluxe Six, photographed for its 2011 sale. Aaron Summerfield ©2011 Courtesy of RM Auctions",
+      "photo_sha256": "20afe7d58d2c48efb18679ba08985526615799131987b9974d6e97e4c3b33cdb",
+      "id": "1-0"
+    },
+    {
+      "url": "https://cdn.rmsothebys.com/7/d/0/b/c/9/7d0bc99020432deb440eddb0e562562fc00eb23f.webp",
+      "page": "https://rmsothebys.com/auctions/sj11/lots/r102-1939-pontiac-plexiglas-deluxe-six-ghost-car/",
+      "title": "Close-up of a door hinge and the hardware normally concealed behind a door panel. Aaron Summerfield ©2011 Courtesy of RM Auctions",
+      "photo_sha256": "37ec12632fde3375ee896ff8d840cac5f47faacdc28fb4a1e755e97b8510ffd7",
+      "id": "2-0"
+    },
+    {
+      "url": "https://cdn.rmsothebys.com/3/4/4/c/9/9/344c9991a1316d6377e5182098a2d473bd733f84.webp",
+      "page": "https://rmsothebys.com/auctions/sj11/lots/r102-1939-pontiac-plexiglas-deluxe-six-ghost-car/",
+      "title": "The steering wheel and the chrome-plated dashboard. Aaron Summerfield ©2011 Courtesy of RM Auctions",
+      "photo_sha256": "94103c6752522a93b7fab1949d82d8a040eca27697ec4c65ace4c61c8de4969c",
+      "id": "3-0"
+    },
+    {
+      "url": "https://cdn.rmsothebys.com/3/a/0/4/c/f/3a04cf06f38fdb31214eccc4a05c832b53724f58.webp",
+      "page": "https://rmsothebys.com/auctions/sj11/lots/r102-1939-pontiac-plexiglas-deluxe-six-ghost-car/",
+      "title": "A fender with visible inner structure and one of the white tires. Aaron Summerfield ©2011 Courtesy of RM Auctions",
+      "photo_sha256": "a338515fe3b95308fe54209dd7afd0b59aee7b71b55af2123742d9e3c19b39b8",
+      "id": "4-0"
+    },
+    {
+      "url": "https://cdn.rmsothebys.com/5/e/e/3/8/2/5ee3828a927ed5f957604844fb3c5911a0c25bf1.webp",
+      "page": "https://rmsothebys.com/auctions/sj11/lots/r102-1939-pontiac-plexiglas-deluxe-six-ghost-car/",
+      "title": "Front view of the actual car photographed for auction lot 102. Aaron Summerfield ©2011 Courtesy of RM Auctions",
+      "photo_sha256": "1b0c77a158a9bf129373077ceb9c5f08132aae6dd8d6e4d775e7f307c64269af",
+      "id": "5-0"
+    }
+  ],
+  "text": [
+    "You can see every wire and the spare tire through the trunk of this 1939 Pontiac",
+    "GM and Rohm & Haas built this transparent Deluxe Six for the World's Fair to show off a new material called Plexiglas",
+    "Since the shell was clear, the structural metal underneath was given a copper wash and the hardware was chrome plated",
+    "It reportedly cost $25,000 to build in 1939, featuring a chrome-plated dashboard and white rubber moldings",
+    "At its 2011 auction, the odometer read just 86 miles and it still wore its original U.S. Royal all-white tires",
+    "This Ghost Car sold for $308,000 in 2011, remaining a structurally sound example of early automotive plastics"
+  ],
+  "caption": "This 1939 Pontiac Deluxe Six features a transparent Plexiglas body built for the World's Fair. It sold for $308,000 at a 2011 auction with only 86 miles on the odometer. The car retains its original white tires and chrome-plated hardware."
+}

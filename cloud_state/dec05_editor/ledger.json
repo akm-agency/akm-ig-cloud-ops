@@ -1014,5 +1014,146 @@
         }
       ]
     }
+  ],
+  "5405": [
+    {
+      "time": "2026-12-05T01:25:34+00:00",
+      "account": "womandrivings",
+      "state": "declined",
+      "reason": "Visual QA declined: score 7.20, spread 7, follow 6; Slide 5, as it is a generic front-facing shot that lacks the 'transparent' visual payoff established in the earlier slides.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
+  ],
+  "2282": [
+    {
+      "time": "2026-12-05T01:26:51+00:00",
+      "account": "dangerconstruction",
+      "state": "declined",
+      "reason": "Visual QA declined: score 6.90, spread 6, follow 6; Slide 3, which uses a low-quality, grainy historical photograph that lacks the visual clarity of the other slides.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
+  ],
+  "2290": [
+    {
+      "time": "2026-12-05T01:27:45+00:00",
+      "account": "coverededit",
+      "state": "declined",
+      "reason": "Unverified exact quotation for slide 3",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
+  ],
+  "2291": [
+    {
+      "time": "2026-12-05T01:28:27+00:00",
+      "account": "coverededit",
+      "state": "declined",
+      "reason": "Picture editor found fewer than five distinct, relevant real photos",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
+  ],
+  "2292": [
+    {
+      "time": "2026-12-05T01:28:46+00:00",
+      "account": "coverededit",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
+    }
+  ],
+  "2300": [
+    {
+      "time": "2026-12-05T01:29:34+00:00",
+      "account": "monstrousmovies",
+      "state": "declined",
+      "reason": "Unverified exact quotation for slide 4",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
+  ],
+  "2301": [
+    {
+      "time": "2026-12-05T01:29:47+00:00",
+      "account": "monstrousmovies",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
+    }
+  ],
+  "2302": [
+    {
+      "time": "2026-12-05T01:30:13+00:00",
+      "account": "monstrousmovies",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
+    }
   ]
 }

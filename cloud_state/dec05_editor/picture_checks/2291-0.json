@@ -1,0 +1,144 @@
+{
+  "time": "2026-12-05T01:28:27+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "3-3",
+      "3-2",
+      "0-0",
+      "0-2",
+      "1-2",
+      "1-3"
+    ],
+    "caption": "Can wartime survival tools be repurposed as civilian fashion? These images document the transition of silk escape maps—designed for POWs to evade capture—into post-war garments during periods of fabric scarcity. Omissions were made to avoid duplicate subjects and ensure a clear narrative progression from the original map to the finished dress."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "How a World War II Escape Map Found a Second Use as a Ladies Garment |  Smithsonian Voices | National Air and Space Museum Smithsonian Magazine",
+        "page": "https://www.smithsonianmag.com/blogs/air-space-museum/2024/06/05/how-a-world-war-ii-escape-map-found-a-second-use-as-a-ladies-garment/"
+      },
+      {
+        "id": "0-1",
+        "title": "WWII Silk Escape Map – The Vintage Traveler",
+        "page": "https://thevintagetraveler.wordpress.com/2010/10/04/wwii-silk-escape-map/"
+      },
+      {
+        "id": "0-2",
+        "title": "WW2 silk escape map dress sold in Harrogate - BBC News",
+        "page": "https://www.bbc.com/news/uk-england-york-north-yorkshire-36783325"
+      },
+      {
+        "id": "0-3",
+        "title": "How Millions Of Secret Silk Maps Helped POWs Escape Their Captors in WWII -  Atlas Obscura",
+        "page": "https://www.atlasobscura.com/articles/how-millions-of-secret-silk-maps-helped-pows-escape-their-captors-in-wwii"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "WW2 silk escape map dress sold in Harrogate - BBC News",
+        "page": "https://www.bbc.com/news/uk-england-york-north-yorkshire-36783325"
+      },
+      {
+        "id": "1-1",
+        "title": "How a World War II Escape Map Found a Second Use as a Ladies Garment |  Smithsonian Voices | National Air and Space Museum Smithsonian Magazine",
+        "page": "https://www.smithsonianmag.com/blogs/air-space-museum/2024/06/05/how-a-world-war-ii-escape-map-found-a-second-use-as-a-ladies-garment/"
+      },
+      {
+        "id": "1-2",
+        "title": "During WW2, maps were printed on silk for convenience. After the war during  a fabric shortage, they made clothes using all those silk maps. :  r/interestingasfuck",
+        "page": "https://www.reddit.com/r/interestingasfuck/comments/q1wb09/during_ww2_maps_were_printed_on_silk_for/"
+      },
+      {
+        "id": "1-3",
+        "title": "The Chic Garments Made From WWII Escape Maps - Atlas Obscura",
+        "page": "https://www.atlasobscura.com/articles/wwii-silk-maps-clothes"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "How a World War II Escape Map Found a Second Use as a Ladies Garment |  Smithsonian Voices | National Air and Space Museum Smithsonian Magazine",
+        "page": "https://www.smithsonianmag.com/blogs/air-space-museum/2024/06/05/how-a-world-war-ii-escape-map-found-a-second-use-as-a-ladies-garment/"
+      },
+      {
+        "id": "2-1",
+        "title": "During WW2, maps were printed on silk for convenience. After the war during  a fabric shortage, they made clothes using all those silk maps. :  r/interestingasfuck",
+        "page": "https://www.reddit.com/r/interestingasfuck/comments/q1wb09/during_ww2_maps_were_printed_on_silk_for/"
+      },
+      {
+        "id": "2-2",
+        "title": "Fashion History: The Silk Route – Secret WW2 Escape and Evade Maps Used To  Make Clothes – The House Of Mirelle",
+        "page": "https://houseofmirelle.uk/2019/04/25/fashion-history-the-silk-route-secret-ww2-escape-and-evade-maps-used-to-make-clothes/"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "WWII Silk Escape Map – The Vintage Traveler",
+        "page": "https://thevintagetraveler.wordpress.com/2010/10/04/wwii-silk-escape-map/"
+      },
+      {
+        "id": "3-1",
+        "title": "WW2 silk escape map dress sold in Harrogate - BBC News",
+        "page": "https://www.bbc.com/news/uk-england-york-north-yorkshire-36783325"
+      },
+      {
+        "id": "3-2",
+        "title": "How Millions Of Secret Silk Maps Helped POWs Escape Their Captors in WWII -  Atlas Obscura",
+        "page": "https://www.atlasobscura.com/articles/how-millions-of-secret-silk-maps-helped-pows-escape-their-captors-in-wwii"
+      },
+      {
+        "id": "3-3",
+        "title": "Original Second World War Escape and Evasion Map",
+        "page": "https://www.churchillbookcollector.com/pages/books/008199/original-second-world-war-escape-and-evasion-map"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "WWII Silk Escape Map – The Vintage Traveler",
+        "page": "https://thevintagetraveler.wordpress.com/2010/10/04/wwii-silk-escape-map/"
+      },
+      {
+        "id": "4-1",
+        "title": "WWII Silk Escape Map – The Vintage Traveler",
+        "page": "https://thevintagetraveler.wordpress.com/2010/10/04/wwii-silk-escape-map/"
+      },
+      {
+        "id": "4-2",
+        "title": "How Millions Of Secret Silk Maps Helped POWs Escape Their Captors in WWII -  Atlas Obscura",
+        "page": "https://www.atlasobscura.com/articles/how-millions-of-secret-silk-maps-helped-pows-escape-their-captors-in-wwii"
+      },
+      {
+        "id": "4-3",
+        "title": "WW2 silk escape map dress sold in Harrogate - BBC News",
+        "page": "https://www.bbc.com/news/uk-england-york-north-yorkshire-36783325"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "WWII Silk Escape Map – The Vintage Traveler",
+        "page": "https://thevintagetraveler.wordpress.com/2010/10/04/wwii-silk-escape-map/"
+      },
+      {
+        "id": "5-1",
+        "title": "How Millions Of Secret Silk Maps Helped POWs Escape Their Captors in WWII -  Atlas Obscura",
+        "page": "https://www.atlasobscura.com/articles/how-millions-of-secret-silk-maps-helped-pows-escape-their-captors-in-wwii"
+      },
+      {
+        "id": "5-2",
+        "title": "WW2 silk escape map dress sold in Harrogate - BBC News",
+        "page": "https://www.bbc.com/news/uk-england-york-north-yorkshire-36783325"
+      },
+      {
+        "id": "5-3",
+        "title": "How a World War II Escape Map Found a Second Use as a Ladies Garment |  Smithsonian Voices | National Air and Space Museum Smithsonian Magazine",
+        "page": "https://www.smithsonianmag.com/blogs/air-space-museum/2024/06/05/how-a-world-war-ii-escape-map-found-a-second-use-as-a-ladies-garment/"
+      }
+    ]
+  ]
+}

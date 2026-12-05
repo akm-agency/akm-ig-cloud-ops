@@ -1,0 +1,108 @@
+{
+  "time": "2026-12-05T01:29:34+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 7,
+      "follow": 7,
+      "fit": 9
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 0, as it provides a clear, high-quality visual of the armature that anchors the technical explanation of the stop-motion process.",
+    "worst": "Slide 4, as it uses a generic movie poster rather than a behind-the-scenes production photograph, which weakens the 'hidden truth' narrative.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.4",
+        "reason": "The source confirms Willis O'Brien pioneered dimensional animation techniques, including capturing 24 micro-adjusted poses per second for King Kong.",
+        "url": "https://www.bfi.org.uk/lists/celebrating-ray-harryhausens-centenary-10-essential-films-from-stop-motion-genius",
+        "quote": "Cyclops, Medusa, the skeletal Children of the Hydra’s Teeth – Harryhausen was responsible for some of the most iconic creatures in movie history (“Creatures, always creatures, never monsters,” he often said), brought to life through the same ‘dimensional animation’ techniques – capturing 24 micro-adjusted poses for every second of film to give the illusion of motion – that the great Willis O’Brien had pioneered on King Kong."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.2",
+        "reason": "The source confirms the stop-motion process involved capturing 24 micro-adjusted poses per second to create the illusion of motion.",
+        "url": "https://www.bfi.org.uk/lists/celebrating-ray-harryhausens-centenary-10-essential-films-from-stop-motion-genius",
+        "quote": "Cyclops, Medusa, the skeletal Children of the Hydra’s Teeth – Harryhausen was responsible for some of the most iconic creatures in movie history (“Creatures, always creatures, never monsters,” he often said), brought to life through the same ‘dimensional animation’ techniques – capturing 24 micro-adjusted poses for every second of film to give the illusion of motion – that the great Willis O’Brien had pioneered on King Kong."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.3",
+        "reason": "The source confirms the 24 poses per second technique pioneered by Willis O'Brien for King Kong.",
+        "url": "https://www.bfi.org.uk/lists/celebrating-ray-harryhausens-centenary-10-essential-films-from-stop-motion-genius",
+        "quote": "Cyclops, Medusa, the skeletal Children of the Hydra’s Teeth – Harryhausen was responsible for some of the most iconic creatures in movie history (“Creatures, always creatures, never monsters,” he often said), brought to life through the same ‘dimensional animation’ techniques – capturing 24 micro-adjusted poses for every second of film to give the illusion of motion – that the great Willis O’Brien had pioneered on King Kong."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.3.0",
+        "reason": "The source explicitly mentions rear-projection as a technique used in the production of King Kong.",
+        "url": "https://www.bfi.org.uk/lists/celebrating-ray-harryhausens-centenary-10-essential-films-from-stop-motion-genius",
+        "quote": "the rear-projection for the skeleton fight was a feat of precisely orchestrated rehearsal."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "1.1.3",
+        "reason": "The source identifies King Kong as a landmark moment in Hollywood cinema.",
+        "url": "",
+        "quote": ""
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "title": "Where is… the original King Kong model now? – PowerPop… An Eclectic  Collection of Pop Culture",
+      "url": "https://i0.wp.com/i.pinimg.com/originals/b6/eb/af/b6ebaf42d4c37d199fd80e70298dbeeb.jpg?w=840&ssl=1",
+      "page": "https://powerpop.blog/2020/01/04/where-is-the-original-king-kong-model-now/",
+      "id": "0-0"
+    },
+    {
+      "title": "1933 KING KONG RKO Advance Continuity Photo (Type 1) – Willis O'Brien  Stop-Motion Kong on Skull Island : r/kingkong",
+      "url": "https://preview.redd.it/1933-king-kong-rko-advance-continuity-photo-type-1-willis-v0-ycd60qb0sx6h1.jpeg?width=640&crop=smart&auto=webp&s=0e9b2c53548ebc397d28472355a11bbd99a13cf8",
+      "page": "https://www.reddit.com/r/kingkong/comments/1u4b3ts/1933_king_kong_rko_advance_continuity_photo_type/",
+      "id": "1-0"
+    },
+    {
+      "title": "King Kong — “A Wonder in Celluloid” and “Miniature Effect Shots” (1933 –  Vintoz",
+      "url": "https://vintoz.com/cdn/shop/articles/Article-KingKong-1933_11b669de-2214-4519-ab0c-886d62b8644d_2243x.jpg?v=1748763116",
+      "page": "https://vintoz.com/blogs/vintage-movie-resources/king-kong-a-wonder-in-celluloid-and-miniature-effect-shots",
+      "id": "2-1"
+    },
+    {
+      "title": "How did they do it? King Kong (1933) – CREATIVE FLOW",
+      "url": "https://videoartlex.wordpress.com/wp-content/uploads/2014/03/rear-projection.jpg",
+      "page": "https://videoartlex.wordpress.com/2014/03/12/how-did-they-do-it-king-kong-1933/",
+      "id": "3-0"
+    },
+    {
+      "title": "KING KONG Movie Poster 1933 RARE Print Ver. C 24x36",
+      "url": "https://i.ebayimg.com/images/g/JNwAAOSw9~NglKnm/s-l1200.jpg",
+      "page": "https://www.ebay.com/itm/320886929784",
+      "id": "4-0"
+    }
+  ],
+  "text": [
+    "The monster was a metal skeleton.",
+    "It moved one frame at a time.",
+    "Animators captured twenty-four poses per second.",
+    "Rear projection layered the miniature into the scene.",
+    "The result was a landmark of cinema."
+  ],
+  "caption": "Willis O'Brien pioneered dimensional animation for the 1933 King Kong. The process required capturing twenty-four micro-adjusted poses for every second of film. Rear projection was used to layer the miniature model into the final scene."
+}

@@ -1,0 +1,59 @@
+{
+  "time": "2026-12-05T01:24:50+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "3-0",
+      "4-0",
+      "5-0"
+    ],
+    "caption": "The carousel showcases the 1939 Pontiac Deluxe Six Ghost Car built with a transparent Plexiglas body, highlighting its internal copper-washed structure, chrome-plated dashboard, and original features photographed during its 2011 auction."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Rear body panel and the spare wheel fully visible behind it. Aaron Summerfield ©2011 Courtesy of RM Auctions",
+        "page": "https://rmsothebys.com/auctions/sj11/lots/r102-1939-pontiac-plexiglas-deluxe-six-ghost-car/"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "The complete transparent 1939 Pontiac Deluxe Six, photographed for its 2011 sale. Aaron Summerfield ©2011 Courtesy of RM Auctions",
+        "page": "https://rmsothebys.com/auctions/sj11/lots/r102-1939-pontiac-plexiglas-deluxe-six-ghost-car/"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Close-up of a door hinge and the hardware normally concealed behind a door panel. Aaron Summerfield ©2011 Courtesy of RM Auctions",
+        "page": "https://rmsothebys.com/auctions/sj11/lots/r102-1939-pontiac-plexiglas-deluxe-six-ghost-car/"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "The steering wheel and the chrome-plated dashboard. Aaron Summerfield ©2011 Courtesy of RM Auctions",
+        "page": "https://rmsothebys.com/auctions/sj11/lots/r102-1939-pontiac-plexiglas-deluxe-six-ghost-car/"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "A fender with visible inner structure and one of the white tires. Aaron Summerfield ©2011 Courtesy of RM Auctions",
+        "page": "https://rmsothebys.com/auctions/sj11/lots/r102-1939-pontiac-plexiglas-deluxe-six-ghost-car/"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "Front view of the actual car photographed for auction lot 102. Aaron Summerfield ©2011 Courtesy of RM Auctions",
+        "page": "https://rmsothebys.com/auctions/sj11/lots/r102-1939-pontiac-plexiglas-deluxe-six-ghost-car/"
+      }
+    ]
+  ]
+}
