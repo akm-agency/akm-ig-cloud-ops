@@ -22,7 +22,7 @@ save,read=provider.save,provider.read
 NOW=lambda:datetime.now(timezone.utc).isoformat(timespec="seconds")
 STATE=ROOT/"cloud_state/dec05_editor"
 MANUAL={"insectpanic","spottedhollywood","boysmomentsus"}
-SUPERSEDED={'1951','2951','1952','2952','2350','3964','5404','6971','6972'}
+SUPERSEDED={'1951','2951','1952','2952','2350','2961','2963','3964','3965','5404','6971','6972'}
 DATE='2026-12-05'
 MSK=timezone(timedelta(hours=3))
 
@@ -57,7 +57,7 @@ def decisions_at_start():
         return ReviewInbox(ROOT,Radar(Path(td),get_key())).inbox()['decisions']
 
 def counted(account,decisions,live_ids):
-    published=set(live_ids);pending=set();disqualified_media=set()
+    published=set(live_ids);pending=set();disqualified_media=set();published_keys={}
     held=read(STATE/'editor_holds.json',{})
     for folder in (ROOT/'cloud_state/posts'/account).glob('cloud-*'):
         key=account+'__'+folder.name;state=read(folder/'delivery.json',{});decision=decisions.get(key,{})
@@ -69,6 +69,7 @@ def counted(account,decisions,live_ids):
                     disqualified_media.add(media_id)
                 else:
                     published.add(media_id)
+                    published_keys[key]=media_id
             continue
         action=decision.get('decision')
         if action in {'rework','reject','unapprove','uploaded'} or key in held:continue
@@ -78,7 +79,18 @@ def counted(account,decisions,live_ids):
         key=account+'__'+known['slug'];archive=HERE/'manual-zips'/filename
         if known['account']!=account or key in held or not archive.is_file():continue
         if hashlib.sha256(archive.read_bytes()).hexdigest()==known['archive_sha256']:pending.add(key)
-    return len(published-disqualified_media)+len(pending)
+    def original_story(key):
+        seen=set()
+        while key not in seen:
+            seen.add(key)
+            slug=key.removeprefix(account+'__')
+            original=read(ROOT/'cloud_state/posts'/account/slug/'editorial.json',{}).get('supersedes')
+            if not isinstance(original,str) or not re.fullmatch(r'cloud-[a-zA-Z0-9_-]+',original):return key
+            key=account+'__'+original
+        return min(seen)
+    external=published-disqualified_media-set(published_keys.values())
+    stories={original_story(k) for k in pending|set(published_keys)}
+    return len(external)+len(stories)
 
 def today_graph(account,accounts):
     if account not in accounts:return set()
