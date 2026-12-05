@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-05T00:55:52.259679+00:00",
+ "as_of": "2026-12-05T00:58:36.167818+00:00",
  "operator": "Codex, current Dec 5 workspace",
  "scope": "Two strong editorial feed carousels per account on December 5. The eight advertising Reels are a separate campaign.",
  "accounts": [
@@ -141,6 +141,12 @@
     "url": "https://github.com/akm-agency/akm-ig-cloud-ops/blob/main/release_1205_producer/manual-zips/spottedhollywood-3961.zip",
     "size": 1348556,
     "git_blob": "cc51eb74170d0b6c44cf5b395063ccf5a68271bb"
+   },
+   {
+    "name": "spottedhollywood-3963.zip",
+    "url": "https://github.com/akm-agency/akm-ig-cloud-ops/blob/main/release_1205_producer/manual-zips/spottedhollywood-3963.zip",
+    "size": 1374339,
+    "git_blob": "30ee11e93df053a42934e8bc17b5cd68c06e1f13"
    }
   ]
  },
