@@ -418,6 +418,8 @@ def run():
         account=job['account']
         if quota(account)>=2:continue
         models=provider.Models(STATE)
+        from resume_calls import ResumableModels
+        models=ResumableModels(models,STATE/'resumable'/f'{k}-{len(completed)}.json',provider)
         try:
             with tempfile.TemporaryDirectory(dir=ROOT) as scratch:
                 state=work(job,models,Path(scratch),len(completed)); reason=""
