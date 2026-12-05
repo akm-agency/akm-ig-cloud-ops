@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05T01:59:20.634908+00:00",
+  "as_of": "2026-12-05T03:31:59.837982+00:00",
   "operator": "Codex, current Dec 5 workspace",
   "scope": "Two strong editorial feed carousels per account on December 5. The eight advertising Reels are a separate campaign.",
   "accounts": [
@@ -266,6 +266,23 @@
         "timestamp": "2026-12-05T01:50:15+0000",
         "slides": 6
       }
+    },
+    "basketballmomentsus__cloud-dec05-verified-1954": {
+      "slot": "2026-12-05 06:30",
+      "cloud_version": "a21f98acd1e32ccfa443a0f484352fc650a75096b74ad4e2afd59f31d445303b",
+      "delivery": {
+        "status": "published",
+        "media_id": "18204029308337593",
+        "permalink": "https://www.instagram.com/p/DgjUbwFHEqc/",
+        "published_at": "2026-12-05T03:31:28+0000"
+      },
+      "folder": "cloud_state/posts/basketballmomentsus/cloud-dec05-verified-1954",
+      "graph_receipt": {
+        "media_id": "18204029308337593",
+        "permalink": "https://www.instagram.com/p/DgjUbwFHEqc/",
+        "timestamp": "2026-12-05T03:31:28+0000",
+        "slides": 6
+      }
     }
   },
   "cloud_workflows": {
@@ -401,8 +418,8 @@
   "source_accounts_feed_snapshot": "All 14 owned feeds read for last 31 days; all 3 additional public profiles read through Business Discovery.",
   "notes": "Do not take all prior candidates marked ready at face value. Seven old display_name fields literally contain None; use verified live name or username on images.",
   "editorial_counts": {
-    "confirmed_publications": 13,
-    "confirmed_qualified": 12,
+    "confirmed_publications": 14,
+    "confirmed_qualified": 13,
     "published_with_material_error": 1
   },
   "post_publication_vetoes": {
