@@ -1,0 +1,126 @@
+{
+  "time": "2026-12-05T01:19:24+00:00",
+  "critic": {
+    "parts": {
+      "stop": 7,
+      "spread": 6,
+      "follow": 5,
+      "fit": 8
+    },
+    "checks": {
+      "factual": false,
+      "readable": true,
+      "images_match": false,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [
+      "Slide 4 image (4-2) is a modern redesign concept from a Creative Bloq article, not a 1985 historical photo, creating a chronological mismatch with the text.",
+      "Slide 5 claim that the can is a \"Canadian promo can\" is not supported by the provided evidence (5-2 is a standard eBay listing), violating the hypothesis requirement for precise geography."
+    ],
+    "best": "Slide 3 for the specific detail about the 180 call center representatives and the emotional nature of the consumer calls.",
+    "worst": "Slide 4 for using a modern design study image to represent a 1985 historical event.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.1.0",
+        "reason": "Verifies the 1985 formula change and the testing on nearly 200,000 consumers.",
+        "url": "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever",
+        "quote": "The fabled secret formula for Coca‑Cola was changed, adopting a formula preferred in taste tests of nearly 200,000 consumers."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.1.0",
+        "reason": "Confirms the introduction of the reformulated drink and that it was the first change in 99 years.",
+        "url": "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever",
+        "quote": "The Coca‑Cola Company introduced reformulated Coca‑Cola, often referred to as \"new Coke,\" marking the first formula change in 99 years."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.2.1",
+        "reason": "Establishes the strong emotional bond consumers felt with the original Coca-Cola.",
+        "url": "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever",
+        "quote": "What these tests didn't show, of course, was the bond consumers felt with their Coca‑Cola — something they didn't want anyone, including The Coca‑Cola Company, tampering with."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.1",
+        "reason": "Confirms the hiring of 180 consumer care representatives to handle the volume of feedback.",
+        "url": "https://www.coca-colacompany.com/about-us/history/the-infamous-1985-launch-of-new-coke",
+        "quote": "After the product hit the market, a staff of a dozen or so consumer care reps – responsible for answering calls to Coke’s toll-free hotline and responding to letters – ballooned to 180 practically overnight to manage an onslaught of consumer queries and feedback."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.0.0",
+        "reason": "Verifies that consumers panicked and filled their basements with cases of the old formula.",
+        "url": "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever",
+        "quote": "When the taste change was announced, some consumers panicked, filling their basements with cases of Coke®."
+      },
+      {
+        "slide": 5,
+        "status": "unclear",
+        "evidence_id": "5.0.0",
+        "reason": "While it confirms the two versions were sold alongside each other, it does not verify the specific \"Canadian promo\" origin of the can shown.",
+        "url": "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever",
+        "quote": "Coca‑Cola classic was sold alongside Coca‑Cola (\"new Coke\"), and the two brands had distinct advertising campaigns, with the youthful, leading-edge \"Catch the Wave\" campaign for the new taste of Coke and the emotional \"Red, White and You\" for Coca‑Cola classic."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3-flash-preview"
+  },
+  "photos": [
+    {
+      "title": "New Coke debuted 30 years ago. Here's why it was a sugary fiasco. | Vox",
+      "url": "https://platform.vox.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/15343565/newcokead.0.0.1540180316.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "page": "https://www.vox.com/2015/4/23/8472539/new-coke-cola-wars",
+      "id": "0-0"
+    },
+    {
+      "id": "1-0",
+      "url": "https://www.coca-colacompany.com/content/dam/corporate/us/en/about-us/history/new-coke-1440x480.jpg",
+      "title": "New Coke",
+      "page": "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever"
+    },
+    {
+      "title": "New Coke: A Classic Branding Case Study on a Major Product Change Failure -  The Branding Journal",
+      "url": "https://cdn.thebrandingjournal.com/wp-content/uploads/2025/02/New-Coke-branding-1.png",
+      "page": "https://www.thebrandingjournal.com/2025/02/new-coke/",
+      "id": "2-0"
+    },
+    {
+      "id": "3-0",
+      "url": "https://www.coca-colacompany.com/content/dam/corporate/us/en/articles/new-coke-love-1440x480.jpg",
+      "title": "Veteran Employees Remember Infamous 1985 Launch of New Coke",
+      "page": "https://www.coca-colacompany.com/about-us/history/the-infamous-1985-launch-of-new-coke"
+    },
+    {
+      "title": "Did Coca-Cola need a redesign? Design experts weigh in on the new look |  Creative Bloq",
+      "url": "https://cdn.mos.cms.futurecdn.net/zmn8TpfnKHwGTKfvMimEjP.jpg",
+      "page": "https://www.creativebloq.com/design/branding/did-coca-cola-need-to-rebrand-design-experts-weigh-in-on-the-new-look",
+      "id": "4-2"
+    },
+    {
+      "title": "Rare Vintage Original 1985 “NEW COKE” Aluminum Can Empty Coca Cola New Coke",
+      "url": "https://i.ebayimg.com/images/g/MeYAAeSw-KVo8uRz/s-l1200.jpg",
+      "page": "https://www.ebay.com/itm/336238604439",
+      "id": "5-2"
+    }
+  ],
+  "text": [
+    "In 1985, Coca-Cola changed its formula after testing it on nearly 200,000 people, only to face a widespread consumer backlash.",
+    "The company introduced the reformulated drink in April 1985, marking the first change to the secret recipe in 99 years.",
+    "Advertisements promoted the new taste as a change for the best, but many consumers felt a strong emotional bond with the original.",
+    "A consumer affairs manager recalled hiring 180 people to handle the volume of calls from upset customers sharing personal stories.",
+    "Some fans panicked and stockpiled cases of the old formula in their basements, while others formed organized protest groups.",
+    "This Canadian promo can is from the period when the original formula returned as classic to be sold alongside the new version."
+  ],
+  "caption": "In 1985, a formula preferred in taste tests of nearly 200,000 people led to a widespread consumer backlash. The company hired 180 representatives to manage the volume of calls from upset customers. The original recipe eventually returned as Coca-Cola classic."
+}

@@ -1,0 +1,59 @@
+{
+  "time": "2026-12-05T01:17:37+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "3-0",
+      "4-0",
+      "5-0"
+    ],
+    "caption": "The documentary carousel follows the fascinating history of the fourth fiberglass Bruce, cast from the original movie mold, from its early display where fans like Greg Nicotero visited, through its decades in a junkyard and subsequent rescue, to its careful restoration by the Academy Museum team."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "A 13-year-old Greg Nicotero, second from right, completes his pilgrimage to Universal Studios to see the last surviving Bruce. (Courtesy of Greg Nicotero)",
+        "page": "https://www.kqed.org/arts/13863681/jaws-shark-gets-his-bite-back-a-love-story"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "One of the original Bruces, staying dry above just some of the equipment needed to bring it to life. (Courtesy of Jim Beller)",
+        "page": "https://www.kqed.org/arts/13863681/jaws-shark-gets-his-bite-back-a-love-story"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "The Academy Museum has accepted into its collection the sole surviving full-scale model of the 1975 ‘Jaws’ shark, donated by Nathan Adlen. (Michael Palma/Courtesy of AMPAS)",
+        "page": "https://www.kqed.org/arts/13863681/jaws-shark-gets-his-bite-back-a-love-story"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Workers “sling” the last remaining shark cast from the original Jaws mold and lift it, by crane, to a nearby crate. After spending more than 25 years at a Los Angeles junkyard, “Bruce” is headed for a museum. (Todd Wawrychuk/Courtesy of AMPAS)",
+        "page": "https://www.kqed.org/arts/13863681/jaws-shark-gets-his-bite-back-a-love-story"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Greg Nicotero risks his safety to sculpt a new mouth for the museum-bound Bruce. Notice the army of zombie heads on the floor to Nicotero’s left, awaiting use for an episode of ‘The Walking Dead’. (Courtesy of Greg Nicotero)",
+        "page": "https://www.kqed.org/arts/13863681/jaws-shark-gets-his-bite-back-a-love-story"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "They’re fake, right? (Troy Harvey/Courtesy of the Academy of Motion Picture Arts and Sciences)",
+        "page": "https://www.kqed.org/arts/13863681/jaws-shark-gets-his-bite-back-a-love-story"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "time": "2026-12-05T01:18:19+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "3-0",
+      "4-2",
+      "5-2"
+    ],
+    "caption": "A 1985 carousel documenting the New Coke launch: featuring surviving headlines, the original can and 1985 advertisements, consumer hotline artifacts, and the eventual return of Coca-Cola classic alongside the new formula. Unrelated modern advertisements and incorrect year cans were omitted to maintain chronological accuracy."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "New Coke debuted 30 years ago. Here's why it was a sugary fiasco. | Vox",
+        "page": "https://www.vox.com/2015/4/23/8472539/new-coke-cola-wars"
+      },
+      {
+        "id": "0-1",
+        "title": "40 years later, 'New Coke' remains Coca-Cola's most infamous flop",
+        "page": "https://www.ajc.com/news/business/coca-cola-made-its-biggest-flub-40-years-ago-new-coke/LVY627A4YFBWNK3O5LZK3JGRBE/"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "New Coke",
+        "page": "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "New Coke: A Classic Branding Case Study on a Major Product Change Failure -  The Branding Journal",
+        "page": "https://www.thebrandingjournal.com/2025/02/new-coke/"
+      },
+      {
+        "id": "2-1",
+        "title": "New look, same great taste | Coca-Cola Zero Sugar",
+        "page": "https://www.youtube.com/watch?v=VyKX7S0F3L8"
+      },
+      {
+        "id": "2-2",
+        "title": "Sydney Sweeney American Eagle ad campaign draws criticism",
+        "page": "https://www.bostonglobe.com/2025/07/29/lifestyle/sydney-sweeney-american-eagle-advertisement-controversy/"
+      },
+      {
+        "id": "2-3",
+        "title": "Making the Marlboro Man",
+        "page": "https://quartr.com/insights/edge/making-the-marlboro-man"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Veteran Employees Remember Infamous 1985 Launch of New Coke",
+        "page": "https://www.coca-colacompany.com/about-us/history/the-infamous-1985-launch-of-new-coke"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Remember New Coke? Soda that fizzled out in 1985 to make comeback with  'Stranger Things' | | local3news.com",
+        "page": "https://www.local3news.com/remember-new-coke-soda-that-fizzled-out-in-1985-to-make-comeback-with-stranger-things/article_648eba00-b89f-51cf-b0cd-d31ebfc2b570.html"
+      },
+      {
+        "id": "4-1",
+        "title": "New Coke: A Classic Branding Case Study on a Major Product Change Failure -  The Branding Journal",
+        "page": "https://www.thebrandingjournal.com/2025/02/new-coke/"
+      },
+      {
+        "id": "4-2",
+        "title": "Did Coca-Cola need a redesign? Design experts weigh in on the new look |  Creative Bloq",
+        "page": "https://www.creativebloq.com/design/branding/did-coca-cola-need-to-rebrand-design-experts-weigh-in-on-the-new-look"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "2026 Coca Cola Can Canada 355ml Full (New)",
+        "page": "https://www.ebay.com/itm/136498251685"
+      },
+      {
+        "id": "5-1",
+        "title": "2026 Coca Cola Can Canada 355ml Full (New)",
+        "page": "https://www.ebay.com/itm/136498251685"
+      },
+      {
+        "id": "5-2",
+        "title": "Rare Vintage Original 1985 “NEW COKE” Aluminum Can Empty Coca Cola New Coke",
+        "page": "https://www.ebay.com/itm/336238604439"
+      },
+      {
+        "id": "5-3",
+        "title": "Coke 2 New Coke Empty Aluminum Can Coca-Cola Vintage Rare Coke ll",
+        "page": "https://www.ebay.com/itm/336238613864"
+      }
+    ]
+  ]
+}

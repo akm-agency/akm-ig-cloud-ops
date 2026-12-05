@@ -1,0 +1,33 @@
+{
+  "account": "womandrivings",
+  "slug": "cloud-dec05-verified-5403",
+  "content_sha256": "9836376849d84603c37c68c3fae6262c86fdee673836fd2a3e2c6833556b4f5e",
+  "caption_sha256": "5bbc0e2a52473d17c309a6ea3049363eca34e5eaaad8f024ac4b35a48c65e0d3",
+  "slide_sha256": [
+    "2c67685a2ba95ca5d32206ca72790038fc3c7f31d39b96d255798e310ded2366",
+    "93a78543f569433cf44664355ac461c80930f2a7086264fe9976a55c4acdea03",
+    "ffd4ce464b9d40ae4def51936e628267b40d05fa05d6a279a149edc57c963ec8",
+    "761d3f84d65e5ea34050d66e7e01c38c1a92802e0f74e898dc9a5686c1616999",
+    "ac1d514b7b3957d947fb4b153ad1137fb08cbc93c70f16d8e7a7587f96b04f15",
+    "be92a67f830ef32b0202bd5d34dcebe4d4f047220a2492718aea5c7fce475880"
+  ],
+  "score": 7.5,
+  "parts": {
+    "stop": 8,
+    "spread": 7,
+    "follow": 7,
+    "fit": 9
+  },
+  "sources": [
+    "https://www.nps.gov/articles/womens-suffrage-and-the-cat.htm",
+    "https://guides.loc.gov/chronicling-america-golden-flyer-suffragettes",
+    "https://www.loc.gov/resource/sn83030214/1916-05-14/ed-1/?sp=15",
+    "https://www.loc.gov/resource/sn83030214/1916-05-29/ed-1/?sp=7"
+  ],
+  "critic_model": "gemini-3.1-flash-lite",
+  "fact_model": "gemini-3.1-flash-lite",
+  "fact_verified": true,
+  "qualified_at": "2026-12-05T01:19:41+00:00",
+  "edition": "2026-12-05",
+  "approval_status": "required"
+}

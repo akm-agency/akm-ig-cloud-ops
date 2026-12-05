@@ -1,0 +1,51 @@
+{
+  "time": "2026-12-05T01:19:31+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "3-0",
+      "4-0"
+    ],
+    "caption": "In 1916, Nell Richardson and Alice Burke embarked on a cross-country suffrage tour in their Saxon roadster, the Golden Flier. Accompanied by their kitten, Saxon, they navigated mechanical failures and harsh conditions, documenting their journey through press coverage and personal accounts. All five selections are authentic period documents; no items were omitted."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "The Sunday Oregonian's own July 9, 1916 printed photo of both drivers holding Saxon.",
+        "page": "https://www.nps.gov/articles/womens-suffrage-and-the-cat.htm"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Bain News Service, full view of the Golden Flyer leaving New York, April 6, 1916.",
+        "page": "https://www.loc.gov/pictures/resource/ggbain.21391/"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Original May 14, 1916 New-York Tribune headline about the spring snapping in midstream.",
+        "page": "https://www.loc.gov/resource/sn83030214/1916-05-14/ed-1/?sp=15"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Bain News Service, the women in the front of the roadster, flower bouquets and departure lettering visible.",
+        "page": "https://www.loc.gov/item/2014701334/"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Original New-York Tribune headline about the roadster in the Texas sun, printed May 29, 1916. The photograph is the paper's headline, not a photo of the roadster.",
+        "page": "https://www.loc.gov/resource/sn83030214/1916-05-29/ed-1/?sp=7"
+      }
+    ]
+  ]
+}

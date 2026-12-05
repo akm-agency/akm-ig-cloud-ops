@@ -831,5 +831,88 @@
         }
       ]
     }
+  ],
+  "5404": [
+    {
+      "time": "2026-12-05T01:17:53+00:00",
+      "account": "monstrousmovies",
+      "state": "declined",
+      "reason": "Visual QA declined: score 7.30, spread 6, follow 6; Slide 5 for a slightly tight crop on the mouth anatomy shot, though still completely accurate to the restoration text.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
+    }
+  ],
+  "3964": [
+    {
+      "time": "2026-12-05T01:19:24+00:00",
+      "account": "foodservicecrash",
+      "state": "declined",
+      "reason": "Visual QA declined: score 6.20, spread 6, follow 5; Slide 4 image (4-2) is a modern redesign concept from a Creative Bloq article, not a 1985 historical photo, creating a chronological mismatch with the text.; Slide 5 claim that the can is a \"Canadian promo can\" is not supported by the provided evidence (5-2 is a standard eBay listing), violating the",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3-flash-preview"
+        }
+      ]
+    }
+  ],
+  "5403": [
+    {
+      "time": "2026-12-05T01:19:41+00:00",
+      "account": "womandrivings",
+      "state": "admitted",
+      "reason": "",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
+  ],
+  "5401": [
+    {
+      "time": "2026-12-05T01:19:42+00:00",
+      "account": "wrestlingmomentsus",
+      "state": "already_admitted",
+      "reason": "",
+      "models": []
+    }
   ]
 }

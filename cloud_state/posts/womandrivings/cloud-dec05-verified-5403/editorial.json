@@ -1,0 +1,177 @@
+{
+  "spec": {
+    "topic": "The suffrage roadster whose kitten was named for the carmaker",
+    "title": "A cat named Saxon became the unofficial mascot for a 1916 cross-country suffrage tour.",
+    "cards": [
+      {
+        "text": "A cat named Saxon became the unofficial mascot for a 1916 cross-country suffrage tour."
+      },
+      {
+        "text": "Suffragists Nell Richardson and Alice Burke departed New York in a two-seater car called the Golden Flier."
+      },
+      {
+        "text": "The journey faced mechanical hurdles, including an automobile spring that snapped while crossing a stream."
+      },
+      {
+        "text": "The women traveled with a fireless cooker and typewriter to recruit supporters for voting rights."
+      },
+      {
+        "text": "The pair and their kitten endured intense heat while driving through Texas to promote their cause."
+      }
+    ],
+    "caption": "In 1916, Nell Richardson and Alice Burke drove the Golden Flier across the US to promote women's suffrage. They were joined by a kitten named Saxon, who became their mascot. The trio faced mechanical failures and extreme heat during their mission.",
+    "editorial_test": {
+      "recipient": "The friend who takes a cat on road trips, or still pictures early motorists in closed cars.",
+      "payoff": "The Golden Flier was a two-seat Saxon automobile driven on a 1916 US suffrage tour. Relate the drivers, the machine, the automotive spring that snapped midstream in May, and the cat's documented diary cameo. The newspaper clipping of their mascot and both newspaper headlines are authentic period documents. Avoid the debated day or city when the kitten joined, invented mileage, or overstating the connection to the ultimate passage of legislation.",
+      "primary_metric": "shares_per_1000"
+    }
+  },
+  "sources": [
+    {
+      "slide": 0,
+      "results": [
+        {
+          "url": "https://www.nps.gov/articles/womens-suffrage-and-the-cat.htm",
+          "title": "Museum, archives or the original contemporary press",
+          "snippet": "During their trip, the women adopted a cat that became their unofficial mascot. They named him Saxon, after the manufacturer of the Golden Flier.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.nps.gov/articles/womens-suffrage-and-the-cat.htm",
+          "title": "Museum, archives or the original contemporary press",
+          "snippet": "That April, suffragists Nell Richardson and Alice Burke started a cross-country road trip in a two-seater car they called “The Golden Flier.”",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 1,
+      "results": [
+        {
+          "url": "https://guides.loc.gov/chronicling-america-golden-flyer-suffragettes",
+          "title": "Museum, archives or the original contemporary press",
+          "snippet": "April 6, 1916 Nell Richardson and Alice Burke leave New York City in the Golden Flyer with the goal of crossing the country to promote women’s suffrage.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "results": [
+        {
+          "url": "https://www.loc.gov/resource/sn83030214/1916-05-14/ed-1/?sp=15",
+          "title": "Museum, archives or the original contemporary press",
+          "snippet": "FLIER SURVIVES DIXIE HIGHWAYS. Victory Over Spark Plugs Adds Recruits to the Suffrage Cause. AUTOMOBILE SPRING SNAPS IN MIDSTREAM.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "results": [
+        {
+          "url": "https://americanhistory.si.edu/explore/stories/traveling-suffrage-part-1-two-women-cat-car-and-mission",
+          "title": "Museum, archives or the original contemporary press",
+          "snippet": "Stopping frequently to give speeches from their car, they recruited supporters of women's voting rights as part of an effort to add a suffrage plank to the party platforms in the 1916 presidential election.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://guides.loc.gov/chronicling-america-golden-flyer-suffragettes",
+          "title": "Museum, archives or the original contemporary press",
+          "snippet": "Armed with a fireless cooker, hand sewing machine, typewriter, and a cat named Saxon, the women spoke tirelessly across the country to garner support and encourage women to attend parades at the 1916 Republican and Democratic National Conventions in Chicago and St. Louis.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "results": [
+        {
+          "url": "https://www.nps.gov/articles/womens-suffrage-and-the-cat.htm",
+          "title": "Museum, archives or the original contemporary press",
+          "snippet": "The little black kitten is suffering as much as we are from the heat, but he keeps under a cover, and all we can see around the corner of it is a pink nose and a youthful whisker.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.loc.gov/resource/sn83030214/1916-05-29/ed-1/?sp=7",
+          "title": "Museum, archives or the original contemporary press",
+          "snippet": "“Golden Flyer,” in Texas Sun, Carries Message of Suffrage",
+          "contiguous_archive_passage": true
+        }
+      ]
+    }
+  ],
+  "models": [
+    {
+      "stage": "revision",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "critic",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "probe",
+      "model": "gemini-3.1-flash-lite"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://www.nps.gov/articles/images/Saxon-the-Cat.JPG",
+      "page": "https://www.nps.gov/articles/womens-suffrage-and-the-cat.htm",
+      "title": "The Sunday Oregonian's own July 9, 1916 printed photo of both drivers holding Saxon.",
+      "photo_sha256": "ded54122c8a03479ea095c97741029ccc64c23ac6d74834bc97ff5864d9dcb9b",
+      "id": "0-0"
+    },
+    {
+      "url": "https://tile.loc.gov/storage-services/service/pnp/ggbain/21300/21391v.jpg",
+      "page": "https://www.loc.gov/pictures/resource/ggbain.21391/",
+      "title": "Bain News Service, full view of the Golden Flyer leaving New York, April 6, 1916.",
+      "photo_sha256": "8c377f6df1e00e5f8f35dac12c15e13094f9a9d578947d24f6c7438e99e726e8",
+      "id": "1-0"
+    },
+    {
+      "url": "https://tpsteachersnetwork.org/shareable-album?aid=32656&gid=4104&task=albums.download#page=8",
+      "page": "https://www.loc.gov/resource/sn83030214/1916-05-14/ed-1/?sp=15",
+      "title": "Original May 14, 1916 New-York Tribune headline about the spring snapping in midstream.",
+      "photo_sha256": "6c6f03c692d9da94f3bbbf4ca19bd5df1530f562dbbb669f2c7d2de901fbe62f",
+      "id": "2-0"
+    },
+    {
+      "url": "https://tile.loc.gov/storage-services/service/pnp/ggbain/21300/21396v.jpg",
+      "page": "https://www.loc.gov/item/2014701334/",
+      "title": "Bain News Service, the women in the front of the roadster, flower bouquets and departure lettering visible.",
+      "photo_sha256": "f39cada70992349de9381a0b3fb1d9f686113ebad4ac17a6baf53901c22c3af6",
+      "id": "3-0"
+    },
+    {
+      "url": "https://tpsteachersnetwork.org/shareable-album?aid=32656&gid=4104&task=albums.download#page=9",
+      "page": "https://www.loc.gov/resource/sn83030214/1916-05-29/ed-1/?sp=7",
+      "title": "Original New-York Tribune headline about the roadster in the Texas sun, printed May 29, 1916. The photograph is the paper's headline, not a photo of the roadster.",
+      "photo_sha256": "e430a20bff54319ee2f176f49762ec848f218402bb77794b728516dd9646f3a2",
+      "id": "4-0"
+    }
+  ],
+  "slide_sha256": [
+    "2c67685a2ba95ca5d32206ca72790038fc3c7f31d39b96d255798e310ded2366",
+    "93a78543f569433cf44664355ac461c80930f2a7086264fe9976a55c4acdea03",
+    "ffd4ce464b9d40ae4def51936e628267b40d05fa05d6a279a149edc57c963ec8",
+    "761d3f84d65e5ea34050d66e7e01c38c1a92802e0f74e898dc9a5686c1616999",
+    "ac1d514b7b3957d947fb4b153ad1137fb08cbc93c70f16d8e7a7587f96b04f15",
+    "be92a67f830ef32b0202bd5d34dcebe4d4f047220a2492718aea5c7fce475880"
+  ],
+  "primary_domains": [
+    "nps.gov",
+    "loc.gov",
+    "si.edu"
+  ],
+  "supersedes": null
+}

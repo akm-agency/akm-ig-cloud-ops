@@ -1,0 +1,70 @@
+{
+  "parts": {
+    "stop": 8,
+    "spread": 7,
+    "follow": 7,
+    "fit": 9
+  },
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true,
+    "safe": true
+  },
+  "blocking": [],
+  "best": "Slide 0, as it effectively introduces the unique mascot and the historical context of the suffrage tour, creating an immediate hook.",
+  "worst": "Slide 4, as the image provided is a cropped headline that does not visually convey the 'intense heat' or the kitten's experience as well as the text describes.",
+  "proofs": [
+    {
+      "slide": 0,
+      "status": "supported",
+      "evidence_id": "0.0.0",
+      "reason": "The source confirms the cat was named Saxon and served as the unofficial mascot for the suffrage trip.",
+      "url": "https://www.nps.gov/articles/womens-suffrage-and-the-cat.htm",
+      "quote": "During their trip, the women adopted a cat that became their unofficial mascot."
+    },
+    {
+      "slide": 1,
+      "status": "supported",
+      "evidence_id": "1.0.0",
+      "reason": "The source confirms the departure date, the names of the suffragists, and the name of the car.",
+      "url": "https://guides.loc.gov/chronicling-america-golden-flyer-suffragettes",
+      "quote": "April 6, 1916 Nell Richardson and Alice Burke leave New York City in the Golden Flyer with the goal of crossing the country to promote women’s suffrage."
+    },
+    {
+      "slide": 2,
+      "status": "supported",
+      "evidence_id": "2.0.2",
+      "reason": "The source explicitly mentions the automobile spring snapping in midstream.",
+      "url": "https://www.loc.gov/resource/sn83030214/1916-05-14/ed-1/?sp=15",
+      "quote": "AUTOMOBILE SPRING SNAPS IN MIDSTREAM."
+    },
+    {
+      "slide": 3,
+      "status": "supported",
+      "evidence_id": "3.1.0",
+      "reason": "The source lists the fireless cooker, typewriter, and cat as items carried on the journey.",
+      "url": "https://guides.loc.gov/chronicling-america-golden-flyer-suffragettes",
+      "quote": "Armed with a fireless cooker, hand sewing machine, typewriter, and a cat named Saxon, the women spoke tirelessly across the country to garner support and encourage women to attend parades at the 1916 Republican and Democratic National Conventions in Chicago and St."
+    },
+    {
+      "slide": 4,
+      "status": "supported",
+      "evidence_id": "4.1.0",
+      "reason": "The source confirms the Golden Flyer was in Texas and carrying the message of suffrage.",
+      "url": "https://www.loc.gov/resource/sn83030214/1916-05-29/ed-1/?sp=7",
+      "quote": "“Golden Flyer,” in Texas Sun, Carries Message of Suffrage"
+    }
+  ],
+  "score": 7.5,
+  "raw_score": 7.5,
+  "verdict": "ready",
+  "review_stage": "finished_carousel",
+  "model": "gemini-3.1-flash-lite",
+  "content_sha256": "9836376849d84603c37c68c3fae6262c86fdee673836fd2a3e2c6833556b4f5e",
+  "independent_fact_audit": {
+    "ok": true
+  }
+}
