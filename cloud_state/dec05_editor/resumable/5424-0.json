@@ -1,0 +1,34 @@
+{
+  "212bff9c5293ef02698024e5598b867f3d343769ec0cdc025363287174222168": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "1-0",
+        "2-0",
+        "0-0",
+        "3-0",
+        "4-0"
+      ],
+      "caption": "At Vengeance 2011, Mark Henry’s World Heavyweight title defense against Big Show ended in a no-contest after the ring collapsed. Despite the structural damage, the show continued with John Cena challenging Alberto Del Rio for the WWE Championship in the same compromised ring, where Del Rio successfully retained his title."
+    }
+  },
+  "59890f2d9c3be938898413b0cd5c3d255a330318b98159bcf945c8ff45144eb4": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "the ring collapsed during the world heavyweight championship match.",
+        "mark henry retained his title after a no contest ruling.",
+        "the next match continued in the same damaged ring.",
+        "alberto del rio defended the wwe championship against john cena.",
+        "outside interference helped del rio retain his title."
+      ],
+      "caption": "A ring collapse forced a no contest in the World Heavyweight Championship match, allowing Mark Henry to retain. The subsequent WWE Championship match between John Cena and Alberto Del Rio proceeded in the same damaged ring, ending in a title retention."
+    }
+  }
+}

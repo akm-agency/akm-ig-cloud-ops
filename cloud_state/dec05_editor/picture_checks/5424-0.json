@@ -1,0 +1,59 @@
+{
+  "time": "2026-12-05T04:53:13+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "1-0",
+      "2-0",
+      "0-0",
+      "3-0",
+      "4-0"
+    ],
+    "caption": "At Vengeance 2011, Mark Henry’s World Heavyweight title defense against Big Show ended in a no-contest after the ring collapsed. Despite the structural damage, the show continued with John Cena challenging Alberto Del Rio for the WWE Championship in the same compromised ring, where Del Rio successfully retained his title."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Wide view of John Cena and Alberto Del Rio competing in the damaged ring after the previous match. The slumped posts and ropes are visible.",
+        "page": "https://www.wwe.com/shows/vengeance/2011/john-cena-alberto-del-rio-photos"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "World Heavyweight Champion Mark Henry walking toward the ring holding his championship belt.",
+        "page": "https://www.wwe.com/shows/vengeance/2011/big-show-mark-henry-photos"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Henry and Big Show in the wrecked ring. Officials are attending to the wrestlers and the ropes lie slack.",
+        "page": "https://www.wwe.com/shows/vengeance/2011/big-show-mark-henry-photos"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "The referee holds up the championship as John Cena and Alberto Del Rio stand in the damaged ring, whose posts are visibly angled.",
+        "page": "https://www.wwe.com/shows/vengeance/2011/john-cena-alberto-del-rio-photos"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "The referee raises Alberto Del Rio’s hand at the end of the match.",
+        "page": "https://www.wwe.com/shows/vengeance/2011/john-cena-alberto-del-rio-photos"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "afddd201e90eca7054c67396b02388648732713874b85f3b4f48996f183a8656",
+    "1-0": "10c2fc476d3bb255d14b75c6033f400e5ab580f745721dc0a9b0549125b2d9ec",
+    "2-0": "7d2c9f44afb9a3f6b513675b933b8900fbcd13ded6e7f30e477ec3185d257ccc",
+    "3-0": "e2c75a9321039eada5df6e1f4499e0cbea101ad47f23306c83ac685d4c3dc8b6",
+    "4-0": "4b4705db33cf6f4dede0bfdf034a25f3cb7b3c4f4188c7a90cc2f8e76efe4626"
+  },
+  "replayed_exact_photo_selection": null
+}
