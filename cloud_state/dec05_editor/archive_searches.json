@@ -94,5 +94,19 @@
     "time": "2026-12-05T02:46:12+00:00",
     "id": null,
     "model": []
+  },
+  "anesthesiareactiontopeople|artificial eyes ocularist glass eye collection photographs story": {
+    "time": "2026-12-05T03:22:08+00:00",
+    "id": 188826648984706,
+    "model": [
+      {
+        "stage": "copy_editor",
+        "model": "gemini-3.1-flash-lite"
+      },
+      {
+        "stage": "probe",
+        "model": "gemini-3.1-flash-lite"
+      }
+    ]
   }
 }
