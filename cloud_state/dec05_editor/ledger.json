@@ -2529,6 +2529,14 @@
       "reason": "Gemini unavailable, reserve gate closed: gemini-3.6-flash HTTP 429, gemini-3.5-flash HTTP 429, gemini-3.5-flash-lite HTTP 429, gemini-3-flash-preview HTTP 429, gemini-3.1-flash-lite HTTP 429",
       "models": [],
       "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T05:37:25+00:00",
+      "account": "americanfootballfights",
+      "state": "provider_unavailable",
+      "reason": "Gemini unavailable, reserve gate closed: gemini-3.6-flash HTTP 429, gemini-3.5-flash HTTP 429, gemini-3.5-flash-lite HTTP 429, gemini-3-flash-preview HTTP 429, gemini-3.1-flash-lite HTTP 429",
+      "models": [],
+      "picture_selection": "by_image_id"
     }
   ],
   "5419": [
