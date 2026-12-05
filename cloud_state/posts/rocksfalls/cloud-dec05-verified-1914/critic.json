@@ -1,0 +1,70 @@
+{
+  "parts": {
+    "stop": 9,
+    "spread": 8,
+    "follow": 8,
+    "fit": 9
+  },
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true,
+    "safe": true
+  },
+  "blocking": [],
+  "best": "Slide 3, as it provides a compelling, specific visual and narrative detail about the house buried to its eaves, effectively illustrating the scale of the sediment deposition.",
+  "worst": "Slide 1, as the yellow and blue annotations are slightly difficult to read against the landscape background, though they remain factually accurate.",
+  "proofs": [
+    {
+      "slide": 0,
+      "status": "supported",
+      "evidence_id": "0.0.0",
+      "reason": "The quote confirms that roofs became rafts strewn along the former shoreline due to the rise of Thistle Lake.",
+      "url": "https://geology.utah.gov/map-pub/survey-notes/geosights/thistle-landslide/",
+      "quote": "With the rise of “Thistle Lake,” roofs became rafts, now randomly strewn along the former shoreline."
+    },
+    {
+      "slide": 1,
+      "status": "supported",
+      "evidence_id": "1.0.archive",
+      "reason": "The quote confirms the landslide dam and shorelines of Thistle Lake as depicted in the image.",
+      "url": "https://geology.utah.gov/map-pub/survey-notes/geosights/thistle-landslide/",
+      "quote": "Landslide dam (yellow) and shorelines (blue) of “Thistle Lake.” View to the north from U.S. Route 89."
+    },
+    {
+      "slide": 2,
+      "status": "supported",
+      "evidence_id": "2.0.0",
+      "reason": "The quote confirms the schoolhouse was photographed just before inundation in 1983.",
+      "url": "https://geology.utah.gov/map-pub/survey-notes/geosights/thistle-landslide/",
+      "quote": "Thistle’s old red schoolhouse (circa 1893) just before inundation by “Thistle Lake” in 1983."
+    },
+    {
+      "slide": 3,
+      "status": "supported",
+      "evidence_id": "3.0.0",
+      "reason": "The quote confirms the house was apparently intact but buried to the eaves.",
+      "url": "https://geology.utah.gov/map-pub/survey-notes/geosights/thistle-landslide/",
+      "quote": "Though apparently intact, this house was buried to the eaves while inundated by “Thistle Lake” and recently re-flooded by Thistle Creek."
+    },
+    {
+      "slide": 4,
+      "status": "supported",
+      "evidence_id": "4.0.3",
+      "reason": "The quote confirms the tunnel was constructed after the landslide buried the original railroad grade.",
+      "url": "https://geology.utah.gov/map-pub/survey-notes/geosights/thistle-landslide/",
+      "quote": "Note railroad tunnel at bottom center (constructed after the landslide buried the original railroad grade)."
+    }
+  ],
+  "score": 8.4,
+  "raw_score": 8.4,
+  "verdict": "ready",
+  "review_stage": "finished_carousel",
+  "model": "gemini-3.1-flash-lite",
+  "content_sha256": "7053106e57c5be7f83ab0db29d4bc50d923371bab7433982c929255577208b95",
+  "independent_fact_audit": {
+    "ok": true
+  }
+}

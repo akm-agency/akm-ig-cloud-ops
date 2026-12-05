@@ -1,0 +1,156 @@
+{
+  "spec": {
+    "topic": "Why Thistle's roofs came ashore without their houses",
+    "title": "In Thistle, Utah, the water rose high enough to turn roofs into rafts.",
+    "cards": [
+      {
+        "text": "In Thistle, Utah, the water rose high enough to turn roofs into rafts."
+      },
+      {
+        "text": "The yellow line marks the landslide dam. The blue lines trace the old lake shore."
+      },
+      {
+        "text": "This photograph caught the old red schoolhouse just before Thistle Lake flooded it in 1983."
+      },
+      {
+        "text": "The survey found this apparently intact house buried right up to its eaves."
+      },
+      {
+        "text": "At the base of the slope, a new tunnel carried the railway past its buried trackbed."
+      }
+    ],
+    "caption": "When a landslide dammed the valley at Thistle, roofs floated off and came to rest along the former shoreline. The Utah Geological Survey photographed them there. A rail tunnel in a later survey photo marks another trace of the 1983 slide.",
+    "editorial_test": {
+      "recipient": "A friend who rides the railway or likes spotting traces of vanished towns in the landscape.",
+      "payoff": "A single Utah Geological Survey archival story from Thistle in 1983. A detached roof became a raft, the schoolhouse can be seen before and after, and the railway had to drill through rock. Follow this numbered sequence strictly. A photo of a roof on the shoreline is a later view, not an image of a roof moving. Use NO figures, causes or identities outside the supplied archival captions. Open with a roof that became a raft. The photo shows the roof left along the former shoreline; do not claim that this still shows it afloat. The landslide formed a dam. The survey image marks the shorelines of the backed-up lake. Show the old red schoolhouse photographed just before the rising lake inundated it in 1983. Show the school's ruins in the later archival view. Make the before/after in the two images explicit. The apparently intact house was buried to the eaves. A very short-lived lake left a great depth of sediment in this area. The rail grade disappeared under the landslide. The tunnel visible in this later photo took its place.",
+      "primary_metric": "shares_per_1000"
+    }
+  },
+  "sources": [
+    {
+      "slide": 0,
+      "results": [
+        {
+          "url": "https://geology.utah.gov/map-pub/survey-notes/geosights/thistle-landslide/",
+          "title": "Utah Geological Survey, GeoSights on Thistle",
+          "snippet": "With the rise of “Thistle Lake,” roofs became rafts, now randomly strewn along the former shoreline. Located on the east side of U.S. Route 89, just south of Thistle’s old red schoolhouse ruins.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 1,
+      "results": [
+        {
+          "url": "https://geology.utah.gov/map-pub/survey-notes/geosights/thistle-landslide/",
+          "title": "Utah Geological Survey, GeoSights on Thistle",
+          "snippet": "Landslide dam (yellow) and shorelines (blue) of “Thistle Lake.” View to the north from U.S. Route 89.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "results": [
+        {
+          "url": "https://geology.utah.gov/map-pub/survey-notes/geosights/thistle-landslide/",
+          "title": "Utah Geological Survey, GeoSights on Thistle",
+          "snippet": "Thistle’s old red schoolhouse (circa 1893) just before inundation by “Thistle Lake” in 1983.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "results": [
+        {
+          "url": "https://geology.utah.gov/map-pub/survey-notes/geosights/thistle-landslide/",
+          "title": "Utah Geological Survey, GeoSights on Thistle",
+          "snippet": "Though apparently intact, this house was buried to the eaves while inundated by “Thistle Lake” and recently re-flooded by Thistle Creek. Over 15 feet of sediment was locally deposited during the brief five months that the lake existed. Located on the west side of U.S. Route 89, just south of Thistle’s old red schoolhouse ruins.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "results": [
+        {
+          "url": "https://geology.utah.gov/map-pub/survey-notes/geosights/thistle-landslide/",
+          "title": "Utah Geological Survey, GeoSights on Thistle",
+          "snippet": "Thistle landslide, February 2005. View to the west from pullout on U.S. Route 6/89. Note railroad tunnel at bottom center (constructed after the landslide buried the original railroad grade).",
+          "contiguous_archive_passage": true
+        }
+      ]
+    }
+  ],
+  "models": [
+    {
+      "stage": "revision",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "critic",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "probe",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "critic",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "probe",
+      "model": "gemini-3.1-flash-lite"
+    }
+  ],
+  "photos": [
+    {
+      "id": "0-0",
+      "url": "https://geology.utah.gov/wp-content/uploads/ThistleLS6.jpg",
+      "title": "With the rise of “Thistle Lake,” roofs became rafts, now randomly strewn along the former shoreline. Located on the east side of U.S. Route 89, just south of Thistle’s old red schoolhouse ruins.",
+      "page": "https://geology.utah.gov/map-pub/survey-notes/geosights/thistle-landslide/"
+    },
+    {
+      "id": "1-0",
+      "url": "https://geology.utah.gov/wp-content/uploads/ThistleLS8-1030x533.jpg",
+      "title": "Landslide dam (yellow) and shorelines (blue) of “Thistle Lake.” View to the north from U.S. Route 89.",
+      "page": "https://geology.utah.gov/map-pub/survey-notes/geosights/thistle-landslide/"
+    },
+    {
+      "id": "2-0",
+      "url": "https://geology.utah.gov/wp-content/uploads/ThistleLS4.jpg",
+      "title": "Thistle’s old red schoolhouse (circa 1893) just before inundation by “Thistle Lake” in 1983.",
+      "page": "https://geology.utah.gov/map-pub/survey-notes/geosights/thistle-landslide/"
+    },
+    {
+      "id": "3-0",
+      "url": "https://geology.utah.gov/wp-content/uploads/ThistleLS7.jpg",
+      "title": "Though apparently intact, this house was buried to the eaves while inundated by “Thistle Lake” and recently re-flooded by Thistle Creek. Over 15 feet of sediment was locally deposited during the brief five months that the lake existed. Located on the west side of U.S. Route 89, just south of Thistle’s old red schoolhouse ruins.",
+      "page": "https://geology.utah.gov/map-pub/survey-notes/geosights/thistle-landslide/"
+    },
+    {
+      "id": "4-0",
+      "url": "https://geology.utah.gov/wp-content/uploads/ThistleLS2.jpg",
+      "title": "Thistle landslide, February 2005. View to the west from pullout on U.S. Route 6/89. Note railroad tunnel at bottom center (constructed after the landslide buried the original railroad grade).",
+      "page": "https://geology.utah.gov/map-pub/survey-notes/geosights/thistle-landslide/"
+    }
+  ],
+  "slide_sha256": [
+    "34117deda542ce4ef8a2446ca24a0d627ed72b39a795d19c6c3e31841bfd7154",
+    "f416d73b67bb04a56d6bb297f04a9c78b922138509bcb5dee82859ac711efa41",
+    "bd391524f08045c459b2246d691d478df59417e820bb8983a6a0c326d12fc313",
+    "90692b2e4a15c4b07f95100d0056cba40e95885b1f340acd01cebef2367699d0",
+    "19f28387d630949922d1c82a929e9f296c5e66b8f2bb5d9e19a3e6d038dcd5bc",
+    "fc29ebf09050d6042570e712fbea004562aa0ff3ed1f571fb18baec1b6b9371f"
+  ],
+  "primary_domains": [
+    "geology.utah.gov"
+  ],
+  "editing": "Replaced plural houses with the single photographed house; identified state and historical setting; corrected sentence case."
+}

@@ -1,0 +1,31 @@
+{
+  "account": "rocksfalls",
+  "slug": "cloud-dec05-verified-1914",
+  "content_sha256": "7053106e57c5be7f83ab0db29d4bc50d923371bab7433982c929255577208b95",
+  "caption_sha256": "a0ebbec7857a255c4f372d888879f2ed890a2a6c8a7fb07f3936c7da4b49820e",
+  "slide_sha256": [
+    "34117deda542ce4ef8a2446ca24a0d627ed72b39a795d19c6c3e31841bfd7154",
+    "f416d73b67bb04a56d6bb297f04a9c78b922138509bcb5dee82859ac711efa41",
+    "bd391524f08045c459b2246d691d478df59417e820bb8983a6a0c326d12fc313",
+    "90692b2e4a15c4b07f95100d0056cba40e95885b1f340acd01cebef2367699d0",
+    "19f28387d630949922d1c82a929e9f296c5e66b8f2bb5d9e19a3e6d038dcd5bc",
+    "fc29ebf09050d6042570e712fbea004562aa0ff3ed1f571fb18baec1b6b9371f"
+  ],
+  "score": 8.4,
+  "parts": {
+    "stop": 9,
+    "spread": 8,
+    "follow": 8,
+    "fit": 9
+  },
+  "sources": [
+    "https://geology.utah.gov/map-pub/survey-notes/geosights/thistle-landslide/"
+  ],
+  "critic_model": "gemini-3.1-flash-lite",
+  "fact_model": "gemini-3.1-flash-lite",
+  "fact_verified": true,
+  "qualified_at": "2026-12-05T00:25:30+00:00",
+  "edition": "2026-12-05",
+  "approval_status": "required",
+  "fact_check_path": "cloud_state/dec05_editor/fact_checks/1914-desk.json"
+}
