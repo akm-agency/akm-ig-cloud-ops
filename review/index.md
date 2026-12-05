@@ -28,20 +28,6 @@
 
     chiefchefskills__cloud-stock-eced56f0e8153dac9c6c@928263ae1c2347bca6c0411f7f099148051c7fa4514536c86ad2c7b2d3f00c04.12b23c19caf8993b4d21714e
 
-### @cookskillchief · Nobody is holding those chopsticks. The noodles stay in midair because you are looking at a hyper-realistic food replica.
-
-Исходный балл критика **7.5** · балл очереди **7.5** · API
-
-[Обложка](../cloud_state/posts/cookskillchief/cloud-dec05-verified-5414/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/cookskillchief/cloud-dec05-verified-5414/slides/01.jpg) · [2](../cloud_state/posts/cookskillchief/cloud-dec05-verified-5414/slides/02.jpg) · [3](../cloud_state/posts/cookskillchief/cloud-dec05-verified-5414/slides/03.jpg) · [4](../cloud_state/posts/cookskillchief/cloud-dec05-verified-5414/slides/04.jpg) · [5](../cloud_state/posts/cookskillchief/cloud-dec05-verified-5414/slides/05.jpg) · [6](../cloud_state/posts/cookskillchief/cloud-dec05-verified-5414/slides/06.jpg)
-
-**Подпись**
-
-    Food replicas are made to order, often using real ingredients as molds to ensure they faithfully represent a restaurant's dish. From resin casting to hand-painted details, these models are designed to look genuinely delicious.
-
-**Код версии для формы решения**
-
-    cookskillchief__cloud-dec05-verified-5414@23945313421294583648063f4ea05a4f8626cf108b5faab78259d7dd98a154b8.0c2eaf45e0835fd4b404fa46
-
 ### @dangerconstruction · 6 DEADLY FLAWS THAT DOOMED ST. FRANCIS DAM
 
 Исходный балл критика **8.0** · балл очереди **8.0** · API
@@ -278,4 +264,4 @@
 
 Пока пусто.
 
-<!-- posts-tree dc88ffa5732d1eec2fd7c1bd2e2d3886e3edfd10 -->
+<!-- posts-tree 1978c5b03a17f6e9595a1704d30ca3efa12b6941 -->
