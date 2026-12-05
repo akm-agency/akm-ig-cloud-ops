@@ -265,6 +265,8 @@ Photo labels: {json.dumps(photo_origins,ensure_ascii=False)}. Source excerpts: {
     if any(not isinstance(t,str) or not 18<=len(t)<=155 for t in texts) or len(set(texts))!=len(texts):
         raise provider.Rejected("Invalid or repeated editorial card")
     texts,cap=editorial.sentence_case(texts,cap,models)
+    if job.get('photo_credit'):
+        cap=cap.rstrip()+'\n\n'+job['photo_credit']
     if str(job['id'])=='2951':
         football=' '.join(texts).casefold()
         if re.search(r'fourteen|14.point',football+' '+cap.casefold()) or not all(s in football for s in ('edelman','amendola','onside')):
