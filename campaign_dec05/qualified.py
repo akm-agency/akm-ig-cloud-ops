@@ -68,8 +68,8 @@ def evaluate(job,rows,all_jobs,maps):
     likely=[]
     count=0
     for row in rows:
-        if row.get("media_type")!="CAROUSEL_ALBUM":continue
-        if instant(row["timestamp"]).astimezone(MSK).date().isoformat()==DATE:count+=1
+        if row.get("media_type") not in {"CAROUSEL_ALBUM","IMAGE","VIDEO"}:continue
+        if row.get("media_type")=="CAROUSEL_ALBUM" and instant(row["timestamp"]).astimezone(MSK).date().isoformat()==DATE:count+=1
         txt=words(row.get("caption"))
         if sig==" ".join(txt):raise ValueError("Exact caption already in Instagram: "+row["permalink"])
         overlap=terms.intersection(txt)
