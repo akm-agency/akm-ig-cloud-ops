@@ -5,5 +5,13 @@
   "comment": "Owner authorized the Dec 5 campaign in Codex. Exact rendered version passed the independent editorial and fact checks, live history comparison and two-per-account limit.",
   "by": "AKM Dec 5 editorial campaign (owner instruction in Codex)",
   "slot": "2026-12-05 04:03",
-  "updated": "2026-12-05T01:03:37.375407+00:00"
+  "updated": "2026-12-05T01:04:23.602626+00:00",
+  "attempt": {
+    "container": "17972110983236381",
+    "at": "2026-12-05T01:04:23.602614+00:00",
+    "caption": "Edmund Hillary photographed Tenzing Norgay at the summit of Everest on May 29, 1953. Alfred Gregory photographed the pair on the South-East Ridge the day before and together after their return.",
+    "decision_at": "2026-12-05T04:02:39.518554+03:00",
+    "version": "cead72009355bd6bbf47c1087e15cf61a0d59361c7bb6d4e059998be603d541a"
+  },
+  "notice": "Meta проверяет отправку. Повторная публикация заблокирована"
 }
