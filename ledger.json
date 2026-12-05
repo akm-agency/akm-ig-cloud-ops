@@ -1,9 +1,6 @@
 {
   "campaign": "ad-reels-20261205",
-  "lease": {
-    "worker": "b2002418258b426e89ce456485b46fbb",
-    "until": "2026-12-05T02:25:34.024332+02:00"
-  },
+  "lease": null,
   "jobs": {
     "americanfootballfights/590739": {
       "status": "processing",
@@ -11,7 +8,7 @@
       "message": 590739,
       "quota": 0,
       "created_cairo": "2026-12-05T02:13:44+02:00",
-      "container_status": "ERROR",
+      "container_status": "FINISHED",
       "failed_containers": [
         "17929721451446525",
         "17929721886446525",
@@ -55,18 +52,18 @@
       "message": 590758
     },
     "anesthesiareactiontopeople/590739": {
-      "status": "processing",
+      "status": "pending",
       "account": "anesthesiareactiontopeople",
       "message": 590739,
       "quota": 0,
       "created_cairo": "2026-12-05T02:10:56+02:00",
-      "container_status": "IN_PROGRESS",
+      "container_status": "ERROR",
       "failed_containers": [
         "17919565497498870",
-        "17919565548498870"
+        "17919565548498870",
+        "17919565611498870"
       ],
-      "container_id": "17919565611498870",
-      "error": "Meta 4/None"
+      "error": "Container ERROR Error: Media upload has failed with error code 2207076"
     },
     "anesthesiareactiontopeople/590740": {
       "status": "pending",
@@ -109,7 +106,7 @@
       "message": 590739,
       "quota": 0,
       "created_cairo": "2026-12-05T02:13:43+02:00",
-      "container_status": "ERROR",
+      "container_status": "IN_PROGRESS",
       "failed_containers": [
         "17971481496207460",
         "17971481535207460",
@@ -158,7 +155,7 @@
       "message": 590739,
       "quota": 0,
       "created_cairo": "2026-12-05T02:13:44+02:00",
-      "container_status": "ERROR",
+      "container_status": "FINISHED",
       "failed_containers": [
         "17920019157514493",
         "17920019175514493",
@@ -202,18 +199,18 @@
       "message": 590758
     },
     "coverededit/590739": {
-      "status": "processing",
+      "status": "pending",
       "account": "coverededit",
       "message": 590739,
       "quota": 1,
       "created_cairo": "2026-12-05T02:10:57+02:00",
-      "container_status": "IN_PROGRESS",
+      "container_status": "ERROR",
       "failed_containers": [
         "18398171203227487",
-        "18398171326227487"
+        "18398171326227487",
+        "18398171374227487"
       ],
-      "container_id": "18398171374227487",
-      "error": "Meta 4/None"
+      "error": "Container ERROR Error: Media upload has failed with error code 2207076"
     },
     "coverededit/590740": {
       "status": "pending",
@@ -256,7 +253,7 @@
       "message": 590739,
       "quota": 1,
       "created_cairo": "2026-12-05T02:13:44+02:00",
-      "container_status": "ERROR",
+      "container_status": "IN_PROGRESS",
       "failed_containers": [
         "17970421308235838",
         "17970421329235838",
@@ -305,7 +302,7 @@
       "message": 590739,
       "quota": 0,
       "created_cairo": "2026-12-05T02:13:45+02:00",
-      "container_status": "ERROR",
+      "container_status": "IN_PROGRESS",
       "failed_containers": [
         "17941603455407743",
         "17941603695407743",
@@ -354,7 +351,7 @@
       "message": 590739,
       "quota": 0,
       "created_cairo": "2026-12-05T02:13:46+02:00",
-      "container_status": "ERROR",
+      "container_status": "IN_PROGRESS",
       "failed_containers": [
         "17948631366364228",
         "17948631423364228",
@@ -458,7 +455,8 @@
         "18490083955114130",
         "18490084000114130"
       ],
-      "container_id": "18490084408114130"
+      "container_id": "18490084408114130",
+      "error": "Meta 4/None"
     },
     "privatehoroscope/590740": {
       "status": "pending",
@@ -692,5 +690,5 @@
       "message": 590758
     }
   },
-  "updated_cairo": "2026-12-05T02:13:47+02:00"
+  "updated_cairo": "2026-12-05T02:14:08+02:00"
 }
