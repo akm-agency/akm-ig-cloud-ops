@@ -1,9 +1,17 @@
 {
   "status": "approved",
   "caption": "Food replicas are made to order, often using real ingredients as molds to ensure they faithfully represent a restaurant's dish. From resin casting to hand-painted details, these models are designed to look genuinely delicious.",
-  "updated": "2026-12-05T04:14:45.855826+00:00",
+  "updated": "2026-12-05T04:15:24.732089+00:00",
   "decision_at": "2026-12-05T07:13:45.566309+03:00",
   "comment": "Owner authorized the Dec 5 campaign in Codex. Exact rendered version passed the independent editorial and fact checks, live history comparison and two-per-account limit.",
   "by": "AKM Dec 5 editorial campaign (owner instruction in Codex)",
-  "slot": "2026-12-05 07:14"
+  "slot": "2026-12-05 07:14",
+  "attempt": {
+    "container": "17920036917514493",
+    "at": "2026-12-05T04:15:24.732077+00:00",
+    "caption": "Food replicas are made to order, often using real ingredients as molds to ensure they faithfully represent a restaurant's dish. From resin casting to hand-painted details, these models are designed to look genuinely delicious.",
+    "decision_at": "2026-12-05T07:13:45.566309+03:00",
+    "version": "23945313421294583648063f4ea05a4f8626cf108b5faab78259d7dd98a154b8"
+  },
+  "notice": "Meta проверяет отправку. Повторная публикация заблокирована"
 }
