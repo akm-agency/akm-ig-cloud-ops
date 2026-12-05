@@ -152,5 +152,17 @@
     "cloud_version": "85aedeb9c49f9f33fd697d90c2d428cb3557cfa9af1df151c6e0a668ca209970",
     "slot": "2026-12-05 04:48",
     "cloud_edit_at": null
+  },
+  "anesthesiareactiontopeople__cloud-dec05-verified-5409": {
+    "by": "AKM Dec 5 editorial campaign (owner instruction in Codex)",
+    "at": "2026-12-05T04:47:25.760456+03:00",
+    "campaign": "feed-2026-12-05",
+    "campaign_run": "47463524389",
+    "admission_digest": "fcc9f0977d2b01815ef4bf84106a6f2c5ea6718870be1c124657b34406ea3a41",
+    "decision": "approved",
+    "comment": "Owner authorized the Dec 5 campaign in Codex. Exact rendered version passed the independent editorial and fact checks, live history comparison and two-per-account limit.",
+    "cloud_version": "8289a339b3ad48108091790200113aeba8c26b3ef9696ffeac3fe669f4bf8cc7",
+    "slot": "2026-12-05 04:48",
+    "cloud_edit_at": null
   }
 }
