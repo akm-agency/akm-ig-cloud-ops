@@ -8,20 +8,6 @@
 
 ## Ожидают решения
 
-### @americanfootballfights · giving the opponent two points on purpose can actually win you the game.
-
-Исходный балл критика **7.5** · балл очереди **7.5** · API
-
-[Обложка](../cloud_state/posts/americanfootballfights/cloud-dec05-verified-1951/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/americanfootballfights/cloud-dec05-verified-1951/slides/01.jpg) · [2](../cloud_state/posts/americanfootballfights/cloud-dec05-verified-1951/slides/02.jpg) · [3](../cloud_state/posts/americanfootballfights/cloud-dec05-verified-1951/slides/03.jpg) · [4](../cloud_state/posts/americanfootballfights/cloud-dec05-verified-1951/slides/04.jpg) · [5](../cloud_state/posts/americanfootballfights/cloud-dec05-verified-1951/slides/05.jpg) · [6](../cloud_state/posts/americanfootballfights/cloud-dec05-verified-1951/slides/06.jpg)
-
-**Подпись**
-
-    Strategic gambles and creative plays have defined gridiron history. From intentional safeties to tractor-cleared field goals, these moments show how unconventional decisions can shift the outcome of a game.
-
-**Код версии для формы решения**
-
-    americanfootballfights__cloud-dec05-verified-1951@03333deaa912e675b9e2dc616ec606f53c0f234d3f5edc059b3ea9bc33b60549.f6ebb21a32683e69b3c7eac8
-
 ### @basketballmomentsus · the chase-down block that defined a game seven.
 
 Исходный балл критика **7.5** · балл очереди **7.5** · API
@@ -176,6 +162,20 @@
 
     nightcreepyvideo__cloud-stock-aa68b40cd7a0840c03c4@97781a020640500161ef147d04d63ca9d00437b4cceb7c1c6df6f3e547286e79.fbd18da162c0b97623ca962a
 
+### @rocksfalls · In Thistle, Utah, the water rose high enough to turn roofs into rafts.
+
+Исходный балл критика **8.4** · балл очереди **8.4** · API
+
+[Обложка](../cloud_state/posts/rocksfalls/cloud-dec05-verified-1914/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/rocksfalls/cloud-dec05-verified-1914/slides/01.jpg) · [2](../cloud_state/posts/rocksfalls/cloud-dec05-verified-1914/slides/02.jpg) · [3](../cloud_state/posts/rocksfalls/cloud-dec05-verified-1914/slides/03.jpg) · [4](../cloud_state/posts/rocksfalls/cloud-dec05-verified-1914/slides/04.jpg) · [5](../cloud_state/posts/rocksfalls/cloud-dec05-verified-1914/slides/05.jpg) · [6](../cloud_state/posts/rocksfalls/cloud-dec05-verified-1914/slides/06.jpg)
+
+**Подпись**
+
+    When a landslide dammed the valley at Thistle, roofs floated off and came to rest along the former shoreline. The Utah Geological Survey photographed them there. A rail tunnel in a later survey photo marks another trace of the 1983 slide.
+
+**Код версии для формы решения**
+
+    rocksfalls__cloud-dec05-verified-1914@30dc7fca480534dba235f39dce1e76fe4fcfecfecb9a02b91b125e649aeb8eab.939d20191143cb8f8a707625
+
 ### @scaryridesus · THE WOODEN COASTER THAT HAD ITS LOOP CUT OFF
 
 Исходный балл критика **7.9** · балл очереди **7.9** · ручная публикация
@@ -222,4 +222,4 @@
 
 Пока пусто.
 
-<!-- posts-tree 8604bd00d41d4a66a8350354c22f6e6d15f4ec7d -->
+<!-- posts-tree 18d49ce96f51c2f044aa57365856247e621bb13e -->

@@ -1,4 +1,24 @@
 {
+  "americanfootballfights__cloud-dec05-verified-1951": {
+    "at": "2026-12-05T00:26:45Z",
+    "by": "pvz-R1Y3Rpb24iLCJhbGciOiJIUzI1NiJ",
+    "cloud_version": "03333deaa912e675b9e2dc616ec606f53c0f234d3f5edc059b3ea9bc33b60549",
+    "comment": "Фраза о том, что один double pass аннулирует отставание в 14 очков, неверна. Клуб описывает двойной пас как один тачдаун на 51 ярд при полноценном камбэке. Также между двумя тачдаунами был удар, а не наоборот. Указать имена и последовательность.",
+    "decision": "rework",
+    "review_run": "47454410151"
+  },
+  "basketballmomentsus__cloud-dec05-verified-1953": {
+    "admission_digest": "6f82c3799bf0235d67c235333be31ef97ec759db5ec97cba956f73fb478e528d",
+    "at": "2026-12-05T03:23:51.608766+03:00",
+    "by": "AKM Dec 5 editorial campaign (owner instruction in Codex)",
+    "campaign": "feed-2026-12-05",
+    "campaign_run": "47453997397",
+    "cloud_edit_at": null,
+    "cloud_version": "87da2364cac0988d31df2c4c9f53e3b6734a6db07d9dc30776e3283b12e86f83",
+    "comment": "Owner authorized the Dec 5 campaign in Codex. Exact rendered version passed the independent editorial and fact checks, live history comparison and two-per-account limit.",
+    "decision": "approved",
+    "slot": "2026-12-05 03:24"
+  },
   "coverededit__cloud-stock-fbb9dfef5bf4340b17ef": {
     "at": "2026-12-04T23:37:01Z",
     "by": "pvz-R1Y3Rpb24iLCJhbGciOiJIUzI1NiJ",
@@ -36,17 +56,5 @@
     "decision": "approved",
     "review_run": "47451314638",
     "slot": "2026-12-05 03:05"
-  },
-  "basketballmomentsus__cloud-dec05-verified-1953": {
-    "by": "AKM Dec 5 editorial campaign (owner instruction in Codex)",
-    "at": "2026-12-05T03:23:51.608766+03:00",
-    "campaign": "feed-2026-12-05",
-    "campaign_run": "47453997397",
-    "admission_digest": "6f82c3799bf0235d67c235333be31ef97ec759db5ec97cba956f73fb478e528d",
-    "decision": "approved",
-    "comment": "Owner authorized the Dec 5 campaign in Codex. Exact rendered version passed the independent editorial and fact checks, live history comparison and two-per-account limit.",
-    "cloud_version": "87da2364cac0988d31df2c4c9f53e3b6734a6db07d9dc30776e3283b12e86f83",
-    "slot": "2026-12-05 03:24",
-    "cloud_edit_at": null
   }
 }
