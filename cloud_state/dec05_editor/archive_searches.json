@@ -118,5 +118,15 @@
     "time": "2026-12-05T04:16:33+00:00",
     "id": null,
     "model": []
+  },
+  "djtransitionsworlds|Manchester Factory Records FAC 51 Hacienda collection design photographs": {
+    "time": "2026-12-05T04:44:28+00:00",
+    "id": null,
+    "model": [
+      {
+        "stage": "copy_editor",
+        "model": "gemini-3.1-flash-lite"
+      }
+    ]
   }
 }
