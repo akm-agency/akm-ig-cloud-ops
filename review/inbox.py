@@ -6,6 +6,7 @@ from datetime import datetime
 
 
 LEDGER = "cloud_state/review_inbox/decisions.json"
+DEC05_HOLDS = "cloud_state/dec05_editor/editor_holds.json"
 
 
 def instant(value):
@@ -53,6 +54,7 @@ class ReviewInbox:
     def __init__(self, root, radar):
         self.root, self.radar = root, radar
         self.private_head, self.ledger = None,None
+        self.editor_holds = {}
 
     def __getattr__(self, attr):
         return getattr(self.radar,attr)
@@ -69,5 +71,16 @@ class ReviewInbox:
             parsed = json.loads(git(self.root,"show",head+":"+LEDGER)) if exists else {}
             if not isinstance(parsed,dict) or not all(isinstance(v,dict) for v in parsed.values()):
                 raise ValueError("Invalid private review ledger")
+            exists = git(self.root,"ls-tree","--name-only",head,"--",DEC05_HOLDS).decode().strip()
+            holds = json.loads(git(self.root,"show",head+":"+DEC05_HOLDS)) if exists else {}
+            if not isinstance(holds,dict) or not all(isinstance(v,str) and v.strip() for v in holds.values()):
+                raise ValueError("Invalid Dec 5 editorial holds")
+            self.editor_holds = holds
             self.private_head,self.ledger = head,parsed
-        return merged_maps(public,self.ledger)
+        current = merged_maps(public,self.ledger)
+        current["editor_holds"] = self.editor_holds
+        for key, reason in self.editor_holds.items():
+            prior = current["decisions"].get(key) or {}
+            if prior.get("decision") == "approved" and "__cloud-dec05-verified-" in key:
+                current["decisions"][key] = {**prior,"decision":"rework","comment":reason}
+        return current
