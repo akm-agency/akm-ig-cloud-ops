@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05T01:29:37.846134+00:00",
+  "as_of": "2026-12-05T01:46:01.328951+00:00",
   "operator": "Codex, current Dec 5 workspace",
   "scope": "Two strong editorial feed carousels per account on December 5. The eight advertising Reels are a separate campaign.",
   "accounts": [
@@ -194,6 +194,23 @@
         "media_id": "18108359162361099",
         "permalink": "https://www.instagram.com/p/DgjGWiKlkeG/",
         "timestamp": "2026-12-05T01:28:25+0000",
+        "slides": 6
+      }
+    },
+    "djtransitionsworlds__cloud-dec05-verified-5407": {
+      "slot": "2026-12-05 04:39",
+      "cloud_version": "77a9188a1dff5969d0e881aba284e55f997d5b6b708432110b12a82141a573e4",
+      "delivery": {
+        "status": "published",
+        "media_id": "18474014056140457",
+        "permalink": "https://www.instagram.com/p/DgjHw_IGgfa/",
+        "published_at": "2026-12-05T01:40:49+0000"
+      },
+      "folder": "cloud_state/posts/djtransitionsworlds/cloud-dec05-verified-5407",
+      "graph_receipt": {
+        "media_id": "18474014056140457",
+        "permalink": "https://www.instagram.com/p/DgjHw_IGgfa/",
+        "timestamp": "2026-12-05T01:40:49+0000",
         "slides": 6
       }
     }
