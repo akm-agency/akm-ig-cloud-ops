@@ -31,13 +31,14 @@ def check(texts,caption,evidence,models,editorial,provider):
     data={'text':dict(zip(labels,slots)),'passages':{k:v['quote'] for k,v in source.items()}}
     out=models.ask('copy_editor',prompt+json.dumps(data,ensure_ascii=False))
     entries=out.get('cards',[]);audit=[]
-    if isinstance(entries,list) and len(entries)==len(texts) and str(out.get('caption','')).lower().startswith('caption|'):
+    if isinstance(entries,list) and len(entries)==len(texts) and re.match(r'^\s*caption\s*\|',str(out.get('caption','')),re.I):
         entries=[*entries,out['caption']]
     if not isinstance(entries,list) or len(entries)!=len(slots):raise provider.Rejected('Attribution audit omitted a card or the caption')
     for label,text,line in zip(labels,slots,entries):
         if not isinstance(line,str):raise provider.Rejected('Invalid source-attribution line')
         fields=[part.strip() for part in line.split('|',3)]
-        if len(fields)!=4 or fields[0].casefold()!=label or fields[1].upper()!='PASS' or len(fields[3])<8:raise provider.Rejected('Specific source attribution declined: '+line[:220])
+        actual_label=re.sub(r'^(?:card|slide)\s+(?=\d)', '',fields[0].casefold())
+        if len(fields)!=4 or actual_label!=label or fields[1].upper()!='PASS' or len(fields[3])<8:raise provider.Rejected('Specific source attribution declined: '+line[:220])
         ids=[key.strip() for key in fields[2].split(',')]
         if not ids or any(key not in source for key in ids):raise provider.Rejected('Source attribution cites a missing passage')
         selected=[source[key] for key in ids]

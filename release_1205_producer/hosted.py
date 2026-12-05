@@ -142,6 +142,22 @@ def selected_images(eligible,labelled,ids):
     return selected
 
 
+def skipped_by_old_order(number,index,entry):
+    if entry.get('picture_selection')=='by_image_id' or entry.get('reason')!='Picture editor found fewer than five distinct, relevant real photos':return False
+    snapshot=read(STATE/'picture_checks'/f'{number}-{index}.json',{})
+    labels=snapshot.get('labels',[]);ids=snapshot.get('decision',{}).get('cards',[])
+    if not labels or not isinstance(ids,list) or len(ids)!=len(labels):return False
+    valid={p.get('id'):i for i,choices in enumerate(labels) for p in choices}
+    picked=[k for k in ids if k!='SKIP']
+    if not all(isinstance(k,str) and k in valid for k in picked):return False
+    return len({valid[k] for k in picked})==len(picked)>=5 and sum(valid.get(k)==i for i,k in enumerate(ids))<5
+
+
+def editorial_attempts(number,history):
+    completed=[entry for entry in history if entry['state']!='provider_unavailable']
+    return completed,[entry for i,entry in enumerate(completed) if not skipped_by_old_order(number,i,entry)]
+
+
 def work(job,models,scratch,attempt):
     account=job["account"]; slug="cloud-dec05-verified-"+str(job["id"])
     final=ROOT/"cloud_state/posts"/account/slug
@@ -352,11 +368,11 @@ def run():
         k=str(job["id"]); history=ledger.get(k,[])
         if wanted_id is not None and k!=wanted_id:continue
         if k in SUPERSEDED:continue
-        outcomes=[e for e in history if e["state"]!="provider_unavailable"]
+        completed,outcomes=editorial_attempts(k,history)
         if not maximum or (wanted_id is None and "all" not in chosen_accounts and job["account"] not in chosen_accounts): continue
         if len(outcomes)>=2 or any(e["state"] in ("admitted","already_admitted") for e in history): continue
         if outcomes:
-            prev=len(outcomes)-1
+            prev=completed.index(outcomes[-1])
             facts=read(STATE/'fact_checks'/f'{k}-{prev}.json',{}).get('findings',{})
             image_notes=read(STATE/'picture_checks'/f'{k}-{prev}.json',{}).get('decision',{}).get('caption','')
             review=read(STATE/'reviews'/f'{k}-{prev}.json',{}).get('critic',{})
@@ -368,12 +384,12 @@ def run():
         models=provider.Models(STATE)
         try:
             with tempfile.TemporaryDirectory(dir=ROOT) as scratch:
-                state=work(job,models,Path(scratch),len(outcomes)); reason=""
+                state=work(job,models,Path(scratch),len(completed)); reason=""
         except provider.Unavailable as e:
             state="provider_unavailable";reason=str(e)
         except (provider.Rejected,ValueError,OSError) as e:
             state="declined";reason=str(e)
-        history.append({"time":NOW(),"account":job["account"],"state":state,"reason":reason[:550],"models":models.used})
+        history.append({"time":NOW(),"account":job["account"],"state":state,"reason":reason[:550],"models":models.used,'picture_selection':'by_image_id'})
         ledger[k]=history;save(STATE/"ledger.json",ledger)
         made_progress=made_progress or state!='provider_unavailable'
         print(job["account"],k,state,reason[:200],flush=True)
@@ -383,7 +399,7 @@ def run():
     for job in jobs:
         k=str(job['id']);acc=job['account'];history=ledger.get(k,[])
         if k in SUPERSEDED or any(e['state'] in {'admitted','already_admitted'} for e in history):continue
-        if sum(e['state']!='provider_unavailable' for e in history)>=2:continue
+        if len(editorial_attempts(k,history)[1])>=2:continue
         if quota(acc)<2:remaining.add(acc)
     if discovery:
         remaining.update(acc for acc in discovery.SEARCHES if discovery.available(acc,attempts) and quota(acc)<2)
