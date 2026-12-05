@@ -176,6 +176,20 @@
 
     nightcreepyvideo__cloud-stock-aa68b40cd7a0840c03c4@97781a020640500161ef147d04d63ca9d00437b4cceb7c1c6df6f3e547286e79.fbd18da162c0b97623ca962a
 
+### @rockclimbermoments · The summit camera changed hands.
+
+Исходный балл критика **7.4** · балл очереди **7.4** · API
+
+[Обложка](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-3965/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-3965/slides/01.jpg) · [2](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-3965/slides/02.jpg) · [3](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-3965/slides/03.jpg) · [4](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-3965/slides/04.jpg) · [5](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-3965/slides/05.jpg) · [6](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-3965/slides/06.jpg) · [7](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-3965/slides/07.jpg)
+
+**Подпись**
+
+    The 1953 Everest expedition relied on a rotating team of photographers including Edmund Hillary, John Hunt, and Alfred Gregory. Tenzing Norgay is pictured on the summit and Chukhung Peak. These archival prints document the team's shared mountain efforts.
+
+**Код версии для формы решения**
+
+    rockclimbermoments__cloud-dec05-verified-3965@48942175d3fb45e3479990c168175e9b4584f916254d47d5d9b66b13fa3bec5a.936c66b32f43ba44a5ff92aa
+
 ### @scaryridesus · THE WOODEN COASTER THAT HAD ITS LOOP CUT OFF
 
 Исходный балл критика **7.9** · балл очереди **7.9** · ручная публикация
@@ -264,4 +278,4 @@
 
 Пока пусто.
 
-<!-- posts-tree 6529a1d81031fdac3016bd57a22508099025325b -->
+<!-- posts-tree 8f903af9570e1b6ee7c9a5938f678bb05bf53c71 -->
