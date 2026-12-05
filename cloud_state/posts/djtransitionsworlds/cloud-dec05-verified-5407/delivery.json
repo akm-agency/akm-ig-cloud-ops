@@ -1,11 +1,11 @@
 {
-  "status": "approved",
+  "status": "published",
   "caption": "The 1982 invitation had room for one more surprise: a door prize of a week for two in Key West. The night at Paradise Garage was a fundraiser for Gay Men’s Health Crisis. The dance-floor photograph shows the club in 1981, a year before the benefit. The ticket prices and the holiday offer come from the original poster.",
   "decision_at": "2026-12-05T04:38:18.784048+03:00",
   "comment": "Owner authorized the Dec 5 campaign in Codex. Exact rendered version passed the independent editorial and fact checks, live history comparison and two-per-account limit.",
   "by": "AKM Dec 5 editorial campaign (owner instruction in Codex)",
   "slot": "2026-12-05 04:39",
-  "updated": "2026-12-05T01:40:45.860250+00:00",
+  "updated": "2026-12-05T01:40:53.800420+00:00",
   "attempt": {
     "container": "17941610784407743",
     "at": "2026-12-05T01:40:45.860235+00:00",
@@ -13,5 +13,7 @@
     "decision_at": "2026-12-05T04:38:18.784048+03:00",
     "version": "77a9188a1dff5969d0e881aba284e55f997d5b6b708432110b12a82141a573e4"
   },
-  "notice": "Meta проверяет отправку. Повторная публикация заблокирована"
+  "notice": null,
+  "media_id": "18474014056140457",
+  "published_at": "2026-12-05T01:40:53.800402+00:00"
 }
