@@ -440,18 +440,19 @@
       "message": 590758
     },
     "monstrousmovies/590739": {
-      "status": "pending",
+      "status": "processing",
       "account": "monstrousmovies",
       "message": 590739,
       "quota": 0,
-      "created_cairo": "2026-12-05T02:10:58+02:00",
+      "created_cairo": "2026-12-05T02:22:15+02:00",
       "container_status": "ERROR",
       "failed_containers": [
         "17974872513193079",
         "17974872753193079",
         "17974872900193079"
       ],
-      "error": "Container ERROR Error: Media upload has failed with error code 2207076"
+      "container_id": "17974873317193079",
+      "transport": "url"
     },
     "monstrousmovies/590740": {
       "status": "pending",
@@ -759,5 +760,12 @@
       "message": 590758
     }
   },
-  "updated_cairo": "2026-12-05T02:21:49+02:00"
+  "updated_cairo": "2026-12-05T02:22:15+02:00",
+  "identities": {
+    "monstrousmovies": {
+      "at": "2026-12-05T02:22:02+02:00",
+      "id": "17841465792366621",
+      "quota_left": 100
+    }
+  }
 }
