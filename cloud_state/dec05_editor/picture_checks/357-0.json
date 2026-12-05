@@ -1,0 +1,157 @@
+{
+  "time": "2026-12-05T01:36:50+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "SKIP",
+      "SKIP",
+      "SKIP",
+      "SKIP",
+      "5-0",
+      "6-1"
+    ],
+    "caption": "The selection focuses on the physiological study of Alex Honnold's brain and his historic free solo. Rows 1, 2, 3, and 4 were omitted due to generic fitness equipment, unrelated climbing stock, or instructional diagrams that do not depict the specific scientific study of Honnold. Row 5 was filtered to the fMRI scan, and row 6 provides the definitive visual of the climb."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "How Alex Honnold free solo climbed Yosemite's El Capitan | National  Geographic",
+        "page": "https://www.nationalgeographic.com/magazine/article/alex-honnold-made-ultimate-climb-el-capitan-without-rope"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Are Armband Heart Rate Monitors Worth The Hype?",
+        "page": "https://www.scienceforsport.com/armband-heart-rate-monitors/?srsltid=AY6E961stRcmJ55UPu8kn62MuSB2GdQ8IJ1WCzhw2OS-FF5YWVLgE6cE"
+      },
+      {
+        "id": "1-1",
+        "title": "What's The Most Accurate Heart-Rate Monitor?",
+        "page": "https://run.outsideonline.com/gear/how-accurate-is-your-heart-rate-monitor-really/"
+      },
+      {
+        "id": "1-2",
+        "title": "Optical HR Armband Shootout: Polar OH1+, Scosche Rhythm24, Wahoo TICKR FIT  | DC Rainmaker",
+        "page": "https://www.dcrainmaker.com/2019/04/shootout-schosche24-polaroh1.html"
+      },
+      {
+        "id": "1-3",
+        "title": "Best Heart Rate Monitors of 2026 | Heart Rate Monitor Reviews",
+        "page": "https://www.runnersworld.com/gear/a35257647/best-heart-rate-monitors/"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Up Against The Wall - El Capitan Climb - Sonoma Magazine",
+        "page": "https://www.sonomamag.com/wall/"
+      },
+      {
+        "id": "2-1",
+        "title": "Up Against The Wall - El Capitan Climb - Sonoma Magazine",
+        "page": "https://www.sonomamag.com/wall/"
+      },
+      {
+        "id": "2-2",
+        "title": "Up Against The Wall - El Capitan Climb - Sonoma Magazine",
+        "page": "https://www.sonomamag.com/wall/"
+      },
+      {
+        "id": "2-3",
+        "title": "Up Against The Wall - El Capitan Climb - Sonoma Magazine",
+        "page": "https://www.sonomamag.com/wall/"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "The Anatomy of A Limit Boulder Problem | The Rock Climber's Training Manual",
+        "page": "https://rockclimberstrainingmanual.com/2016/02/09/the-anatomy-of-a-limit-boulder-problem/"
+      },
+      {
+        "id": "3-1",
+        "title": "The Anatomy of A Limit Boulder Problem | The Rock Climber's Training Manual",
+        "page": "https://rockclimberstrainingmanual.com/2016/02/09/the-anatomy-of-a-limit-boulder-problem/"
+      },
+      {
+        "id": "3-2",
+        "title": "The Anatomy of A Limit Boulder Problem | The Rock Climber's Training Manual",
+        "page": "https://rockclimberstrainingmanual.com/2016/02/09/the-anatomy-of-a-limit-boulder-problem/"
+      },
+      {
+        "id": "3-3",
+        "title": "The Rock Climber's Training Manual | The Rock Climber's Training Manual",
+        "page": "https://rockclimberstrainingmanual.com/tools-for-rock-climbing-training/the-rock-climbers-training-manual/"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "UKC Articles - ARTICLE: Things I Learned While Climbing (and previously  failing on) The Nose of El Capitan",
+        "page": "https://www.ukclimbing.com/articles/features/things_i_learned_while_climbing_and_previously_failing_on_the_nose_of_el_capitan-14815"
+      },
+      {
+        "id": "4-1",
+        "title": "UKC Articles - ARTICLE: Things I Learned While Climbing (and previously  failing on) The Nose of El Capitan",
+        "page": "https://www.ukclimbing.com/articles/features/things_i_learned_while_climbing_and_previously_failing_on_the_nose_of_el_capitan-14815"
+      },
+      {
+        "id": "4-2",
+        "title": "UKC Articles - The Nose: How to Climb El Cap's Most Famous Route",
+        "page": "https://www.ukclimbing.com/articles/skills/the_nose_how_to_climb_el_caps_most_famous_route-6505"
+      },
+      {
+        "id": "4-3",
+        "title": "The Nose of El Capitan - The Climbing Doctor",
+        "page": "https://theclimbingdoctor.com/5273/?srsltid=AY6E963mbtrHt0jQ-tH0uUzEj4_c7zcPBknkNesXJ2dEWlWti7YK3r8V"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "What Is fMRI? Uses, How It Works, Duration, and What to Expect",
+        "page": "https://psychcentral.com/lib/what-is-functional-magnetic-resonance-imaging-fmri"
+      },
+      {
+        "id": "5-1",
+        "title": "fMRI vs MRI: What's the Difference and Why It Matters • Radial",
+        "page": "https://www.meetradial.com/blog/fmri-vs-mri"
+      },
+      {
+        "id": "5-2",
+        "title": "Functional MRI (fMRI): How It Helps With Brain Surgery",
+        "page": "https://www.defeatingepilepsy.org/medical-diagnostics/functional-mri/"
+      },
+      {
+        "id": "5-3",
+        "title": "What Is fMRI? Uses, How It Works, Duration, and What to Expect",
+        "page": "https://psychcentral.com/lib/what-is-functional-magnetic-resonance-imaging-fmri"
+      }
+    ],
+    [
+      {
+        "id": "6-0",
+        "title": "The story behind 'Free Solo,' which documents one of the most dangerous  climbs ever completed - The Boston Globe",
+        "page": "https://www.bostonglobe.com/lifestyle/names/2018/10/10/the-story-behind-free-solo-which-documents-one-most-dangerous-climbs-ever-completed/jGiswtb3cB8dRjMDlHsVCO/story.html"
+      },
+      {
+        "id": "6-1",
+        "title": "Review: “Free Solo,” a Documentary About the Hardest Climb in History | The  New Yorker",
+        "page": "https://www.newyorker.com/recommends/watch/free-solo-a-documentary-about-the-hardest-climb-in-history"
+      },
+      {
+        "id": "6-2",
+        "title": "Free Solo' presents a cliffhanger to end all cliffhangers - The Boston Globe",
+        "page": "https://www.bostonglobe.com/arts/movies/2018/10/04/free-solo-presents-cliffhanger-end-all-cliffhangers/Vhb5NP8qQCVRT3g3aibAcO/story.html"
+      },
+      {
+        "id": "6-3",
+        "title": "World-Renowned Rock Climber Alex Honnold Returns To Sacramento With A New  Memoir - capradio.org",
+        "page": "https://www.capradio.org/news/insight/2016/10/14/insight-101416b/"
+      }
+    ]
+  ]
+}

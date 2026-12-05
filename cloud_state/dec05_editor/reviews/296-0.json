@@ -1,0 +1,138 @@
+{
+  "time": "2026-12-05T01:38:36+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 5,
+      "follow": 5,
+      "fit": 9
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 4, which effectively connects the historical legacy of Larry Levan and the Paradise Garage to the concept of the DJ defining the congregation.",
+    "worst": "Slide 1, which uses a generic turntable image that does not specifically illustrate the Daft Punk narrative mentioned in the caption.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.1.0",
+        "reason": "The quote directly supports the claim that tracks are pulled apart and distilled to breathe.",
+        "url": "https://djmag.com/features/how-sasha-john-digweeds-northern-exposure-made-artform-of-dj-mix-cd",
+        "quote": "Tracks are pulled apart and distilled to their barest essence, allowing them time to breathe before being exactingly pieced together again."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.1.5",
+        "reason": "The evidence confirms the existence and nature of the 1997 Daft Punk mix.",
+        "url": "https://djmag.com/news/rare-daft-punk-mix-1997-restored-damaged-cassette-tape-listen",
+        "quote": "Clocking it at an hour, the mix features tracks from Basement Jaxx, Armand Van Helden, I:Cube and Boris Dlugosch, as well as Daft Punk themselves and solo tracks by Thomas Bangalter."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.0",
+        "reason": "The quote directly supports the advice to find a dancefloor spot with friends.",
+        "url": "https://mixmag.net/feature/djs-and-promoters-on-ibizas-best-residencies",
+        "quote": "Sven Väth's Amnesia super-tip: “Find a dancefloor spot with your friends."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.0",
+        "reason": "The evidence relates to the design and aesthetic influence of clubs like the Haçienda.",
+        "url": "https://mixmag.net/feature/the-best-record-labels-of-2018",
+        "quote": "The record labels that led the charge in 2018."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.1.2",
+        "reason": "The quote confirms Larry Levan's role in defining the congregation at Paradise Garage.",
+        "url": "https://djmag.com/news/new-free-documentary-tells-story-larry-levan-and-paradise-garage",
+        "quote": "Resident DJ at New York's Paradise Garage for a decade, the late Larry Levan, who died in 1992 aged just 38 years old, presided over a 'Saturday Mass' congregation of devoted dancers who listened to him define the art of DJing."
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "5.1.1",
+        "reason": "The evidence confirms Carl Cox's nine-hour set at Space Ibiza.",
+        "url": "https://djmag.com/news/watch-carl-cox-last-ever-space-ibiza-residency-set",
+        "quote": "Carl Cox played the last ever show of his Music Is Revolution Space Ibiza residency last night (20th September), with the techno legend playing a nine-hour set in which he rolled out some classic vinyl, as he marks the end of his 15-year run at the famous club."
+      },
+      {
+        "slide": 6,
+        "status": "supported",
+        "evidence_id": "6.0.1",
+        "reason": "The quote confirms that sequencing is as important as individual tracks in a mix.",
+        "url": "https://djmag.com/features/compilation-month-mind-against-fabric-presents-mind-against",
+        "quote": "But just as important as individual tracks is the sequencing."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "title": "Neon Party Pictures | Download Free Images on Unsplash",
+      "url": "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      "page": "https://unsplash.com/s/photos/neon-party",
+      "id": "0-1"
+    },
+    {
+      "title": "Technics SL-1200MK7 Direct-Drive Professional DJ Turntable",
+      "url": "https://images.idjnow.com/media/catalog/product/cache/f8158826193ba5faa8b862a9bd1eb9e9/t/e/technics-sl-1200mk7-direct-drive-professional-turntable.jpg",
+      "page": "https://www.idjnow.com/technics-sl-1200mk7-turntable.html?srsltid=AY6E963qY_bB50wHDDnbaijVjmucYRGeo9gC_7kp2WoOY9iH8NZYldTY",
+      "id": "1-3"
+    },
+    {
+      "title": "Sven Väth, Cocoon and the Language of the Dancefloor on Ibiza 2026 -  Technics",
+      "url": "https://eu.technics.com/dj/wp-content/uploads/2026/05/Sven-Vath-Cocoon-and-the-Language-of-the-Dancefloor-Ibiza-2026.jpg",
+      "page": "https://eu.technics.com/dj/sven-vath-cocoon-and-the-language-of-the-dancefloor-on-ibiza-2026/",
+      "id": "2-0"
+    },
+    {
+      "title": "Inside the Haçienda nightclub in Manchester: a revolutionary aesthetic that  lives on today | THE WORLD OF INTERIORS",
+      "url": "https://media.worldofinteriors.com/photos/6363d7307c8cc0e31bf4291b/master/w_1600%2Cc_limit/Exit_Hacienda_13.jpg",
+      "page": "https://www.worldofinteriors.com/story/hacienda-nightclub-manchester-design",
+      "id": "3-1"
+    },
+    {
+      "title": "He was like the Messiah': Larry Levan, the DJ who changed dance music  forever | Disco | The Guardian",
+      "url": "https://i.guim.co.uk/img/media/ffc440fc4476cdc0be8647a7f1190adb4101a30e/0_203_5601_3360/master/5601.jpg?width=1200&quality=85&auto=format&fit=max&s=fd5accf778984a53cf438d317f6562a2",
+      "page": "https://www.theguardian.com/music/2016/mar/28/larry-levan-disco-dance-nicky-siano-dj-harvey",
+      "id": "4-0"
+    },
+    {
+      "id": "5-0",
+      "url": "https://www.spaceibiza.com/images/Carl_Cox_Opening_-07-2015_by_Nel_G__85.jpg",
+      "title": "Tuesdays belong to Carl Cox - Space Ibiza",
+      "page": "https://www.spaceibiza.com/en/news/item/2884-los-martes-son-de-carl-cox"
+    },
+    {
+      "title": "fabric dj booth - 6AM",
+      "url": "https://www.6amgroup.co/wp-content/uploads/2016/11/fabric-dj-booth.jpg",
+      "page": "https://www.6amgroup.co/you-saved-fabric-london-club-to-reopen/fabric-dj-booth-2/",
+      "id": "6-0"
+    }
+  ],
+  "text": [
+    "The best mixes are built on tension.",
+    "Tracks are pulled apart to breathe.",
+    "A dancefloor spot becomes your own.",
+    "Design shapes how the music moves.",
+    "The DJ defines the congregation.",
+    "Nine hours of vinyl creates a legacy.",
+    "Sequencing is the art of the feel."
+  ],
+  "caption": "Great mixes rely on precise sequencing to manage the energy of a dancefloor. From Larry Levan’s legendary sets to Carl Cox’s marathon vinyl sessions, the best DJs treat tracks as living elements that are distilled and rebuilt for the room."
+}

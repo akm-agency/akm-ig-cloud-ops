@@ -1,0 +1,86 @@
+{
+  "time": "2026-12-05T01:39:04+00:00",
+  "model": "gemini-3-flash-preview",
+  "decision": {
+    "cards": [
+      "0-1",
+      "2-0",
+      "3-0",
+      "1-2",
+      "4-1"
+    ],
+    "caption": "Selected the most distinct primary objects for each safety incident, omitting cluttered multi-item lots and promotional graphics with text overlays to ensure a clear chronological progression from the 1980s Changeables to the 2000s Wendy's recalls."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Lot of 31 Vintage 80s 90s 2000s Fast Food Toys Mcdonalds, Burger King and  More | eBay",
+        "page": "https://www.ebay.com/itm/165863580250"
+      },
+      {
+        "id": "0-1",
+        "title": "McDonald's Vintage McDino Changeables Happy Meal Display Case w/ Toys | eBay",
+        "page": "https://www.ebay.com/itm/315048802532"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "1999 Pokemon Burger King Pokeball Toy Lot 7 Figures Keychains Poketrivia  Cards | eBay",
+        "page": "https://www.ebay.com/itm/820352723109"
+      },
+      {
+        "id": "1-1",
+        "title": "1999 Pokemon Burger King Pokeball Toy Lot 7 Figures Keychains Poketrivia  Cards",
+        "page": "https://www.ebay.com/itm/820352723109"
+      },
+      {
+        "id": "1-2",
+        "title": "Vintage 1999 Burger King Pokemon Pokeball Toys Sealed Set of 7 | eBay",
+        "page": "https://www.ebay.com/itm/187587286523"
+      },
+      {
+        "id": "1-3",
+        "title": "Pokemon 1999 Burger King Pokeball And Toy/keychainsLot of 7",
+        "page": "https://www.ebay.com/itm/115153523209"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Amazon.com: Authentic Original Jack in the Box Antenna Ball / Mirror",
+        "page": "https://www.amazon.com/clp/B00AH4GX4G"
+      },
+      {
+        "id": "2-1",
+        "title": "Jack in the Box ANTENNA TOPPERS Tenna Topper CAR 'tenna YOUR CHOICE | eBay",
+        "page": "https://www.ebay.com/itm/267142649928"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Talking Taco Bell Dog Chihuahua Toy",
+        "page": "https://www.youtube.com/watch?v=RmAz4OXq7Hs"
+      },
+      {
+        "id": "3-1",
+        "title": "Yo Quiero Taco Bell Plush Chihuahua Dog Talking Toy Collectible No Sound",
+        "page": "https://www.ebay.com/itm/168272046005"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Vintage 90s Toys McDonald's Burger King Taco Bell PEZ Toy Story Space Jam  Ken | eBay",
+        "page": "https://www.ebay.com/itm/206191584345"
+      },
+      {
+        "id": "4-1",
+        "title": "Wendy's Kids Meal Toys - 2000 to 2021 - Your Choice - Choose What You Need  or Wa | eBay",
+        "page": "https://www.ebay.com/itm/304172440331"
+      }
+    ]
+  ]
+}

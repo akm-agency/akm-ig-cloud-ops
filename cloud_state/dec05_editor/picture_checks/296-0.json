@@ -1,0 +1,157 @@
+{
+  "time": "2026-12-05T01:38:17+00:00",
+  "model": "gemini-3-flash-preview",
+  "decision": {
+    "cards": [
+      "0-1",
+      "1-3",
+      "2-0",
+      "3-1",
+      "4-0",
+      "5-0",
+      "6-0"
+    ],
+    "caption": "Selection prioritizes authentic booth photography for Levan, Vath, and Cox, while utilizing iconic interior documentation for the Haçienda and Fabric. Omissions include watermarked Guardian archives (4-1), modern misidentifications (4-2), and promotional posters (2-2). Although Row 0 and 1 rely on illustrative stock and period-incorrect Technics MK7 hardware, they were retained to complete the 7-card sequence as no primary 1990s Rex Club imagery was provided in the source set."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "People in nightclub with neon lights - Free Photo on Unsplash",
+        "page": "https://unsplash.com/photos/people-in-nightclub-with-neon-lights-GmrR_nY56uk"
+      },
+      {
+        "id": "0-1",
+        "title": "Neon Party Pictures | Download Free Images on Unsplash",
+        "page": "https://unsplash.com/s/photos/neon-party"
+      },
+      {
+        "id": "0-2",
+        "title": "People in dark neon nightclub - Photo on Unsplash+",
+        "page": "https://unsplash.com/photos/people-in-dark-neon-nightclub-n9eH5mg3Mro"
+      },
+      {
+        "id": "0-3",
+        "title": "Neon Club Pictures | Download Free Images on Unsplash",
+        "page": "https://unsplash.com/s/photos/neon-club"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "(2) Technics SL-1200MK7 Direct-Drive Professional DJ Turntables with  Pioneer DJ DJM-S7 Scratch Style 2 Channel Performance DJ Mixer Package",
+        "page": "https://www.idjnow.com/2-technics-sl-1200mk7-turntables-and-djm-s7-mixer.html?srsltid=AY6E961F9cTScbd9vktRcy0dZZp_RgE0DkTTtkO41YB_yKnATcst6in2"
+      },
+      {
+        "id": "1-1",
+        "title": "(2) Technics SL-1200MK7 Direct-Drive Turntables with Pioneer DJ DJM-S7  Scratch Style 2 Channel Mixer & Protective Cases Package",
+        "page": "https://www.idjnow.com/technics-sl-1200mk7-turntables-with-djm-s7-and-cases.html?srsltid=AY6E9632Nkh4hsC8sc6bOxXru8jrNto-IjRmNsCQiKObks04v03IxMY6"
+      },
+      {
+        "id": "1-2",
+        "title": "(2) Technics SL-1200MK7 Direct-Drive Turntables with Pioneer DJ DJM-S7  Scratch Style 2 Channel Mixer & Protective Cases Package",
+        "page": "https://www.idjnow.com/technics-sl-1200mk7-turntables-with-djm-s7-and-cases.html?srsltid=AY6E963CIbH3sn75VDlCD8CI23ljWZOB0skYBWfQ-uZQLOrU-afpRE6v"
+      },
+      {
+        "id": "1-3",
+        "title": "Technics SL-1200MK7 Direct-Drive Professional DJ Turntable",
+        "page": "https://www.idjnow.com/technics-sl-1200mk7-turntable.html?srsltid=AY6E963qY_bB50wHDDnbaijVjmucYRGeo9gC_7kp2WoOY9iH8NZYldTY"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Sven Väth, Cocoon and the Language of the Dancefloor on Ibiza 2026 -  Technics",
+        "page": "https://eu.technics.com/dj/sven-vath-cocoon-and-the-language-of-the-dancefloor-on-ibiza-2026/"
+      },
+      {
+        "id": "2-1",
+        "title": "Sven Väth, Cocoon and the Language of the Dancefloor on Ibiza 2026 -  Technics",
+        "page": "https://eu.technics.com/dj/sven-vath-cocoon-and-the-language-of-the-dancefloor-on-ibiza-2026/"
+      },
+      {
+        "id": "2-2",
+        "title": "COCOON 528 IBIZA - SEPTEMBER | Sept 23, 2026 | Sven Väth | Tickets – Cocoon",
+        "page": "https://www.cocoon.net/products/cocoon-528-ibiza-september?srsltid=AY6E961ZlPkEsW6tkbM3i8wZPuaVWzCxIgCgU8GHrTDxhvC-HC1bJIel"
+      },
+      {
+        "id": "2-3",
+        "title": "Sven Väth presents Cocoon Ibiza - 528 Ibiza - Info, event listings and  tickets | Ibiza Spotlight",
+        "page": "https://www.ibiza-spotlight.com/night/promoters/sven-vath-presents-cocoon-ibiza"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Inside the Haçienda nightclub in Manchester: a revolutionary aesthetic that  lives on today | THE WORLD OF INTERIORS",
+        "page": "https://www.worldofinteriors.com/story/hacienda-nightclub-manchester-design"
+      },
+      {
+        "id": "3-1",
+        "title": "Inside the Haçienda nightclub in Manchester: a revolutionary aesthetic that  lives on today | THE WORLD OF INTERIORS",
+        "page": "https://www.worldofinteriors.com/story/hacienda-nightclub-manchester-design"
+      },
+      {
+        "id": "3-2",
+        "title": "Inside the Haçienda nightclub in Manchester: a revolutionary aesthetic that  lives on today | THE WORLD OF INTERIORS",
+        "page": "https://www.worldofinteriors.com/story/hacienda-nightclub-manchester-design"
+      },
+      {
+        "id": "3-3",
+        "title": "Inside the Haçienda nightclub in Manchester: a revolutionary aesthetic that  lives on today | THE WORLD OF INTERIORS",
+        "page": "https://www.worldofinteriors.com/story/hacienda-nightclub-manchester-design"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "He was like the Messiah': Larry Levan, the DJ who changed dance music  forever | Disco | The Guardian",
+        "page": "https://www.theguardian.com/music/2016/mar/28/larry-levan-disco-dance-nicky-siano-dj-harvey"
+      },
+      {
+        "id": "4-1",
+        "title": "'He was like the Messiah': Larry Levan, the DJ who changed dance music  forever | Disco | The Guardian",
+        "page": "https://www.theguardian.com/music/2016/mar/28/larry-levan-disco-dance-nicky-siano-dj-harvey"
+      },
+      {
+        "id": "4-2",
+        "title": "He was like the Messiah': Larry Levan, the DJ who changed dance music  forever | Disco | The Guardian",
+        "page": "https://www.theguardian.com/music/2016/mar/28/larry-levan-disco-dance-nicky-siano-dj-harvey"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "Tuesdays belong to Carl Cox - Space Ibiza",
+        "page": "https://www.spaceibiza.com/en/news/item/2884-los-martes-son-de-carl-cox"
+      },
+      {
+        "id": "5-1",
+        "title": "Carl Cox, The Last Chapter and the Best Opening Party! - Space Ibiza",
+        "page": "https://www.spaceibiza.com/en/news/item/3129-carl-cox-el-cap%C3%ADtulo-final-y-el-mejor-opening-party-de-la-historia"
+      }
+    ],
+    [
+      {
+        "id": "6-0",
+        "title": "fabric dj booth - 6AM",
+        "page": "https://www.6amgroup.co/you-saved-fabric-london-club-to-reopen/fabric-dj-booth-2/"
+      },
+      {
+        "id": "6-1",
+        "title": "Fabric Room Two - Pioneer PRO AUDIO",
+        "page": "https://www.pioneerproaudio.com/en/case-studies/fabric-room-two-london"
+      },
+      {
+        "id": "6-2",
+        "title": "fabric announces sound system upgrades for Rooms 2 and 3",
+        "page": "https://djmag.com/news/fabric-announces-sound-system-upgrades-rooms-2-and-3"
+      },
+      {
+        "id": "6-3",
+        "title": "In the booth at Fabric, London : r/DJs",
+        "page": "https://www.reddit.com/r/DJs/comments/5aik1r/in_the_booth_at_fabric_london/"
+      }
+    ]
+  ]
+}
