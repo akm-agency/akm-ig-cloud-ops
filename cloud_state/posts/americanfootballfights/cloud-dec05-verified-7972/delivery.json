@@ -1,11 +1,11 @@
 {
-  "status": "approved",
+  "status": "published",
   "caption": "Lane Johnson and Chris Long wore dog masks after the Eagles beat Atlanta. Johnson sold underdog T-shirts for Philadelphia schools and reported over 3,000 shirts sold in 24 hours.",
   "decision_at": "2026-12-05T04:47:12.222893+03:00",
   "comment": "Owner authorized the Dec 5 campaign in Codex. Exact rendered version passed the independent editorial and fact checks, live history comparison and two-per-account limit.",
   "by": "AKM Dec 5 editorial campaign (owner instruction in Codex)",
   "slot": "2026-12-05 04:48",
-  "updated": "2026-12-05T01:49:30.467821+00:00",
+  "updated": "2026-12-05T01:49:36.905662+00:00",
   "attempt": {
     "container": "17929728603446525",
     "at": "2026-12-05T01:49:30.467808+00:00",
@@ -13,5 +13,7 @@
     "decision_at": "2026-12-05T04:47:12.222893+03:00",
     "version": "32db7a7b3968c8f7e6b02dbb987b31ba7f946fa09b5b815e2225abe4f9457658"
   },
-  "notice": "Meta проверяет отправку. Повторная публикация заблокирована"
+  "notice": null,
+  "media_id": "18199461175392479",
+  "published_at": "2026-12-05T01:49:36.905640+00:00"
 }
