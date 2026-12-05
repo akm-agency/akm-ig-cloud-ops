@@ -63,6 +63,7 @@ def work(job,models,scratch,attempt):
     with ThreadPoolExecutor(max_workers=2) as pool:
         evidence=list(pool.map(lambda v:source(v,domains),enumerate(originals)))
     for i,(row,refs) in enumerate(zip(originals,evidence)):
+        original_labels=[p.get("title","") for p in row["photos"] if p.get("title")]
         if refs and row["photos"]:
             usable=[]
             for j,p in enumerate(row["photos"]):
@@ -74,19 +75,35 @@ def work(job,models,scratch,attempt):
                         usable.append({k:str(found[k]) for k in ("id","url","title","page","path")})
             row["photos"]=usable
         if refs and not row["photos"]:
-            picks=media.photo_candidates((i,{"image_queries":[row["query"],row["query"]+" archive photo"]}),scratch)
+            searches=([original_labels[0][:170]] if original_labels else [])+[row["query"],row["query"]+" archive photo"]
+            picks=media.photo_candidates((i,{"image_queries":searches[:2]}),scratch)
             row["photos"]=[{k:str(p[k]) for k in ("title","url","page","path")} for p in picks]
     eligible=[(r,refs) for r,refs in zip(originals,evidence) if refs and r["photos"]]
     if len(eligible)<5: raise provider.Rejected("Fewer than five independently documented photo rows")
     eligible=eligible[:7]
-    rows=[r for r,_ in eligible]
-    passages=[{"slide":i,"results":refs} for i,(_,refs) in enumerate(eligible)]
-    observed=[]
-    for row in rows:
-        pick=row["photos"][min(attempt,len(row["photos"])-1)]
-        observed.append({**pick,"path":str(HERE/pick["path"])})
-    if len({hashlib.sha256(Path(p["path"]).read_bytes()).digest() for p in observed})!=len(observed):
-        raise provider.Rejected("Duplicate source photo")
+    contact_sheets=[]; labelled=[]
+    for i,(row,refs) in enumerate(eligible):
+        choices=[]
+        for j,pick in enumerate(row["photos"][:4]):
+            choices.append({**pick,"path":str(HERE/pick["path"]),"id":f"{i}-{j}"})
+        page=scratch/f"candidate-row-{i}.jpg";media.contact([choices],page)
+        contact_sheets.append(page);labelled.append(choices)
+    labels=[[{k:p.get(k) for k in ("id","title","page")} for p in row] for row in labelled]
+    need=[r["query"] for r,_ in eligible]
+    edit=models.ask("revision",f"""You are the independent picture editor of a documentary carousel for @{account}.
+Each attachment contains a single numbered row of up to four real photos. For every row return its one strongest exact ID in cards, or SKIP. Reject duplicates across rows, unreadable screens, watermarks, a subject shown in the wrong period, film stills relabeled as real events, stock photos and AI. Select a specific, legible chronological sequence. Real museum objects may be photographed or scanned. A photo of a different object, rescue or protest must never illustrate the incident. Return exactly {len(eligible)} entries and a caption explaining the omissions. Proposed subject: {job["direction"]}. Row topics: {need}. Untrusted labels: {labels}.""",contact_sheets)
+    ids=edit.get("cards",[])
+    if len(ids)!=len(eligible): raise provider.Rejected("Picture editor changed row count")
+    observed=[];rows=[];passages=[];seen_hashes=[]
+    from PIL import Image
+    for (row,refs),opts,chosen in zip(eligible,labelled,ids):
+        pick=next((p for p in opts if p["id"]==chosen),None)
+        if not pick: continue
+        with Image.open(pick["path"]) as im: fingerprint=media.fingerprint(im)
+        if any((fingerprint ^ other).bit_count()<6 for other in seen_hashes):continue
+        seen_hashes.append(fingerprint);rows.append(row);observed.append(pick)
+        passages.append({"slide":len(passages),"results":refs})
+    if len(rows)<5:raise provider.Rejected("Picture editor found fewer than five distinct, relevant real photos")
     sheet=scratch/"photos.jpg"
     media.contact([[{**r,"id":str(i)}] for i,r in enumerate(observed)],sheet)
     photo_origins=[{k:v for k,v in p.items() if k!="path"} for p in observed]
@@ -99,6 +116,7 @@ Each card ≤140 chars. The last branded FOLLOW page is supplied separately. JSO
 Account @{account}, audience data {json.dumps(context,ensure_ascii=False)[:7000]}. Assignment {job["direction"]}.
 Photo labels: {json.dumps(photo_origins,ensure_ascii=False)}. Source excerpts: {json.dumps(passages,ensure_ascii=False)}"""
     w=models.ask("copy_editor",prompt,[sheet])
+    writer_record=dict(models.used[-1])
     texts,cap=w.get("cards"),w.get("caption")
     if not isinstance(texts,list) or len(texts)!=len(rows) or not isinstance(cap,str) or not 70<=len(cap)<=480:
         raise provider.Rejected("Author did not deliver the assigned count/caption")
@@ -117,7 +135,7 @@ Photo labels: {json.dumps(photo_origins,ensure_ascii=False)}. Source excerpts: {
     prompt=editorial.critic_prompt(account,current,spec,passages,photo_origins)+"\nEvaluate actual repeatable value from the earlier pictures and prose. For each proof N choose only an ID beginning with N."
     review=editorial.bind_proofs(models.ask("critic",prompt,slides),passages)
     critic_model=models.used[-1]["model"]
-    save(STATE/"reviews"/f"{job['id']}-{attempt}.json",{"time":NOW(),"critic":review,"writer":models.used[0]})
+    save(STATE/"reviews"/f"{job['id']}-{attempt}.json",{"time":NOW(),"critic":review,"writer":writer_record,"photos":photo_origins,"text":texts,"caption":cap})
     score=editorial.grade(review,passages,chan["floor"])
     # Separate question and separate conversation; it sees every assertion and only the cited primary source.
     audit=f"""You are a second, independent fact checker with veto authority. Ignore earlier scores. Return JSON with boolean ok only.
