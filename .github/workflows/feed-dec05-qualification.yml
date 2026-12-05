@@ -1,0 +1,25 @@
+name: AKM Dec 5 feed admission check
+on:
+  workflow_dispatch:
+    inputs:
+      account:
+        description: "Optional Instagram account"
+        required: false
+        type: string
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.repository == 'akm-agency/akm-ig-cloud-ops' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-slim
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Read admissions, existing editor decisions and live Instagram feeds
+        env:
+          ACCOUNT: ${{ inputs.account }}
+          META_ACCOUNTS_JSON: ${{ secrets.META_ACCOUNTS_JSON }}
+          AKM_SITE_PIN: ${{ secrets.AKM_SITE_PIN }}
+        run: python3 campaign_dec05/qualified.py --account "$ACCOUNT"
