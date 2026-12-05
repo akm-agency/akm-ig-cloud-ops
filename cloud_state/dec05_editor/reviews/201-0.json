@@ -1,0 +1,108 @@
+{
+  "time": "2026-12-05T00:13:29+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 7,
+      "follow": 7,
+      "fit": 9
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 1, as it effectively connects the physical reality of the climber's injury to the broader narrative of the Dawn Wall achievement.",
+    "worst": "Slide 4, as it is somewhat redundant with the information already established in the previous slides regarding the timeline.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.0",
+        "reason": "Confirms the Dawn Wall was a long-term project started in 2007 and completed in 2015.",
+        "url": "https://americanalpineclub.org/publications/alpine-journal/the-dawn-wall/",
+        "quote": "Dawn Wall (32 pitches, 5.14d), Tommy Caldwell began working on the route in 2007 and was joined by Kevin Jorgeson in 2009, full route December 27, 2014–January"
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.5",
+        "reason": "Directly quotes Tommy Caldwell identifying skin durability as the primary factor that shut them down.",
+        "url": "https://www.nationalgeographic.com/adventure/article/tommy-caldwell-kevin-jorgeson",
+        "quote": "Tommy Caldwell: This seems kind of lame, but skin durability."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "1.0.1",
+        "reason": "Confirms the necessity of night climbing in winter for friction on the granite.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "1.0.5",
+        "reason": "Confirms skin durability was the limiting factor for the pace of the push.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.0.0",
+        "reason": "Confirms the seven-year timeline from conception to summit.",
+        "url": "https://www.patagonia.com/stories/sports/climbing/tommy-caldwell-and-kevin-jorgeson-make-first-free-ascent-of-yosemites-dawn-wall/story-17823.html",
+        "quote": "Tommy first conceived the idea of the climb in 2007 and, seven years later, summited the route on the afternoon of January 14, 2015 after spending 19 days on ..."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "id": "0-0",
+      "url": "https://i.guim.co.uk/img/media/47e43f3375ccad49bc72c6c9cac56c9eda775de8/0_36_5100_3060/master/5100.jpg?width=1200&height=900&quality=85&auto=format&fit=crop&s=1bc9dc2e795a9fa6bd28fc87eb11a98d",
+      "title": "Climber Tommy Caldwell: 'From an early age Yosemite became the centre of my  universe' | California holidays | The Guardian",
+      "page": "https://www.theguardian.com/travel/2015/nov/27/yosemite-climber-tommy-caldwell-el-capitan-dawn-wall"
+    },
+    {
+      "title": "I had no idea Tommy Caldwell was missing a finger. Makes the Dawn Wall  project even more impressive. : r/climbing",
+      "url": "https://external-preview.redd.it/i-had-no-idea-tommy-caldwell-was-missing-a-finger-makes-the-v0-u_ndpjMFFAAhHnmq0AMDaW2QOLCgXvt-gB0NR71pRm0.jpeg?auto=webp&s=d56e850dfd0118e114653d7317a701970fd746af",
+      "page": "https://www.reddit.com/r/climbing/comments/24eb3m/i_had_no_idea_tommy_caldwell_was_missing_a_finger/",
+      "id": "1-0"
+    },
+    {
+      "title": "Tommy Caldwell and Kevin Jorgeson start Dawn Wall push | Planetmountain.com",
+      "url": "https://www.planetmountain.com/uploads/img/1/28399.jpg",
+      "page": "https://www.planetmountain.com/en/news/climbing/tommy-caldwell-and-kevin-jorgeson-start-dawn-wall-push.html",
+      "id": "2-0"
+    },
+    {
+      "id": "3-0",
+      "url": "https://rockclimbingrealms.com/wp-content/uploads/2026/02/big-wall-free-climbing-granite-lead-1024x765.webp",
+      "title": "Down to Nine Fingers? Tommy Caldwell's Dawn Wall",
+      "page": "https://rockclimbingrealms.com/tommy-caldwell-training-methods/"
+    },
+    {
+      "id": "4-0",
+      "url": "https://static.time.com/v3/assets/bltea6093859af6183b/bltab8db89e499ad3f4/698779f88e0601182a459b92/tommy-caldwell-kevin-jorgeson-capitan1.jpg?branch=production",
+      "title": "Tommy Caldwell, Kevin Jorgeson: Americans Summit Dawn Well",
+      "page": "https://time.com/3668512/tommy-caldwell-kevin-jorgeson-dawn-wall-el-capitan/"
+    }
+  ],
+  "text": [
+    "the hardest climb in the world was once considered impossible.",
+    "tommy caldwell continued to climb despite missing a finger.",
+    "friction on sharp granite forced night climbing in winter.",
+    "skin durability often dictated the pace of the nineteen-day push.",
+    "the pair reached the summit after seven years of effort."
+  ],
+  "caption": "Tommy Caldwell and Kevin Jorgeson completed the first free ascent of the Dawn Wall on El Capitan. The project required nineteen days of climbing, often at night to maintain friction on the sharp granite. Skin durability remained a primary challenge."
+}

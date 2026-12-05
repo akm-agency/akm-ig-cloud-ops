@@ -1,0 +1,125 @@
+{
+  "time": "2026-12-05T00:13:02+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 9,
+      "follow": 7,
+      "fit": 10
+    },
+    "checks": {
+      "factual": false,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [
+      "Slide 3 material claim 'digest it' is not supported by any passage in the 3.x.x source block; the relevant evidence is misplaced in the 2.x.x block."
+    ],
+    "best": "slide 4 for the high-impact 'insect panic' claim about maggots surviving human stomach acid, which perfectly serves the daring foodie recipient.",
+    "worst": "slide 3 because the material claim that maggots digest the cheese lacks verification from its assigned source passages (3.x.x).",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.0",
+        "reason": "verifies the 1962 ban on traditional casu marzu sale.",
+        "url": "https://www.britannica.com/topic/casu-marzu",
+        "quote": "Banned since 1962 from sale in its traditional form even in its country of origin, casu marzu tends to be sold under the counter."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.0",
+        "reason": "confirms casu marzu is an offshoot of pecorino sardo made from ewe's milk.",
+        "url": "https://www.britannica.com/topic/casu-marzu",
+        "quote": "Casu marzu, which means “rotten cheese,” is an offshoot of pecorino sardo, a Sardinian cheese made from ewe's milk."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.0",
+        "reason": "verifies that larvae are introduced into cuts made in the cheese rind.",
+        "url": "https://www.britannica.com/animal/cheese-skipper-fly",
+        "quote": "In spring a few cuts are made into the rind, and the larvae of a cheese fly known as Piophila casei are introduced to the cheese."
+      },
+      {
+        "slide": 3,
+        "status": "unclear",
+        "evidence_id": "3.0.0",
+        "reason": "verifies the presence of translucent maggots but fails to establish that they 'digest' the cheese within this source block.",
+        "url": "https://www.britannica.com/topic/casu-marzu",
+        "quote": "The translucent maggots, which should be alive when the cheese is eaten, are 1/3 inch (8 mm) long."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.0.0",
+        "reason": "verifies the claim that consumed maggots can survive stomach acid.",
+        "url": "https://www.britannica.com/topic/casu-marzu",
+        "quote": "casu marzu “the most dangerous cheese” because “the maggots, once consumed, can survive stomach acid to pass through the intestine walls, ..."
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "5.0.0",
+        "reason": "confirms live maggots are responsible for the fermentation of the sheep's milk cheese.",
+        "url": "https://www.britannica.com/topic/casu-marzu",
+        "quote": "Casu marzu, traditional Sardinian cheese made of sheep's milk and containing live maggots, which are responsible for the cheese's fermentation. ..."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "photos": [
+    {
+      "title": "Casu Marzu, the Illicit Cheese of Sardinia | The Cheese Professor",
+      "url": "https://images.squarespace-cdn.com/content/v1/5eb43938f468c330e7d8d665/c4d22a6a-96bb-4bbe-9e3f-b9ea75b96aa8/_File-Casu+Marzu+cheese.jpg_+by+Shardan+is+licensed+under+CC+BY-SA+2.5.jpg",
+      "page": "https://www.cheeseprofessor.com/blog/casu-marzu-sardinia",
+      "id": "0-0"
+    },
+    {
+      "title": "3 Pecorino Cheeses of Sardinia You Should Know | The Cheese Professor",
+      "url": "https://images.squarespace-cdn.com/content/v1/5eb43938f468c330e7d8d665/1632140928038-EPVW4PF7R6EIUN4QIUAM/Pecorino%2BSardo%2BDOP.jpg",
+      "page": "https://www.cheeseprofessor.com/blog/pecorino-cheeses-sardinia",
+      "id": "1-1"
+    },
+    {
+      "title": "Small fly - Piophila casei - BugGuide.Net",
+      "url": "https://www.bugguide.net/images/cache/7LU/Z8L/7LUZ8LNZQLJHGHHR2HYHIHVHXHVHXHBH7HDH5HEZRLDHKLEZ7H8Z4HTH7HGZRL8ZXH8Z7HBHZLWZ6HNZNHOH7HCH7HGZ.jpg",
+      "page": "https://www.bugguide.net/node/view/2208358/bgimage",
+      "id": "2-2"
+    },
+    {
+      "title": "Casu marzu | Cheese, Definition, & Maggots | Britannica",
+      "url": "https://cdn.britannica.com/47/235847-050-E70EC31E/casu-marzu-casu-martzu-cheese-with-larvae-Sardinia-Italy.jpg",
+      "page": "https://www.britannica.com/topic/casu-marzu",
+      "id": "3-3"
+    },
+    {
+      "title": "The Stomach | Anatomy and Physiology II",
+      "url": "https://s3-us-west-2.amazonaws.com/courses-images-archive-read-only/wp-content/uploads/sites/403/2015/04/21031722/2414_Stomach.jpg",
+      "page": "https://courses.lumenlearning.com/suny-ap2/chapter/the-stomach/",
+      "id": "4-1"
+    },
+    {
+      "title": "Distretto Culturale del Nuorese | Pastoralism",
+      "url": "https://www.distrettoculturaledelnuorese.it/.galleries/img-tradizioni/pastoralismo_mungitura.jpg?__scale=w:1920,h:900,t:2",
+      "page": "https://www.distrettoculturaledelnuorese.it/en/culture/traditions/tradizione/Pastoralism/",
+      "id": "5-0"
+    }
+  ],
+  "text": [
+    "casu marzu is a traditional food product banned from sale in its traditional form since nineteen sixty-two",
+    "the product is an offshoot of pecorino sardo produced using ewe's milk",
+    "cheese skipper flies introduce larvae into cuts made in the cheese",
+    "translucent maggots develop within the cheese and digest it",
+    "some sources suggest consumed maggots may survive stomach acid",
+    "live maggots are responsible for the fermentation of sheep's milk"
+  ],
+  "caption": "casu marzu is an offshoot of pecorino sardo made from ewe's milk. cheese skipper fly larvae develop within the cheese and digest it. some sources suggest the consumed maggots may survive stomach acid."
+}

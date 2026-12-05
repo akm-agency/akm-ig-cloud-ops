@@ -102,5 +102,72 @@
         }
       ]
     }
+  ],
+  "352": [
+    {
+      "time": "2026-12-05T00:13:02+00:00",
+      "account": "insectpanic",
+      "state": "declined",
+      "reason": "Visual QA declined: score 8.20, spread 9, follow 7; Slide 3 material claim 'digest it' is not supported by any passage in the 3.x.x source block; the relevant evidence is misplaced in the 2.x.x block.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3-flash-preview"
+        }
+      ]
+    }
+  ],
+  "201": [
+    {
+      "time": "2026-12-05T00:13:29+00:00",
+      "account": "rockclimbermoments",
+      "state": "declined",
+      "reason": "Unverified exact quotation for slide 2",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
+  ],
+  "242": [
+    {
+      "time": "2026-12-05T00:13:49+00:00",
+      "account": "djtransitionsworlds",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
+    }
+  ],
+  "369": [
+    {
+      "time": "2026-12-05T00:14:49+00:00",
+      "account": "anesthesiareactiontopeople",
+      "state": "declined",
+      "reason": "Picture editor found fewer than five distinct, relevant real photos",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.6-flash"
+        }
+      ]
+    }
   ]
 }
