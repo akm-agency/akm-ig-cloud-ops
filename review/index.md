@@ -240,20 +240,6 @@
 
     spottedhollywood__cloud-dec05-verified-3963@20d660e0ba42c9ed8bf60f6c533c1778cb7aa04abdaccfd177a8df9630c94f03.6819c4fbf7e116db7da42754
 
-### @womandrivings · A cat named Saxon became the unofficial mascot for a 1916 cross-country suffrage tour.
-
-Исходный балл критика **7.5** · балл очереди **7.5** · API
-
-[Обложка](../cloud_state/posts/womandrivings/cloud-dec05-verified-5403/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/womandrivings/cloud-dec05-verified-5403/slides/01.jpg) · [2](../cloud_state/posts/womandrivings/cloud-dec05-verified-5403/slides/02.jpg) · [3](../cloud_state/posts/womandrivings/cloud-dec05-verified-5403/slides/03.jpg) · [4](../cloud_state/posts/womandrivings/cloud-dec05-verified-5403/slides/04.jpg) · [5](../cloud_state/posts/womandrivings/cloud-dec05-verified-5403/slides/05.jpg) · [6](../cloud_state/posts/womandrivings/cloud-dec05-verified-5403/slides/06.jpg)
-
-**Подпись**
-
-    In 1916, Nell Richardson and Alice Burke drove the Golden Flier across the US to promote women's suffrage. They were joined by a kitten named Saxon, who became their mascot. The trio faced mechanical failures and extreme heat during their mission.
-
-**Код версии для формы решения**
-
-    womandrivings__cloud-dec05-verified-5403@bf6a0f2a56f7c85b8bbe72e937cc0a42257802ec156f3f387a92a3b268ce77b7.361eeae08afce69ab284426d
-
 ### @wrestlingmomentsus · 6 REAL BACKSTAGE FIGHTS THAT WOULD NEVER FLY TODAY
 
 Исходный балл критика **8.0** · балл очереди **8.0** · API
@@ -278,4 +264,4 @@
 
 Пока пусто.
 
-<!-- posts-tree 644c00ed3f877262c4d6908593bbccbac5851a7b -->
+<!-- posts-tree 4c8064783e608055042fbc278b93a3e833bcdd49 -->
