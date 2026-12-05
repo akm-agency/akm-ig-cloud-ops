@@ -1,0 +1,113 @@
+{
+  "time": "2026-12-05T04:35:44+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 9,
+      "follow": 8,
+      "fit": 9
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 0, as it immediately corrects a common misconception about the iconic Dracula imagery, providing a strong hook for horror fans.",
+    "worst": "Slide 1, as the image of Bela Lugosi is a generic advertisement rather than a direct production still from the film, though it remains factually relevant.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.1",
+        "reason": "Confirms Carlos Villarías played the Count and Lupita Tovar played Eva in the Spanish-language version.",
+        "url": "https://hammer.ucla.edu/programs-events/2022/dracula-spanish-language-version",
+        "quote": "Carlos Villarías plays the Count here with the incomparable Lupita Tovar as Eva, the object of his infernal desire."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.0",
+        "reason": "Verifies the image is from a 1931 Silver Screen magazine advertisement featuring Bela Lugosi.",
+        "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/dracula.pdf",
+        "quote": "Advertisement in 1931 edition of Silver Screen magazine features Bela Lugosi in his Dracula costume."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.0",
+        "reason": "Confirms the photograph of Carlos Villarías and Lupita Tovar appeared in the January 1931 edition of Cine-Mundial.",
+        "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/dracula_spanish.pdf",
+        "quote": "This photo featuring Carlos Villarías as Drácula and Lupita Tovar as his victim appeared in the January 1931 edition of Cine-Mundial, the Spanish-language version of Moving Picture World."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.1.2",
+        "reason": "Confirms the Spanish-language version has a longer runtime by about 30 minutes.",
+        "url": "https://hammer.ucla.edu/programs-events/2022/dracula-spanish-language-version",
+        "quote": "Melford brings more creepy webs and more ominous minions to proceedings leading to a longer runtime by about 30 minutes, but even so, he moves the terror along at a quicker pace."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.1.3",
+        "reason": "Confirms the Spanish-language version was added to the National Film Registry in 2015.",
+        "url": "https://blogs.loc.gov/now-see-hear/2022/10/from-the-national-film-registry-drcula-1931/",
+        "quote": "This version was added to the Library of Congress’ National Film Registry in 2015."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "url": "https://hammer.ucla.edu/sites/default/files/styles/hero_r_large/public/2022-09/SP_Dracula_1931.jpeg?h=b8e7ef5f&itok=52bKyPED",
+      "page": "https://hammer.ucla.edu/programs-events/2022/dracula-spanish-language-version",
+      "title": "The Count leaning over the bed in the Spanish production. Film still accompanying the UCLA Film & Television Archive screening.",
+      "photo_sha256": "300d258caf720b02e4303ec6a0b09358edfc5e42f3db98ef4bde88475c73dfb1",
+      "id": "0-0"
+    },
+    {
+      "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/dracula.pdf",
+      "page": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/dracula.pdf",
+      "title": "Period Silver Screen feature showing Bela Lugosi in costume. The Media History Digital Library page is reproduced by the Library of Congress.",
+      "photo_sha256": "2d29fdfbd7e788f0c2a8716ffbdefdd103b6d207d70e2ee68650513ec40b6329",
+      "id": "1-0"
+    },
+    {
+      "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/dracula_spanish.pdf",
+      "page": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/dracula_spanish.pdf",
+      "title": "January 1931 Cine-Mundial photograph of Carlos Villarías and Lupita Tovar, reproduced by the Library of Congress.",
+      "photo_sha256": "2be1f1a7279f3b847009d31899a6d3b3e260efcc4ee46ce18b444bdd6256c242",
+      "id": "2-0"
+    },
+    {
+      "url": "https://blogs.loc.gov/now-see-hear/files/2023/02/drac.jpg",
+      "page": "https://blogs.loc.gov/now-see-hear/2022/10/from-the-national-film-registry-drcula-1931/",
+      "title": "The black-and-white lobby card for the Spanish-language version, captioned and reproduced by the National Film Registry.",
+      "photo_sha256": "e9902dcff05f8b0791ded0b13fd3dac37d17cf3bf9bdbf0a2b85d753ae47e8f6",
+      "id": "3-0"
+    },
+    {
+      "url": "https://pstlala.oscars.org/wp-content/uploads/2017/07/MV5BYzhkMGRhZDMtZTBmZS00NzBmLTg2MjktYWI5YjE2NTgyMjgxXkEyXkFqcGdeQXVyMjI4MjA5MzA@._V1_SY1000_CR006741000_AL_.jpg",
+      "page": "https://pstlala.oscars.org/event/dracula-1931/",
+      "title": "Illustrated Spanish-language poster published in the Academy's screening program.",
+      "photo_sha256": "c55b2fa5fd56b7431679dc7aca954d259491a99e8e3aa1b5d14b33815bf4b8a6",
+      "id": "4-0"
+    }
+  ],
+  "text": [
+    "That is not Bela Lugosi. This is Carlos Villarías, the Count in the Spanish-language production of Dracula.",
+    "Universal filmed two versions of the same story on the same sets, with Lugosi working by day and the Spanish cast by night.",
+    "The night crew featured Lupita Tovar as Eva, captured here in a 1931 magazine feature.",
+    "The Spanish-language version runs about half an hour longer than its English counterpart.",
+    "Thought lost for decades, the Spanish production survives intact and was added to the National Film Registry in 2015."
+  ],
+  "caption": "Universal produced two versions of Dracula in 1931, using the same sets for both the English and Spanish-language casts. The Spanish version, directed by George Melford, features Carlos Villarías and Lupita Tovar. It is noted for being about half an hour longer than the English version."
+}

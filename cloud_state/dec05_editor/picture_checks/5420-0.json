@@ -1,0 +1,59 @@
+{
+  "time": "2026-12-05T04:35:33+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "3-0",
+      "4-0"
+    ],
+    "caption": "In 1931, Universal produced two versions of Dracula on the same sets: the English-language film starring Bela Lugosi and a Spanish-language production directed by George Melford, featuring Carlos Villarías as the Count. The Spanish version, which runs about half an hour longer than its counterpart, was long considered lost before its restoration and 2015 induction into the National Film Registry."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "The Count leaning over the bed in the Spanish production. Film still accompanying the UCLA Film & Television Archive screening.",
+        "page": "https://hammer.ucla.edu/programs-events/2022/dracula-spanish-language-version"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Period Silver Screen feature showing Bela Lugosi in costume. The Media History Digital Library page is reproduced by the Library of Congress.",
+        "page": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/dracula.pdf"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "January 1931 Cine-Mundial photograph of Carlos Villarías and Lupita Tovar, reproduced by the Library of Congress.",
+        "page": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/dracula_spanish.pdf"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "The black-and-white lobby card for the Spanish-language version, captioned and reproduced by the National Film Registry.",
+        "page": "https://blogs.loc.gov/now-see-hear/2022/10/from-the-national-film-registry-drcula-1931/"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Illustrated Spanish-language poster published in the Academy's screening program.",
+        "page": "https://pstlala.oscars.org/event/dracula-1931/"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "300d258caf720b02e4303ec6a0b09358edfc5e42f3db98ef4bde88475c73dfb1",
+    "1-0": "2d29fdfbd7e788f0c2a8716ffbdefdd103b6d207d70e2ee68650513ec40b6329",
+    "2-0": "2be1f1a7279f3b847009d31899a6d3b3e260efcc4ee46ce18b444bdd6256c242",
+    "3-0": "e9902dcff05f8b0791ded0b13fd3dac37d17cf3bf9bdbf0a2b85d753ae47e8f6",
+    "4-0": "c55b2fa5fd56b7431679dc7aca954d259491a99e8e3aa1b5d14b33815bf4b8a6"
+  },
+  "replayed_exact_photo_selection": null
+}
