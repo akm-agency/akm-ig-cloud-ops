@@ -1,0 +1,220 @@
+{
+  "spec": {
+    "title": "A patient taught the doctor behind the Apgar score to make string instruments. Their first project used a piece of the hospital.",
+    "topic": "How the patient of the anesthesiologist behind the Apgar score became her instrument-making teacher",
+    "caption": "You might recognize Virginia Apgar’s surname from a birth record. You can find it in a quartet’s program, too. Columbia’s March 2025 program lists two violins, a viola and a cello made by the same physician. The musicians played works by Florence Price.",
+    "cards": [
+      {
+        "text": "A patient taught the doctor behind the Apgar score to make string instruments. Their first project used a piece of the hospital."
+      },
+      {
+        "text": "Virginia Apgar was an anesthesiologist. Heart rate was one of five things she used to score a newborn’s condition."
+      },
+      {
+        "text": "Before she was Dr. Apgar, she was the girl in this field. That’s Virginia practicing her violin in the 1920s."
+      },
+      {
+        "text": "When instrument maker Carleen Hutchins was in the hospital, Apgar played viola in her room. Later, the patient became her teacher."
+      },
+      {
+        "text": "Here’s Apgar making that first instrument. Hutchins said the curly maple for its back came from a shelf in the hospital phone booth."
+      }
+    ],
+    "editorial_test": {
+      "recipient": "The friend who recognizes the name Apgar from a birth record, or the musician who asks who built an instrument.",
+      "payoff": "This is the physician Virginia Apgar photographed with the instrument made partly from a phone-booth shelf. Sources use violin and viola differently for the shelf instrument; use the nonspecific 'instrument', never assign its model. Apgar listened to the baby's heart in the separate 1966 photograph and heart rate is a component of her historically established score. The biographical focus is the same maker behind a familiar medical score and an actual set of musical instruments. The program documents four musicians, two violins, one viola and a cello in March 2025. Do not claim the precise instrument in the opening photo was among those played, that all instruments came from the shelf, or that a numerical score guarantees an individual medical outcome. No diagnostic or treatment advice.",
+      "primary_metric": "shares_per_1000"
+    }
+  },
+  "sources": [
+    {
+      "slide": 0,
+      "results": [
+        {
+          "url": "https://loc.gov/pictures/resource/cph.3c31541/",
+          "title": "Columbia University concert program or the original archival photograph and biomedical history at NLM/Library of Congress",
+          "snippet": "An expert on the violin, Dr. Apgar examines an instrument fashioned from an old telephone shelf",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.cuimc.columbia.edu/file/55942/download?token=UpBDHJAC#page=4",
+          "title": "Columbia University concert program or the original archival photograph and biomedical history at NLM/Library of Congress",
+          "snippet": "Dr. Apgar dedicated herself to education and research in anesthesia and in 1949 she was appointed the first woman professor at P&S. She is the inventor of the Apgar Score which is used globally to quickly assess the health of newborn infants. She was also a lifelong violinist and luthier (maker of stringed instruments), famously fashioning a violin back from a piece of maple wood she found in a phone booth at Presbyterian Hospital.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://pearl-hifi.com/06_Lit_Archive/02_PEARL_Arch/Vol_16/Sec_53/Catgut_Acoustical_Society/1974_22_Nov.pdf#page=2",
+          "title": "Columbia University concert program or the original archival photograph and biomedical history at NLM/Library of Congress",
+          "snippet": "The old battered one was cut up for a viola back — Virginia used it in her first instrument as my pupil in violin making.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 1,
+      "results": [
+        {
+          "url": "https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_virginia_apgar.html",
+          "title": "Columbia University concert program or the original archival photograph and biomedical history at NLM/Library of Congress",
+          "snippet": "She began studying obstetrical anesthesia—the effects of anesthesia given to a mother during labor on her newborn baby—where she made her greatest contribution to the field, the Apgar Score. This was the first standardized method for evaluating the newborn's transition to life outside the womb. \"Five points—heart rate, respiratory effort, muscle tone, reflex response, and color—are observed and given 0, 1, or 2 points. The points are then totaled to arrive at the baby's score.\" The score was presented in 1952 at a scientific meeting, and first published in 1953. Despite initial resistance, the score was eventually accepted and is now used throughout the world. Apgar first planned the score to be taken one minute after birth, as a guide to the need for resuscitation. Others began to take measurements at longer intervals, to evaluate how the baby had responded to any necessary resuscitation. Eventually, the one- and five-minute Apgar Score became standard.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_virginia_apgar.html",
+          "title": "Columbia University concert program or the original archival photograph and biomedical history at NLM/Library of Congress",
+          "snippet": "Virginia Apgar listening to an infant's heart, 1966",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.cuimc.columbia.edu/file/55942/download?token=UpBDHJAC#page=4",
+          "title": "Columbia University concert program or the original archival photograph and biomedical history at NLM/Library of Congress",
+          "snippet": "Dr. Apgar dedicated herself to education and research in anesthesia and in 1949 she was appointed the first woman professor at P&S. She is the inventor of the Apgar Score which is used globally to quickly assess the health of newborn infants. She was also a lifelong violinist and luthier (maker of stringed instruments), famously fashioning a violin back from a piece of maple wood she found in a phone booth at Presbyterian Hospital.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "results": [
+        {
+          "url": "https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_virginia_apgar.html",
+          "title": "Columbia University concert program or the original archival photograph and biomedical history at NLM/Library of Congress",
+          "snippet": "Young Virginia Apgar practicing her violin in the open air, 1920s. The Mount Holyoke College Archives and Special Collections",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "results": [
+        {
+          "url": "https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_virginia_apgar.html",
+          "title": "Columbia University concert program or the original archival photograph and biomedical history at NLM/Library of Congress",
+          "snippet": "Virginia Apgar making a violin, 1960s",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.cuimc.columbia.edu/file/55942/download?token=UpBDHJAC#page=4",
+          "title": "Columbia University concert program or the original archival photograph and biomedical history at NLM/Library of Congress",
+          "snippet": "Dr. Apgar dedicated herself to education and research in anesthesia and in 1949 she was appointed the first woman professor at P&S. She is the inventor of the Apgar Score which is used globally to quickly assess the health of newborn infants. She was also a lifelong violinist and luthier (maker of stringed instruments), famously fashioning a violin back from a piece of maple wood she found in a phone booth at Presbyterian Hospital.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://pearl-hifi.com/06_Lit_Archive/02_PEARL_Arch/Vol_16/Sec_53/Catgut_Acoustical_Society/1974_22_Nov.pdf#page=2",
+          "title": "Columbia University concert program or the original archival photograph and biomedical history at NLM/Library of Congress",
+          "snippet": "Not only did Virginia find out what I was like, but she played the viola in my hospital room to the delight of the nurses and patients up and down the hall.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://pearl-hifi.com/06_Lit_Archive/02_PEARL_Arch/Vol_16/Sec_53/Catgut_Acoustical_Society/1974_22_Nov.pdf#page=2",
+          "title": "Columbia University concert program or the original archival photograph and biomedical history at NLM/Library of Congress",
+          "snippet": "The old battered one was cut up for a viola back — Virginia used it in her first instrument as my pupil in violin making.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "results": [
+        {
+          "url": "https://pearl-hifi.com/06_Lit_Archive/02_PEARL_Arch/Vol_16/Sec_53/Catgut_Acoustical_Society/1974_22_Nov.pdf#page=2",
+          "title": "Columbia University concert program or the original archival photograph and biomedical history at NLM/Library of Congress",
+          "snippet": "The old battered one was cut up for a viola back — Virginia used it in her first instrument as my pupil in violin making.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://pearl-hifi.com/06_Lit_Archive/02_PEARL_Arch/Vol_16/Sec_53/Catgut_Acoustical_Society/1974_22_Nov.pdf#page=2",
+          "title": "Columbia University concert program or the original archival photograph and biomedical history at NLM/Library of Congress",
+          "snippet": "Shortly after the operation I asked her if there was any way I might acquire a certain piece of curly maple that would make a good back for a violin - the wood in a certain telephone booth shelf in the hospital.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://pearl-hifi.com/06_Lit_Archive/02_PEARL_Arch/Vol_16/Sec_53/Catgut_Acoustical_Society/1974_22_Nov.pdf#page=2",
+          "title": "Columbia University concert program or the original archival photograph and biomedical history at NLM/Library of Congress",
+          "snippet": "VIRGINIA APGAR MAKING HER FIRST FIDDLE",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.cuimc.columbia.edu/file/55942/download?token=UpBDHJAC#page=4",
+          "title": "Columbia University concert program or the original archival photograph and biomedical history at NLM/Library of Congress",
+          "snippet": "Dr. Apgar dedicated herself to education and research in anesthesia and in 1949 she was appointed the first woman professor at P&S. She is the inventor of the Apgar Score which is used globally to quickly assess the health of newborn infants. She was also a lifelong violinist and luthier (maker of stringed instruments), famously fashioning a violin back from a piece of maple wood she found in a phone booth at Presbyterian Hospital.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.cuimc.columbia.edu/file/55942/download?token=UpBDHJAC#page=4",
+          "title": "Columbia University concert program or the original archival photograph and biomedical history at NLM/Library of Congress",
+          "snippet": "The student quartet is playing instruments made by Virginia Apgar, MD, VP&S Class of 1933, VP&S Faculty Member (1938–1959).",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.cuimc.columbia.edu/file/55942/download?token=UpBDHJAC#page=4",
+          "title": "Columbia University concert program or the original archival photograph and biomedical history at NLM/Library of Congress",
+          "snippet": "Wednesday, March 26, 2025 | 4 p.m.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.cuimc.columbia.edu/file/55942/download?token=UpBDHJAC#page=4",
+          "title": "Columbia University concert program or the original archival photograph and biomedical history at NLM/Library of Congress",
+          "snippet": "Musical Selections. Selection 1: String Quartet in G Major, 2nd Movement. Artist: Florence Price (1887 - 1953). Selection 2: String Quartet in A minor, 3rd Movement. Artist: Florence Price.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "loc-0",
+      "page": "https://loc.gov/pictures/resource/cph.3c31541/",
+      "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c31000/3c31500/3c31541v.jpg",
+      "title": "Library of Congress photograph by Al Ravenna of Virginia Apgar examining the instrument fashioned from an old telephone shelf."
+    },
+    {
+      "id": "baby",
+      "page": "https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_virginia_apgar.html",
+      "url": "https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/images/gallery/012_23.jpg",
+      "title": "Virginia Apgar listening to an infant's heart, 1966"
+    },
+    {
+      "id": "young",
+      "page": "https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_virginia_apgar.html",
+      "url": "https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/images/gallery/012_01.jpg",
+      "title": "Young Virginia Apgar practicing her violin in the open air, 1920s"
+    },
+    {
+      "id": "build",
+      "page": "https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_virginia_apgar.html",
+      "url": "https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/images/gallery/012_26.jpg",
+      "title": "Virginia Apgar making a violin, 1960s, from the Mount Holyoke College Archives"
+    },
+    {
+      "id": "first",
+      "page": "https://pearl-hifi.com/06_Lit_Archive/02_PEARL_Arch/Vol_16/Sec_53/Catgut_Acoustical_Society/1974_22_Nov.pdf#page=2",
+      "url": "https://pearl-hifi.com/06_Lit_Archive/02_PEARL_Arch/Vol_16/Sec_53/Catgut_Acoustical_Society/1974_22_Nov.pdf#page=2",
+      "title": "Virginia Apgar making her first fiddle, in the patient's own account in the November 1974 Catgut Acoustical Society newsletter."
+    }
+  ],
+  "models": [
+    {
+      "stage": "critic",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "probe",
+      "model": "gemini-3.1-flash-lite"
+    }
+  ],
+  "slide_sha256": [
+    "5b189fc759bf1444fd1d0336577d1bdf10f9a6a4ee3191335e0831115abbfeb3",
+    "8c7fefabab4fcc54695a77eb8427ab369436ba45e0ffb95f315b0e7ccf3a3b36",
+    "e64ed2d34866e24a309b3c4d218fc9b6f703dbfca00282d8d6ad310c5c646310",
+    "511c7dba226c7de82e322e2408ebe2103b044130b2829c4b52c1d75324d862dd",
+    "fcf9cb7fa0c6883fe153dee4eab15f5aec839203197c0f192ee21ba2619208b8",
+    "e2661a23958140f89fae2794958433e00ea4424bd5f1ccdd75abeb47636957e7"
+  ],
+  "primary_domains": [
+    "nlm.nih.gov",
+    "loc.gov",
+    "columbia.edu",
+    "pearl-hifi.com"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "parts": {
+    "stop": 8,
+    "spread": 7,
+    "follow": 7,
+    "fit": 8
+  },
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true,
+    "safe": true
+  },
+  "blocking": [],
+  "best": "Slide 4, as it provides the specific, surprising detail about the hospital phone booth shelf that anchors the 'weird body/medical history' niche.",
+  "worst": "Slide 1, as it is a standard biographical summary that lacks the 'wait, what?' hook present in the other slides.",
+  "proofs": [
+    {
+      "slide": 0,
+      "status": "supported",
+      "evidence_id": "0.1.3",
+      "reason": "Confirms Virginia Apgar was a luthier who fashioned a violin back from maple wood found in a hospital phone booth.",
+      "url": "https://www.cuimc.columbia.edu/file/55942/download?token=UpBDHJAC#page=4",
+      "quote": "She was also a lifelong violinist and luthier (maker of stringed instruments), famously fashioning a violin back from a piece of maple wood she found in a phone booth at Presbyterian Hospital."
+    },
+    {
+      "slide": 1,
+      "status": "supported",
+      "evidence_id": "1.0.2",
+      "reason": "Confirms heart rate is one of the five components of the Apgar Score.",
+      "url": "https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_virginia_apgar.html",
+      "quote": "\"Five points—heart rate, respiratory effort, muscle tone, reflex response, and color—are observed and given 0, 1, or 2 points."
+    },
+    {
+      "slide": 2,
+      "status": "supported",
+      "evidence_id": "2.0.0",
+      "reason": "Confirms the image shows Virginia Apgar practicing her violin in the 1920s.",
+      "url": "https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_virginia_apgar.html",
+      "quote": "Young Virginia Apgar practicing her violin in the open air, 1920s."
+    },
+    {
+      "slide": 3,
+      "status": "supported",
+      "evidence_id": "3.2.0",
+      "reason": "Confirms Apgar played the viola in Carleen Hutchins' hospital room.",
+      "url": "https://pearl-hifi.com/06_Lit_Archive/02_PEARL_Arch/Vol_16/Sec_53/Catgut_Acoustical_Society/1974_22_Nov.pdf#page=2",
+      "quote": "Not only did Virginia find out what I was like, but she played the viola in my hospital room to the delight of the nurses and patients up and down the hall."
+    },
+    {
+      "slide": 4,
+      "status": "supported",
+      "evidence_id": "4.1.0",
+      "reason": "Confirms the curly maple for the instrument back came from a telephone booth shelf in the hospital.",
+      "url": "https://pearl-hifi.com/06_Lit_Archive/02_PEARL_Arch/Vol_16/Sec_53/Catgut_Acoustical_Society/1974_22_Nov.pdf#page=2",
+      "quote": "Shortly after the operation I asked her if there was any way I might acquire a certain piece of curly maple that would make a good back for a violin - the wood in a certain telephone booth shelf in the hospital."
+    }
+  ],
+  "score": 7.4,
+  "raw_score": 7.4,
+  "verdict": "ready",
+  "review_stage": "finished_carousel",
+  "model": "gemini-3.1-flash-lite",
+  "content_sha256": "fcc9f0977d2b01815ef4bf84106a6f2c5ea6718870be1c124657b34406ea3a41",
+  "independent_fact_audit": {
+    "ok": true
+  }
+}

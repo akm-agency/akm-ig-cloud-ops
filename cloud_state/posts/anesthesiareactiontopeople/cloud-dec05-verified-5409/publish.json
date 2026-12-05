@@ -1,0 +1,33 @@
+{
+  "account": "anesthesiareactiontopeople",
+  "id": "cloud-dec05-verified-5409",
+  "title": "A patient taught the doctor behind the Apgar score to make string instruments. Their first project used a piece of the hospital.",
+  "cover": "A patient taught the doctor behind the Apgar score to make string instruments. Their first project used a piece of the hospital.",
+  "topic": "How the patient of the anesthesiologist behind the Apgar score became her instrument-making teacher",
+  "caption": "You might recognize Virginia Apgar’s surname from a birth record. You can find it in a quartet’s program, too. Columbia’s March 2025 program lists two violins, a viola and a cello made by the same physician. The musicians played works by Florence Price.",
+  "status": "ready",
+  "requires_approval": true,
+  "created_at": "2026-12-05T01:44:49.059878+00:00",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg"
+  ],
+  "slide_sha256": [
+    "5b189fc759bf1444fd1d0336577d1bdf10f9a6a4ee3191335e0831115abbfeb3",
+    "8c7fefabab4fcc54695a77eb8427ab369436ba45e0ffb95f315b0e7ccf3a3b36",
+    "e64ed2d34866e24a309b3c4d218fc9b6f703dbfca00282d8d6ad310c5c646310",
+    "511c7dba226c7de82e322e2408ebe2103b044130b2829c4b52c1d75324d862dd",
+    "fcf9cb7fa0c6883fe153dee4eab15f5aec839203197c0f192ee21ba2619208b8",
+    "e2661a23958140f89fae2794958433e00ea4424bd5f1ccdd75abeb47636957e7"
+  ],
+  "score": 7.4,
+  "sources": [
+    "https://www.cuimc.columbia.edu/file/55942/download?token=UpBDHJAC#page=4",
+    "https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_virginia_apgar.html",
+    "https://pearl-hifi.com/06_Lit_Archive/02_PEARL_Arch/Vol_16/Sec_53/Catgut_Acoustical_Society/1974_22_Nov.pdf#page=2"
+  ]
+}
