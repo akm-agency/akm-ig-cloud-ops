@@ -1,0 +1,36 @@
+{
+  "589d09c21ebe1671b107b62caec381757a476be2a0907ac980e86b1dd9cdfe26": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "0-0",
+        "1-0",
+        "2-0",
+        "3-0",
+        "4-0",
+        "5-0"
+      ],
+      "caption": "Fay Fuller's 1890 summit of Rainier was a landmark, though studio portraits like this one often created a false impression of her gear. We trace her journey from inspiration by P. B. Van Trump to her actual boys' calfskin boots, the reality of the mountain landscape, the centennial celebration, and finally, the artistic legacy of her gear in a modern quilt."
+    }
+  },
+  "8b61b9b4a702484e50e410c16bd67e2cfdc51c68d25e8e088ce15484f006f219": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "fay fuller stood on fake studio ice, but she was the first known woman to reach the summit of mount rainier in 1890.",
+        "inspired by a classroom visit from mountaineer p.b. van trump, she joined his family's outing before summiting with another party.",
+        "without access to women's outdoor gear, she wore sturdy boys' calfskin shoes for the ascent.",
+        "after reaching the summit late, she spent an unplanned night in the mountain's ice caves.",
+        "a century later, a commemorative banner celebrated the legacy of women climbing mount rainier.",
+        "the historical society later honored her journey with a textile artwork depicting her original climbing boot."
+      ],
+      "caption": "Fay Fuller became the first known woman to summit Mount Rainier in 1890. She wore boys' calfskin shoes for the climb and spent an unplanned night in the summit ice caves. Her legacy is now preserved through historical artifacts and textile art."
+    }
+  }
+}

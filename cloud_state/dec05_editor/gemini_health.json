@@ -1,5 +1,5 @@
 {
-  "unavailable_since": 1796438841.3493044,
-  "last_probe": 1796438841.3493044,
-  "reason": "gemini-3.1-flash-lite ReadTimeout, gemini-3.6-flash HTTP 429, gemini-3.5-flash HTTP 429, gemini-3.5-flash-lite HTTP 429, gemini-3-flash-preview HTTP 429"
+  "unavailable_since": 1796438944.6584933,
+  "last_probe": 1796438944.6584933,
+  "reason": "gemini-3.1-flash-lite HTTP 429, gemini-3.6-flash HTTP 429, gemini-3.5-flash HTTP 429, gemini-3.5-flash-lite HTTP 429, gemini-3-flash-preview HTTP 429"
 }

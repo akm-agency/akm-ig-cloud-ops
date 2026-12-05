@@ -1,0 +1,68 @@
+{
+  "time": "2026-12-05T02:49:00+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "3-0",
+      "4-0",
+      "5-0"
+    ],
+    "caption": "Fay Fuller's 1890 summit of Rainier was a landmark, though studio portraits like this one often created a false impression of her gear. We trace her journey from inspiration by P. B. Van Trump to her actual boys' calfskin boots, the reality of the mountain landscape, the centennial celebration, and finally, the artistic legacy of her gear in a modern quilt."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "The actual I. G. Davidson portrait of Fuller in her climbing clothes and with an alpenstock standing on studio ice. The 1890 ascent was real. Do not say this is a picture from the summit.",
+        "page": "https://www.nps.gov/people/fay-fuller.htm"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Authentic later portrait of P. B. Van Trump by a tent. His visit to Fuller’s class helped inspire her. She went to Rainier with his family and summited with another party; do not make him leader of the summit party.",
+        "page": "https://npshistory.com/publications/mora/c-v10n4-1996.pdf#page=5"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Museum collection photograph of the actual boys’ calfskin climbing shoe from her Rainier ascent. Fuller later donated this boot. The original caption appears above its toe.",
+        "page": "https://npshistory.com/publications/mora/c-v10n4-1996.pdf#page=7"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Genuine Asahel Curtis image of Cowlitz Glacier below Camp Muir in 1911, years after Fuller set out from that camp. It shows the mountain, not her party or the actual summit ice cave. Her group unexpectedly spent the night in summit ice caves.",
+        "page": "https://npshistory.com/publications/mora/c-v10n4-1996.pdf#page=8"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Actual banner for the 1990 Fay Fuller Centennial Climb. Its words commemorate a hundred years of women climbing Rainier. It depicts a climber, not a photograph of the 1890 party.",
+        "page": "https://npgallery.nps.gov/AssetDetail/ed09353a-f46b-4cd4-87a3-217292259567"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "Gallery photograph by Mark Frye of Rachel Brumer’s 1998 quilt Fay Fuller’s Boot. The boots from the real climb had become the subject of an artwork.",
+        "page": "https://www.nps.gov/features/mora_cenn/slideshow/27.htm"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "6dac4f9c252b6ac0631a897c2a3384cfc740402698553d168929799fb85014ce",
+    "1-0": "24b5b5f281def3f48c1cdc486f5fe46859c23cc0ea7ebe94c232de28a5187647",
+    "2-0": "ede9956a9999650a4fb3c26b42055e6c700e3f8bd72360c55cc9ebeaf25c0255",
+    "3-0": "6c7688cd3f811528667b35afcd2439dd2c4fec647e181c5521e27136bdfab9d3",
+    "4-0": "e9c7c01eaa0c1b1ad4046d2ac3eb1cc776f3b8c9d092f068a642ca7ced08011c",
+    "5-0": "beaaa0dd717407bb40eaf0604de753bbee0cc5afaa0ad83c6fc1412e2270fbf1"
+  },
+  "replayed_exact_photo_selection": null
+}
