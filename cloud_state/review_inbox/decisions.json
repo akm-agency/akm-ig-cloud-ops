@@ -104,5 +104,17 @@
     "cloud_version": "13be969350c077bb33934d5f2713e0df19c2bbf1d0b9feaeb6e2bf8608e6bd89",
     "slot": "2026-12-05 04:19",
     "cloud_edit_at": null
+  },
+  "womandrivings__cloud-dec05-verified-5403": {
+    "by": "AKM Dec 5 editorial campaign (owner instruction in Codex)",
+    "at": "2026-12-05T04:26:34.011027+03:00",
+    "campaign": "feed-2026-12-05",
+    "campaign_run": "47461317263",
+    "admission_digest": "9836376849d84603c37c68c3fae6262c86fdee673836fd2a3e2c6833556b4f5e",
+    "decision": "approved",
+    "comment": "Owner authorized the Dec 5 campaign in Codex. Exact rendered version passed the independent editorial and fact checks, live history comparison and two-per-account limit.",
+    "cloud_version": "bf6a0f2a56f7c85b8bbe72e937cc0a42257802ec156f3f387a92a3b268ce77b7",
+    "slot": "2026-12-05 04:27",
+    "cloud_edit_at": null
   }
 }
