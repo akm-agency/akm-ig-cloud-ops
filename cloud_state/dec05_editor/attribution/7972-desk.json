@@ -1,0 +1,115 @@
+{
+  "ok": true,
+  "model": "gemini-3.1-flash-lite",
+  "rows": [
+    {
+      "slot": "0",
+      "text": "Lane Johnson put on a dog mask after a playoff win. Philadelphia had been called the underdog as the No. 1 seed.",
+      "rationale": "Lane Johnson wore a dog mask, Philadelphia was the No. 1 seed",
+      "sources": [
+        {
+          "slide": 0,
+          "url": "https://www.philadelphiaeagles.com/news/these-underdogs-rise-up-in-brotherhood-to-send-the-falcons-packing-20250632",
+          "quote": "Tackle Lane Johnson embraced the sentiment so much that he paraded around the field wearing a dog mask following the 15-10 win over the Falcons."
+        }
+      ]
+    },
+    {
+      "slot": "1",
+      "text": "The Eagles beat Atlanta 15–10. Jalen Mills stopped Julio Jones on fourth-and-goal.",
+      "rationale": "Eagles beat Atlanta 15-10, Jalen Mills stopped Julio Jones",
+      "sources": [
+        {
+          "slide": 0,
+          "url": "https://www.philadelphiaeagles.com/news/these-underdogs-rise-up-in-brotherhood-to-send-the-falcons-packing-20250632",
+          "quote": "Tackle Lane Johnson embraced the sentiment so much that he paraded around the field wearing a dog mask following the 15-10 win over the Falcons."
+        },
+        {
+          "slide": 1,
+          "url": "https://www.philadelphiaeagles.com/news/these-underdogs-rise-up-in-brotherhood-to-send-the-falcons-packing-20250632",
+          "quote": "\"Everybody's entitled to their own opinion,\" said cornerback Jalen Mills, who made the game-clinching stop against Julio Jones in the end zone on fourth-and-goal."
+        }
+      ]
+    },
+    {
+      "slot": "2",
+      "text": "Chris Long joined Johnson in wearing a German shepherd mask after the win.",
+      "rationale": "Chris Long wore a mask with Johnson",
+      "sources": [
+        {
+          "slide": 2,
+          "url": "https://www.thefundsdp.org/news/2018/01/eagles-johnson-selling-home-dogs-gonna-eat-shirts-proceeds-go-to-philly-schools/",
+          "quote": "Johnson, 27, and teammate Chris Long made a statement after Saturday’s game by walking off the field wearing rubber German Shepherd masks."
+        }
+      ]
+    },
+    {
+      "slot": "3",
+      "text": "Johnson sold “Home Dogs Gonna Eat” shirts for Philadelphia schools. He reported over 3,000 shirts sold in 24 hours.",
+      "rationale": "Johnson sold shirts for schools, 3,000 shirts sold in 24 hours",
+      "sources": [
+        {
+          "slide": 3,
+          "url": "https://www.thefundsdp.org/news/2018/01/eagles-johnson-selling-home-dogs-gonna-eat-shirts-proceeds-go-to-philly-schools/",
+          "quote": "Johnson announced the shirts were on sale via Twitter Monday, and noted that proceeds from the sale of the shirts would go to the School District of Philadelphia."
+        },
+        {
+          "slide": 3,
+          "url": "https://www.nfl.com/news/lane-johnson-s-underdog-t-shirt-sales-raises-over-50k-0ap3000000907635",
+          "quote": "Over 3,000 shirts sold in 24 hours! #EaglesNation you are the best - let's keep it going! #ForTheKids #LJ65 #Underdogs https://t.co/KZ4qfWhBTG"
+        }
+      ]
+    },
+    {
+      "slot": "4",
+      "text": "At the next game, dog masks turned up at the tailgate before the Eagles played Minnesota.",
+      "rationale": "Fans wore masks at the tailgate before the Minnesota game",
+      "sources": [
+        {
+          "slide": 4,
+          "url": "https://www.thefundsdp.org/news/2018/01/eagles-johnson-selling-home-dogs-gonna-eat-shirts-proceeds-go-to-philly-schools/",
+          "quote": "Since Saturday, similar masks have sold out on Amazon, and the Eagles have announced they will allow fans to wear the masks during Sunday’s game, as long as they take them off before walking through security."
+        }
+      ]
+    },
+    {
+      "slot": "5",
+      "text": "By June, coach Doug Pederson was asking the team to put those masks aside for a new season.",
+      "rationale": "Doug Pederson asked the team to put masks aside",
+      "sources": [
+        {
+          "slide": 5,
+          "url": "https://www.philadelphiaeagles.com/news/doug-pederson-time-to-rip-off-the-dog-masks",
+          "quote": "On Tuesday, head coach Doug Pederson said it's time to toss the dog masks aside and embrace the challenge ahead as the Eagles look to get back to the mountaintop in 2018."
+        }
+      ]
+    },
+    {
+      "slot": "caption",
+      "text": "Lane Johnson and Chris Long wore dog masks after the Eagles beat Atlanta. Johnson sold underdog T-shirts for Philadelphia schools and reported over 3,000 shirts sold in 24 hours.",
+      "rationale": "Lane Johnson and Chris Long wore masks, Eagles beat Atlanta, Johnson sold shirts for schools, 3,000 shirts sold in 24 hours",
+      "sources": [
+        {
+          "slide": 0,
+          "url": "https://www.philadelphiaeagles.com/news/these-underdogs-rise-up-in-brotherhood-to-send-the-falcons-packing-20250632",
+          "quote": "Tackle Lane Johnson embraced the sentiment so much that he paraded around the field wearing a dog mask following the 15-10 win over the Falcons."
+        },
+        {
+          "slide": 2,
+          "url": "https://www.thefundsdp.org/news/2018/01/eagles-johnson-selling-home-dogs-gonna-eat-shirts-proceeds-go-to-philly-schools/",
+          "quote": "Johnson, 27, and teammate Chris Long made a statement after Saturday’s game by walking off the field wearing rubber German Shepherd masks."
+        },
+        {
+          "slide": 3,
+          "url": "https://www.thefundsdp.org/news/2018/01/eagles-johnson-selling-home-dogs-gonna-eat-shirts-proceeds-go-to-philly-schools/",
+          "quote": "Johnson announced the shirts were on sale via Twitter Monday, and noted that proceeds from the sale of the shirts would go to the School District of Philadelphia."
+        },
+        {
+          "slide": 3,
+          "url": "https://www.nfl.com/news/lane-johnson-s-underdog-t-shirt-sales-raises-over-50k-0ap3000000907635",
+          "quote": "Over 3,000 shirts sold in 24 hours! #EaglesNation you are the best - let's keep it going! #ForTheKids #LJ65 #Underdogs https://t.co/KZ4qfWhBTG"
+        }
+      ]
+    }
+  ]
+}
