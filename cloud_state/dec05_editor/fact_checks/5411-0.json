@@ -1,0 +1,16 @@
+{
+  "time": "2026-12-05T02:11:42+00:00",
+  "decision": {
+    "ok": false
+  },
+  "findings": {
+    "cards": [
+      "The claim that the original flavor was laid to rest in 2007 is unsupported; the source states it was introduced in 2004 and sent to the graveyard in 2007, but does not confirm the flavor was 'laid to rest' in that year.",
+      "The claim that 'two cows hold tails' is inaccurate; the source specifies the Ben & Jerry's bovine is holding tails with a Scottish Highland named Magnificent, not two cows.",
+      "The caption incorrectly identifies Magnificent as a cow; the source explicitly defines Magnificent as a 'long-haired Scottish Highland' mascot.",
+      "The claim that the spirit is made from 'upcycled whey' is imprecise; the source clarifies it is made from 'excess whey' or 'nutrient-rich liquid left from making cheese'."
+    ],
+    "caption": "A retired flavor returns to the freezer featuring a new spirit. Food scientist Emily Darchuk created the ingredient from excess whey. The pint now features the brand's cow holding tails with Magnificent, the Scottish Highland mascot of Wheyward Spirit."
+  },
+  "model": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,152 @@
+{
+  "time": "2026-12-05T02:13:39+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "0-2",
+      "1-1",
+      "2-0",
+      "3-0",
+      "4-1",
+      "5-2"
+    ],
+    "caption": "Early radiographs captured more than just bone; they revealed the density of personal artifacts and the physical toll on early practitioners. Omissions were made to exclude modern medical stock imagery, redundant duplicates of the Roentgen hand, and unverified historical claims."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Why the First X-ray in Space is a Hand with a Ring—and Why It Matters",
+        "page": "https://kaimaging.com/why-the-first-x-ray-in-space-is-a-hand-with-a-ring-and-why-it-matters/"
+      },
+      {
+        "id": "0-1",
+        "title": "Early x-ray of a child's hand - Stock Image - C008/8714 - Science Photo  Library",
+        "page": "https://www.sciencephoto.com/media/151404/view/early-x-ray-of-a-child-s-hand"
+      },
+      {
+        "id": "0-2",
+        "title": "Radiograph Wilhelm Roentgen Hand",
+        "page": "https://caferoentgen.com/2023/10/07/a-tale-of-two-hands-the-story-behind-the-two-famous-radiographs-captured-by-wilhelm-roentgen/"
+      },
+      {
+        "id": "0-3",
+        "title": "X-ray Has Come a Long Way in 100 Years | Imaging Technology News",
+        "page": "https://www.itnonline.com/content/blogs/dave-fornell-itn-editor/x-ray-has-come-long-way-100-years"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Bone Age X-Ray: What Growth Plate Exam Results Mean",
+        "page": "https://igrowclinic.com/blog/growth-plate-x-ray-interpretation/"
+      },
+      {
+        "id": "1-1",
+        "title": "Hand radiograph (an approach) | Radiology Reference Article |  Radiopaedia.org",
+        "page": "https://radiopaedia.org/articles/hand-radiograph-an-approach"
+      },
+      {
+        "id": "1-2",
+        "title": "X-ray Has Come a Long Way in 100 Years | Imaging Technology News",
+        "page": "https://www.itnonline.com/content/blogs/dave-fornell-itn-editor/x-ray-has-come-long-way-100-years"
+      },
+      {
+        "id": "1-3",
+        "title": "Understanding Growth: The Role of Hand X-rays in Scoliosis Care | Pediatric  Spinal Deformity Blog | Washington University in St. Louis",
+        "page": "https://sites.wustl.edu/pediatricspinaldeformity/understanding-growth-the-role-of-hand-x-rays-in-scoliosis-care/"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "The first ever X-ray taken of a human, on December 22, 1895 - showing the  left hand, with wedding and engagement rings, belonging to the wife of  German physicist Wilhelm Conrad Roentgen (",
+        "page": "https://www.reddit.com/r/interestingasfuck/comments/15o0bgh/the_first_ever_xray_taken_of_a_human_on_december/"
+      },
+      {
+        "id": "2-1",
+        "title": "Radiograph Wilhelm Roentgen Hand",
+        "page": "https://caferoentgen.com/2023/10/07/a-tale-of-two-hands-the-story-behind-the-two-famous-radiographs-captured-by-wilhelm-roentgen/"
+      },
+      {
+        "id": "2-2",
+        "title": "X-ray Has Come a Long Way in 100 Years | Imaging Technology News",
+        "page": "https://www.itnonline.com/content/blogs/dave-fornell-itn-editor/x-ray-has-come-long-way-100-years"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Radiographic Atlas of Skeletal Development of the Hand and Wrist | Stanford  University Press",
+        "page": "https://www.sup.org/books/science/radiographic-atlas-skeletal-development-hand-and-wrist"
+      },
+      {
+        "id": "3-1",
+        "title": "Digital hand atlas throws up puzzling results versus G&P atlas | AuntMinnie",
+        "page": "https://www.auntminnie.com/clinical-news/digital-x-ray/article/15571042/digital-hand-atlas-throws-up-puzzling-results-versus-gp-atlas"
+      },
+      {
+        "id": "3-2",
+        "title": "The Existential Horror Created by the First X-Ray Images - Atlas Obscura",
+        "page": "https://www.atlasobscura.com/articles/roentgen-xrays-discovery-radiographs"
+      },
+      {
+        "id": "3-3",
+        "title": "File:First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha  Ludwig's hand - 18951222.jpg - Wikipedia",
+        "page": "https://en.wikipedia.org/wiki/File:First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Why the First X-ray in Space is a Hand with a Ring—and Why It Matters",
+        "page": "https://kaimaging.com/why-the-first-x-ray-in-space-is-a-hand-with-a-ring-and-why-it-matters/"
+      },
+      {
+        "id": "4-1",
+        "title": "Radiograph Wilhelm Roentgen Hand",
+        "page": "https://caferoentgen.com/2023/10/07/a-tale-of-two-hands-the-story-behind-the-two-famous-radiographs-captured-by-wilhelm-roentgen/"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "The hand of an early X-ray machine operator : r/creepy",
+        "page": "https://www.reddit.com/r/creepy/comments/3uma2t/the_hand_of_an_early_xray_machine_operator/"
+      },
+      {
+        "id": "5-1",
+        "title": "X-ray Has Come a Long Way in 100 Years | Imaging Technology News",
+        "page": "https://www.itnonline.com/content/blogs/dave-fornell-itn-editor/x-ray-has-come-long-way-100-years"
+      },
+      {
+        "id": "5-2",
+        "title": "How X-rays were discovered in the 1890s - momentous Victorian medical tech  we still use every day - Click Americana",
+        "page": "https://clickamericana.com/topics/discoveries-inventions/how-x-rays-were-first-discovered-medical-tech"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "6a642a2b9f713bf519b0d5a027e9de30ad28a27e0433f0e9fb8c23a79fcaf161",
+    "0-1": "caae84db56339eac866f256e8426d93e38e63cc792b2b6086e81d768c04559cc",
+    "0-2": "2acfdef797b3cf7ea8b5db6bc4968c5d2b2f83e834f589020bd851c19d6f0487",
+    "0-3": "ca385bd20d6e08c74717858de319c359e109b6fd7a508115b615b59190d7d776",
+    "1-0": "ec1d7c6e2c39a3675d141191ddd2b22534bd46d48eb2bfc62273b2348c4131c3",
+    "1-1": "b82201e736162bc2b88e861146843d963983f155dbf2cfbcfad8dedc1ddc901d",
+    "1-2": "d2bb171ec7545b4ed46a0b60b465d2897686fd8253a85e88117583ab8f963478",
+    "1-3": "596fd550531a80d6d6a34ef52a4671acdc56e6d0ad2c285d584977f5eeb593ce",
+    "2-0": "c82a6c43ac8ac20bfaf3c78a6494b99aed184ce103a5825e0f7640ce548a50f5",
+    "2-1": "ef43a79708fccc785a6c7292b9857c6ae43958f11276b41b6d0013ced3b75f46",
+    "2-2": "d2bb171ec7545b4ed46a0b60b465d2897686fd8253a85e88117583ab8f963478",
+    "3-0": "e58508f284a7564c792eaa9808dae8d485283193a152f320414fb463fda295f2",
+    "3-1": "6bb1f562a902df215a71a5600ebbebd9036b9c2a0d6d1763e15cea795f431830",
+    "3-2": "d3deed3de8ef8702437b809e793a401551dd6aeb5a353b6e67069881b4bf9414",
+    "3-3": "e3a9da07e3088e066d656863cc0bf410ce801cdbf6d8f241a169e0d4bbc6595b",
+    "4-0": "6a642a2b9f713bf519b0d5a027e9de30ad28a27e0433f0e9fb8c23a79fcaf161",
+    "4-1": "ef43a79708fccc785a6c7292b9857c6ae43958f11276b41b6d0013ced3b75f46",
+    "5-0": "1dd6368fbae8d3e7e82452e2710f30b78aced521df5cffe9228971017aa7718e",
+    "5-1": "d2bb171ec7545b4ed46a0b60b465d2897686fd8253a85e88117583ab8f963478",
+    "5-2": "b2d63811b069d8b14eb445529a0b96c6d0d9acee2902581f948258d5501b8a1b"
+  },
+  "replayed_exact_photo_selection": null
+}

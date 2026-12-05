@@ -650,6 +650,31 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "time": "2026-12-05T02:13:54+00:00",
+      "account": "anesthesiareactiontopeople",
+      "state": "declined",
+      "reason": "Visual QA declined: score 4.40, spread 4, follow 4; Slide 1, as it uses a modern, annotated medical diagram that feels disconnected from the historical narrative established in the previous slide.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "2350": [
@@ -1301,6 +1326,35 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "time": "2026-12-05T02:14:16+00:00",
+      "account": "dangerconstruction",
+      "state": "provider_unavailable",
+      "reason": "Gemini unavailable, reserve gate closed: gemini-3.1-flash-lite HTTP 429, gemini-3.6-flash HTTP 429, gemini-3.5-flash HTTP 429, gemini-3.5-flash-lite HTTP 429, gemini-3-flash-preview HTTP 429",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "2281": [
@@ -1740,6 +1794,27 @@
         }
       ],
       "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T02:12:20+00:00",
+      "account": "womandrivings",
+      "state": "declined",
+      "reason": "Visual QA declined: score 6.90, spread 6, follow 6; Slide 1, as it is slightly text-heavy compared to the more visual, punchy nature of the other slides.",
+      "models": [
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "2310": [
@@ -1791,6 +1866,14 @@
       "state": "declined",
       "reason": "Fewer than five independently documented photo rows",
       "models": []
+    },
+    {
+      "time": "2026-12-05T02:12:34+00:00",
+      "account": "rocksfalls",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": [],
+      "picture_selection": "by_image_id"
     }
   ],
   "2312": [
@@ -1800,6 +1883,14 @@
       "state": "declined",
       "reason": "Fewer than five independently documented photo rows",
       "models": []
+    },
+    {
+      "time": "2026-12-05T02:13:04+00:00",
+      "account": "rocksfalls",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": [],
+      "picture_selection": "by_image_id"
     }
   ],
   "334": [
@@ -2115,6 +2206,31 @@
         }
       ],
       "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T02:12:09+00:00",
+      "account": "cookskillchief",
+      "state": "declined",
+      "reason": "Visual QA declined: score 6.90, spread 6, follow 6; Slide 2, as the image of a generic cookie scoop is less effective at illustrating the 'test cookie' concept than a direct visual of the test cookie itself.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "7980": [
@@ -2318,6 +2434,41 @@
         },
         {
           "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
+    }
+  ],
+  "5411": [
+    {
+      "time": "2026-12-05T02:11:42+00:00",
+      "account": "foodservicecrash",
+      "state": "declined",
+      "reason": "Independent post-critic fact check declined: A retired flavor returns to the freezer featuring a new spirit. Food scientist Emily Darchuk created the ingredient from excess whey. The pint now features the brand's cow holding tails with Magnificent, the Scottish Highland mascot of Wheyward Spirit.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
           "model": "gemini-3.1-flash-lite"
         }
       ],

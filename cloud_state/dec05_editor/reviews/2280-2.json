@@ -1,0 +1,123 @@
+{
+  "time": "2026-12-05T02:14:12+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 7,
+      "follow": 7,
+      "fit": 9
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 5, as it provides a clear, visual payoff showing the repurposed foundation stones, which directly rewards the reader's curiosity about the site's transformation.",
+    "worst": "Slide 1, as the aerial view is somewhat distant and less impactful than the ground-level shots, though it remains factually accurate.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.0",
+        "reason": "Confirms the keepers' quarters were moved ahead of the lighthouse.",
+        "url": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm",
+        "quote": "The Principal Keeper's Quarters moves ahead of the Cape Hatteras Lighthouse to the new site."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.0",
+        "reason": "Confirms the overview of the site and the move path.",
+        "url": "https://www.nps.gov/articles/change-cape-hatteras-lighthouse-landscape.htm",
+        "quote": "Overview of the new site, the move path, and the old location of the Cape Hatteras Lighthouse on April 6, 1999."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.0",
+        "reason": "Confirms the Atlantic Ocean encroached on the base of the lighthouse.",
+        "url": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm",
+        "quote": "Prior to its move in 1999, the Atlantic Ocean had encroached on the base of the Cape Hatteras Lighthouse."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.1",
+        "reason": "Confirms that storms frequently washed seawater around the base.",
+        "url": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm",
+        "quote": "During strong storms, sea water would wash around the base of the structure."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.0.0",
+        "reason": "Confirms the move path spanned 2,900 feet.",
+        "url": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm",
+        "quote": "The move path spanned 2,900 feet."
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "5.0.1",
+        "reason": "Confirms the foundation stones are now part of the Keepers' Amphitheater.",
+        "url": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm",
+        "quote": "The foundation stones are now next to the lighthouse as part of the Keepers' Amphitheater."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "id": "0-0",
+      "url": "https://www.nps.gov/caha/learn/historyculture/images/Move---PKQ.jpg?maxwidth=1300&maxheight=1300&autorotate=false&format=webp",
+      "title": "The Principal Keeper's Quarters moves ahead of the Cape Hatteras Lighthouse to the new site. NPS Photo",
+      "page": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm"
+    },
+    {
+      "id": "1-0",
+      "url": "https://www.nps.gov/subjects/culturallandscapes/images/CAHA_Sept2018-movetrack_1.jpg?maxwidth=1300&maxheight=1300&autorotate=false&format=webp",
+      "title": "Overview of the new site, the move path, and the old location of the Cape Hatteras Lighthouse on April 6, 1999. NPS",
+      "page": "https://www.nps.gov/articles/change-cape-hatteras-lighthouse-landscape.htm"
+    },
+    {
+      "id": "2-0",
+      "url": "https://www.nps.gov/caha/learn/historyculture/images/HLH0050.jpg?maxwidth=650&autorotate=false",
+      "title": "Prior to its move in 1999, the Atlantic Ocean had encroached on the base of the Cape Hatteras Lighthouse. NPS Photo",
+      "page": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm"
+    },
+    {
+      "id": "3-0",
+      "url": "https://www.nps.gov/caha/learn/historyculture/images/HLH0067.jpg?maxwidth=650&autorotate=false",
+      "title": "This aerial photograph shows how close the lighthouse was to the sea. During strong storms, sea water would wash around the base of the structure. The cleared path for moving the lighthouse is in the background NPS Photo",
+      "page": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm"
+    },
+    {
+      "id": "4-0",
+      "url": "https://www.nps.gov/caha/learn/historyculture/images/LH-move-path-ariel.jpg?maxwidth=650&autorotate=false",
+      "title": "The move path spanned 2,900 feet. In the new location (bottom right) the keepers' quarters are already in place before the lighthouse move. NPS Photo",
+      "page": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm"
+    },
+    {
+      "id": "5-0",
+      "url": "https://www.nps.gov/caha/learn/historyculture/images/14004804968_24291ba721_c.jpg?maxwidth=1300&maxheight=1300&autorotate=false&format=webp",
+      "title": "Cape Hatteras Lighthouse viewed from its original location. The foundation stones are now next to the lighthouse as part of the Keepers' Amphitheater. NPS Photo",
+      "page": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm"
+    }
+  ],
+  "text": [
+    "Can you move a lighthouse to save it from the sea?",
+    "The keepers' quarters were relocated first to prepare the new site.",
+    "Encroaching Atlantic waters threatened the base of the structure.",
+    "Storms frequently washed seawater around the original foundation.",
+    "A 2,900-foot path was cleared to transport the tower inland.",
+    "The original foundation stones now form a coastal amphitheater."
+  ],
+  "caption": "When the Atlantic Ocean threatened the Cape Hatteras Lighthouse, engineers moved the entire structure 2,900 feet inland. The keepers' quarters were relocated first, leaving behind foundation stones that now serve as a public amphitheater."
+}

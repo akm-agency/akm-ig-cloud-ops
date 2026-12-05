@@ -1,0 +1,143 @@
+{
+  "time": "2026-12-05T02:11:58+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "1-0",
+      "2-3",
+      "4-3",
+      "3-0",
+      "0-0"
+    ],
+    "caption": "The process begins by melting butter to achieve a fudgier texture, followed by portioning the dough with a scoop, and finishing with the final baked cookies. Other images were omitted as they were either redundant, stock advertisements, or lacked the necessary procedural clarity."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Buckwheat Chocolate Cookies",
+        "page": "https://www.bonappetit.com/recipe/salty-buckwheat-chocolate-chunk-cookies?srsltid=AY6E962ol-M0IGp-1IAjCkqFG3APvEJr9RJoy-UoIGWHRnd1q8cWvlpc"
+      },
+      {
+        "id": "0-1",
+        "title": "Buckwheat Chocolate Chip Cookies",
+        "page": "https://www.davidlebovitz.com/buckwheat-chocolate-chip-cookies-cookie-recipe-lappart-david-lebovitz/"
+      },
+      {
+        "id": "0-2",
+        "title": "Buckwheat Chocolate Chunk Cookies",
+        "page": "https://www.thekitchn.com/buckwheat-chocolate-chunk-cookies-23494594"
+      },
+      {
+        "id": "0-3",
+        "title": "Buckwheat Chocolate Chip Cookies",
+        "page": "https://www.femalefoodie.com/recipes/buckwheat-chocolate-chip-cookies/"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "The Beauty of (Melted) Butter | Mountain Home Magazine",
+        "page": "https://www.mountainhomemag.com/2024/03/01/482268/the-beauty-of-melted-butter"
+      },
+      {
+        "id": "1-1",
+        "title": "1990 Land O Lakes Unsalted Butter Ad - Taste the other Land O Lakes Butter  | eBay",
+        "page": "https://www.ebay.com/itm/402347864770"
+      },
+      {
+        "id": "1-2",
+        "title": "Land O'Lakes Salted Butter - 4 sticks, 1 lb box",
+        "page": "https://www.hy-vee.com/aisles-online/p/8409/land-o-lakes-salted-butter-sticks?srsltid=AY6E960zVKfdIfkr8EPMF44LxXTfWL3YnVTpjvPV1ZPkKMygWwh1EGqd"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Melted Butter Chocolate Chip Cookies",
+        "page": "https://1840farm.com/2022/03/melted-butter-chocolate-chip-cookies/"
+      },
+      {
+        "id": "2-1",
+        "title": "Melted Butter Chocolate Chip Cookies - 1840 Farm",
+        "page": "https://1840farm.com/2022/03/melted-butter-chocolate-chip-cookies/"
+      },
+      {
+        "id": "2-2",
+        "title": "The Melted Butter Chocolate Chip Cookie — Unwritten Recipes",
+        "page": "https://unwrittenrecipes.com/blog/2016/the-melted-butter-chocolate-chip-cookie"
+      },
+      {
+        "id": "2-3",
+        "title": "The secret to fudgier cookies? It's all about the butter. | King Arthur  Baking",
+        "page": "https://www.kingarthurbaking.com/blog/2022/04/19/how-to-make-fudgier-cookies-melted-butter"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Rye Chocolate Chip Cookies",
+        "page": "https://buttermilkbysam.com/rye-chocolate-chip-cookies/"
+      },
+      {
+        "id": "3-1",
+        "title": "Rye Chocolate Chip Cookies",
+        "page": "https://twocupsflour.com/rye-chocolate-chip-cookies/"
+      },
+      {
+        "id": "3-2",
+        "title": "Almond Rye Chocolate Chip Cookies",
+        "page": "https://www.occasionallyeggs.com/vegan-almond-rye-chocolate-chip-cookies/"
+      },
+      {
+        "id": "3-3",
+        "title": "Rye Chocolate Chip Cookies",
+        "page": "https://twocupsflour.com/rye-chocolate-chip-cookies/"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Best Cookie Scoops (Cookie Scooper) - Cookies for Days",
+        "page": "https://cookiesfordays.com/best-cookie-scoops/"
+      },
+      {
+        "id": "4-1",
+        "title": "Best Cookie Scoops (Cookie Scooper) - Cookies for Days",
+        "page": "https://cookiesfordays.com/best-cookie-scoops/"
+      },
+      {
+        "id": "4-2",
+        "title": "Cookie Scoop Guide",
+        "page": "https://paperstreetparlour.com/cookie-scoop-guide/"
+      },
+      {
+        "id": "4-3",
+        "title": "Cookie Scoop Sizes Explained (with Infographic!)",
+        "page": "https://www.webstaurantstore.com/article/612/cookie-scoop-sizes.html?srsltid=AY6E961mzRctGNq5vYsV61qESZWDpcle4upOqlbqljdxVq9fedI4wq5M"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "1e71750df4c5d888dafffb4ae9730ace74f88e0f59402776cf6a57719de1f92c",
+    "0-1": "f3ca7131346b28abc8fbce726a8c8eb1bc5e8fb8129b7a77d6f0f81692050a94",
+    "0-2": "6e6d98ea28b13adfd9adba7f25cc65aded68d69c5ee452076f53af9d04085ccb",
+    "0-3": "2bbc5696307dea4a91c544354dcc0cdc8c0db475dae8de1ee9e46aba9d0b1824",
+    "1-0": "dcf71141c23f6ba0443a724c3996541a40343a2f4589fbedb7b764a0ec83bc41",
+    "1-1": "92c2ba6a636974f3f231423b406383a7a166daa87658fa5c394bdebf5ac45035",
+    "1-2": "f1177760c9f4815ca1541106c16545709ae981c465f621ccd517e9c64a025125",
+    "2-0": "9f5315686122032095abbbf9bcbe2b16374820b38d396f6f2a459d7bcd4e2427",
+    "2-1": "e52fc9a85d20d358758e8f30f1aba00fecab5982ce03ecb158872ace86ede200",
+    "2-2": "305e15c0495b9bc13b6a3e7efd7167e68ae6ae7eeca5b31f3c7146babad61b78",
+    "2-3": "08bc4b970e678f320bb0da2cdb278574756a346fc0c7d5f7de4fb4a3b7b5c5f3",
+    "3-0": "92412efe134c1e1775e1c9d37d91b436dc77724e46dd7a8dea1ca63906b264de",
+    "3-1": "4c509093fb6c973ba3658dd24628acec5f1fb4bb27cbb597d04de2e02bcb6e53",
+    "3-2": "7b938480e0ace58d22a166bfd7ddc0e9f160e64bef437346698645506aa7d2e1",
+    "3-3": "b3aa138712d4a72bf952e3cdaeee35097ad7eff1bcd01f0e98667273f637855f",
+    "4-0": "4bcd00a856ae5099a18d4394e14f3896d258064095806cbad62a32cc04ec7815",
+    "4-1": "d1d3cc695ed5d464ebd06bef5cfef60aa604a3e598b9225a794b911d862dbfb0",
+    "4-2": "498c8c04eea1b91a294333cbb552d4fc210997c5043b17c14b04f21ec4fdb8e9",
+    "4-3": "28005691c70b4320fbe071b3f75f6428af5b75ab02c14c2bc3f7f16c26c08311"
+  },
+  "replayed_exact_photo_selection": null
+}

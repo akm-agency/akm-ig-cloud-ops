@@ -1,0 +1,113 @@
+{
+  "time": "2026-12-05T02:11:37+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 7,
+      "follow": 7,
+      "fit": 9
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 4, as it effectively resolves the visual narrative of the two mascots interacting on the packaging.",
+    "worst": "Slide 2, as the portrait of the founder is less engaging for the target audience than the product-focused slides.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.3",
+        "reason": "Confirms the updated flavor features the Ben & Jerry's cow holding tails with Magnificent.",
+        "url": "https://www.prnewswire.com/news-releases/ben--jerrys-raises-the-dearly-de-pinted-from-the-flavor-graveyard-301504880.html",
+        "quote": "The updated flavor now features Ben & Jerry's well-known cow holding tails with a certain long-haired Scottish Highland named Magnificent, Wheyward Spirit's mascot."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.2",
+        "reason": "Confirms the original flavor was sent to the Flavor Graveyard in 2007.",
+        "url": "https://www.prnewswire.com/news-releases/ben--jerrys-raises-the-dearly-de-pinted-from-the-flavor-graveyard-301504880.html",
+        "quote": "Just as quickly (in 2007), it was sent to the Flavor Graveyard where fans have paid their respects ever since."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.0",
+        "reason": "Confirms Emily Darchuk is a food scientist.",
+        "url": "https://www.prnewswire.com/news-releases/ben--jerrys-raises-the-dearly-de-pinted-from-the-flavor-graveyard-301504880.html",
+        "quote": "Wheyward Spirit founder, owner and CEO Emily Darchuk is a food scientist."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.0",
+        "reason": "Confirms the spirit is made from whey, the liquid left from making cheese.",
+        "url": "https://www.prnewswire.com/news-releases/ben--jerrys-raises-the-dearly-de-pinted-from-the-flavor-graveyard-301504880.html",
+        "quote": "This time around, the flavor includes just a hint of a new, first of its kind, award-winning spirit made from whey, the nutrient-rich liquid left from making cheese."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.0.3",
+        "reason": "Confirms the two cows are holding tails on the pint.",
+        "url": "https://www.prnewswire.com/news-releases/ben--jerrys-raises-the-dearly-de-pinted-from-the-flavor-graveyard-301504880.html",
+        "quote": "The updated flavor now features Ben & Jerry's well-known cow holding tails with a certain long-haired Scottish Highland named Magnificent, Wheyward Spirit's mascot."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "page": "https://www.wheywardspirit.com/dublin-mudslide-collaboration",
+      "url": "https://cdn.prod.website-files.com/60d15695623a2c4cf869b418/6282d35563a8e33dbbdb4e88_DublinMudslide_BenJerrys_Pint%20(1).png",
+      "title": "The partners' 2022 pack shot shows the black-and-white cow and the long-haired brown cow on front.",
+      "photo_sha256": "e02df9566afc6b5275730ff75568f44adf98b1ce59152f1d32bfb0b496f36f52",
+      "id": "0-0"
+    },
+    {
+      "page": "https://www.prnewswire.com/news-releases/ben--jerrys-raises-the-dearly-de-pinted-from-the-flavor-graveyard-301504880.html",
+      "url": "https://www.multivu.com/players/English/9011857-ben-and-jerrys-flavor-graveyard-dublin-mudslide-with-new-spirit/image/DublinMudslide_1647384231912-HR.jpg",
+      "title": "Photograph of the real Dublin Mudslide headstone from the partners' release.",
+      "photo_sha256": "15fd9bad028c1879073e01664e97c5471c70e898e7d8dac2dd94f47417b9b829",
+      "id": "1-0"
+    },
+    {
+      "page": "https://www.prnewswire.com/news-releases/ben--jerrys-raises-the-dearly-de-pinted-from-the-flavor-graveyard-301504880.html",
+      "url": "https://www.multivu.com/players/English/9011857-ben-and-jerrys-flavor-graveyard-dublin-mudslide-with-new-spirit/image/EmilyDarchuk_1647384232076-HR.jpg",
+      "title": "The maker's original portrait of Wheyward Spirit founder and CEO Emily Darchuk.",
+      "photo_sha256": "194e5bdc3e1da3fb27ca8f2008ef37f49e18df8de7521fb00e6dfd51b990acb4",
+      "id": "2-0"
+    },
+    {
+      "page": "https://www.wheywardspirit.com/dublin-mudslide-collaboration",
+      "url": "https://cdn.prod.website-files.com/60d15695623a2c4cf869b418/611ad1907d221394e4eae877_bottle_website_rectangular_1130w_x_1500h_.png",
+      "title": "The distiller's bottle with its long-haired bovine mascot visible on the label.",
+      "photo_sha256": "b51d1259f682d9cd379bac6f72aebc2dd43525448894abcd6a4a259b6edc7eec",
+      "id": "3-0"
+    },
+    {
+      "page": "https://www.prnewswire.com/news-releases/ben--jerrys-raises-the-dearly-de-pinted-from-the-flavor-graveyard-301504880.html",
+      "url": "https://www.multivu.com/players/English/9011857-ben-and-jerrys-flavor-graveyard-dublin-mudslide-with-new-spirit/image/ScoopedSpoon_1647384232047-HR.jpg",
+      "title": "Original launch photo of a spoonful alongside the revived Dublin Mudslide pint and its two cow characters.",
+      "photo_sha256": "687ab08c5a403484cd49fba8e3b1fc5f87904ef85cd2f21850270ea11125d14d",
+      "id": "4-0"
+    }
+  ],
+  "text": [
+    "A pint returns from the graveyard with a new partner.",
+    "The original flavor was laid to rest in 2007.",
+    "Food scientist Emily Darchuk developed a spirit from upcycled whey.",
+    "The spirit features Magnificent, a Scottish Highland mascot.",
+    "Two cows hold tails on the revived pint."
+  ],
+  "caption": "A retired flavor returns to the freezer with a new spirit. Food scientist Emily Darchuk created the ingredient from upcycled whey. The pint now features the brand's cow holding tails with Magnificent, the mascot of Wheyward Spirit."
+}

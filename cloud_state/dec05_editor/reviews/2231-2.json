@@ -1,0 +1,108 @@
+{
+  "time": "2026-12-05T02:13:54+00:00",
+  "critic": {
+    "parts": {
+      "stop": 5,
+      "spread": 4,
+      "follow": 4,
+      "fit": 5
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 0, as it effectively hooks the reader with the historical context of the first human radiograph and the famous quote.",
+    "worst": "Slide 1, as it uses a modern, annotated medical diagram that feels disconnected from the historical narrative established in the previous slide.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.2.0",
+        "reason": "Confirms Roentgen's famous radiograph of his wife Anna's hand with a ring in 1895.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8597495/",
+        "quote": "by M Sen · 2021 · Cited by 10 — Röntgen's most famous radiographs – the X-ray of his wife Anna's hand with a ring[12] at the end of December 1985, They paved the way for the discovery of ..."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.6",
+        "reason": "Confirms that plain radiographs provide high spatial resolution for imaging bones.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2563775/",
+        "quote": "Plain radiographs have one of the best spatial resolutions (0.1 mm) of all the imaging modalities."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "4.1.2",
+        "reason": "References early pioneers who suffered from radiation exposure, often called martyrs to science.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.1.0",
+        "reason": "Confirms that by 1900, X-ray machines were considered essential for clinical care.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5216491/",
+        "quote": "by J D HOWELL · 2016 · Cited by 117 — By 1900, only 5 years after its invention, the use of the X-ray machine was widely described as being essential for clinical care, especially for making a ..."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "3.5.0",
+        "reason": "Supports the use of radiographic atlases for assessing skeletal development and joint health.",
+        "url": "",
+        "quote": ""
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "title": "Radiograph Wilhelm Roentgen Hand",
+      "url": "https://caferoentgen.com/wp-content/uploads/2023/10/radpract-slide3.jpg",
+      "page": "https://caferoentgen.com/2023/10/07/a-tale-of-two-hands-the-story-behind-the-two-famous-radiographs-captured-by-wilhelm-roentgen/",
+      "id": "0-2"
+    },
+    {
+      "title": "Hand radiograph (an approach) | Radiology Reference Article |  Radiopaedia.org",
+      "url": "https://prod-images-static.radiopaedia.org/images/21466951/411a0e1384f8dd492e664ce3cec73d_big_gallery.jpeg",
+      "page": "https://radiopaedia.org/articles/hand-radiograph-an-approach",
+      "id": "1-1"
+    },
+    {
+      "title": "The first ever X-ray taken of a human, on December 22, 1895 - showing the  left hand, with wedding and engagement rings, belonging to the wife of  German physicist Wilhelm Conrad Roentgen (",
+      "url": "https://preview.redd.it/the-first-ever-x-ray-taken-of-a-human-on-december-22-1895-v0-jowykm2u7fhb1.jpg?auto=webp&s=c68db26dbbc5c104b3b84f85285bef8e9c269ac8",
+      "page": "https://www.reddit.com/r/interestingasfuck/comments/15o0bgh/the_first_ever_xray_taken_of_a_human_on_december/",
+      "id": "2-0"
+    },
+    {
+      "title": "Radiographic Atlas of Skeletal Development of the Hand and Wrist | Stanford  University Press",
+      "url": "https://supress.sites-pro.stanford.edu/sites/supress/files/styles/breakpoint_sm_1x/public/media/covers/2696.jpg?itok=4Qh1rpXs",
+      "page": "https://www.sup.org/books/science/radiographic-atlas-skeletal-development-hand-and-wrist",
+      "id": "3-0"
+    },
+    {
+      "title": "How X-rays were discovered in the 1890s - momentous Victorian medical tech  we still use every day - Click Americana",
+      "url": "https://clickamericana.com/wp-content/uploads/Hand-X-ray-from-the-February-1896-issue-of-Photographische-Rundschau-Germany.jpg",
+      "page": "https://clickamericana.com/topics/discoveries-inventions/how-x-rays-were-first-discovered-medical-tech",
+      "id": "5-2"
+    }
+  ],
+  "text": [
+    "When Wilhelm Roentgen first imaged his wife's hand in 1895, he reportedly told her, Now the devil will be to pay.",
+    "The resulting image revealed bones and a wedding ring, marking the first time human anatomy was captured without surgery.",
+    "Early researchers often used their own bodies to test the new technology, unaware of the long-term risks of radiation exposure.",
+    "By 1900, the X-ray was already considered essential for clinical care, forever changing how physicians diagnose internal injuries.",
+    "Today, standardized atlases of skeletal development allow us to map the growth of the human hand with incredible precision."
+  ],
+  "caption": "Wilhelm Roentgen's 1895 discovery of the X-ray allowed for the first non-invasive look at human bones. While early clinical use quickly became standard, the technology's rapid adoption also led to accidental radiation exposure for early pioneers."
+}

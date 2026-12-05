@@ -1,0 +1,59 @@
+{
+  "time": "2026-12-05T02:11:28+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "3-0",
+      "4-0"
+    ],
+    "caption": "The documentation follows the chronological revival of Ben & Jerry's Dublin Mudslide flavor, featuring the manufacturer pack shot, the Flavor Graveyard marker from 2007, founder and CEO Emily Darchuk of Wheyward Spirit, the sustainable spirit bottle made from upcycled cheesemaking whey, and the final served pint showing Magnificent holding tails with the classic cow mascot."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "The partners' 2022 pack shot shows the black-and-white cow and the long-haired brown cow on front.",
+        "page": "https://www.wheywardspirit.com/dublin-mudslide-collaboration"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Photograph of the real Dublin Mudslide headstone from the partners' release.",
+        "page": "https://www.prnewswire.com/news-releases/ben--jerrys-raises-the-dearly-de-pinted-from-the-flavor-graveyard-301504880.html"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "The maker's original portrait of Wheyward Spirit founder and CEO Emily Darchuk.",
+        "page": "https://www.prnewswire.com/news-releases/ben--jerrys-raises-the-dearly-de-pinted-from-the-flavor-graveyard-301504880.html"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "The distiller's bottle with its long-haired bovine mascot visible on the label.",
+        "page": "https://www.wheywardspirit.com/dublin-mudslide-collaboration"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Original launch photo of a spoonful alongside the revived Dublin Mudslide pint and its two cow characters.",
+        "page": "https://www.prnewswire.com/news-releases/ben--jerrys-raises-the-dearly-de-pinted-from-the-flavor-graveyard-301504880.html"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "e02df9566afc6b5275730ff75568f44adf98b1ce59152f1d32bfb0b496f36f52",
+    "1-0": "15fd9bad028c1879073e01664e97c5471c70e898e7d8dac2dd94f47417b9b829",
+    "2-0": "194e5bdc3e1da3fb27ca8f2008ef37f49e18df8de7521fb00e6dfd51b990acb4",
+    "3-0": "b51d1259f682d9cd379bac6f72aebc2dd43525448894abcd6a4a259b6edc7eec",
+    "4-0": "687ab08c5a403484cd49fba8e3b1fc5f87904ef85cd2f21850270ea11125d14d"
+  },
+  "replayed_exact_photo_selection": null
+}
