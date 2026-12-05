@@ -128,5 +128,17 @@
     "cloud_version": "77a9188a1dff5969d0e881aba284e55f997d5b6b708432110b12a82141a573e4",
     "slot": "2026-12-05 04:39",
     "cloud_edit_at": null
+  },
+  "americanfootballfights__cloud-dec05-verified-7972": {
+    "by": "AKM Dec 5 editorial campaign (owner instruction in Codex)",
+    "at": "2026-12-05T04:47:12.222893+03:00",
+    "campaign": "feed-2026-12-05",
+    "campaign_run": "47463524389",
+    "admission_digest": "b7f174126371bc98b40ef6ace2c808c8f646bcf59f2d18cab38c5abf5c099cc0",
+    "decision": "approved",
+    "comment": "Owner authorized the Dec 5 campaign in Codex. Exact rendered version passed the independent editorial and fact checks, live history comparison and two-per-account limit.",
+    "cloud_version": "32db7a7b3968c8f7e6b02dbb987b31ba7f946fa09b5b815e2225abe4f9457658",
+    "slot": "2026-12-05 04:48",
+    "cloud_edit_at": null
   }
 }
