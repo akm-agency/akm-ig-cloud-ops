@@ -70,7 +70,7 @@ def attach(job,media):
     subject = job["topic"]
     query = subject[:96] + " archive photos (" + " OR ".join("site:"+d for d in domains[:3]) + ")"
     results = media.search(query,"search").get("organic",[])
-    photos, pages = {}, set()
+    photos, pages, gallery = {}, set(), {}
     for result in results[:6]:
         page = result.get("link","")
         if page in pages or not trusted(page,domains) or page.lower().endswith(".pdf"):
@@ -87,11 +87,15 @@ def attach(job,media):
             image=urljoin(page,src)
             if not image.startswith("https://") or SKIP.search(image):
                 continue
+            printed = bool(caption)
             caption = " ".join((caption or alt).split())[:460]
             if len(words(caption))<5 or len(caption)<36:
                 continue
             key=(urlsplit(image).hostname,urlsplit(image).path)
-            photos.setdefault(key,(image,page,alt[:220],caption,result.get("title","")[:170]))
+            title=result.get("title","")[:170]
+            photos.setdefault(key,(image,page,alt[:220],caption,title))
+            if photos[key][1]==page and printed and len(words(caption))>=9 and len(words(subject) & words(title))>=3:
+                gallery.setdefault(page,{})[caption.casefold()]=key
     selected=set()
     for row in job["rows"]:
         if row.get("photos"):
@@ -112,4 +116,15 @@ def attach(job,media):
         row["photos"]=[{"url":image,"page":page,"title":cap}]
         if len(cap)>=55:
             row.setdefault("sources",[]).append({"url":page,"title":title,"snippet":cap})
+    # A named institutional gallery can supply a better photographed detail than a speculative brief.
+    # Use only individually captioned figures from a single gallery with five distinct captions.
+    dense = sorted((keys for keys in gallery.values() if len(keys)>=5),key=len,reverse=True)
+    if dense:
+        available = [key for key in dense[0].values() if key not in selected]
+        empty = [row for row in job["rows"] if not row.get("photos")]
+        for row,key in zip(empty,available):
+            image,page,_,cap,title = photos[key]
+            row.update(query=cap[:175],photos=[{"url":image,"page":page,"title":cap}],
+                       sources=[{"url":page,"title":title,"snippet":cap}])
+            selected.add(key)
     return len(selected)
