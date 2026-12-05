@@ -1,0 +1,54 @@
+name: December 5 verified carousel production
+on:
+  workflow_dispatch:
+    inputs:
+      account:
+        type: string
+        default: all
+      limit:
+        type: number
+        default: 4
+  schedule:
+    - cron: '17,47 * 5 12 *'
+permissions:
+  contents: write
+concurrency:
+  group: dec05-private-editor
+  cancel-in-progress: false
+jobs:
+  edit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install established production dependencies
+        run: python -m pip install -q -r editor/requirements.txt
+      - name: Generate and independently check local and cloud photo assignments
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
+          ROUTERAI_API_KEY: ${{ secrets.ROUTERAI_API_KEY }}
+          DEC05_ACCOUNT: ${{ inputs.account || 'all' }}
+          DEC05_LIMIT: ${{ inputs.limit || '4' }}
+        run: |
+          if [ "$(date -u +%Y)" = 2026 ]; then python -u release_1205_producer/hosted.py; fi
+      - name: Checkpoint release records without modifying approvals
+        if: always()
+        run: |
+          git config user.name 'AKM hosted editor'
+          git config user.email 'akm-production@users.noreply.github.com'
+          if [ -d cloud_state/dec05_editor ]; then git add -- cloud_state/dec05_editor; fi
+          find cloud_state/posts -mindepth 2 -maxdepth 2 -type d -name 'dec05-verified-*' -exec git add -- {} + || true
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -qm 'Checkpoint December 5 source-checked carousel production'
+          for attempt in 1 2 3 4; do
+            git push -q origin HEAD:main && exit 0
+            git pull --rebase --no-stat origin main || exit 1
+          done
+          exit 1
