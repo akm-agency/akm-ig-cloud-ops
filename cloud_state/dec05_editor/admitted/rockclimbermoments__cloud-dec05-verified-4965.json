@@ -1,0 +1,31 @@
+{
+  "account": "rockclimbermoments",
+  "slug": "cloud-dec05-verified-4965",
+  "content_sha256": "7978419b70b4a4c364ed68212ae9ff846b7ce91de399728872c4c3c17990a545",
+  "caption_sha256": "d1140da844fefe7804d345b61b6367df63c4bc23c94fa8ff1277e7729b8738b1",
+  "slide_sha256": [
+    "92cb7750cf99ae3fc20dd695f9493ba4fa9696214ebfea9a373c94357769740a",
+    "445356ea6dc079c56f86ea606088e17f777ce5abdc68112555dfab10866132ac",
+    "7825b88d49a7862f4295d5dc71e8ac50b73ebe6def7ac7ed1a4d16f488e06e30",
+    "61db3f09dc26f88179b6e87bf3f8fe5d83f429d8535cada0f086d92986acdc2d",
+    "c73044468d7d00f37f786a4dfc94510519324df1feb9f626519c986b5be93fcc",
+    "e8437d74f425e26e2502d83d0551fd82c52730bc774a757cb97a69be27eee04a"
+  ],
+  "score": 7.4,
+  "parts": {
+    "stop": 8,
+    "spread": 7,
+    "follow": 7,
+    "fit": 8
+  },
+  "sources": [
+    "https://www.salto-ulbeek.com/prints-everest-1953"
+  ],
+  "critic_model": "gemini-3.1-flash-lite",
+  "fact_model": "gemini-3.1-flash-lite",
+  "fact_verified": true,
+  "qualified_at": "2026-12-05T01:00:21+00:00",
+  "edition": "2026-12-05",
+  "approval_status": "required",
+  "fact_check_path": "cloud_state/dec05_editor/fact_checks/4965-desk.json"
+}

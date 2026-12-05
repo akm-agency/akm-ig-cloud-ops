@@ -1,0 +1,31 @@
+{
+  "account": "rockclimbermoments",
+  "id": "cloud-dec05-verified-4965",
+  "title": "One climber is missing from this 1953 Everest summit photo. Edmund Hillary took it.",
+  "cover": "One climber is missing from this 1953 Everest summit photo. Edmund Hillary took it.",
+  "topic": "Who took the Everest summit photograph on May 29, 1953?",
+  "caption": "Edmund Hillary photographed Tenzing Norgay at the summit of Everest on May 29, 1953. Alfred Gregory photographed the pair on the South-East Ridge the day before and together after their return.",
+  "status": "ready",
+  "requires_approval": true,
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg"
+  ],
+  "slide_sha256": [
+    "92cb7750cf99ae3fc20dd695f9493ba4fa9696214ebfea9a373c94357769740a",
+    "445356ea6dc079c56f86ea606088e17f777ce5abdc68112555dfab10866132ac",
+    "7825b88d49a7862f4295d5dc71e8ac50b73ebe6def7ac7ed1a4d16f488e06e30",
+    "61db3f09dc26f88179b6e87bf3f8fe5d83f429d8535cada0f086d92986acdc2d",
+    "c73044468d7d00f37f786a4dfc94510519324df1feb9f626519c986b5be93fcc",
+    "e8437d74f425e26e2502d83d0551fd82c52730bc774a757cb97a69be27eee04a"
+  ],
+  "score": 7.4,
+  "sources": [
+    "https://www.salto-ulbeek.com/prints-everest-1953"
+  ],
+  "created_at": "2026-12-05T00:59:38.769508+00:00"
+}
