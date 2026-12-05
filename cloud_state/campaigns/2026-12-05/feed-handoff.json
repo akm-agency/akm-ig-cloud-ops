@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05T01:46:01.328951+00:00",
+  "as_of": "2026-12-05T01:52:26.041929+00:00",
   "operator": "Codex, current Dec 5 workspace",
   "scope": "Two strong editorial feed carousels per account on December 5. The eight advertising Reels are a separate campaign.",
   "accounts": [
@@ -211,6 +211,57 @@
         "media_id": "18474014056140457",
         "permalink": "https://www.instagram.com/p/DgjHw_IGgfa/",
         "timestamp": "2026-12-05T01:40:49+0000",
+        "slides": 6
+      }
+    },
+    "americanfootballfights__cloud-dec05-verified-7972": {
+      "slot": "2026-12-05 04:48",
+      "cloud_version": "32db7a7b3968c8f7e6b02dbb987b31ba7f946fa09b5b815e2225abe4f9457658",
+      "delivery": {
+        "status": "published",
+        "media_id": "18199461175392479",
+        "permalink": "https://www.instagram.com/p/DgjIx4-jM2H/",
+        "published_at": "2026-12-05T01:49:32+0000"
+      },
+      "folder": "cloud_state/posts/americanfootballfights/cloud-dec05-verified-7972",
+      "graph_receipt": {
+        "media_id": "18199461175392479",
+        "permalink": "https://www.instagram.com/p/DgjIx4-jM2H/",
+        "timestamp": "2026-12-05T01:49:32+0000",
+        "slides": 7
+      }
+    },
+    "foodservicecrash__cloud-dec05-verified-4964": {
+      "slot": "2026-12-05 04:48",
+      "cloud_version": "85aedeb9c49f9f33fd697d90c2d428cb3557cfa9af1df151c6e0a668ca209970",
+      "delivery": {
+        "status": "published",
+        "media_id": "18445243753195288",
+        "permalink": "https://www.instagram.com/p/DgjI8sMDPNm/",
+        "published_at": "2026-12-05T01:51:01+0000"
+      },
+      "folder": "cloud_state/posts/foodservicecrash/cloud-dec05-verified-4964",
+      "graph_receipt": {
+        "media_id": "18445243753195288",
+        "permalink": "https://www.instagram.com/p/DgjI8sMDPNm/",
+        "timestamp": "2026-12-05T01:51:01+0000",
+        "slides": 6
+      }
+    },
+    "anesthesiareactiontopeople__cloud-dec05-verified-5409": {
+      "slot": "2026-12-05 04:48",
+      "cloud_version": "8289a339b3ad48108091790200113aeba8c26b3ef9696ffeac3fe669f4bf8cc7",
+      "delivery": {
+        "status": "published",
+        "media_id": "18398061346229128",
+        "permalink": "https://www.instagram.com/p/DgjI3EoFVie/",
+        "published_at": "2026-12-05T01:50:15+0000"
+      },
+      "folder": "cloud_state/posts/anesthesiareactiontopeople/cloud-dec05-verified-5409",
+      "graph_receipt": {
+        "media_id": "18398061346229128",
+        "permalink": "https://www.instagram.com/p/DgjI3EoFVie/",
+        "timestamp": "2026-12-05T01:50:15+0000",
         "slides": 6
       }
     }
