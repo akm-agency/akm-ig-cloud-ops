@@ -809,5 +809,27 @@
         }
       ]
     }
+  ],
+  "4972": [
+    {
+      "time": "2026-12-05T01:11:41+00:00",
+      "account": "cookskillchief",
+      "state": "declined",
+      "reason": "Visual QA declined: score 6.60, spread 6, follow 6; Slide 1: While necessary for context, the setup text is less engaging than the experimental results.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3-flash-preview"
+        }
+      ]
+    }
   ]
 }
