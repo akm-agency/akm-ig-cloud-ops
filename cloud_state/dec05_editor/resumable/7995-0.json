@@ -1,0 +1,116 @@
+{
+  "26beeff030d0f67873eed6d9152f6074dfd88f15fa62e103cd28f4690763aec9": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "1-0",
+        "2-0",
+        "3-0",
+        "4-0",
+        "0-0",
+        "5-0"
+      ],
+      "caption": "The 1999 Cape Hatteras relocation preserved a historic landmark from encroaching tides. We begin with the tower's precarious position in January, examine the original builders' marks revealed in March, and follow the June move where traffic cones tracked the first 10½ feet of progress on steel mats. A park-made sign marked the route, and a 2015 aerial view confirms the successful inland preservation."
+    }
+  },
+  "7787bdf9cb3869c55e1831220c56c1a14aec59bf0bc0c1e0a138c1f4753ec13f": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "the ocean was reclaiming the cape hatteras lighthouse, forcing a massive 2,900-foot retreat inland to save the structure.",
+        "builders left mysterious markings on foundation stones in 1869 or 1870, rediscovered when the base was dismantled in march.",
+        "workers used simple traffic cones as stationary references to track the tower's first 10½-foot movement on june 17.",
+        "the lighthouse traveled upright on steel mats, a slow, calculated journey across the beach to its new, safer foundation.",
+        "park employees installed a custom yellow l/h crossing sign to mark the tower's path during the 1999 relocation.",
+        "the light station resumed its duties in november, with all original buildings preserved in their relative positions."
+      ],
+      "caption": "The Cape Hatteras lighthouse was moved 2,900 feet inland in 1999 to escape coastal erosion. Workers used traffic cones to track the tower's progress as it moved on steel mats. The light station resumed operations in November."
+    }
+  },
+  "9171fca330f2443024ce990c7715f358158b820e4e69328431c11495335cc00c": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "The ocean was reclaiming the Cape Hatteras lighthouse, forcing a massive 2,900-foot retreat inland to save the structure.",
+        "Builders left mysterious markings on foundation stones in 1869 or 1870, rediscovered when the base was dismantled in March.",
+        "Workers used simple traffic cones as stationary references to track the tower's first 10½-foot movement on June 17.",
+        "The lighthouse traveled upright on steel mats, a slow, calculated journey across the beach to its new, safer foundation.",
+        "Park employees installed a custom yellow L/H crossing sign to mark the tower's path during the 1999 relocation.",
+        "The light station resumed its duties in November, with all original buildings preserved in their relative positions."
+      ],
+      "caption": "The Cape Hatteras lighthouse was moved 2,900 feet inland in 1999 to escape coastal erosion. Workers used traffic cones to track the tower's progress as it moved on steel mats. The light station resumed operations in November."
+    }
+  },
+  "028e054d2fbffd9096db61a36f52548ee621158d265275820dc2c0c353423226": {
+    "provider": {
+      "stage": "critic",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "parts": {
+        "stop": 8,
+        "spread": 9,
+        "follow": 8,
+        "fit": 9
+      },
+      "checks": {
+        "factual": true,
+        "readable": true,
+        "images_match": true,
+        "story": true,
+        "niche_fit": true,
+        "safe": true
+      },
+      "blocking": [],
+      "best": "Slide 2, as it provides a clear, relatable visual of the traffic cone reference used to track the lighthouse movement, perfectly matching the niche's interest in construction site realities.",
+      "worst": "Slide 5, as the aerial view is less visually striking and lacks the immediate 'wild edge' impact of the earlier construction-focused slides.",
+      "proofs": [
+        {
+          "slide": 0,
+          "status": "supported",
+          "evidence_id": "0.0.0",
+          "reason": "The NPS source confirms the 1999 move and the encroachment of the Atlantic Ocean."
+        },
+        {
+          "slide": 1,
+          "status": "supported",
+          "evidence_id": "1.0.0",
+          "reason": "The NPS asset confirms the discovery of builder markings on March 17, 1999."
+        },
+        {
+          "slide": 2,
+          "status": "supported",
+          "evidence_id": "2.0.0",
+          "reason": "The NPS asset confirms traffic cones were used as references and the 10.5-foot movement on the first day."
+        },
+        {
+          "slide": 3,
+          "status": "supported",
+          "evidence_id": "3.3.0",
+          "reason": "The NPS article confirms the June 24, 1999 date for the lighthouse being driven along the beach."
+        },
+        {
+          "slide": 4,
+          "status": "supported",
+          "evidence_id": "4.0.0",
+          "reason": "The NPS asset confirms the sign was made by park employees and placed on June 25, 1999."
+        },
+        {
+          "slide": 5,
+          "status": "supported",
+          "evidence_id": "5.1.0",
+          "reason": "The NPS source confirms the light station resumed duties on November 13, 1999."
+        }
+      ]
+    }
+  }
+}

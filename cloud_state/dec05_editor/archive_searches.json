@@ -89,5 +89,10 @@
         "model": "gemini-3.1-flash-lite"
       }
     ]
+  },
+  "rockclimbermoments|Grand Teton 1931 Petzoldt climbing photographs Owen Spalding expedition": {
+    "time": "2026-12-05T02:46:12+00:00",
+    "id": null,
+    "model": []
   }
 }
