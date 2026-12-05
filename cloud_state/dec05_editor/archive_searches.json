@@ -173,5 +173,15 @@
         "model": "gemini-3.1-flash-lite"
       }
     ]
+  },
+  "monstrousmovies|Ray Harryhausen skeletons Jason Argonauts models photographs": {
+    "time": "2026-12-05T06:21:30+00:00",
+    "id": null,
+    "model": [
+      {
+        "stage": "copy_editor",
+        "model": "gemini-3.1-flash-lite"
+      }
+    ]
   }
 }

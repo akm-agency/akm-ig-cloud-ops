@@ -3114,6 +3114,20 @@
         }
       ],
       "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T06:21:31+00:00",
+      "account": "womandrivings",
+      "state": "provider_unavailable",
+      "reason": "Gemini unavailable, reserve gate closed: gemini-3.6-flash HTTP 429, gemini-3.5-flash HTTP 429, gemini-3.5-flash-lite HTTP 429, gemini-3-flash-preview HTTP 429, gemini-3.1-flash-lite HTTP 429",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite",
+          "replayed_exact_input": "c9b4221aae258fa399d7ed4d60c918c9ccc8e6edc550a0bf7b7f230d3710f3d5"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "5420": [
