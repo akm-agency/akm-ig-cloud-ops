@@ -3158,6 +3158,41 @@
         }
       ],
       "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T05:19:38+00:00",
+      "account": "wrestlingmomentsus",
+      "state": "declined",
+      "reason": "Independent post-critic fact check declined: At WWE Vengeance 2011, the World Heavyweight Championship match between Mark Henry and Big Show ended in a no contest due to a ring collapse, with Henry retaining. The subsequent WWE Championship Last Man Standing match between Alberto Del Rio and John Cena proceeded in the damag",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite",
+          "replayed_exact_input": "212bff9c5293ef02698024e5598b867f3d343769ec0cdc025363287174222168"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite",
+          "replayed_exact_input": "59890f2d9c3be938898413b0cd5c3d255a330318b98159bcf945c8ff45144eb4"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "7993": [
@@ -3167,6 +3202,25 @@
       "state": "provider_unavailable",
       "reason": "Gemini unavailable, reserve gate closed: gemini-3.6-flash HTTP 429, gemini-3.5-flash HTTP 429, gemini-3.5-flash-lite HTTP 429, gemini-3-flash-preview HTTP 429, gemini-3.1-flash-lite HTTP 429",
       "models": [],
+      "picture_selection": "by_image_id"
+    }
+  ],
+  "9990": [
+    {
+      "time": "2026-12-05T05:19:47+00:00",
+      "account": "privatehoroscope",
+      "state": "provider_unavailable",
+      "reason": "Gemini unavailable, reserve gate closed: gemini-3.5-flash-lite HTTP 429, gemini-3.6-flash HTTP 429, gemini-3.5-flash HTTP 429, gemini-3-flash-preview HTTP 429, gemini-3.1-flash-lite HTTP 429",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ],
       "picture_selection": "by_image_id"
     }
   ]

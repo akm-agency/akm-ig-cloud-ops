@@ -1,0 +1,59 @@
+{
+  "time": "2026-12-05T05:19:42+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "3-0",
+      "4-0"
+    ],
+    "caption": "This sequence documents the 1824 Urania's Mirror set from the University of Oklahoma, moving from the illustrated constellation cards (Sagittarius, Capricorn, Orion) to the original storage box and the accompanying instructional book. No items were omitted as all five provided rows contained distinct, high-quality scans of the primary source material."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "The Sagittarius and Corona Australis engraving from the university: the set used illustrated figures to teach the positions of constellations.",
+        "page": "https://galileo.ou.edu/exhibits/uranias-mirror-familiar-treatise-astronomy.html"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "The university’s Capricorn engraving. In the catalogued second edition, the sizes of the holes represented relative stellar magnitude. Do not assert which edition OU holds.",
+        "page": "https://galileo.ou.edu/exhibits/uranias-mirror-familiar-treatise-astronomy.html"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "The Orion card from the university. The star positions in the deck were actually pinpricked into the cards.",
+        "page": "https://galileo.ou.edu/exhibits/uranias-mirror-familiar-treatise-astronomy.html"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "The original Urania’s Mirror box from the University of Oklahoma, with its period lettering and illustrated allegory.",
+        "page": "https://galileo.ou.edu/exhibits/uranias-mirror-familiar-treatise-astronomy.html"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "The companion book reproduced by the university. Its author Jehoshaphat Aspin and the Reverend named for the card design were different people. The Royal Astronomical Society says its librarian identified Richard Rouse Bloxam in 1994.",
+        "page": "https://galileo.ou.edu/exhibits/uranias-mirror-familiar-treatise-astronomy.html"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "5dc57526aae34cd67bd4e8946a92bd411c313b76abf6a819bd878f4d98394100",
+    "1-0": "b5fffa58bc453be118d85c91c25b1f15806846f3c7513b092f90ed88a4616877",
+    "2-0": "d9311b15f7e55e1c8a9dee3eac54d503788c84a53116a561a391bd7fc1206401",
+    "3-0": "22faffcce88143114914d64fc330b9d5f471a00063f05a5392c83ec749d94596",
+    "4-0": "d1604be9f1f8127060007725acb0483f6d0b6ca24e93a1b68285adc519d10a7e"
+  },
+  "replayed_exact_photo_selection": null
+}

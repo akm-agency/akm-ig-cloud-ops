@@ -30,5 +30,111 @@
       ],
       "caption": "A ring collapse forced a no contest in the World Heavyweight Championship match, allowing Mark Henry to retain. The subsequent WWE Championship match between John Cena and Alberto Del Rio proceeded in the same damaged ring, ending in a title retention."
     }
+  },
+  "2ec08f384112597dcb803dfc56abc1fc378602108720ecbf075d2f9c58534998": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "The ring collapsed during the World Heavyweight Championship match.",
+        "Mark Henry retained his title after a no contest ruling.",
+        "The next match continued in the same damaged ring.",
+        "Alberto Del Rio defended the WWE Championship against John Cena.",
+        "Outside interference helped Del Rio retain his title."
+      ],
+      "caption": "A ring collapse forced a no contest in the World Heavyweight Championship match, allowing Mark Henry to retain. The subsequent WWE Championship match between John Cena and Alberto Del Rio proceeded in the same damaged ring, ending in a title retention."
+    }
+  },
+  "5a43a9b8892e84fe8cf10b661a28101259e5586844d52095281a7a4724eb8b22": {
+    "provider": {
+      "stage": "critic",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "parts": {
+        "stop": 8,
+        "spread": 7,
+        "follow": 7,
+        "fit": 9
+      },
+      "checks": {
+        "factual": true,
+        "readable": true,
+        "images_match": true,
+        "story": true,
+        "niche_fit": true,
+        "safe": true
+      },
+      "blocking": [],
+      "best": "Slide 2, as it provides a clear, visually supported narrative bridge between the two distinct championship matches occurring in the same damaged ring.",
+      "worst": "Slide 0, as it is a generic cover photo that does not immediately convey the specific 'ring collapse' event as effectively as the later action shots.",
+      "proofs": [
+        {
+          "slide": 0,
+          "status": "supported",
+          "evidence_id": "0.0.1",
+          "reason": "Confirms the World Heavyweight Championship match ended in a no contest due to the ring collapse.",
+          "url": "https://www.wwe.com/shows/vengeance/2011/henry-show",
+          "quote": "1 contender Big Show ended in a shocking no contest, when the ring collapsed in the climatic conclusion of their mammoth clash of the titans. ( PHOTOS | WATCH | EXCLUSIVE POST-MATCH REFEREE INTERVIEW )"
+        },
+        {
+          "slide": 1,
+          "status": "supported",
+          "evidence_id": "1.1.0",
+          "reason": "Confirms Mark Henry retained the title following the destruction.",
+          "url": "https://www.wwe.com/shows/vengeance/2011/henry-show",
+          "quote": "In the wake of the unspeakable destruction, the stunning conclusion kept the World Heavyweight Title firmly in the grasp of Mark Henry."
+        },
+        {
+          "slide": 2,
+          "status": "supported",
+          "evidence_id": "2.0.1",
+          "reason": "Confirms the subsequent match between Cena and Del Rio took place in the same dilapidated ring.",
+          "url": "https://www.wwe.com/shows/vengeance/john-cena-vs-alberto-del-rio",
+          "quote": "Forced to rumble in a dilapidated ring that World Heavyweight Champion Mark Henry and Big Show destroyed in the prior contest, ( PHOTOS ) Cena and Del Rio didn’t waste any time trading chinlocks and armdrags in the squared circle."
+        },
+        {
+          "slide": 3,
+          "status": "supported",
+          "evidence_id": "3.1.1",
+          "reason": "Confirms Alberto Del Rio defended the WWE Championship against John Cena.",
+          "url": "https://www.wwe.com/shows/vengeance/john-cena-vs-alberto-del-rio",
+          "quote": "Brutally assaulted by The Miz and R-Truth during his vicious Last Man Standing Match with WWE Champion Alberto Del Rio, the Superstar had his potential 11th World Championship reign stolen from him by the devious duo as they smashed the Cenation leader, allowing The Mexican Aristocrat to take advantage of his wounded challenger and retain his title. ( PHOTOS )"
+        },
+        {
+          "slide": 4,
+          "status": "supported",
+          "evidence_id": "4.1.1",
+          "reason": "Confirms outside interference from The Miz and R-Truth allowed Del Rio to retain his title.",
+          "url": "https://www.wwe.com/shows/vengeance/john-cena-vs-alberto-del-rio",
+          "quote": "Brutally assaulted by The Miz and R-Truth during his vicious Last Man Standing Match with WWE Champion Alberto Del Rio, the Superstar had his potential 11th World Championship reign stolen from him by the devious duo as they smashed the Cenation leader, allowing The Mexican Aristocrat to take advantage of his wounded challenger and retain his title. ( PHOTOS )"
+        }
+      ]
+    }
+  },
+  "40eedf29341de8a00559b36513320550f67e1fe899a31c32fa84a928e9786e2e": {
+    "provider": {
+      "stage": "probe",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "ok": false
+    }
+  },
+  "ecc26b26891dd528781601b3aebfc1d8adea48504216c6fcd7f6dd86655dd082": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "The claim that Mark Henry retained his title against John Cena is false; the World Heavyweight Championship match was against Big Show.",
+        "The claim that outside interference helped Alberto Del Rio retain his title is supported, but the caption fails to mention the specific interference by The Miz and R-Truth.",
+        "The claim that the WWE Championship match ended in a title retention is accurate, but the caption omits the specific context of the Last Man Standing match rules."
+      ],
+      "caption": "At WWE Vengeance 2011, the World Heavyweight Championship match between Mark Henry and Big Show ended in a no contest due to a ring collapse, with Henry retaining. The subsequent WWE Championship Last Man Standing match between Alberto Del Rio and John Cena proceeded in the damaged ring, where Del Rio retained his title following interference from The Miz and R-Truth."
+    }
   }
 }

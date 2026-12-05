@@ -1,0 +1,15 @@
+{
+  "time": "2026-12-05T05:19:38+00:00",
+  "decision": {
+    "ok": false
+  },
+  "findings": {
+    "cards": [
+      "The claim that Mark Henry retained his title against John Cena is false; the World Heavyweight Championship match was against Big Show.",
+      "The claim that outside interference helped Alberto Del Rio retain his title is supported, but the caption fails to mention the specific interference by The Miz and R-Truth.",
+      "The claim that the WWE Championship match ended in a title retention is accurate, but the caption omits the specific context of the Last Man Standing match rules."
+    ],
+    "caption": "At WWE Vengeance 2011, the World Heavyweight Championship match between Mark Henry and Big Show ended in a no contest due to a ring collapse, with Henry retaining. The subsequent WWE Championship Last Man Standing match between Alberto Del Rio and John Cena proceeded in the damaged ring, where Del Rio retained his title following interference from The Miz and R-Truth."
+  },
+  "model": "gemini-3.1-flash-lite"
+}

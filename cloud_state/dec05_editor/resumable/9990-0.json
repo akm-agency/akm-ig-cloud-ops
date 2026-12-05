@@ -1,0 +1,34 @@
+{
+  "d9e9f53816e9dc386454bf1dccab12e41da9aef062077fa881adfe9930dd518b": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "0-0",
+        "1-0",
+        "2-0",
+        "3-0",
+        "4-0"
+      ],
+      "caption": "This sequence documents the 1824 Urania's Mirror set from the University of Oklahoma, moving from the illustrated constellation cards (Sagittarius, Capricorn, Orion) to the original storage box and the accompanying instructional book. No items were omitted as all five provided rows contained distinct, high-quality scans of the primary source material."
+    }
+  },
+  "9f817205b7a3af6e7cefc1314e118f7d9814684505701c8eb50a8be1df00790e": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "hold this archer card to the light and actual pinholes match the stars of the sky",
+        "spot the goat beard and fish scales while matching the orion hunter constellation",
+        "the original boxed set held thirty two cards with illustrated figures",
+        "an early advertisement credited the design to a young lady while aspin wrote the book",
+        "in nineteen ninety four a royal astronomical society librarian attributed the card design to reverend richard rouse bloxam"
+      ],
+      "caption": "Thirty-two cards were published to teach the night sky using pinpricked holes. An early advertisement suggested the design belonged to a young lady. In 1994, a Royal Astronomical Society librarian identified the author as Reverend Richard Rouse Bloxam."
+    }
+  }
+}
