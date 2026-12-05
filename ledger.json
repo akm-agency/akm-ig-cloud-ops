@@ -667,7 +667,7 @@
       "verified_cairo": "2026-12-05T02:20:33+02:00"
     },
     "rockclimbermoments/590740": {
-      "status": "publishing",
+      "status": "confirmed",
       "account": "rockclimbermoments",
       "message": 590740,
       "quota": 1,
@@ -675,7 +675,11 @@
       "created_cairo": "2026-12-05T02:45:54+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-05T02:48:27+02:00"
+      "intent_cairo": "2026-12-05T02:48:27+02:00",
+      "media_id": "17923906818532501",
+      "permalink": "https://www.instagram.com/reel/DgjBlWqg0y1/",
+      "published_at": "2026-12-05T00:48:31+0000",
+      "verified_cairo": "2026-12-05T02:48:36+02:00"
     },
     "rockclimbermoments/590741": {
       "status": "pending",
@@ -900,7 +904,7 @@
       "message": 590758
     }
   },
-  "updated_cairo": "2026-12-05T02:48:27+02:00",
+  "updated_cairo": "2026-12-05T02:48:36+02:00",
   "identities": {
     "monstrousmovies": {
       "at": "2026-12-05T02:22:02+02:00",
