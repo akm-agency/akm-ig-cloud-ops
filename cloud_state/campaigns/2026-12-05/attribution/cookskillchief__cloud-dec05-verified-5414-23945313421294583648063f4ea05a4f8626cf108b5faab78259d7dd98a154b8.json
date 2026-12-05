@@ -1,0 +1,95 @@
+{
+  "account": "cookskillchief",
+  "slug": "cloud-dec05-verified-5414",
+  "version": "23945313421294583648063f4ea05a4f8626cf108b5faab78259d7dd98a154b8",
+  "checked_at": "2026-12-05T04:13:40.118609+00:00",
+  "audit": {
+    "ok": true,
+    "segments": [
+      {
+        "index": 0,
+        "ok": true,
+        "claims": [
+          {
+            "claim": "Noodles appear to be held by invisible chopsticks in food replicas.",
+            "url": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+            "quote": "Bowls of noodles with unsupported chopstics appearing to lift noodles from the bowl",
+            "ok": true
+          }
+        ],
+        "numbers": []
+      },
+      {
+        "index": 1,
+        "ok": true,
+        "claims": [
+          {
+            "claim": "Restaurants can provide real food to create molds for replicas.",
+            "url": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+            "quote": "real examples of components of the dish to be reproduced, often supplied direct by the client food seller",
+            "ok": true
+          },
+          {
+            "claim": "Liquid resin is used in the casting process.",
+            "url": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+            "quote": "Coloured liquid vinyl resin (PVC) is then poured into the moulds",
+            "ok": true
+          }
+        ],
+        "numbers": []
+      },
+      {
+        "index": 2,
+        "ok": true,
+        "claims": [
+          {
+            "claim": "Excess resin is trimmed off after casting.",
+            "url": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+            "quote": "Excess resin is removed from a replica 'monaka' sweet wafer",
+            "ok": true
+          }
+        ],
+        "numbers": []
+      },
+      {
+        "index": 3,
+        "ok": true,
+        "claims": [
+          {
+            "claim": "Airbrushes are used to paint the surface of replicas.",
+            "url": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+            "quote": "Colour is added to a replica 'monaka' wafer sweet using an airbrush.",
+            "ok": true
+          }
+        ],
+        "numbers": []
+      },
+      {
+        "index": 4,
+        "ok": true,
+        "claims": [
+          {
+            "claim": "Iwasaki reproduced an omelette his wife cooked as a prototype.",
+            "url": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+            "quote": "He even succeeded in replicating the wrinkled texture on the surface of an omelette his wife had just made in the kitchen.",
+            "ok": true
+          }
+        ],
+        "numbers": []
+      },
+      {
+        "index": 5,
+        "ok": true,
+        "claims": [
+          {
+            "claim": "Food replicas are made to order to represent specific restaurant dishes.",
+            "url": "https://www.japanhouselondon.uk/read-and-watch/the-hyper-real-artistry-of-japans-food-replicas/",
+            "quote": "Food replicas are made to order at small factories around Japan, rather than being manufactured in bulk, ensuring they reflect as faithfully as possible the dish as it is made and served at the client restaurant.",
+            "ok": true
+          }
+        ],
+        "numbers": []
+      }
+    ]
+  }
+}
