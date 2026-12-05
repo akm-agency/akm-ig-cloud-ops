@@ -1,0 +1,31 @@
+{
+  "id": "cloud-stock-d70b5e76b6b624872fe6",
+  "account": "dangerconstruction",
+  "status": "ready",
+  "requires_approval": true,
+  "title": "6 DEADLY TUNNEL DISASTERS OSHA WOULD BAN TODAY",
+  "caption": "Underground construction used to be a graveyard shift where safety protocols were completely ignored.\n\nFrom compressed air blowouts to fatal cave-ins, early civil engineers treated human labor as endlessly replaceable disposable parts.\n\nWould you step foot inside a shift knowing the shoring was never inspected?\n\nFollow → @dangerconstruction",
+  "score": 8.4,
+  "created_at": "2026-12-05T00:17:44",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg",
+    "slides/08.jpg"
+  ],
+  "slide_sha256": [
+    "f5e432c91d307c6d2f35f6d8c8acfad0aee6fc3584dc972cfbc0ee1e8c3af074",
+    "b19b9dd5dffd1c82e0a299bb3d280dd556d60ef0dcaa6f9ef9112898ab30fe3f",
+    "3b3c2205fde20a8bfaf8178cab3e88794204a590c3f42bef3a076cfbc7fb7c6f",
+    "21b4a18229d16e205674342a771a906919d7a2777d62abe3904aed126b64b40a",
+    "bf962b68ee7b4a695ebc81d8cf63fe9bb9dca14c36cc6898379f2defdf6d3515",
+    "07a2b6d8115b2a5688010e24fddb7f201123552de663ec21a9c25d160123015b",
+    "cfd6b99a8620e3e5c5760c03cdde3b4e2dcefdaa31244ecf7bbc00a032ada57f",
+    "c14318be9379eaf15e94baabb182da42b7731c0605a74786f9b480e0bd7d1181"
+  ],
+  "origin_digest": "d70b5e76b6b624872fe680e605441c93c6f0cc4373f4599ece73d4131c4da730"
+}

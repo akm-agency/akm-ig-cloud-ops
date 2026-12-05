@@ -1,0 +1,31 @@
+{
+  "id": "cloud-stock-1d1d1a97544132cbdb7f",
+  "account": "chiefchefskills",
+  "status": "ready",
+  "requires_approval": true,
+  "title": "6 DIET SODAS PULLED FOR SECRET REASONS",
+  "caption": "Ever wonder why certain iconic diet drinks completely disappeared from grocery store aisles overnight?\n\nBehind every discontinued can lies a strict regulatory crackdown, a failed safety study, or an overwhelming public health warning that forced manufacturers to pull the plug.\n\nWhich of these vanished drinks do you actually remember tasting?\n\nFollow → @chiefchefskills",
+  "score": 7.4,
+  "created_at": "2026-12-05T15:50:35",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg",
+    "slides/08.jpg"
+  ],
+  "slide_sha256": [
+    "2190603867366c21b33434cfa09c37059095d7182da1c2ff3b89399760ac535e",
+    "ad561ca657b061a2fe684718fed167a95ddeaa52b392278587c3d8234b0dba14",
+    "96bd76b2716155f8ec89bace459fcc67ac5bfa2745a000d7473e5f280834d2bb",
+    "118941fdb68bb8c0c0a3b46ac86baadd86b0975c2de33b7e3adee17227ac29e0",
+    "d65e47207caa78a05ac853c4da3cc9357c280aad037bdd7f664e35c4f864f72e",
+    "dcca1b296fee9906ff4dc9a1c4d1de79e10e0e4aa5bf49d121420771bb86879e",
+    "cce5f8a8ceede6b6842a25af7c439358c379c0b78004ea08ca879419d9af6b5b",
+    "c3b666863f18963b9c3621e684fabeccc77625b139272423cccf8a6189f3666e"
+  ],
+  "origin_digest": "1d1d1a97544132cbdb7f18bb326ff10ddb18afbfa0bffabb79ef3c8ed6f29aa5"
+}

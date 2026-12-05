@@ -1,0 +1,31 @@
+{
+  "id": "cloud-stock-1bf6d41be827f1b41ad1",
+  "account": "insectpanic",
+  "status": "ready",
+  "requires_approval": true,
+  "title": "6 HIDDEN BEDROOM PESTS FOUND IN OLD MATTRESSES",
+  "caption": "Your bed is not as empty as you think at night.\n\nFrom resilient bloodsuckers surviving in historic archives to microscopic arachnids feeding on skin flakes, our sleeping quarters host an entire hidden ecosystem.\n\nWhich of these uninvited guests worries you the most?\n\nFollow → @insectpanic",
+  "score": 9.1,
+  "created_at": "2026-12-05T16:15:05",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg",
+    "slides/08.jpg"
+  ],
+  "slide_sha256": [
+    "8f166c220aed017c2d64cf0d424e4ef554614795e0282405041dad6b905ec073",
+    "91ef96183a889650c1fdc661f333171e2846e830af55e2946cfdd3320c43edd7",
+    "2f8240fdc9e5c3a34443ae1f7ca01711bc336c1263e095df52beb751aa9a0e4e",
+    "29ebbe198187fe69cec960dd1cfa82df56ddf5a94513274118e9723c27936c48",
+    "b6a55479365230a1eaf7e25998cd31c5c70847f7a26faa88954ef4da83a1d6ea",
+    "c7f1eb2b4bb7fcd417cd809dae6c626f415034a983770dc19cecbf39a2f59ba4",
+    "160a3f37a210e3e71a83bd724a4d3686958fc3dbcdddea56d1be627b4f4dae52",
+    "839829fc00a7ac9064b9d444f35a3b4ae4c6f62a7f0108fd9c7652638791100a"
+  ],
+  "origin_digest": "1bf6d41be827f1b41ad1de68826c34d1ef6748364ca4bad8f503833fb870424f"
+}

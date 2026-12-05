@@ -1,0 +1,23 @@
+{
+  "score": 8.4,
+  "parts": {
+    "stop": 9,
+    "spread": 8,
+    "follow": 8,
+    "fit": 9
+  },
+  "best": "Отличная подборка шокирующих архивных катастроф подземного строительства с сильными историческими фактами.",
+  "worst": "Слайд 3 использует изображение аварии в другом тоннеле, хотя факт подтвержден источниками.",
+  "fixes": [],
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true
+  },
+  "verdict": "ready",
+  "by": "gemini-api",
+  "review_stage": "finished_carousel",
+  "review_digest": "d70b5e76b6b624872fe680e605441c93c6f0cc4373f4599ece73d4131c4da730"
+}

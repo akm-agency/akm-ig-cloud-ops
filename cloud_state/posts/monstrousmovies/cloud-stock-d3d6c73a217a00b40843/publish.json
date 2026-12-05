@@ -1,0 +1,31 @@
+{
+  "id": "cloud-stock-d3d6c73a217a00b40843",
+  "account": "monstrousmovies",
+  "status": "ready",
+  "requires_approval": true,
+  "title": "6 MOVIE STUNTS THAT WOULD NEVER FLY TODAY",
+  "caption": "Hollywood history is built on invisible hazards that modern union rules and strict safety protocols would instantly shut down today.\n\nFrom unannounced live ammunition to filming directly downwind of atomic test fallout, classic sets operated with absolute disregard for human safety.\n\nWhich of these historical movie set disasters shocks you the most?\n\nFollow → @monstrousmovies",
+  "score": 8.0,
+  "created_at": "2026-12-05T16:47:00",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg",
+    "slides/08.jpg"
+  ],
+  "slide_sha256": [
+    "e11558e893a2641ce15151b45fcdf5544ed9898f8c2e0eec93a242cd307762ef",
+    "71fafa47b8dbceac108cc5c0b2788ff82ee5f6068f3202aaafacfdf939d60ad8",
+    "93defa10d844013e9b89bb6ccbda937d17d7fd3cbb3112ffcbccea85f5d9556b",
+    "4c21666f2aaecbe8eec6a4600218855a76506d49d0e43c9cb854fda9925875b8",
+    "14d9634b9534d95f3b260aba3bec91c42bb82ec8b7bcc4e2b654dc96241c62bb",
+    "2320e845dc0b184159ebae00523f94f3e1fb798fa6bacb6c91d07ca9f352bf30",
+    "81f4e3485f25d0a892c7a61c2e47fc3a5522b81e8313c4a59b5a3ec067e4b775",
+    "b2898b7360cb59286bdded74d82877e168b3e7a9283a0337942ae1064990c006"
+  ],
+  "origin_digest": "d3d6c73a217a00b40843b4ebaeb747535eb0b362c09b1264a55e545514607e07"
+}

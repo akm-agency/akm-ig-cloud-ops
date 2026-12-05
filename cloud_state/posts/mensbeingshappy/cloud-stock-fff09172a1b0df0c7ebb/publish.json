@@ -1,0 +1,31 @@
+{
+  "id": "cloud-stock-fff09172a1b0df0c7ebb",
+  "account": "mensbeingshappy",
+  "status": "ready",
+  "requires_approval": true,
+  "title": "6 MOVIE PROPS THAT WERE ACTUALLY REAL",
+  "caption": "When a movie feels a little too real, there is usually a very dangerous reason behind it.\n\nDirectors in the 20th century routinely skipped lightweight plastic props in favor of genuine historical artifacts, live animals, and actual heavy steel because CGI did not exist yet.\n\nWhich of these movie secrets surprised you the most?\n\nFollow → @mensbeingshappy",
+  "score": 8.6,
+  "created_at": "2026-12-05T16:15:12",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg",
+    "slides/08.jpg"
+  ],
+  "slide_sha256": [
+    "08205e45e42d779930487b49601208ff1a0041662f6cfb19c1e046c78fa6a450",
+    "584d021d727d98ad76ebcf386a719af394958ed47c9d6097359e5d5ec74f4d26",
+    "9fe225b57a53f0ceb452557507ef423bf67f809d35ce52f07cddc4335bbcbaad",
+    "a08d6dadc1ec1d1cbacd12c061742a87bdec62d76c4c6c112946cddef432a0f7",
+    "3c0e26e5cff66bc8f1481853c86f34deeea566e15247bfc2e4b44bf50f74edac",
+    "a41b81125249b49c4f84586210212be546f2cdb4c3a566ba9e1ebf8c2b64f514",
+    "c397e79a19e8a7381860645b8c904e077c061a85e470afac5459ef947df95da4",
+    "fbca5a80317897e31ae60672fca1a5698834d7fe22c266b0ed76e4581907dfc3"
+  ],
+  "origin_digest": "fff09172a1b0df0c7ebb8275ad7068fa41cf7ea1cad0ef0c6a524d046e9de979"
+}

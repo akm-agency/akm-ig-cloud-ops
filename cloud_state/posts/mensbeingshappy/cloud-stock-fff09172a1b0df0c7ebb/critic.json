@@ -1,0 +1,23 @@
+{
+  "score": 8.6,
+  "parts": {
+    "stop": 9,
+    "spread": 9,
+    "follow": 8,
+    "fit": 8
+  },
+  "best": "Отличная подборка кинофактов с сильным визуальным сопровождением и высоким потенциалом репостов.",
+  "worst": "На слайде 2 присутствует лишняя звёздочка в слове оружия, но в остальном контент выполнен безупречно.",
+  "fixes": [],
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true
+  },
+  "verdict": "ready",
+  "by": "gemini-api",
+  "review_stage": "finished_carousel",
+  "review_digest": "fff09172a1b0df0c7ebb8275ad7068fa41cf7ea1cad0ef0c6a524d046e9de979"
+}

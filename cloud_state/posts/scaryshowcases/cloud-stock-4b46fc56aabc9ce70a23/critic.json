@@ -1,0 +1,31 @@
+{
+  "score": 8.0,
+  "parts": {
+    "stop": 8,
+    "spread": 8,
+    "follow": 8,
+    "fit": 8
+  },
+  "best": "Сильная подборка малоизвестных трагедий со съемок культовых хорроров с точной исторической привязкой.",
+  "worst": "Есть опечатка в слове 'volent' вместо 'violent' на первом слайде с текстом.",
+  "fixes": [
+    {
+      "slide": "01",
+      "type": "text",
+      "photo_query": "",
+      "photo_need": "",
+      "new_text": "Ellen Burstyn suffered permanent spinal damage when a rig violently threw her backward during a violent possession sequence."
+    }
+  ],
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true
+  },
+  "verdict": "ready",
+  "by": "gemini-api",
+  "review_stage": "finished_carousel",
+  "review_digest": "4b46fc56aabc9ce70a235611f5c116b2d2b7112abe2c78f636face4044c4951e"
+}

@@ -1,0 +1,23 @@
+{
+  "score": 8.4,
+  "parts": {
+    "stop": 8,
+    "spread": 9,
+    "follow": 8,
+    "fit": 9
+  },
+  "best": "Отличная подборка культовых кроссовок иисторий сштрафами, которая идеально заходит баскетбольным фанатам.",
+  "worst": "На слайде 03 Аллен Айверсон упомянут в контексте правил формы, хотя реальный дресс-код ввели позже.",
+  "fixes": [],
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true
+  },
+  "verdict": "ready",
+  "by": "gemini-api",
+  "review_stage": "finished_carousel",
+  "review_digest": "b46621b17f374993f115fdda8061b19be8feab1a5186439634a33fd300df0759"
+}

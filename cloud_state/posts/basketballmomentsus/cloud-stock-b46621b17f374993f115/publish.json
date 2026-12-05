@@ -1,0 +1,31 @@
+{
+  "id": "cloud-stock-b46621b17f374993f115",
+  "account": "basketballmomentsus",
+  "status": "ready",
+  "requires_approval": true,
+  "title": "6 NBA SNEAKERS BANNED BY THE LEAGUE",
+  "caption": "Some shoes became legends precisely because the league tried to erase them from the hardwood.\n\nWhen the front office threatened fines, players doubled down and made the silhouettes cultural icons forever.\n\nWhich of these banned pairs would you still rock on the court today?\n\nFollow → @basketballmomentsus",
+  "score": 8.4,
+  "created_at": "2026-12-05T16:32:27",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg",
+    "slides/08.jpg"
+  ],
+  "slide_sha256": [
+    "cfb8ed31b8b49621272c359083bd5ef09ff2bc1ce1198ab67f34f2a55ac9e4aa",
+    "961bd6844f38905c5f8e93111e3c0f952a47114be3aff012eeae3f4eae6e121e",
+    "5c36efd2d15bebcda1b324e581fff2756c1bf312495759d5a6f660885b479a22",
+    "d705822ef5535826594c8ef26e2527605ac7c323d506bbc66d69c83d03329946",
+    "b36baa5686df07b7437bda2c6f2a23b80876e4df0f1eebef222dafa56ac3be56",
+    "0188e2019f444cd812d3f328d47a739ce6cdc65f41364bdd94ad28adf15a4d2a",
+    "e8244de48a5abd98fed5aa04f499fa5ab7ff4091ff22ec947321d98c0d0cd509",
+    "80d6199b00f7c020f6d174932ac3e64f443f365cc727802ffba81005451118c1"
+  ],
+  "origin_digest": "b46621b17f374993f115fdda8061b19be8feab1a5186439634a33fd300df0759"
+}

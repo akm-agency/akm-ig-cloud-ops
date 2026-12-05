@@ -1,0 +1,23 @@
+{
+  "score": 7.8,
+  "parts": {
+    "stop": 8,
+    "spread": 7,
+    "follow": 8,
+    "fit": 9
+  },
+  "best": "Сильные исторические факты о травмах на съемках культовых фильмов идеально подходят под нишуdangerworksplanet.",
+  "worst": "Использование звездочек вместо букв в словах на слайде 1 и 3 выглядит неоправданно и портит аккуратный дизайн.",
+  "fixes": [],
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true
+  },
+  "verdict": "ready",
+  "by": "gemini-api",
+  "review_stage": "finished_carousel",
+  "review_digest": "466bf8b631832ca861c81c024338a624a5c6e450e5cc4bd4029b4875b0449029"
+}

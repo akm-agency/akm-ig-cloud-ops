@@ -1,0 +1,31 @@
+{
+  "id": "cloud-stock-7513e9e4fc518e6162bf",
+  "account": "dangerconstruction",
+  "status": "ready",
+  "requires_approval": true,
+  "title": "6 RIG DISASTERS THAT WOULD NEVER FLY TODAY",
+  "caption": "Offshore engineering relies on brutal math, but history shows what happens when safety margins fail under extreme pressure.\n\nFrom North Sea gales to sudden ballast failures, these massive structures tested the limits of human design and left lasting marks on maritime safety laws.\n\nWould you step foot on an isolated rig miles offshore knowing what can go wrong?\n\nFollow → @dangerconstruction",
+  "score": 9.0,
+  "created_at": "2026-12-05T16:06:35",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg",
+    "slides/08.jpg"
+  ],
+  "slide_sha256": [
+    "c4198b3a83cf47f082e60e76f7e5f050a58d1dcd030f5d6851758a8b47c4ba4c",
+    "21aed5792c58802eb389e79114d43c5e6c67865675931d8a72c60dea29b3dce8",
+    "394e68b9d592f3ef1d6bda9a548f1f686e09fd46093a50a4060a07f46f65656a",
+    "461e71ae261622621c9948add8661d838d0bf79306889e779910e7b1586804d2",
+    "836be90a2f9782cbab0e0028e01559de74ccec3eb933645649df0bf1d96bd4b4",
+    "68f52aacf1e12302cc325ee60a139707e10e779df7136f99005d50f6ed2957bf",
+    "9d08bb46aad893b97a6db22a715881baecb4495800572b058f26741bf0d6f340",
+    "8534812398542861a99d5a16ca8214b03727b889d37ba65685df88964eea6278"
+  ],
+  "origin_digest": "7513e9e4fc518e6162bfebb7c421fa3b31562bb47c910b98d060f0481f1de177"
+}

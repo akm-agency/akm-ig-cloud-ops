@@ -1,0 +1,31 @@
+{
+  "score": 9.0,
+  "parts": {
+    "stop": 9,
+    "spread": 9,
+    "follow": 9,
+    "fit": 9
+  },
+  "best": "Отличная подборка масштабных катастроф с сильными архивными фото и точным соблюдением формата.",
+  "worst": "На слайде 4 в слове explosions есть цензурная звездочка, что портит строгий визуальный стиль.",
+  "fixes": [
+    {
+      "slide": "04",
+      "type": "text",
+      "photo_query": "",
+      "photo_need": "",
+      "new_text": "Internal ballast tank explosions crippled Petrobras's pride off the coast of Brazil."
+    }
+  ],
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true
+  },
+  "verdict": "ready",
+  "by": "gemini-api",
+  "review_stage": "finished_carousel",
+  "review_digest": "7513e9e4fc518e6162bfebb7c421fa3b31562bb47c910b98d060f0481f1de177"
+}

@@ -1,0 +1,23 @@
+{
+  "score": 9.1,
+  "parts": {
+    "stop": 9,
+    "spread": 9,
+    "follow": 9,
+    "fit": 10
+  },
+  "best": "Сильный исторический крючок про медицинские ограничения прошлого идеально попадает в аудиторию.",
+  "worst": "Некоторые стоковые фотографии исторических предметов могли быть точнее подобраны по эпохе.",
+  "fixes": [],
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true
+  },
+  "verdict": "ready",
+  "by": "gemini-api",
+  "review_stage": "finished_carousel",
+  "review_digest": "fbbc5c969c4fd244e8353afa1f993e94b44cb25657b1c658a255319b61b5c444"
+}

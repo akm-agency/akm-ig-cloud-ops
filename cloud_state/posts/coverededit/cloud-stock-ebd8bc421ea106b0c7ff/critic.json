@@ -1,0 +1,23 @@
+{
+  "score": 8.7,
+  "parts": {
+    "stop": 9,
+    "spread": 9,
+    "follow": 8,
+    "fit": 9
+  },
+  "best": "Отличная подборка неожиданных запретов в путешествиях с сильными визуальными ассоциациями",
+  "worst": "Некоторые законы касаются ношения или покупки внутри страны, а не прямой упаковки в багаж",
+  "fixes": [],
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true
+  },
+  "verdict": "ready",
+  "by": "gemini-api",
+  "review_stage": "finished_carousel",
+  "review_digest": "ebd8bc421ea106b0c7ff32c8335b852645fb36f247c26ce1945d49222449a260"
+}

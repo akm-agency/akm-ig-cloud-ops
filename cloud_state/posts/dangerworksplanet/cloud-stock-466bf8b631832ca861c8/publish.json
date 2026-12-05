@@ -1,0 +1,31 @@
+{
+  "id": "cloud-stock-466bf8b631832ca861c8",
+  "account": "dangerworksplanet",
+  "status": "ready",
+  "requires_approval": true,
+  "title": "6 CULT HORROR MOVIES WITH REAL ACCIDENTS",
+  "caption": "Classic horror films often relied on extreme practical effects, but the physical toll behind the camera rarely made the final cut.\n\nFrom unexpected medical crises to dangerous stunt coordination, these six productions pushed actors and crew past safe limits.\n\nWhich of these behind-the-scenes incidents surprises you the most?\n\nFollow → @dangerworksplanet",
+  "score": 7.8,
+  "created_at": "2026-12-05T16:35:36",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg",
+    "slides/08.jpg"
+  ],
+  "slide_sha256": [
+    "4fdbdd86fd22e82a5e4f3924e957c5da653ecc2de8c9a89afe542b785dcd6a02",
+    "b1172c120d59a213bb780b149ac7c1f9205befcbdeb00b4bbfb71d82970b7af9",
+    "3b8c55cbd46113f995e2117ca0c33a2f9f61af427fb27fc2b8af8591925636ca",
+    "08e73b4801ad88ab23eac13d4b27386577502d02bb8122327e2bef1ec3dbe767",
+    "0c6f97686ca02658a89048f4744d7a19d94da3a332a61afb977c4284ef85b3f4",
+    "f8dd936c41ef54c324f294ec6f2db9b76e4204469b37b705393aeedcd84abe34",
+    "150c569bb35813c39cbd0884c35035e619623d5cff4ae01997b9440dbb675594",
+    "ee357af6d9d1a4937df9d1380f35d311aa6b4d20089c1a587104a0d4be586cd5"
+  ],
+  "origin_digest": "466bf8b631832ca861c81c024338a624a5c6e450e5cc4bd4029b4875b0449029"
+}

@@ -1,0 +1,31 @@
+{
+  "score": 7.4,
+  "parts": {
+    "stop": 8,
+    "spread": 7,
+    "follow": 7,
+    "fit": 8
+  },
+  "best": "Отличный ретро-формат с историей исчезнувших напитков и сильным визуальным рядом.",
+  "worst": "Шестой слайд использует малоизвестный бренд Metz вместо знакового продукта вроде Joose.",
+  "fixes": [
+    {
+      "slide": "06",
+      "type": "photo",
+      "photo_query": "Joose caffeinated malt beverage can vintage",
+      "photo_need": "A real photo of an original Joose can to match the text about caffeinated malt beverages",
+      "new_text": ""
+    }
+  ],
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true
+  },
+  "verdict": "ready",
+  "by": "gemini-api",
+  "review_stage": "finished_carousel",
+  "review_digest": "1d1d1a97544132cbdb7f18bb326ff10ddb18afbfa0bffabb79ef3c8ed6f29aa5"
+}

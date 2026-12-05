@@ -1,0 +1,31 @@
+{
+  "id": "cloud-stock-4b46fc56aabc9ce70a23",
+  "account": "scaryshowcases",
+  "status": "ready",
+  "requires_approval": true,
+  "title": "6 HORROR SET ACCIDENTS KEPT SECRET",
+  "caption": "Some films carried a heavy toll long before cameras stopped rolling.\n\nDirectors chased realism at any cost, leaving behind injuries and tragedies that studio executives scrambled to cover up before the premieres.\n\nWhich of these behind-the-scenes disasters changes how you watch the film?\n\nFollow → @scaryshowcases",
+  "score": 8.0,
+  "created_at": "2026-12-05T16:44:31",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg",
+    "slides/08.jpg"
+  ],
+  "slide_sha256": [
+    "113aab602b04bacb48244c95f3f4c383a39e6d7f682b587ad70313d4a0f41197",
+    "8faa62379294782f21b0031d2571e92432e151a22e394617dbd756b836d61592",
+    "791505c58ee322255f8ac90500d209369ccd58d0586486280ee6dde2034947f1",
+    "ac53fe8a1c4b36974a63c019db488a71a30ee8eb2a652c01eb71bc34e894296a",
+    "a8e976fd1702954ec6842510aab21af625206e94c7dde4ffd526fc574abe54af",
+    "d293d50d7e74a58aa1a2f783978ba98b2eea5e25f513b29616b8b6de19d5e889",
+    "ffcc6235a5ce1c593768c6c550815b67e7ce95cf38d5eec0472a31888c0c8615",
+    "d2344ef8281fa1fde641f4236dbc0db69f8952601d770c606227c7f59b08fc85"
+  ],
+  "origin_digest": "4b46fc56aabc9ce70a235611f5c116b2d2b7112abe2c78f636face4044c4951e"
+}

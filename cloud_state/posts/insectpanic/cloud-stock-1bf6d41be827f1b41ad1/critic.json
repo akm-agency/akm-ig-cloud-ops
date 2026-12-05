@@ -1,0 +1,23 @@
+{
+  "score": 9.1,
+  "parts": {
+    "stop": 9,
+    "spread": 9,
+    "follow": 9,
+    "fit": 10
+  },
+  "best": "Отличный макрос и жуткие факты про постельных паразитов идеально возвращают странице фирменный стиль.",
+  "worst": "На слайде 01 изображение музея не полностью передает масштаб выживания насекомых без хозяина.",
+  "fixes": [],
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true
+  },
+  "verdict": "ready",
+  "by": "gemini-api",
+  "review_stage": "finished_carousel",
+  "review_digest": "1bf6d41be827f1b41ad1de68826c34d1ef6748364ca4bad8f503833fb870424f"
+}

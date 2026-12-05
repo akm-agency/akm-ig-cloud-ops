@@ -1,0 +1,31 @@
+{
+  "id": "cloud-stock-fbbc5c969c4fd244e835",
+  "account": "fempulseofficial",
+  "status": "ready",
+  "requires_approval": true,
+  "title": "6 HOSPITAL RULES THAT WOULD NEVER FLY TODAY",
+  "caption": "My grandmother still refuses to talk about what maternity wards looked like in 1965.\n\nFor decades, hospital protocols treated women as passive patients rather than participants in their own birth experiences. Restraints, chemical amnesia, and zero fluid policies weren't mistakes—they were standard textbook rules enforced across every major American hospital.\n\nWhich of these outdated practices shocked you the most?\n\nFollow → @fempulseofficial",
+  "score": 9.1,
+  "created_at": "2026-12-05T00:36:54",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg",
+    "slides/08.jpg"
+  ],
+  "slide_sha256": [
+    "724d5f13617426faf5a97e8037ff9faac4c1fa5affdd49b1e420e7ba43846e41",
+    "43f7b5478304757ae6a7d2d1f9e0feb666b04dad987f6ddcfbc9c50f0d9ea113",
+    "257d4fbb3a8ff1fc56855c06884e5d55654e7472191eff9bc6376dc710c9cefe",
+    "bc8c4f1947bac89f0f5acc1491feb68897392abfa8f2ce00ebed26dc4499b166",
+    "c3d807c6ab5a1fd6b51a8c18df4e63c0707531c47952a21e9308d492cc5a5f08",
+    "0bad55cbf5f857f430f9d9043fb851cf3b5f5f529c0c3aeb53a4efe48178094b",
+    "394fbc0855a15fbe3e549463de265bf62ee3cfcc2dd7f0849b97a2a43f6d1d17",
+    "96991314f4831575760105605bc5485cc2542be0db243a7828f695fa04973ca0"
+  ],
+  "origin_digest": "fbbc5c969c4fd244e8353afa1f993e94b44cb25657b1c658a255319b61b5c444"
+}

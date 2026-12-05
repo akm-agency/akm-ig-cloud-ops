@@ -1,0 +1,31 @@
+{
+  "id": "cloud-stock-ebd8bc421ea106b0c7ff",
+  "account": "coverededit",
+  "status": "ready",
+  "requires_approval": true,
+  "title": "6 ORDINARY ITEMS BANNED IN ENTIRE COUNTRIES",
+  "caption": "Packing your usual travel bag can land you in serious trouble if you cross the wrong border.\n\nFrom outlawed gum in Singapore to strict clothing rules in Malaysia, governments have banned surprisingly ordinary items.\n\nWhich of these banned items would ruin your vacation fastest?\n\nFollow → @coverededit",
+  "score": 8.7,
+  "created_at": "2026-12-05T16:46:11",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg",
+    "slides/08.jpg"
+  ],
+  "slide_sha256": [
+    "559975e98897a8fab450a1e7e183c9b45958e0d998e1ea9e43730e5ea4345917",
+    "9b60995a4cd96ad9aa6ee788ff75aa96596b2c8b677c639a5e2cd0a314a252d7",
+    "a91cd17a5d953620d1de3eb2dee9ad621a8f6a762e617e744c012561588123fe",
+    "8eed4acf6f85925d1be5e671dff130dcd17222a4023e5328bf5f3c3b51b60cc2",
+    "2537150f94a838d25a4fc270ef7f46e1ff58d43417fc0fec1c020d410eeaebbf",
+    "eaeb4ecbc362d88d802407b2e3aece1254bdbf7245181e04e0603e5b9a904d3c",
+    "104306eb5c3687b88d6d1ff2e43e1d9c0953bd77139f2d0c8a344fd1d24edfb9",
+    "75fbc31c66cf136bbfa8ca118096dbbb8feebf83cf1ebea2a76f8dccdba1d246"
+  ],
+  "origin_digest": "ebd8bc421ea106b0c7ff32c8335b852645fb36f247c26ce1945d49222449a260"
+}

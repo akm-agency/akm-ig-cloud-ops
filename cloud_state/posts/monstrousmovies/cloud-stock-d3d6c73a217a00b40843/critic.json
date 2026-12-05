@@ -1,0 +1,31 @@
+{
+  "score": 8.0,
+  "parts": {
+    "stop": 8,
+    "spread": 8,
+    "follow": 8,
+    "fit": 8
+  },
+  "best": "Сильный крючок про опасные съемки классического кино отлично вовлекает аудиторию.",
+  "worst": "Использование цензуры в слове w*apons на слайде 03 выглядит излишне.",
+  "fixes": [
+    {
+      "slide": "03",
+      "type": "text",
+      "photo_query": "",
+      "photo_need": "",
+      "new_text": "Stunt coordinators staged the massive chariot race with live weapons and zero modern harnesses."
+    }
+  ],
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true
+  },
+  "verdict": "ready",
+  "by": "gemini-api",
+  "review_stage": "finished_carousel",
+  "review_digest": "d3d6c73a217a00b40843b4ebaeb747535eb0b362c09b1264a55e545514607e07"
+}
