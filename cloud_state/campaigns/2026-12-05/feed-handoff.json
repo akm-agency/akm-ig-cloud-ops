@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-05T00:02:35.182614+00:00",
+ "as_of": "2026-12-05T00:24:29.402077+00:00",
  "operator": "Codex, current Dec 5 workspace",
  "scope": "Two strong editorial feed carousels per account on December 5. The eight advertising Reels are a separate campaign.",
  "accounts": [
@@ -48,7 +48,10 @@
    "slot": "2026-12-05 03:05",
    "cloud_version": "02bc63b00656a69de2f7f0de3581d01c1364b1bbd40c092d1f6358452f9ef6a5",
    "delivery": {
-    "status": "approved"
+    "status": "published",
+    "media_id": "18113821078934717",
+    "permalink": "https://www.instagram.com/p/Dgi9ACxiWPN/",
+    "published_at": "2026-12-05T00:06:41+0000"
    },
    "folder": "cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef"
   },
@@ -66,8 +69,21 @@
   "privatehoroscope__cloud-stock-d16723ad8f14f3a7bc76": {
    "slot": "2026-12-05 03:05",
    "cloud_version": "2d7a6df798da61198f1af7cddc8cfdfd62f61cebb07374e090cac4af8737bd88",
-   "delivery": {},
+   "delivery": {
+    "status": "published",
+    "media_id": "17982550251149446",
+    "permalink": "https://www.instagram.com/p/Dgi-syhjbAp/",
+    "published_at": "2026-12-05T00:21:28+0000"
+   },
    "folder": "cloud_state/posts/privatehoroscope/cloud-stock-d16723ad8f14f3a7bc76"
+  },
+  "basketballmomentsus__cloud-dec05-verified-1953": {
+   "slot": "2026-12-05 03:24",
+   "cloud_version": "87da2364cac0988d31df2c4c9f53e3b6734a6db07d9dc30776e3283b12e86f83",
+   "delivery": {
+    "status": "approved"
+   },
+   "folder": "cloud_state/posts/basketballmomentsus/cloud-dec05-verified-1953"
   }
  },
  "skip_current_versions": {
