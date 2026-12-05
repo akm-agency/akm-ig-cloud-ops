@@ -60,9 +60,10 @@ class Ledger:
         self.sha=result["content"]["sha"]
 
 class MetaError(RuntimeError):
-    def __init__(self,code,sub=None):
+    def __init__(self,code,sub=None,retry_after=900):
         self.code=code
         self.sub=sub
+        self.retry_after=retry_after
         super().__init__(f"Meta {code}/{sub}")
 
 def meta(a,method,path,params):
@@ -74,7 +75,13 @@ def meta(a,method,path,params):
         raise MetaError("network") from None
     if not res.ok or "error" in doc:
         err=doc.get("error",{})
-        raise MetaError(err.get("code",res.status_code),err.get("error_subcode"))
+        retry_after=900
+        try:
+            retry_after=max(retry_after,int(res.headers.get("Retry-After","0")))
+            usage=json.loads(res.headers.get("x-business-use-case-usage","{}"))
+            retry_after=max([retry_after]+[60*int(p.get("estimated_time_to_regain_access",0)) for rows in usage.values() for p in rows])
+        except (ValueError,TypeError,AttributeError):pass
+        raise MetaError(err.get("code",res.status_code),err.get("error_subcode"),retry_after)
     return doc
 
 def feeds(a):
@@ -161,6 +168,9 @@ def main():
         return
     if now()>=deadline: return
     assert state["campaign"]=="ad-reels-20261205"
+    pause_until=state.get("pause_until")
+    if pause_until and datetime.fromisoformat(pause_until)>now():
+        print("Meta backoff until",pause_until,flush=True);return
     lease=state.get("lease") or {}
     if lease and datetime.fromisoformat(lease["until"])>now():
         print("Another live worker holds the lease");return
@@ -187,6 +197,8 @@ def main():
                 tasks[name]["error"]=str(exc)
                 if exc.code in RATE_CODES or exc.code==429:
                     paused=True
+                    until=(now()+timedelta(seconds=exc.retry_after)).isoformat(timespec="seconds")
+                    state["pause_until"]=max(until,state.get("pause_until") or until)
                 return None
             except (KeyError,RuntimeError,ValueError) as exc:
                 tasks[name]["error"]=type(exc).__name__+": "+str(exc)[:160]
@@ -205,18 +217,23 @@ def main():
             return False
         return True
     def gate(name,rec,a):
+        if rec.get("container_id") and not rec.get("media_id"):return True
         if not lookup(name,rec,a):return False
+        checked=state.setdefault("identities",{}).get(name,{})
+        if checked.get("id")==a["ig_id"] and checked.get("at") and now()-datetime.fromisoformat(checked["at"])<timedelta(minutes=25):
+            return checked.get("quota_left",0)>0
         ident=meta(a,"GET",a["ig_id"],{"fields":"username,id"})
         if ident.get("username","").lower()!=name or ident.get("id")!=a["ig_id"]:raise RuntimeError("Account identity mismatch")
         quota=meta(a,"GET",a["ig_id"]+"/content_publishing_limit",{"fields":"quota_usage,config"})["data"][0]
         rec["quota"]=quota["quota_usage"]
+        state["identities"][name]={"at":stamp(),"id":ident["id"],"quota_left":quota["config"]["quota_total"]-quota["quota_usage"]}
         if quota["quota_usage"]>=quota["config"]["quota_total"]:
             rec["error"]="Account publishing quota reached";return False
         return True
     available=group(list(tasks),gate)
     try:
         url=None
-        if available:url=asset(token,revision,r)
+        if any(not tasks[n].get("container_id") for n in available):url=asset(token,revision,r)
         payload=None
         if url and os.environ.get("GITHUB_ACTIONS"):
             source=requests.get(url,timeout=50)
@@ -251,7 +268,7 @@ def main():
     ledger.checkpoint("записаны контейнеры")
     for attempt in range(8):
         if not waiting or paused or now()>=deadline:break
-        if attempt or any(tasks[n].get("status")=="processing" for n in waiting):time.sleep(18)
+        if attempt or any(tasks[n].get("status")=="processing" for n in waiting):time.sleep(48)
         def ready(name,rec,a):
             info=meta(a,"GET",rec["container_id"],{"fields":"status_code,status"})
             code=info["status_code"]
