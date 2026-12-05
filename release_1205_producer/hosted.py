@@ -1,6 +1,6 @@
 """Limited Dec 5 release in the private AKM production checkout. Never approves or publishes."""
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 import hashlib
 import gzip
 import json
@@ -8,6 +8,7 @@ import os
 from pathlib import Path
 import re
 import shutil
+import subprocess
 import sys
 import zipfile
 from urllib.parse import urlsplit
@@ -20,6 +21,72 @@ from editor import editorial, media, provider
 save,read=provider.save,provider.read
 NOW=lambda:datetime.now(timezone.utc).isoformat(timespec="seconds")
 STATE=ROOT/"cloud_state/dec05_editor"
+MANUAL={"insectpanic","spottedhollywood","boysmomentsus"}
+DATE='2026-12-05'
+MSK=timezone(timedelta(hours=3))
+
+def archive_manual(account,slug,folder):
+    if account not in MANUAL:return
+    dest=HERE/'manual-zips'/f"{account}-{slug.rsplit('-',1)[-1]}.zip"
+    dest.parent.mkdir(exist_ok=True)
+    doc=read(folder/'publish.json',{});crit=read(folder/'critic.json',{})
+    if crit.get('independent_fact_audit',{}).get('ok') is not True:raise ValueError('Manual ZIP requires a passed second audit')
+    if dest.exists():return
+    staging=dest.with_suffix('.tmp')
+    with zipfile.ZipFile(staging,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=2) as z:
+        for i,(name,sha) in enumerate(zip(doc['slides'],doc['slide_sha256'],strict=True),1):
+            data=(folder/name).read_bytes()
+            if hashlib.sha256(data).hexdigest()!=sha:raise ValueError('Manual JPEG digest mismatch')
+            z.writestr(f'{i:02d}.jpg',data)
+        z.writestr('caption.txt',doc['caption']+'\n');z.writestr('info.txt',f'@{account}\n'+doc['title']+'\nUse JPEGs in numerical order.\n')
+        z.writestr('sources.txt','\n'.join(doc['sources'])+'\n');z.write(folder/'critic.json','review/critic.json')
+    with zipfile.ZipFile(staging) as z:
+        if z.testzip():raise ValueError('Incomplete manual archive')
+    staging.replace(dest)
+
+def decisions_at_start():
+    import tempfile
+    sys.path.insert(0,str(ROOT/'publisher'))
+    from transport import Radar,get_key
+    from review.inbox import ReviewInbox
+    with tempfile.TemporaryDirectory() as td:
+        subprocess.run(['git','init','-q',td],check=True)
+        subprocess.run(['git','-C',td,'remote','add','origin','https://github.com/akm-agency/akm-ig-radar.git'],check=True)
+        return ReviewInbox(ROOT,Radar(Path(td),get_key())).inbox()['decisions']
+
+def counted(account,decisions,live_ids):
+    published=set(live_ids);pending=set()
+    for folder in (ROOT/'cloud_state/posts'/account).glob('cloud-*'):
+        key=account+'__'+folder.name;state=read(folder/'delivery.json',{});decision=decisions.get(key,{})
+        if state.get('published_at') and state.get('media_id'):
+            dt=datetime.fromisoformat(state['published_at'].replace('Z','+00:00'))
+            if dt.astimezone(MSK).date().isoformat()==DATE:published.add(str(state['media_id']))
+            continue
+        action=decision.get('decision')
+        if action in {'rework','reject','unapprove','uploaded'}:continue
+        if action=='approved' and str(decision.get('slot','')).startswith(DATE):pending.add(key)
+        elif (STATE/'admitted'/(key+'.json')).is_file() and action in (None,'approved'):pending.add(key)
+    if account=='boysmomentsus':
+        for n in (1901,1902):
+            if (HERE/'manual-zips'/f'boysmomentsus-{n}.zip').is_file():pending.add(f'archive-{n}')
+    return len(published)+len(pending)
+
+def today_graph(account,accounts):
+    if account not in accounts:return set()
+    from meta import Meta
+    m=Meta(accounts[account]);m.verify_account();found=set();after=None
+    while True:
+        args={'limit':50,'fields':'id,timestamp,media_type'}
+        if after:args['after']=after
+        r=m.get(m.user+'/media',**args)
+        for row in r['data']:
+            day=datetime.fromisoformat(row['timestamp'].replace('Z','+00:00')).astimezone(MSK).date().isoformat()
+            if day<DATE:return found
+            if day==DATE and row['media_type']=='CAROUSEL_ALBUM':found.add(str(row['id']))
+        if not r.get('paging',{}).get('next'):return found
+        nxt=r['paging']['cursors']['after']
+        if nxt==after:raise ValueError('Graph pagination stalled')
+        after=nxt
 
 
 def trusted(url,domains):
@@ -122,6 +189,11 @@ Photo labels: {json.dumps(photo_origins,ensure_ascii=False)}. Source excerpts: {
         raise provider.Rejected("Author did not deliver the assigned count/caption")
     if any(not isinstance(t,str) or not 18<=len(t)<=155 for t in texts) or len(set(texts))!=len(texts):
         raise provider.Rejected("Invalid or repeated editorial card")
+    texts,cap=editorial.sentence_case(texts,cap,models)
+    if str(job['id'])=='2951':
+        football=' '.join(texts).casefold()
+        if re.search(r'fourteen|14.point',football+' '+cap.casefold()) or not all(s in football for s in ('edelman','amendola','onside')):
+            raise provider.Rejected('Edited football edition lost named chronology or revived the 14-point shortcut')
     for t in [*texts,cap]:
         if re.search(r"\b(?:send this to|follow us|subscribe to|comment below)\b",t,re.I): raise provider.Rejected("Engagement boilerplate")
     spec={"topic":job["topic"],"title":texts[0],"cards":[{"text":t} for t in texts],"caption":cap,
@@ -148,9 +220,10 @@ Texts {json.dumps(texts)}. Caption {cap}. Editor guardrails {job['direction']}. 
     digest=hashlib.sha256(json.dumps([cap,images,hashes],ensure_ascii=False,separators=(",",":")).encode()).hexdigest()
     save(stage/"publish.json",{"account":account,"id":slug,"title":texts[0],"cover":texts[0],"topic":job["topic"],"status":"ready","requires_approval":True,"created_at":NOW(),"slides":images,"slide_sha256":hashes,"caption":cap,"score":score,"sources":list(dict.fromkeys(p["url"] for p in review["proofs"]))})
     save(stage/"critic.json",{**review,"score":score,"raw_score":score,"verdict":"ready","review_stage":"finished_carousel","model":critic_model,"content_sha256":digest,"independent_fact_audit":decision})
-    save(stage/"editorial.json",{"spec":spec,"sources":passages,"models":models.used,"photos":photo_origins,"slide_sha256":hashes,"primary_domains":domains})
+    save(stage/"editorial.json",{"spec":spec,"sources":passages,"models":models.used,"photos":photo_origins,"slide_sha256":hashes,"primary_domains":domains,"supersedes":job.get('supersedes')})
     final.parent.mkdir(parents=True,exist_ok=True)
     if not final.exists(): stage.rename(final)
+    archive_manual(account,slug,final)
     save(STATE/"admitted"/f"{account}__{slug}.json",{"account":account,"slug":slug,"content_sha256":digest,"caption_sha256":hashlib.sha256(cap.encode()).hexdigest(),"slide_sha256":hashes,"score":score,"parts":review["parts"],"sources":list(dict.fromkeys(p["url"] for p in review["proofs"])),"critic_model":critic_model,"fact_model":models.used[-1]["model"],"fact_verified":True,"qualified_at":NOW(),"edition":"2026-12-05","approval_status":"required"})
     return "admitted"
 
@@ -166,19 +239,20 @@ def run():
     selected=os.getenv("DEC05_ACCOUNT","all")
     chosen_accounts={"basketballmomentsus","americanfootballfights"} if selected=="sports" else {selected}
     maximum=int(os.getenv("DEC05_LIMIT","3"))
-    order=lambda j:(0 if selected=="sports" and str(j["id"]) in {"1951","1952","1953","1954"} else 1,len(ledger.get(str(j["id"]),[])))
+    decisions=decisions_at_start();accounts={r['username'].lower():r for r in json.loads(os.getenv('META_ACCOUNTS_JSON','[]'))};feeds={}
+    order=lambda j:(0 if j.get('release_priority') else 1,len(ledger.get(str(j["id"]),[])))
     for job in sorted(jobs,key=order):
         k=str(job["id"]); history=ledger.get(k,[])
         outcomes=[e for e in history if e["state"]!="provider_unavailable"]
         if not maximum or ("all" not in chosen_accounts and job["account"] not in chosen_accounts): continue
         if len(outcomes)>=2 or any(e["state"] in ("admitted","already_admitted") for e in history): continue
         # Avoid additional work once two editions from this release exist on the account.
-        count=0
-        for f in (ROOT/"cloud_state/posts"/job["account"]).glob("cloud-dec05-*/publish.json"):
-            manifest=read(f,{})
-            status=read(f.parent/"delivery.json",{}).get("status") or manifest.get("status")
-            if status in {"ready","approved","scheduled","publishing","published"}:count+=1
-        if count>=2: continue
+        account=job['account']
+        if account not in feeds:
+            try:feeds[account]=today_graph(account,accounts)
+            except Exception as error:
+                print(account,'Live feed temporarily unavailable; using confirmed private deliveries',type(error).__name__,flush=True);feeds[account]=set()
+        if counted(account,decisions,feeds[account])>=2:continue
         models=provider.Models(STATE)
         try:
             with tempfile.TemporaryDirectory(dir=ROOT) as scratch:

@@ -34,6 +34,8 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
           ROUTERAI_API_KEY: ${{ secrets.ROUTERAI_API_KEY }}
+          AKM_SITE_PIN: ${{ secrets.AKM_SITE_PIN }}
+          META_ACCOUNTS_JSON: ${{ secrets.META_ACCOUNTS_JSON }}
           DEC05_ACCOUNT: ${{ inputs.account || 'all' }}
           DEC05_LIMIT: ${{ inputs.limit || '4' }}
         run: |
@@ -44,6 +46,7 @@ jobs:
           git config user.name 'AKM hosted editor'
           git config user.email 'akm-production@users.noreply.github.com'
           if [ -d cloud_state/dec05_editor ]; then git add -- cloud_state/dec05_editor; fi
+          if [ -d release_1205_producer/manual-zips ]; then git add -- release_1205_producer/manual-zips; fi
           find cloud_state/posts -mindepth 2 -maxdepth 2 -type d -name 'cloud-dec05-verified-*' -exec git add -- {} + || true
           if git diff --cached --quiet; then exit 0; fi
           git commit -qm 'Checkpoint December 5 source-checked carousel production'
