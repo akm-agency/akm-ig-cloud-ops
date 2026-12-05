@@ -15,7 +15,7 @@ from review.cli import mark as qualified_mark,submit
 from editor import provider
 
 APPROVER="AKM Dec 5 editorial campaign (owner instruction in Codex)"
-DENY={"cloud-dec05-verified-420","cloud-dec05-verified-305","cloud-dec05-verified-4964"}
+DENY={"cloud-dec05-verified-420","cloud-dec05-verified-305","cloud-dec05-verified-3965","cloud-dec05-verified-4964"}
 AUTHORIZED={"americanfootballfights","rocksfalls","dangerconstruction","rockclimbermoments","womandrivings","djtransitionsworlds","basketballmomentsus","wrestlingmomentsus","coverededit","privatehoroscope","foodservicecrash","monstrousmovies","cookskillchief","anesthesiareactiontopeople"}
 
 
@@ -178,7 +178,7 @@ def run():
             for receipt,job in tickets:
                 if not job or len(approved)>=4:continue
                 account=job.doc["account"]
-                if account not in keys or account in checked_accounts or job.doc["id"] in DENY:continue
+                if account not in keys or account in checked_accounts or job.doc["id"] in DENY or job.key in maps.get("editor_holds",{}):continue
                 try:
                     code=review(job,receipt,maps)
                     floor=read(ROOT/"editor/channels.json")[account].get("floor",7)
@@ -203,6 +203,7 @@ def run():
                     if not primary_claims(models,job):raise ValueError("Primary source audit declined a literal claim, qualification, or numerical role")
                     if not semantic(models,job,rows,jobs,maps,flags):raise ValueError("Independent duplication or factual check declined")
                     maps=radar.inbox()
+                    if job.key in maps.get("editor_holds",{}):raise ValueError("Editor veto received during final review")
                     if source_claimed(maps) or review(job,receipt,maps)!=code:raise ValueError("Decision changed during final review")
                     ledger=ROOT/LEDGER
                     local=read(ledger) if ledger.exists() else {}
