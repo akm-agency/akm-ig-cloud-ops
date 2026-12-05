@@ -1,0 +1,101 @@
+{
+  "account": "wrestlingmomentsus",
+  "slug": "cloud-dec05-verified-5424",
+  "version": "aa3395c22008c846e66de394a17557508f0ffa40aff5a7f89bd672ecfd831c0b",
+  "checked_at": "2026-12-05T18:03:30.014961+00:00",
+  "audit": {
+    "ok": true,
+    "segments": [
+      {
+        "index": 0,
+        "ok": true,
+        "claims": [
+          {
+            "claim": "Mark Henry defended the World Heavyweight Championship against Big Show.",
+            "url": "https://www.wwe.com/shows/vengeance/2011/henry-show",
+            "quote": "SAN ANTONIO – The supersized World Heavyweight Championship Match between Mark Henry and his No. 1 contender Big Show ended in a shocking no contest, when the ring collapsed in the climatic conclusion of their mammoth clash of the titans.",
+            "ok": true
+          }
+        ],
+        "numbers": []
+      },
+      {
+        "index": 1,
+        "ok": true,
+        "claims": [
+          {
+            "claim": "The ring collapsed at the conclusion of the match, resulting in a no contest.",
+            "url": "https://www.wwe.com/shows/vengeance/2011/henry-show",
+            "quote": "SAN ANTONIO – The supersized World Heavyweight Championship Match between Mark Henry and his No. 1 contender Big Show ended in a shocking no contest, when the ring collapsed in the climatic conclusion of their mammoth clash of the titans.",
+            "ok": true
+          }
+        ],
+        "numbers": []
+      },
+      {
+        "index": 2,
+        "ok": true,
+        "claims": [
+          {
+            "claim": "The next match proceeded in the damaged ring between John Cena and Alberto Del Rio.",
+            "url": "https://www.wwe.com/shows/vengeance/john-cena-vs-alberto-del-rio",
+            "quote": "Forced to rumble in a dilapidated ring that World Heavyweight Champion Mark Henry and Big Show destroyed in the prior contest, ( PHOTOS ) Cena and Del Rio didn’t waste any time trading chinlocks and armdrags in the squared circle.",
+            "ok": true
+          }
+        ],
+        "numbers": []
+      },
+      {
+        "index": 3,
+        "ok": true,
+        "claims": [
+          {
+            "claim": "The Miz and R-Truth interfered during the match to attack John Cena.",
+            "url": "https://www.wwe.com/shows/vengeance/john-cena-vs-alberto-del-rio",
+            "quote": "Brutally assaulted by The Miz and R-Truth during his vicious Last Man Standing Match with WWE Champion Alberto Del Rio, the Superstar had his potential 11th World Championship reign stolen from him by the devious duo as they smashed the Cenation leader, allowing The Mexican Aristocrat to take advantage of his wounded challenger and retain his title.",
+            "ok": true
+          }
+        ],
+        "numbers": []
+      },
+      {
+        "index": 4,
+        "ok": true,
+        "claims": [
+          {
+            "claim": "Alberto Del Rio retained the WWE Championship following the interference.",
+            "url": "https://www.wwe.com/shows/vengeance/john-cena-vs-alberto-del-rio",
+            "quote": "Brutally assaulted by The Miz and R-Truth during his vicious Last Man Standing Match with WWE Champion Alberto Del Rio, the Superstar had his potential 11th World Championship reign stolen from him by the devious duo as they smashed the Cenation leader, allowing The Mexican Aristocrat to take advantage of his wounded challenger and retain his title.",
+            "ok": true
+          }
+        ],
+        "numbers": []
+      },
+      {
+        "index": 5,
+        "ok": true,
+        "claims": [
+          {
+            "claim": "Mark Henry defended the World Heavyweight Championship against Big Show in a match that ended in a no contest due to a ring collapse.",
+            "url": "https://www.wwe.com/shows/vengeance/2011/henry-show",
+            "quote": "SAN ANTONIO – The supersized World Heavyweight Championship Match between Mark Henry and his No. 1 contender Big Show ended in a shocking no contest, when the ring collapsed in the climatic conclusion of their mammoth clash of the titans.",
+            "ok": true
+          },
+          {
+            "claim": "The subsequent WWE Championship match between John Cena and Alberto Del Rio proceeded in the damaged ring.",
+            "url": "https://www.wwe.com/shows/vengeance/john-cena-vs-alberto-del-rio",
+            "quote": "Forced to rumble in a dilapidated ring that World Heavyweight Champion Mark Henry and Big Show destroyed in the prior contest, ( PHOTOS ) Cena and Del Rio didn’t waste any time trading chinlocks and armdrags in the squared circle.",
+            "ok": true
+          },
+          {
+            "claim": "Alberto Del Rio retained his title after interference from The Miz and R-Truth.",
+            "url": "https://www.wwe.com/shows/vengeance/john-cena-vs-alberto-del-rio",
+            "quote": "Brutally assaulted by The Miz and R-Truth during his vicious Last Man Standing Match with WWE Champion Alberto Del Rio, the Superstar had his potential 11th World Championship reign stolen from him by the devious duo as they smashed the Cenation leader, allowing The Mexican Aristocrat to take advantage of his wounded challenger and retain his title.",
+            "ok": true
+          }
+        ],
+        "numbers": []
+      }
+    ]
+  }
+}
