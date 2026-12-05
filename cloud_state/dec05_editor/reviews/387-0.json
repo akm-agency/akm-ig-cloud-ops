@@ -1,0 +1,78 @@
+{
+  "time": "2026-12-05T00:06:55+00:00",
+  "critic": {
+    "parts": {
+      "stop": 4,
+      "spread": 2,
+      "follow": 2,
+      "fit": 8
+    },
+    "checks": {
+      "factual": false,
+      "readable": true,
+      "images_match": false,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [
+      "Slide 2 features an image of a political protest (Orange Shirt Day Vigil / Portland ICE facility) completely unrelated to giant hornets or insect reporting, causing a severe image-subject mismatch."
+    ],
+    "best": "Slide 5 effectively illustrates the vacuum tube eradication method with appropriate subject matter.",
+    "worst": "Slide 2 displays a political protest march instead of an insect-related photo, breaking audience trust and narrative coherence.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.1",
+        "reason": "Establishes state trapping and reporting contact details.",
+        "url": "https://agr.wa.gov/departments/insects-pests-and-weeds/insects/hornets/how-you-can-help/trapping",
+        "quote": "Contact WSDA immediately at 1-800-443-6684."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.0",
+        "reason": "Verifies that the pests arrived in North America (British Columbia and Washington state).",
+        "url": "https://agr.wa.gov/about-wsda/news-and-media-relations/news-releases?article=41658",
+        "quote": "The northern giant hornet was first detected in North America in British Columbia, Canada in August 2019 and confirmed in Washington state in ..."
+      },
+      {
+        "slide": 2,
+        "status": "unclear",
+        "evidence_id": "",
+        "reason": "The image used is entirely unrelated to reporting a large dead insect and depicts a human rights protest.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.4",
+        "reason": "Confirms trappers located an Asian giant hornet nest on a property in Blaine.",
+        "url": "https://agr.wa.gov/about-wsda/news-and-media-relations/news-releases?article=31875",
+        "quote": "BLAINE – After weeks of trapping and searching, Washington State Department of Agriculture (WSDA) entomologists have located an Asian giant hornet nest on a property in Blaine – the first ever such nest found in the U.S."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.0.0",
+        "reason": "Verifies crews donning protective suits during the operation.",
+        "url": "https://agr.wa.gov/about-wsda/news-and-media-relations/news-releases?article=31892",
+        "quote": "Saturday's operation began at about 5:30 a.m. with the team donning protective suits and setting up scaffolding around the tree so they could ..."
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "1.1.1",
+        "reason": "Confirms the official declaration of eradication.",
+        "url": "",
+        "quote": ""
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.5-flash-lite"
+  }
+}

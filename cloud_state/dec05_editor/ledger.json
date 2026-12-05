@@ -57,5 +57,50 @@
       "reason": "Duplicate source photo",
       "models": []
     }
+  ],
+  "1902": [
+    {
+      "time": "2026-12-05T00:05:34+00:00",
+      "account": "boysmomentsus",
+      "state": "declined",
+      "reason": "Duplicate source photo",
+      "models": []
+    }
+  ],
+  "1903": [
+    {
+      "time": "2026-12-05T00:06:01+00:00",
+      "account": "spottedhollywood",
+      "state": "declined",
+      "reason": "Duplicate source photo",
+      "models": []
+    }
+  ],
+  "1904": [
+    {
+      "time": "2026-12-05T00:06:20+00:00",
+      "account": "spottedhollywood",
+      "state": "declined",
+      "reason": "Duplicate source photo",
+      "models": []
+    }
+  ],
+  "387": [
+    {
+      "time": "2026-12-05T00:06:55+00:00",
+      "account": "insectpanic",
+      "state": "declined",
+      "reason": "Visual QA declined: score 3.20, spread 2, follow 2; Slide 2 features an image of a political protest (Orange Shirt Day Vigil / Portland ICE facility) completely unrelated to giant hornets or insect reporting, causing a severe image-subject mismatch.",
+      "models": [
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
+    }
   ]
 }
