@@ -1,0 +1,50 @@
+{
+  "590739": {
+    "file": "590739.bin",
+    "bytes": 6146770,
+    "clear_sha256": "40405ee95de471feabc6055f514f4ff49eed8265b388907baa750c2b809016bf",
+    "cipher_sha256": "b383895d6379f16f1381b9c17b8894e758d1e5ef3c4b262d425fbd3e3ee8e478"
+  },
+  "590740": {
+    "file": "590740.bin",
+    "bytes": 2892662,
+    "clear_sha256": "d0492172dac5b49d43fc18cb9ac90be4908844398b3043843657f731ebf5f4fa",
+    "cipher_sha256": "c2a8763420a1f87c5961f761ccbec9ad8adb2de9b479b08d989c8569e31cf93a"
+  },
+  "590741": {
+    "file": "590741.bin",
+    "bytes": 3093473,
+    "clear_sha256": "d5db9bfec65f6d8e3bbe80aad4f4a6449c30d1d8983a06297e27c4b520594d3c",
+    "cipher_sha256": "8dd0721f1a6c4379b51045b74271a77bb4a3628b73c880bcd253c2df8d77ba0b"
+  },
+  "590742": {
+    "file": "590742.bin",
+    "bytes": 2513334,
+    "clear_sha256": "b0fe58d7e9bc73f3439bf390e2df0e2355b18ddb13437ff28dec825f265872ef",
+    "cipher_sha256": "33436032c75336e804917317e526d7a866a6b145dbd45eb90d37fdc557d0df5b"
+  },
+  "590743": {
+    "file": "590743.bin",
+    "bytes": 1619349,
+    "clear_sha256": "db012a2dc2d66c5537cbf57a5b48b0552f5d632bb547fe30cc03d87539b08699",
+    "cipher_sha256": "9f78163e181cc000e91771c973a042c2a66e507f6ba2d1839382231ac60d3916"
+  },
+  "590744": {
+    "file": "590744.bin",
+    "bytes": 1127701,
+    "clear_sha256": "71213526d0bffad1295da0789c087dff5c3e1d56d5ee8a37b2cf61f28f390ec9",
+    "cipher_sha256": "30d6ed51194ae68a83cda7f0c5c29f5d0dc0a19c12e3b7bd6d0bb83efafb3e9f"
+  },
+  "590757": {
+    "file": "590757.bin",
+    "bytes": 7754783,
+    "clear_sha256": "bc9d50e0f653f6b9d1dc1e557ea1bb9595e7180ac5c17d3ab2808aef42062010",
+    "cipher_sha256": "fcd37a2ba35946ac225404ce974bee9beef4a9997bc63a44f7da70a1cc2e4cdc"
+  },
+  "590758": {
+    "file": "590758.bin",
+    "bytes": 5488535,
+    "clear_sha256": "090c72573244b36eff25b13ac0a76afacad166547888233915c24b4ab0778528",
+    "cipher_sha256": "f81cb1b006ba52d06635d633873f8276feb674550f5d58c5545d2ab2cec6b442"
+  }
+}
