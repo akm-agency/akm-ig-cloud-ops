@@ -469,11 +469,49 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-05T14:11:13+00:00",
+      "account": "anesthesiareactiontopeople",
+      "result": "quality_rejected",
+      "title": "THE 1995 DENTAL ANESTHESIA AWARENESS LAWSUIT THAT CHANGED MONITORING",
+      "topic": "Linda Kuschel 1995 propofol dental anesthesia awareness court case",
+      "reason": "Duplicate photo or missing documentary frame",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "photo_search",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
     "americanfootballfights": 1796478074.8312533,
-    "anesthesiareactiontopeople": 1796422060.5295026,
+    "anesthesiareactiontopeople": 1796479873.3146577,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1796422291.389761,
     "coverededit": 1796422444.14185,
