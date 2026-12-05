@@ -6,18 +6,18 @@
   },
   "jobs": {
     "americanfootballfights/590739": {
-      "status": "pending",
+      "status": "processing",
       "account": "americanfootballfights",
       "message": 590739,
       "quota": 0,
-      "created_cairo": "2026-12-05T02:10:56+02:00",
+      "created_cairo": "2026-12-05T02:13:44+02:00",
       "container_status": "ERROR",
       "failed_containers": [
         "17929721451446525",
         "17929721886446525",
         "17929721946446525"
       ],
-      "error": "Container ERROR"
+      "container_id": "17929722168446525"
     },
     "americanfootballfights/590740": {
       "status": "pending",
@@ -104,18 +104,18 @@
       "message": 590758
     },
     "basketballmomentsus/590739": {
-      "status": "pending",
+      "status": "processing",
       "account": "basketballmomentsus",
       "message": 590739,
       "quota": 0,
-      "created_cairo": "2026-12-05T02:10:56+02:00",
+      "created_cairo": "2026-12-05T02:13:43+02:00",
       "container_status": "ERROR",
       "failed_containers": [
         "17971481496207460",
         "17971481535207460",
         "17971481826207460"
       ],
-      "error": "Container ERROR"
+      "container_id": "17971482084207460"
     },
     "basketballmomentsus/590740": {
       "status": "pending",
@@ -153,18 +153,18 @@
       "message": 590758
     },
     "cookskillchief/590739": {
-      "status": "pending",
+      "status": "processing",
       "account": "cookskillchief",
       "message": 590739,
       "quota": 0,
-      "created_cairo": "2026-12-05T02:10:57+02:00",
+      "created_cairo": "2026-12-05T02:13:44+02:00",
       "container_status": "ERROR",
       "failed_containers": [
         "17920019157514493",
         "17920019175514493",
         "17920019244514493"
       ],
-      "error": "Container ERROR"
+      "container_id": "17920019382514493"
     },
     "cookskillchief/590740": {
       "status": "pending",
@@ -251,18 +251,18 @@
       "message": 590758
     },
     "dangerconstruction/590739": {
-      "status": "pending",
+      "status": "processing",
       "account": "dangerconstruction",
       "message": 590739,
       "quota": 1,
-      "created_cairo": "2026-12-05T02:10:57+02:00",
+      "created_cairo": "2026-12-05T02:13:44+02:00",
       "container_status": "ERROR",
       "failed_containers": [
         "17970421308235838",
         "17970421329235838",
         "17970421416235838"
       ],
-      "error": "Container ERROR"
+      "container_id": "17970421449235838"
     },
     "dangerconstruction/590740": {
       "status": "pending",
@@ -300,18 +300,18 @@
       "message": 590758
     },
     "djtransitionsworlds/590739": {
-      "status": "pending",
+      "status": "processing",
       "account": "djtransitionsworlds",
       "message": 590739,
       "quota": 0,
-      "created_cairo": "2026-12-05T02:10:58+02:00",
+      "created_cairo": "2026-12-05T02:13:45+02:00",
       "container_status": "ERROR",
       "failed_containers": [
         "17941603455407743",
         "17941603695407743",
         "17941603788407743"
       ],
-      "error": "Container ERROR"
+      "container_id": "17941604037407743"
     },
     "djtransitionsworlds/590740": {
       "status": "pending",
@@ -349,18 +349,18 @@
       "message": 590758
     },
     "foodservicecrash/590739": {
-      "status": "pending",
+      "status": "processing",
       "account": "foodservicecrash",
       "message": 590739,
       "quota": 0,
-      "created_cairo": "2026-12-05T02:10:58+02:00",
+      "created_cairo": "2026-12-05T02:13:46+02:00",
       "container_status": "ERROR",
       "failed_containers": [
         "17948631366364228",
         "17948631423364228",
         "17948631492364228"
       ],
-      "error": "Container ERROR"
+      "container_id": "17948631678364228"
     },
     "foodservicecrash/590740": {
       "status": "pending",
@@ -447,18 +447,18 @@
       "message": 590758
     },
     "privatehoroscope/590739": {
-      "status": "pending",
+      "status": "processing",
       "account": "privatehoroscope",
       "message": 590739,
       "quota": 0,
-      "created_cairo": "2026-12-05T02:10:59+02:00",
+      "created_cairo": "2026-12-05T02:13:45+02:00",
       "container_status": "ERROR",
       "failed_containers": [
         "18490083859114130",
         "18490083955114130",
         "18490084000114130"
       ],
-      "error": "Container ERROR"
+      "container_id": "18490084408114130"
     },
     "privatehoroscope/590740": {
       "status": "pending",
@@ -496,18 +496,18 @@
       "message": 590758
     },
     "rockclimbermoments/590739": {
-      "status": "pending",
+      "status": "processing",
       "account": "rockclimbermoments",
       "message": 590739,
       "quota": 0,
-      "created_cairo": "2026-12-05T02:10:59+02:00",
+      "created_cairo": "2026-12-05T02:13:46+02:00",
       "container_status": "ERROR",
       "failed_containers": [
         "17972103870236381",
         "17972103972236381",
         "17972104089236381"
       ],
-      "error": "Container ERROR"
+      "container_id": "17972104227236381"
     },
     "rockclimbermoments/590740": {
       "status": "pending",
@@ -545,18 +545,18 @@
       "message": 590758
     },
     "rocksfalls/590739": {
-      "status": "pending",
+      "status": "processing",
       "account": "rocksfalls",
       "message": 590739,
       "quota": 0,
-      "created_cairo": "2026-12-05T02:10:59+02:00",
+      "created_cairo": "2026-12-05T02:13:46+02:00",
       "container_status": "ERROR",
       "failed_containers": [
         "17955042225344963",
         "17955042276344963",
         "17955042540344963"
       ],
-      "error": "Container ERROR"
+      "container_id": "17955043197344963"
     },
     "rocksfalls/590740": {
       "status": "pending",
@@ -594,18 +594,18 @@
       "message": 590758
     },
     "womandrivings/590739": {
-      "status": "pending",
+      "status": "processing",
       "account": "womandrivings",
       "message": 590739,
       "quota": 0,
-      "created_cairo": "2026-12-05T02:11:00+02:00",
+      "created_cairo": "2026-12-05T02:13:47+02:00",
       "container_status": "ERROR",
       "failed_containers": [
         "17957051796341771",
         "17957051922341771",
         "17957051958341771"
       ],
-      "error": "Container ERROR"
+      "container_id": "17957052075341771"
     },
     "womandrivings/590740": {
       "status": "pending",
@@ -643,18 +643,18 @@
       "message": 590758
     },
     "wrestlingmomentsus/590739": {
-      "status": "pending",
+      "status": "processing",
       "account": "wrestlingmomentsus",
       "message": 590739,
       "quota": 0,
-      "created_cairo": "2026-12-05T02:11:00+02:00",
+      "created_cairo": "2026-12-05T02:13:47+02:00",
       "container_status": "ERROR",
       "failed_containers": [
         "17973808839194454",
         "17973808917194454",
         "17973809019194454"
       ],
-      "error": "Container ERROR"
+      "container_id": "17973809235194454"
     },
     "wrestlingmomentsus/590740": {
       "status": "pending",
@@ -692,5 +692,5 @@
       "message": 590758
     }
   },
-  "updated_cairo": "2026-12-05T02:13:34+02:00"
+  "updated_cairo": "2026-12-05T02:13:47+02:00"
 }
