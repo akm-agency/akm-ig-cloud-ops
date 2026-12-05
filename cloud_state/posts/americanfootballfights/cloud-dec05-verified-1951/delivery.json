@@ -1,5 +1,9 @@
 {
-  "status": "ready",
+  "status": "rework",
   "caption": "Strategic gambles and creative plays have defined gridiron history. From intentional safeties to tractor-cleared field goals, these moments show how unconventional decisions can shift the outcome of a game.",
-  "updated": "2026-12-05T00:24:31.762937+00:00"
+  "updated": "2026-12-05T00:33:49.465320+00:00",
+  "decision_at": "2026-12-05T00:26:45Z",
+  "comment": "Фраза о том, что один double pass аннулирует отставание в 14 очков, неверна. Клуб описывает двойной пас как один тачдаун на 51 ярд при полноценном камбэке. Также между двумя тачдаунами был удар, а не наоборот. Указать имена и последовательность.",
+  "by": "pvz-R1Y3Rpb24iLCJhbGciOiJIUzI1NiJ",
+  "slot": null
 }
