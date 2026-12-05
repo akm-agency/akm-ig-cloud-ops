@@ -1,9 +1,6 @@
 {
   "campaign": "ad-reels-20261205",
-  "lease": {
-    "worker": "71ab9f454ecd42aeb0781975bdd829c3",
-    "until": "2026-12-05T02:27:04.554139+02:00"
-  },
+  "lease": null,
   "jobs": {
     "americanfootballfights/590739": {
       "status": "processing",
@@ -60,7 +57,7 @@
       "message": 590739,
       "quota": 0,
       "created_cairo": "2026-12-05T02:16:12+02:00",
-      "container_status": "ERROR",
+      "container_status": "FINISHED",
       "failed_containers": [
         "17919565497498870",
         "17919565548498870",
@@ -110,7 +107,7 @@
       "message": 590739,
       "quota": 0,
       "created_cairo": "2026-12-05T02:13:43+02:00",
-      "container_status": "IN_PROGRESS",
+      "container_status": "FINISHED",
       "failed_containers": [
         "17971481496207460",
         "17971481535207460",
@@ -165,7 +162,8 @@
         "17920019175514493",
         "17920019244514493"
       ],
-      "container_id": "17920019382514493"
+      "container_id": "17920019382514493",
+      "error": "Meta 4/None"
     },
     "cookskillchief/590740": {
       "status": "pending",
@@ -215,7 +213,8 @@
         "18398171374227487"
       ],
       "container_id": "18398171815227487",
-      "transport": "url"
+      "transport": "url",
+      "error": "Meta 4/None"
     },
     "coverededit/590740": {
       "status": "pending",
@@ -264,7 +263,8 @@
         "17970421329235838",
         "17970421416235838"
       ],
-      "container_id": "17970421449235838"
+      "container_id": "17970421449235838",
+      "error": "Meta 4/None"
     },
     "dangerconstruction/590740": {
       "status": "pending",
@@ -695,5 +695,5 @@
       "message": 590758
     }
   },
-  "updated_cairo": "2026-12-05T02:16:12+02:00"
+  "updated_cairo": "2026-12-05T02:16:49+02:00"
 }
