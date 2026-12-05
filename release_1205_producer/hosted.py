@@ -333,7 +333,7 @@ def run():
     chosen_accounts={"basketballmomentsus","americanfootballfights"} if selected=="sports" else {selected}
     maximum=int(os.getenv("DEC05_LIMIT","3"))
     decisions=decisions_at_start();accounts={r['username'].lower():r for r in json.loads(os.getenv('META_ACCOUNTS_JSON','[]'))};feeds={}
-    made_progress=False;provider_blocked=False
+    made_progress=False;provider_blocked=False;discovery_unavailable=False
     def quota(account):
         if account not in feeds:
             try:feeds[account]=today_graph(account,accounts)
@@ -341,8 +341,9 @@ def run():
                 print(account,'Live feed temporarily unavailable; using confirmed private deliveries',type(error).__name__,flush=True);feeds[account]=set()
         return counted(account,decisions,feeds[account])
     discovery=None;attempts=read(STATE/'archive_searches.json',{})
-    if selected=='all' and (HERE/'discover_galleries.py').is_file():
+    if (HERE/'discover_galleries.py').is_file():
         import discover_galleries as discovery
+    if selected=='all' and discovery:
         channels={j['account']:j['channel'] for j in jobs}
         # Prioritize accounts where every initial brief has had a real attempt. Run one additional bounded search per pass.
         choices=[]
@@ -368,6 +369,7 @@ def run():
                 save(STATE/'archive_searches.json',attempts);made_progress=True
                 print(acc,'archive discovery',fresh['id'] if fresh else 'insufficient primary photo feature',flush=True)
             except provider.Unavailable as e:
+                discovery_unavailable=True
                 print(acc,'archive discovery temporarily unavailable',str(e)[:130],flush=True)
             except (provider.Rejected,ValueError,OSError) as e:
                 attempts[acc+'|'+query]={'time':NOW(),'reason':str(e)[:240]};save(STATE/'archive_searches.json',attempts);made_progress=True
@@ -418,6 +420,15 @@ def run():
         if quota(acc)<2:remaining.add(acc)
     if discovery:
         remaining.update(acc for acc in discovery.SEARCHES if discovery.available(acc,attempts) and quota(acc)<2)
-    save(continuation,{'run_id':run_id,'continue':bool(remaining and made_progress and not provider_blocked and datetime.now(MSK).date().isoformat()==DATE),'remaining_accounts':sorted(remaining),'time':NOW()})
+    date_open=datetime.now(MSK).date().isoformat()==DATE
+    waiting_for_provider=provider_blocked or (discovery_unavailable and not made_progress)
+    continue_shift=bool(remaining and date_open and (made_progress or waiting_for_provider or selected!='all'))
+    retry_delay=0
+    if waiting_for_provider:
+        health=read(STATE/'gemini_health.json',{})
+        first=health.get('unavailable_since',0)
+        elapsed=datetime.now(timezone.utc).timestamp()-first
+        retry_delay=480 if first and elapsed<1800 else 900
+    save(continuation,{'run_id':run_id,'continue':continue_shift,'retry_delay_seconds':retry_delay,'remaining_accounts':sorted(remaining),'time':NOW()})
 
 if __name__=="__main__": run()
