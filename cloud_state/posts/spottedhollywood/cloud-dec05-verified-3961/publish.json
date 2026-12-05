@@ -1,0 +1,33 @@
+{
+  "account": "spottedhollywood",
+  "id": "cloud-dec05-verified-3961",
+  "title": "The tiny Los Angeles in Blade Runner 2049 was built by hand in New Zealand.",
+  "cover": "The tiny Los Angeles in Blade Runner 2049 was built by hand in New Zealand.",
+  "topic": "The model police tower in Blade Runner 2049 had to travel in three pieces",
+  "status": "ready",
+  "requires_approval": true,
+  "created_at": "2026-12-05T00:43:07.771153+00:00",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg"
+  ],
+  "slide_sha256": [
+    "9c254ba94f1cb036391ae86809a5a7986381ed9c7492e76be6985cbc55a1a3d7",
+    "ff41fb30370326ec2d8c8d1342c0f0d60eaee9f096fc861d8c4e379f6d21153b",
+    "b8b1331219558db5c9944505658d871deba7e0388baf72a6c6734b99d84e0c1a",
+    "0e854d97e2d8c1726ff4a70de9d8081076257d71a2ece934eca441efc81635d0",
+    "649fc80dc488a97335afa91c2a3b488cf619fa252d497327d53d535c25b057d6",
+    "29f67b83e6fa0d8745afa3ef30bc37bb7474eff10974e6e03cfac1c30445acb6",
+    "e2c1c5bf1854185be1bf474da0e9a8c04e701a8269cf6c130058beff9b011564"
+  ],
+  "caption": "Blade Runner 2049 featured monumental physical miniatures built by Wētā Workshop. These structures were filmed in New Zealand while the main production occurred in Hungary. Only portions of the film utilized these physical models.",
+  "score": 7.5,
+  "sources": [
+    "https://www.wetaworkshop.com/projects/bladerunner-2049"
+  ]
+}

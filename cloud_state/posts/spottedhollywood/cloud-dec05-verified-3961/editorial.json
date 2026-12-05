@@ -1,0 +1,199 @@
+{
+  "spec": {
+    "topic": "The model police tower in Blade Runner 2049 had to travel in three pieces",
+    "title": "The tiny Los Angeles in Blade Runner 2049 was built by hand in New Zealand.",
+    "cards": [
+      {
+        "text": "The tiny Los Angeles in Blade Runner 2049 was built by hand in New Zealand."
+      },
+      {
+        "text": "Some models were so large they dwarfed the artists who built them."
+      },
+      {
+        "text": "The massive LAPD headquarters had to be moved in three pieces."
+      },
+      {
+        "text": "The pyramid-shaped Wallace Towers had steel frames. Moving these miniatures took a crane."
+      },
+      {
+        "text": "While production filmed in Hungary, the city was shot in Wellington."
+      },
+      {
+        "text": "Lighting brought the physical miniatures to life on screen."
+      }
+    ],
+    "caption": "Blade Runner 2049 featured monumental physical miniatures built by Wētā Workshop. These structures were filmed in New Zealand while the main production occurred in Hungary. Only portions of the film utilized these physical models.",
+    "editorial_test": {
+      "recipient": "A friend who assumed the skyline in Blade Runner 2049 was all digital.",
+      "payoff": "A set visit through the tiny Los Angeles with the human hands in the photograph. Use the artist as the scale reference on the cover. Sequential reveal across actual set photos. Specify that only portions of the movie used miniatures. Model heights apply only to the LAPD building, cranes only for Wallace Towers. No unsupported gadgetry, color description or named artist.",
+      "primary_metric": "shares_per_1000"
+    }
+  },
+  "sources": [
+    {
+      "slide": 0,
+      "results": [
+        {
+          "url": "https://www.wetaworkshop.com/projects/bladerunner-2049",
+          "title": "Open on the artist who towers over Los Angeles in Blade Runner 2049.",
+          "snippet": "Director Denis Villeneuve’s Blade Runner 2049 , the follow-up to Ridley Scott’s iconic science fiction film, has earned universal critical acclaim worldwide. Alongside stunning visuals and cutting-edge digital effects, the film features monumental physical miniatures, built and filmed in New Zealand by Wētā Workshop.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.wetaworkshop.com/projects/bladerunner-2049",
+          "title": "Open on the artist who towers over Los Angeles in Blade Runner 2049.",
+          "snippet": "In Denis’s Blade Runner future, the Los Angeles of 2049 is populated with megalithic buildings on a scale unconceivable in today’s world. Under the leadership of Wētā Workshop senior art director Ben Milsom and production manager Holly Beals, the Workshop crew combined precise 3D modelling and laser-cutting techniques with traditional model-making craftsmanship, to build a series of towering structures; some so large that, even shrunk to as little as 600th scale, they dwarfed the artists and technicians who worked on them.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 1,
+      "results": [
+        {
+          "url": "https://www.wetaworkshop.com/projects/bladerunner-2049",
+          "title": "What the skyline was built from, with a real model maker leaning over his work.",
+          "snippet": "In Denis’s Blade Runner future, the Los Angeles of 2049 is populated with megalithic buildings on a scale unconceivable in today’s world. Under the leadership of Wētā Workshop senior art director Ben Milsom and production manager Holly Beals, the Workshop crew combined precise 3D modelling and laser-cutting techniques with traditional model-making craftsmanship, to build a series of towering structures; some so large that, even shrunk to as little as 600th scale, they dwarfed the artists and technicians who worked on them.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "results": [
+        {
+          "url": "https://www.wetaworkshop.com/projects/bladerunner-2049",
+          "title": "Why the LAPD headquarters went to set in three pieces.",
+          "snippet": "Of the 38-odd structures created, the L.A.P.D. building was the biggest, standing at 4.5 metres tall. Built in the Workshop’s Miramar Peninsula facility, it had to be transported to set in three pieces. The pyramid-shaped Wallace Towers, constructed around steel frames, could only be lifted by crane; while the Trash Mesa, built in 87th scale, nearly filled the floor of its Avalon stage.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "results": [
+        {
+          "url": "https://www.wetaworkshop.com/projects/bladerunner-2049",
+          "title": "Under the pyramid skyscraper, a steel frame meant the model needed a crane.",
+          "snippet": "Of the 38-odd structures created, the L.A.P.D. building was the biggest, standing at 4.5 metres tall. Built in the Workshop’s Miramar Peninsula facility, it had to be transported to set in three pieces. The pyramid-shaped Wallace Towers, constructed around steel frames, could only be lifted by crane; while the Trash Mesa, built in 87th scale, nearly filled the floor of its Avalon stage.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "results": [
+        {
+          "url": "https://www.wetaworkshop.com/projects/bladerunner-2049",
+          "title": "The camera filmed the physical city in New Zealand while production also worked in Hungary.",
+          "snippet": "The miniatures’ build and shoot took place in Wellington in tandem with the film’s production in Hungary. Reuniting crew who had worked together on miniatures for The Lord of the Rings , Wētā Workshop was tasked with creating, and subsequently filming, three expansive miniature environments: a Los Angeles cityscape, complete with enormous L.A.P.D. tower; parts of the Trash Mesa, a vast ruin on the outskirts of L.A.; and a set of colossal pyramid-shaped skyscrapers. Wētā Workshop’s Design Studio was commissioned at an early stage to help conceptualise key scenes for the film.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.wetaworkshop.com/projects/bladerunner-2049",
+          "title": "The camera filmed the physical city in New Zealand while production also worked in Hungary.",
+          "snippet": "Lower Hutt’s Avalon Studios, with its purpose-built shooting stages, was the ideal setting to house and film these enormous creations.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "results": [
+        {
+          "url": "https://www.wetaworkshop.com/projects/bladerunner-2049",
+          "title": "A final skyline photograph shows how the model city appeared after lighting; distinguish miniatures from the entire film.",
+          "snippet": "Director Denis Villeneuve’s Blade Runner 2049 , the follow-up to Ridley Scott’s iconic science fiction film, has earned universal critical acclaim worldwide. Alongside stunning visuals and cutting-edge digital effects, the film features monumental physical miniatures, built and filmed in New Zealand by Wētā Workshop.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.wetaworkshop.com/projects/bladerunner-2049",
+          "title": "A final skyline photograph shows how the model city appeared after lighting; distinguish miniatures from the entire film.",
+          "snippet": "The miniatures’ build and shoot took place in Wellington in tandem with the film’s production in Hungary. Reuniting crew who had worked together on miniatures for The Lord of the Rings , Wētā Workshop was tasked with creating, and subsequently filming, three expansive miniature environments: a Los Angeles cityscape, complete with enormous L.A.P.D. tower; parts of the Trash Mesa, a vast ruin on the outskirts of L.A.; and a set of colossal pyramid-shaped skyscrapers. Wētā Workshop’s Design Studio was commissioned at an early stage to help conceptualise key scenes for the film.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    }
+  ],
+  "models": [
+    {
+      "stage": "revision",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "critic",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "probe",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "critic",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "probe",
+      "model": "gemini-3.1-flash-lite"
+    }
+  ],
+  "photos": [
+    {
+      "id": "0-0",
+      "url": "https://www.wetaworkshop.com/web/image/122435-6248749a/Bladerunner2049_Manufacture_044.webp",
+      "title": "Open on the artist who towers over Los Angeles in Blade Runner 2049.",
+      "page": "https://www.wetaworkshop.com/projects/bladerunner-2049"
+    },
+    {
+      "id": "1-0",
+      "url": "https://www.wetaworkshop.com/web/image/122428-fe8314d8/Bladerunner2049_Manufacture_026.webp",
+      "title": "What the skyline was built from, with a real model maker leaning over his work.",
+      "page": "https://www.wetaworkshop.com/projects/bladerunner-2049"
+    },
+    {
+      "id": "2-0",
+      "url": "https://www.wetaworkshop.com/web/image/122422-8515b42c/Bladerunner2049_Manufacture_046.webp",
+      "title": "Why the LAPD headquarters went to set in three pieces.",
+      "page": "https://www.wetaworkshop.com/projects/bladerunner-2049"
+    },
+    {
+      "id": "3-0",
+      "url": "https://www.wetaworkshop.com/web/image/122425-34cb669e/Bladerunner2049_Manufacture_039.webp",
+      "title": "Under the pyramid skyscraper, a steel frame meant the model needed a crane.",
+      "page": "https://www.wetaworkshop.com/projects/bladerunner-2049"
+    },
+    {
+      "id": "4-0",
+      "url": "https://www.wetaworkshop.com/web/image/122431-ee677a7b/Bladerunner2049_Manufacture_043.webp",
+      "title": "The camera filmed the physical city in New Zealand while production also worked in Hungary.",
+      "page": "https://www.wetaworkshop.com/projects/bladerunner-2049"
+    },
+    {
+      "id": "5-0",
+      "url": "https://www.wetaworkshop.com/web/image/122424-5a8fa998/Bladerunner2049_Manufacture_036.webp",
+      "title": "A final skyline photograph shows how the model city appeared after lighting; distinguish miniatures from the entire film.",
+      "page": "https://www.wetaworkshop.com/projects/bladerunner-2049"
+    }
+  ],
+  "slide_sha256": [
+    "9c254ba94f1cb036391ae86809a5a7986381ed9c7492e76be6985cbc55a1a3d7",
+    "ff41fb30370326ec2d8c8d1342c0f0d60eaee9f096fc861d8c4e379f6d21153b",
+    "b8b1331219558db5c9944505658d871deba7e0388baf72a6c6734b99d84e0c1a",
+    "0e854d97e2d8c1726ff4a70de9d8081076257d71a2ece934eca441efc81635d0",
+    "649fc80dc488a97335afa91c2a3b488cf619fa252d497327d53d535c25b057d6",
+    "29f67b83e6fa0d8745afa3ef30bc37bb7474eff10974e6e03cfac1c30445acb6",
+    "e2c1c5bf1854185be1bf474da0e9a8c04e701a8269cf6c130058beff9b011564"
+  ],
+  "primary_domains": [
+    "wetaworkshop.com"
+  ],
+  "supersedes": "cloud-dec05-verified-2961"
+}
