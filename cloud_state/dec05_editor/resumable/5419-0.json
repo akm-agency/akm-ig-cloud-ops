@@ -61,39 +61,60 @@
           "slide": 0,
           "status": "supported",
           "evidence_id": "0.0.2",
-          "reason": "Confirms the company painted the tank brown to hide leaks from residents."
+          "reason": "Confirms the company painted the tank brown to hide leaks from residents.",
+          "url": "https://content.boston.gov/news/100-years-ago-today-molasses-crashes-through-bostons-north-end",
+          "quote": "When locals complained that they could see the molasses seeping out at the tank's seams, Purity Distilling painted the tank brown, to disguise the oozing molasses."
         },
         {
           "slide": 1,
           "status": "supported",
           "evidence_id": "1.0.0",
-          "reason": "Confirms industrial shipments were pumped into the tank and loaded onto rail cars."
+          "reason": "Confirms industrial shipments were pumped into the tank and loaded onto rail cars.",
+          "url": "https://content.boston.gov/news/100-years-ago-today-molasses-crashes-through-bostons-north-end",
+          "quote": "Tankers delivered shipments of molasses to Copps Hill Wharf, where it was pumped into the tank and stored until it could be sent to distilleries on train cars, like the one below."
         },
         {
           "slide": 2,
           "status": "supported",
           "evidence_id": "2.1.1",
-          "reason": "Confirms the rupture knocked an elevated train off its tracks."
+          "reason": "Confirms the rupture knocked an elevated train off its tracks.",
+          "url": "https://content.boston.gov/news/100-years-ago-today-molasses-crashes-through-bostons-north-end",
+          "quote": "It knocked an Elevated train off of its tracks, crushed buildings, moved a firehouse and other buildings off their foundations, and suffocated both humans and animals."
         },
         {
           "slide": 3,
           "status": "supported",
           "evidence_id": "3.0.1",
-          "reason": "Confirms the death toll of 21 people."
+          "reason": "Confirms the death toll of 21 people.",
+          "url": "https://content.boston.gov/news/100-years-ago-today-molasses-crashes-through-bostons-north-end",
+          "quote": "Despite heroic efforts, the molasses killed 21 people and injured 150."
         },
         {
           "slide": 4,
           "status": "supported",
           "evidence_id": "4.0.3",
-          "reason": "Confirms the fireboat was key in cleanup efforts."
+          "reason": "Confirms the fireboat was key in cleanup efforts.",
+          "url": "https://content.boston.gov/news/100-years-ago-today-molasses-crashes-through-bostons-north-end",
+          "quote": "The Engine 31 fireboat, who's firehouse had been destroyed in the flood, was key in the cleanup efforts."
         },
         {
           "slide": 5,
           "status": "supported",
           "evidence_id": "5.0.2",
-          "reason": "Confirms the 1925 auditor ruling regarding owner negligence."
+          "reason": "Confirms the 1925 auditor ruling regarding owner negligence.",
+          "url": "https://content.boston.gov/news/100-years-ago-today-molasses-crashes-through-bostons-north-end",
+          "quote": "In 1925, a court-appointed auditor ruled that the negligence by the tank's owners was to blame for the tank's collapse and the loss of life and property."
         }
       ]
+    }
+  },
+  "ad309a04205e5022a6be7fb94b89b33022559a2c968db69055a662e0aa125aa1": {
+    "provider": {
+      "stage": "probe",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "ok": false
     }
   }
 }

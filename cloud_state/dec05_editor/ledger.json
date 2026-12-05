@@ -2608,6 +2608,34 @@
         }
       ],
       "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T05:02:01+00:00",
+      "account": "dangerconstruction",
+      "state": "declined",
+      "reason": "Independent post-critic fact check declined: ",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3-flash-preview",
+          "replayed_exact_input": "635e53aee3f56b2ce252bd3cdd9a03c40d2a8d52feb84dc198b693cdabf8a598"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite",
+          "replayed_exact_input": "e8d2ddf8c7042bbe4e9c8a58486bce39f127db10ac32628ad2e5bd8fb6a3005c"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite",
+          "replayed_exact_input": "98f01e57e3af48a2cdfe374b4515ab1c10cc026236c16ee5cca02de1c583c092"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "5418": [
@@ -3108,6 +3136,25 @@
         {
           "stage": "copy_editor",
           "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T05:02:02+00:00",
+      "account": "wrestlingmomentsus",
+      "state": "provider_unavailable",
+      "reason": "Gemini unavailable, reserve gate closed: gemini-3.6-flash HTTP 429, gemini-3.5-flash HTTP 429, gemini-3.5-flash-lite HTTP 429, gemini-3-flash-preview HTTP 429, gemini-3.1-flash-lite HTTP 429",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite",
+          "replayed_exact_input": "212bff9c5293ef02698024e5598b867f3d343769ec0cdc025363287174222168"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite",
+          "replayed_exact_input": "59890f2d9c3be938898413b0cd5c3d255a330318b98159bcf945c8ff45144eb4"
         }
       ],
       "picture_selection": "by_image_id"
