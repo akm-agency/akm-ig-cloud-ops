@@ -112,6 +112,12 @@ def work(job,models,scratch,attempt):
     account=job["account"]; slug="cloud-dec05-verified-"+str(job["id"])
     final=ROOT/"cloud_state/posts"/account/slug
     if (final/"publish.json").exists(): return "already_admitted"
+    if 2200<=int(job['id'])<=2312 and (HERE/'archive_photos.py').is_file():
+        try:
+            from archive_photos import attach
+            attach(job,media)
+        except (OSError,ValueError,provider.Unavailable) as error:
+            print('Institutional image lookup temporarily unavailable',type(error).__name__,flush=True)
     chan=job["channel"]; originals=job["rows"]; domains=job["primary_domains"]
     pack=HERE/"packs"/(str(job["id"])+".zip")
     if pack.exists():
@@ -242,6 +248,7 @@ def run():
     STATE.mkdir(parents=True,exist_ok=True)
     ledger=read(STATE/"ledger.json",{})
     selected=os.getenv("DEC05_ACCOUNT","all")
+    wanted_id=selected.removeprefix('id:') if selected.startswith('id:') else None
     chosen_accounts={"basketballmomentsus","americanfootballfights"} if selected=="sports" else {selected}
     maximum=int(os.getenv("DEC05_LIMIT","3"))
     decisions=decisions_at_start();accounts={r['username'].lower():r for r in json.loads(os.getenv('META_ACCOUNTS_JSON','[]'))};feeds={}
@@ -254,8 +261,10 @@ def run():
         return (active,not priority,admitted,not 2200<=int(j['id'])<=2312,len(prior))
     for job in sorted(jobs,key=order):
         k=str(job["id"]); history=ledger.get(k,[])
+        if wanted_id is not None and k!=wanted_id:continue
+        if k in {'1951','2951','1952','2952','2350'}:continue
         outcomes=[e for e in history if e["state"]!="provider_unavailable"]
-        if not maximum or ("all" not in chosen_accounts and job["account"] not in chosen_accounts): continue
+        if not maximum or (wanted_id is None and "all" not in chosen_accounts and job["account"] not in chosen_accounts): continue
         if len(outcomes)>=2 or any(e["state"] in ("admitted","already_admitted") for e in history): continue
         # Avoid additional work once two editions from this release exist on the account.
         account=job['account']
