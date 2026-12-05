@@ -399,6 +399,28 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-05T04:13:12+00:00",
+      "account": "womandrivings",
+      "result": "quality_rejected",
+      "title": "the golden flyer suffrage tour",
+      "topic": "1916 cross-country suffrage road trip by Alice Burke and Nell Richardson",
+      "reason": "Fact edit changed the card count",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -412,7 +434,8 @@
     "monstrousmovies": 1796422964.461147,
     "privatehoroscope": 1796423089.6656327,
     "rockclimbermoments": 1796423263.1948805,
-    "rocksfalls": 1796442454.2862446
+    "rocksfalls": 1796442454.2862446,
+    "womandrivings": 1796443992.075872
   },
   "directed_attempts": {
     "hatteras-lighthouse-choice-20261205": "2026-12-04T22:50:16+00:00"
