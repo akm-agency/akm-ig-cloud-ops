@@ -1,0 +1,89 @@
+{
+  "time": "2026-12-05T00:03:30+00:00",
+  "critic": {
+    "parts": {
+      "stop": 4,
+      "spread": 2,
+      "follow": 2,
+      "fit": 9
+    },
+    "checks": {
+      "factual": false,
+      "readable": true,
+      "images_match": false,
+      "story": false,
+      "niche_fit": true,
+      "safe": false
+    },
+    "blocking": [
+      "Slide 5 uses a known hoax/AI image of a giant skeleton, which is factually incorrect and violates the prohibition on suspected AI content.",
+      "Slide 3 uses a generic image from a social media source (Reddit) that does not document the specific incident.",
+      "Material claims including the 'eastern edge' (Slide 0), 'millions of tonnes' (Slide 1), and 'seventeen miners' (Slide 5) are not established by the provided verbatim passages.",
+      "Slide 5 image source refers to a Kentucky mine, creating a geographical mismatch with the Canadian Frank Slide."
+    ],
+    "best": "Slide 0 for the compelling historical hook and authentic archival imagery.",
+    "worst": "Slide 5 for the inclusion of a hoax/AI image and lack of factual support for the miner escape story.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "unclear",
+        "evidence_id": "0.0.0",
+        "reason": "The passage mentions 'impact' but does not verify the specific 'eastern edge' or the claim that the whole town was not buried.",
+        "url": "https://www.frankslide.ca/learn",
+        "quote": "re about Frank Slide : when it occurred, its impact, and if we're likely to see another rock avalanche from Turtle Mountain."
+      },
+      {
+        "slide": 1,
+        "status": "unclear",
+        "evidence_id": "1.0.4",
+        "reason": "The passage identifies the geological cause but does not establish the 'millions of tonnes' metric.",
+        "url": "https://www.frankslide.ca/learn",
+        "quote": "The primary cause of the Frank Slide was the unstable geological structure of Turtle Mountain."
+      },
+      {
+        "slide": 2,
+        "status": "unclear",
+        "evidence_id": "2.0.0",
+        "reason": "The passage mentions general impact but does not specifically confirm debris covering the valley floor.",
+        "url": "https://www.frankslide.ca/learn",
+        "quote": "re about Frank Slide : when it occurred, its impact, and if we're likely to see another rock avalanche from Turtle Mountain."
+      },
+      {
+        "slide": 3,
+        "status": "unclear",
+        "evidence_id": "",
+        "reason": "No provided evidence passage supports the claim about mountain water; the image is generic.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 4,
+        "status": "unclear",
+        "evidence_id": "",
+        "reason": "No provided evidence passage supports the claim regarding the current state of the local mine.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 5,
+        "status": "unclear",
+        "evidence_id": "",
+        "reason": "No provided evidence passage supports the story of the 17 miners; the image is a hoax.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 6,
+        "status": "supported",
+        "evidence_id": "6.0.0",
+        "reason": "The passage mentions determining if another rock avalanche is likely, which establishes the context for ongoing monitoring.",
+        "url": "https://www.frankslide.ca/learn",
+        "quote": "re about Frank Slide : when it occurred, its impact, and if we're likely to see another rock avalanche from Turtle Mountain."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.5-flash-lite"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "time": "2026-12-05T00:02:41+00:00",
+  "critic": {
+    "parts": {
+      "stop": 4,
+      "spread": 3,
+      "follow": 3,
+      "fit": 5
+    },
+    "checks": {
+      "factual": false,
+      "readable": true,
+      "images_match": false,
+      "story": true,
+      "niche_fit": false,
+      "safe": true
+    },
+    "blocking": [
+      "Slide 6 uses an irrelevant stock photo of police/protesters unrelated to the Szechuan sauce shortage or apology.",
+      "Slide 0 claim lacks direct support from the selected independent source passage."
+    ],
+    "best": "Slide 3 effectively integrates the Rick and Morty reference to explain the resurgence in interest.",
+    "worst": "Slide 6 uses an unrelated, alarming protest image that completely mismatches the topic of fast-food dipping sauce shortages.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "unclear",
+        "evidence_id": "0.0.1",
+        "reason": "The quote discusses short supplies and demand but does not directly verify the broader claim about discontinued dipping sauces sparking intense fan demand across the board.",
+        "url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/szechuan_letter.html",
+        "quote": "And our super-limited batch, though well-intentioned, clearly wasn’t near enough to meet that demand."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.2",
+        "reason": "The quote confirms the promotional sauce items returning and generating historical context.",
+        "url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/szechuan_letter.html",
+        "quote": "Szechuan Sauce is coming back once again this winter."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.1",
+        "reason": "The quote supports the limited batch nature accompanying the orders.",
+        "url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/szechuan_letter.html",
+        "quote": "And our super-limited batch, though well-intentioned, clearly wasn’t near enough to meet that demand."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.0",
+        "reason": "The quote references memes and fan culture tied to the event.",
+        "url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/szechuan_letter.html",
+        "quote": "Between the costumes, the memes and the cross-state travel, you, the fans, showed us what you got."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.0.0",
+        "reason": "The quote references the extreme fan culture and collector items like costumes and memes.",
+        "url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/szechuan_letter.html",
+        "quote": "Between the costumes, the memes and the cross-state travel, you, the fans, showed us what you got."
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "5.0.0",
+        "reason": "The quote verifies the fan travel and gatherings caused by the release.",
+        "url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/szechuan_letter.html",
+        "quote": "Between the costumes, the memes and the cross-state travel, you, the fans, showed us what you got."
+      },
+      {
+        "slide": 6,
+        "status": "supported",
+        "evidence_id": "6.0.1",
+        "reason": "The quote confirms the company addressing the short supply issues.",
+        "url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/szechuan_letter.html",
+        "quote": "And our super-limited batch, though well-intentioned, clearly wasn’t near enough to meet that demand."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.5-flash-lite"
+  }
+}
