@@ -1,0 +1,179 @@
+{
+  "spec": {
+    "title": "One pin, two belts. Becky Lynch walked out of WrestleMania 35 with both women’s singles titles.",
+    "topic": "How Becky Lynch won both WrestleMania titles by pinning just one champion",
+    "caption": "Which champion did Becky Lynch actually pin to win two belts? Ronda Rousey had the Raw title. Charlotte Flair had the SmackDown title. When Lynch pinned Rousey at WrestleMania 35, both championships changed hands.",
+    "cards": [
+      {
+        "text": "One pin, two belts. Becky Lynch walked out of WrestleMania 35 with both women’s singles titles."
+      },
+      {
+        "text": "Ronda Rousey came in as Raw Women’s Champion. The red belt was hers to lose."
+      },
+      {
+        "text": "Charlotte Flair had just taken the SmackDown title from Asuka. She wore it to the ring."
+      },
+      {
+        "text": "Lynch had won the Royal Rumble. That was her ticket to the main event."
+      },
+      {
+        "text": "For the first time, a women’s match closed WrestleMania. The winner would take home both championships."
+      },
+      {
+        "text": "Lynch pinned Rousey. Flair lost her championship without being the woman pinned."
+      }
+    ],
+    "editorial_test": {
+      "recipient": "A wrestling fan who remembers Becky Two Belts but argues over which champion lost the match for Charlotte.",
+      "payoff": "Use the official photographic sequence and each card's specific assignment. Tell a tight historical sports story: the two reigning champions, the third competitor who won the Royal Rumble, the first women's WrestleMania main event, and which opponent actually conceded the fall. Credits from official WWE sources. No unsourced motives, move instruction, exaggerated historical records, exact times or medical assertions. Do not imply 2019 was the first women's match at WrestleMania: the first concerns its main event. Cover paradox: Becky Lynch entered WrestleMania 35 as the challenger to two champions. She left with both of their belts. Be specific about Rousey's title as the Raw Women's Champion coming into the match. Charlotte Flair held the SmackDown belt. She had taken it from Asuka just before WrestleMania. Lynch reached the main event by winning the 2019 Women's Royal Rumble. The picture here is from her subsequent WrestleMania entrance. For the first time the closing match of WrestleMania was a women's match. The official result: Lynch pinned Rousey. Charlotte Flair therefore lost her belt without conceding the pin. Do not imply two opponents were pinned. Do not describe any mechanics or present this particular photo as showing shoulders on the mat.",
+      "primary_metric": "shares_per_1000"
+    }
+  },
+  "sources": [
+    {
+      "slide": 0,
+      "results": [
+        {
+          "url": "https://corporate.wwe.com/f/docs/press-releases/04012019_262.pdf#page=1",
+          "title": "WWE official event report or announcement",
+          "snippet": "WWE (NYSE: WWE) today announced that the first-ever women’s main event of WrestleMania featuring Ronda Rousey (Raw Women’s Champion) vs. Charlotte Flair (SmackDown Women’s Champion) vs. Becky Lynch will now be a “Winner Takes All” Match for both the Raw and SmackDown Women’s Championship titles.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.wwe.com/shows/wrestlemania/wrestlemania-35/ronda-rousey-vs-becky-lynch-vs-charlotte-flair-results",
+          "title": "WWE official event report or announcement",
+          "snippet": "Becky Lynch knocked down every barrier put in her way to become the first woman to win a WrestleMania main event, the first woman to pin Ronda Rousey, and the first woman to hold the Raw and SmackDown Women’s Championships at the same time in the historic, Winner Take All main event of WrestleMania 35.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 1,
+      "results": [
+        {
+          "url": "https://corporate.wwe.com/f/docs/press-releases/04012019_262.pdf#page=1",
+          "title": "WWE official event report or announcement",
+          "snippet": "WWE (NYSE: WWE) today announced that the first-ever women’s main event of WrestleMania featuring Ronda Rousey (Raw Women’s Champion) vs. Charlotte Flair (SmackDown Women’s Champion) vs. Becky Lynch will now be a “Winner Takes All” Match for both the Raw and SmackDown Women’s Championship titles.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "results": [
+        {
+          "url": "https://corporate.wwe.com/f/docs/press-releases/04012019_262.pdf#page=1",
+          "title": "WWE official event report or announcement",
+          "snippet": "Charlotte Flair is now an eight-time Champion after winning the SmackDown Women’s Championship this past Tuesday vs. Asuka.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "results": [
+        {
+          "url": "https://www.wwe.com/shows/wrestlemania/wrestlemania-35/ronda-rousey-vs-becky-lynch-vs-charlotte-flair-results",
+          "title": "WWE official event report or announcement",
+          "snippet": "She earned her place in the WrestleMania main event by winning the 2019 Women’s Royal Rumble Match.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "results": [
+        {
+          "url": "https://corporate.wwe.com/f/docs/press-releases/04012019_262.pdf#page=1",
+          "title": "WWE official event report or announcement",
+          "snippet": "WWE (NYSE: WWE) today announced that the first-ever women’s main event of WrestleMania featuring Ronda Rousey (Raw Women’s Champion) vs. Charlotte Flair (SmackDown Women’s Champion) vs. Becky Lynch will now be a “Winner Takes All” Match for both the Raw and SmackDown Women’s Championship titles.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "results": [
+        {
+          "url": "https://www.wwe.com/shows/wrestlemania/wrestlemania-35/ronda-rousey-vs-becky-lynch-vs-charlotte-flair-results",
+          "title": "WWE official event report or announcement",
+          "snippet": "Despite coming out on the short end of a hockey fight and finding herself stranded on The Baddest Woman on the Planet’s shoulders, she countered Piper’s Pit into a crucifix pin, sticking Rousey’s shoulders to the mat, as The Rowdy One was pinned for the first time in her WWE career.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.wwe.com/shows/wrestlemania/wrestlemania-35/ronda-rousey-vs-becky-lynch-vs-charlotte-flair-results",
+          "title": "WWE official event report or announcement",
+          "snippet": "Becky Lynch knocked down every barrier put in her way to become the first woman to win a WrestleMania main event, the first woman to pin Ronda Rousey, and the first woman to hold the Raw and SmackDown Women’s Championships at the same time in the historic, Winner Take All main event of WrestleMania 35.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://corporate.wwe.com/f/docs/press-releases/04012019_262.pdf#page=1",
+          "title": "WWE official event report or announcement",
+          "snippet": "WWE (NYSE: WWE) today announced that the first-ever women’s main event of WrestleMania featuring Ronda Rousey (Raw Women’s Champion) vs. Charlotte Flair (SmackDown Women’s Champion) vs. Becky Lynch will now be a “Winner Takes All” Match for both the Raw and SmackDown Women’s Championship titles.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "44",
+      "page": "https://www.wwe.com/shows/wrestlemania/wrestlemania-35/gallery/ronda-rousey-vs-charlotte-flair-vs-becky-lynch-photos",
+      "url": "https://www.wwe.com/f/styles/gallery_img_l/public/all/2019/04/672_WM35_04072019rf_10886--ac642ebb3962db2b4bd9c8eda5ede082.jpg",
+      "title": "Becky Lynch holding up the red and blue belts after the match."
+    },
+    {
+      "id": "00",
+      "page": "https://www.wwe.com/shows/wrestlemania/wrestlemania-35/gallery/ronda-rousey-vs-charlotte-flair-vs-becky-lynch-photos",
+      "url": "https://www.wwe.com/f/styles/gallery_img_l/public/all/2019/04/628_WM35_04072019cm_8209--f7efc56824fc6470f5f4924016c2334a.jpg",
+      "title": "Ronda Rousey making her entrance in her theatrical ringside gear."
+    },
+    {
+      "id": "02",
+      "page": "https://www.wwe.com/shows/wrestlemania/wrestlemania-35/gallery/ronda-rousey-vs-charlotte-flair-vs-becky-lynch-photos",
+      "url": "https://www.wwe.com/f/styles/gallery_img_l/public/all/2019/04/630_WM35_04072019ej_14068--f49ac8a9c84900a9745f13aa622a9cff.jpg",
+      "title": "Charlotte Flair wearing the SmackDown Women's title and her entrance robe."
+    },
+    {
+      "id": "04",
+      "page": "https://www.wwe.com/shows/wrestlemania/wrestlemania-35/gallery/ronda-rousey-vs-charlotte-flair-vs-becky-lynch-photos",
+      "url": "https://www.wwe.com/f/styles/gallery_img_l/public/all/2019/04/632_WM35_04072019rf_11074--0915fc75cbd81ae7ab47cbb6cefa1dc5.jpg",
+      "title": "Becky Lynch in black at the entrance to the ring at WrestleMania 35, before the opening bell."
+    },
+    {
+      "id": "27",
+      "page": "https://www.wwe.com/shows/wrestlemania/wrestlemania-35/gallery/ronda-rousey-vs-charlotte-flair-vs-becky-lynch-photos",
+      "url": "https://www.wwe.com/f/styles/gallery_img_l/public/all/2019/04/655_WM35_04072019rt_14905--888e1af7e579376c5eca81b327f49c31.jpg",
+      "title": "Wide ringside view of the triple-threat match, ropes and spectators visible."
+    },
+    {
+      "id": "43",
+      "page": "https://www.wwe.com/shows/wrestlemania/wrestlemania-35/gallery/ronda-rousey-vs-charlotte-flair-vs-becky-lynch-photos",
+      "url": "https://www.wwe.com/f/styles/gallery_img_l/public/all/2019/04/671_WM35_04072019rt_15157--ac2b31be8bc40696f6c1a4c1b41ce923.jpg",
+      "title": "Becky Lynch and Ronda Rousey in the closing seconds. The official gallery places this still immediately before Lynch is handed both belts."
+    }
+  ],
+  "models": [
+    {
+      "stage": "critic",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "probe",
+      "model": "gemini-3.1-flash-lite"
+    }
+  ],
+  "slide_sha256": [
+    "e9bcc9970bb19bed517642eceef1f5ba17e3ef878af4700ec81ba5937d1e94fe",
+    "894077e033064b8db7f88fb3232be5fd688612c30c447f0e2abf619d7c04434e",
+    "1095cffaa55e31f6f10ed17ce6109a6c239597ef0b4c216c376d7d58f36a2fb3",
+    "1712b6a0f36f48ef0071cd7a1fa41551cfb1337d4976a43bd1e448690e995293",
+    "63ac689fd689583dad377916ebcd0f17c795de44ff786fe8e0a64672ca1c0322",
+    "c332e9651eac94e8b0e4c0c5dc1d3b9daa7a195c58858a2beda338c45aecf3f5",
+    "11075e97a392b026ae5dd67bf7254a28ed3a07b1583d7e95d9d2b73340eff0a1"
+  ],
+  "primary_domains": [
+    "wwe.com",
+    "corporate.wwe.com"
+  ]
+}

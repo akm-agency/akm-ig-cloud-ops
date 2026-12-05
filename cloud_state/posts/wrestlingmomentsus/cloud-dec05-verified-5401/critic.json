@@ -1,0 +1,78 @@
+{
+  "parts": {
+    "stop": 9,
+    "spread": 8,
+    "follow": 8,
+    "fit": 10
+  },
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true,
+    "safe": true
+  },
+  "blocking": [],
+  "best": "Slide 5, which provides a clear, accurate, and concise resolution to the narrative hook established on the cover.",
+  "worst": "Slide 4, as the image shows Becky Lynch on the ropes, which is a generic entrance/action shot that does not directly illustrate the 'Royal Rumble ticket' narrative as effectively as a specific Rumble victory image would.",
+  "proofs": [
+    {
+      "slide": 0,
+      "status": "supported",
+      "evidence_id": "0.1.0",
+      "reason": "Confirms Becky Lynch won the main event, pinned Ronda Rousey, and held both titles.",
+      "url": "https://www.wwe.com/shows/wrestlemania/wrestlemania-35/ronda-rousey-vs-becky-lynch-vs-charlotte-flair-results",
+      "quote": "Becky Lynch knocked down every barrier put in her way to become the first woman to win a WrestleMania main event, the first woman to pin Ronda Rousey, and the first woman to hold the Raw and SmackDown Women’s Championships at the same time in the historic, Winner Take All main event of WrestleMania 35."
+    },
+    {
+      "slide": 1,
+      "status": "supported",
+      "evidence_id": "1.0.0",
+      "reason": "Confirms Ronda Rousey was the Raw Women's Champion entering the match.",
+      "url": "https://corporate.wwe.com/f/docs/press-releases/04012019_262.pdf#page=1",
+      "quote": "WWE (NYSE: WWE) today announced that the first-ever women’s main event of WrestleMania featuring Ronda Rousey (Raw Women’s Champion) vs."
+    },
+    {
+      "slide": 2,
+      "status": "supported",
+      "evidence_id": "2.0.0",
+      "reason": "Confirms Charlotte Flair held the SmackDown Women's Championship.",
+      "url": "https://corporate.wwe.com/f/docs/press-releases/04012019_262.pdf#page=1",
+      "quote": "Charlotte Flair is now an eight-time Champion after winning the SmackDown Women’s Championship this past Tuesday vs."
+    },
+    {
+      "slide": 3,
+      "status": "supported",
+      "evidence_id": "3.0.0",
+      "reason": "Confirms Becky Lynch earned her spot by winning the 2019 Royal Rumble.",
+      "url": "https://www.wwe.com/shows/wrestlemania/wrestlemania-35/ronda-rousey-vs-becky-lynch-vs-charlotte-flair-results",
+      "quote": "She earned her place in the WrestleMania main event by winning the 2019 Women’s Royal Rumble Match."
+    },
+    {
+      "slide": 4,
+      "status": "supported",
+      "evidence_id": "4.0.2",
+      "reason": "Confirms the match was the first women's main event and a 'Winner Takes All' for both titles.",
+      "url": "https://corporate.wwe.com/f/docs/press-releases/04012019_262.pdf#page=1",
+      "quote": "Becky Lynch will now be a “Winner Takes All” Match for both the Raw and SmackDown Women’s Championship titles."
+    },
+    {
+      "slide": 5,
+      "status": "supported",
+      "evidence_id": "5.0.0",
+      "reason": "Confirms Lynch pinned Rousey and that Rousey was the one pinned, while Flair lost her title without being pinned.",
+      "url": "https://www.wwe.com/shows/wrestlemania/wrestlemania-35/ronda-rousey-vs-becky-lynch-vs-charlotte-flair-results",
+      "quote": "Despite coming out on the short end of a hockey fight and finding herself stranded on The Baddest Woman on the Planet’s shoulders, she countered Piper’s Pit into a crucifix pin, sticking Rousey’s shoulders to the mat, as The Rowdy One was pinned for the first time in her WWE career."
+    }
+  ],
+  "score": 8.5,
+  "raw_score": 8.5,
+  "verdict": "ready",
+  "review_stage": "finished_carousel",
+  "model": "gemini-3.1-flash-lite",
+  "content_sha256": "541dd65cd64316c153b5c54253455b8763d6cf5883f4191899b3d837709ea7a4",
+  "independent_fact_audit": {
+    "ok": true
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "account": "wrestlingmomentsus",
+  "id": "cloud-dec05-verified-5401",
+  "title": "One pin, two belts. Becky Lynch walked out of WrestleMania 35 with both women’s singles titles.",
+  "cover": "One pin, two belts. Becky Lynch walked out of WrestleMania 35 with both women’s singles titles.",
+  "topic": "How Becky Lynch won both WrestleMania titles by pinning just one champion",
+  "caption": "Which champion did Becky Lynch actually pin to win two belts? Ronda Rousey had the Raw title. Charlotte Flair had the SmackDown title. When Lynch pinned Rousey at WrestleMania 35, both championships changed hands.",
+  "status": "ready",
+  "requires_approval": true,
+  "created_at": "2026-12-05T00:58:45.817374+00:00",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg"
+  ],
+  "slide_sha256": [
+    "e9bcc9970bb19bed517642eceef1f5ba17e3ef878af4700ec81ba5937d1e94fe",
+    "894077e033064b8db7f88fb3232be5fd688612c30c447f0e2abf619d7c04434e",
+    "1095cffaa55e31f6f10ed17ce6109a6c239597ef0b4c216c376d7d58f36a2fb3",
+    "1712b6a0f36f48ef0071cd7a1fa41551cfb1337d4976a43bd1e448690e995293",
+    "63ac689fd689583dad377916ebcd0f17c795de44ff786fe8e0a64672ca1c0322",
+    "c332e9651eac94e8b0e4c0c5dc1d3b9daa7a195c58858a2beda338c45aecf3f5",
+    "11075e97a392b026ae5dd67bf7254a28ed3a07b1583d7e95d9d2b73340eff0a1"
+  ],
+  "score": 8.5,
+  "sources": [
+    "https://www.wwe.com/shows/wrestlemania/wrestlemania-35/ronda-rousey-vs-becky-lynch-vs-charlotte-flair-results",
+    "https://corporate.wwe.com/f/docs/press-releases/04012019_262.pdf#page=1"
+  ]
+}

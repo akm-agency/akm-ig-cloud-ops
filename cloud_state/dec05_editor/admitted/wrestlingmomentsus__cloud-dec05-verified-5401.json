@@ -1,0 +1,33 @@
+{
+  "account": "wrestlingmomentsus",
+  "slug": "cloud-dec05-verified-5401",
+  "content_sha256": "541dd65cd64316c153b5c54253455b8763d6cf5883f4191899b3d837709ea7a4",
+  "caption_sha256": "e900d02c8432ee5c1ad5451cd33a44583adc44a681fdb65dcef1b5f2a768ecb9",
+  "slide_sha256": [
+    "e9bcc9970bb19bed517642eceef1f5ba17e3ef878af4700ec81ba5937d1e94fe",
+    "894077e033064b8db7f88fb3232be5fd688612c30c447f0e2abf619d7c04434e",
+    "1095cffaa55e31f6f10ed17ce6109a6c239597ef0b4c216c376d7d58f36a2fb3",
+    "1712b6a0f36f48ef0071cd7a1fa41551cfb1337d4976a43bd1e448690e995293",
+    "63ac689fd689583dad377916ebcd0f17c795de44ff786fe8e0a64672ca1c0322",
+    "c332e9651eac94e8b0e4c0c5dc1d3b9daa7a195c58858a2beda338c45aecf3f5",
+    "11075e97a392b026ae5dd67bf7254a28ed3a07b1583d7e95d9d2b73340eff0a1"
+  ],
+  "score": 8.5,
+  "parts": {
+    "stop": 9,
+    "spread": 8,
+    "follow": 8,
+    "fit": 10
+  },
+  "sources": [
+    "https://www.wwe.com/shows/wrestlemania/wrestlemania-35/ronda-rousey-vs-becky-lynch-vs-charlotte-flair-results",
+    "https://corporate.wwe.com/f/docs/press-releases/04012019_262.pdf#page=1"
+  ],
+  "critic_model": "gemini-3.1-flash-lite",
+  "fact_model": "gemini-3.1-flash-lite",
+  "fact_verified": true,
+  "qualified_at": "2026-12-05T00:58:45+00:00",
+  "edition": "2026-12-05",
+  "approval_status": "required",
+  "fact_check_path": "cloud_state/dec05_editor/fact_checks/5401-desk.json"
+}
