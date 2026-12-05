@@ -1,11 +1,11 @@
 {
-  "status": "approved",
+  "status": "published",
   "caption": "You might recognize Virginia Apgar’s surname from a birth record. You can find it in a quartet’s program, too. Columbia’s March 2025 program lists two violins, a viola and a cello made by the same physician. The musicians played works by Florence Price.",
   "decision_at": "2026-12-05T04:47:25.760456+03:00",
   "comment": "Owner authorized the Dec 5 campaign in Codex. Exact rendered version passed the independent editorial and fact checks, live history comparison and two-per-account limit.",
   "by": "AKM Dec 5 editorial campaign (owner instruction in Codex)",
   "slot": "2026-12-05 04:48",
-  "updated": "2026-12-05T01:50:12.572586+00:00",
+  "updated": "2026-12-05T01:50:18.332163+00:00",
   "attempt": {
     "container": "17919574632498870",
     "at": "2026-12-05T01:50:12.572573+00:00",
@@ -13,5 +13,7 @@
     "decision_at": "2026-12-05T04:47:25.760456+03:00",
     "version": "8289a339b3ad48108091790200113aeba8c26b3ef9696ffeac3fe669f4bf8cc7"
   },
-  "notice": "Meta проверяет отправку. Повторная публикация заблокирована"
+  "notice": null,
+  "media_id": "18398061346229128",
+  "published_at": "2026-12-05T01:50:18.332142+00:00"
 }
