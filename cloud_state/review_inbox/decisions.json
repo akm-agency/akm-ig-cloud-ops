@@ -68,5 +68,17 @@
     "cloud_version": "30dc7fca480534dba235f39dce1e76fe4fcfecfecb9a02b91b125e649aeb8eab",
     "slot": "2026-12-05 03:35",
     "cloud_edit_at": null
+  },
+  "wrestlingmomentsus__cloud-dec05-verified-5401": {
+    "by": "AKM Dec 5 editorial campaign (owner instruction in Codex)",
+    "at": "2026-12-05T03:59:52.397360+03:00",
+    "campaign": "feed-2026-12-05",
+    "campaign_run": "47458312484",
+    "admission_digest": "541dd65cd64316c153b5c54253455b8763d6cf5883f4191899b3d837709ea7a4",
+    "decision": "approved",
+    "comment": "Owner authorized the Dec 5 campaign in Codex. Exact rendered version passed the independent editorial and fact checks, live history comparison and two-per-account limit.",
+    "cloud_version": "e8c95d1fca3211196219f907899486e556ae253b76a4dba7d8ef282d417a3b0a",
+    "slot": "2026-12-05 04:00",
+    "cloud_edit_at": null
   }
 }
