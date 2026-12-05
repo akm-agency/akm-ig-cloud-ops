@@ -1,0 +1,78 @@
+{
+  "parts": {
+    "stop": 8,
+    "spread": 7,
+    "follow": 7,
+    "fit": 8
+  },
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true,
+    "safe": true
+  },
+  "blocking": [],
+  "best": "Slide 2, which provides a clear, visually supported explanation of the technical mismatch between the two sets of shoes.",
+  "worst": "Slide 1, which is slightly redundant as it repeats the theft context already established in the cover.",
+  "proofs": [
+    {
+      "slide": 0,
+      "status": "supported",
+      "evidence_id": "0.0.1",
+      "reason": "The Smithsonian fact sheet confirms the manufacturing numbers correspond such that the Smithsonian left shoe matches the recovered right shoe.",
+      "url": "https://americanhistory.si.edu/press/releases/fact-sheet-september-4-2018",
+      "quote": "However, the shoe manufacturing numbers correspond so that the Smithsonian left shoe would go with the recovered right shoe and vice versa."
+    },
+    {
+      "slide": 1,
+      "status": "supported",
+      "evidence_id": "1.0.2",
+      "reason": "The museum confirms the 2005 theft and the discovery of a single sequin as evidence.",
+      "url": "https://judygarlandmuseum.com/ruby-slippers/",
+      "quote": "Hollywood memorabilia collector and slipper owner, Michael Shaw lent them to the museum several times; on the 4th visit, they were mysteriously stolen with only a small sequin on the museum floor left as evidence."
+    },
+    {
+      "slide": 2,
+      "status": "supported",
+      "evidence_id": "2.0.3",
+      "reason": "The study confirms the V-shape and hourglass-shape lining differences between the shoes.",
+      "url": "https://www.nature.com/articles/s40494-018-0214-1",
+      "quote": "The proper right (p.r.) shoe’s quarter lining is “V” shaped, while the proper left (p.l.) shoe’s quarter lining has an “hourglass” shape."
+    },
+    {
+      "slide": 3,
+      "status": "supported",
+      "evidence_id": "3.0.2",
+      "reason": "The Smithsonian fact sheet confirms both sets of shoes contain clear beads painted red, likely as repairs.",
+      "url": "https://americanhistory.si.edu/press/releases/fact-sheet-september-4-2018",
+      "quote": "The museum’s pair also has similar clear beads that were painted red, most likely done as a repair to the bow."
+    },
+    {
+      "slide": 4,
+      "status": "supported",
+      "evidence_id": "4.0.1",
+      "reason": "The Smithsonian fact sheet confirms the manufacturing numbers align across the two sets.",
+      "url": "https://americanhistory.si.edu/press/releases/fact-sheet-september-4-2018",
+      "quote": "However, the shoe manufacturing numbers correspond so that the Smithsonian left shoe would go with the recovered right shoe and vice versa."
+    },
+    {
+      "slide": 5,
+      "status": "supported",
+      "evidence_id": "5.0.0",
+      "reason": "The museum confirms the 2024 reunion of the shoes with owner Michael Shaw.",
+      "url": "https://judygarlandmuseum.com/ruby-slippers/",
+      "quote": "On February 1st, 2024, the Judy Garland Museum hosted a private reunion of the ruby slippers with owner, Michael Shaw with the FBI and GRPD."
+    }
+  ],
+  "score": 7.4,
+  "raw_score": 7.4,
+  "verdict": "ready",
+  "review_stage": "finished_carousel",
+  "content_sha256": "fb6b2c244f69f53ce43c220b7a6b380ebbee7eacd3fc9586e6e05bd61359fcc9",
+  "model": "gemini-3.1-flash-lite",
+  "independent_fact_audit": {
+    "ok": true
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "spec": {
+    "topic": "The Smithsonian’s ruby slippers from The Wizard of Oz came from two different pairs",
+    "title": "Each of these stolen Wizard of Oz slippers had a matching shoe at the Smithsonian.",
+    "cards": [
+      {
+        "text": "Each of these stolen Wizard of Oz slippers had a matching shoe at the Smithsonian."
+      },
+      {
+        "text": "In 2005, two slippers vanished from the Judy Garland Museum. The staff found one small sequin on the floor."
+      },
+      {
+        "text": "Meanwhile, the Smithsonian’s own shoes didn’t match. One heel lining forms a V. The other looks like an hourglass."
+      },
+      {
+        "text": "A clear glass bead painted red turned up on a recovered bow. The Smithsonian had found painted beads on its shoes too."
+      },
+      {
+        "text": "The manufacturing numbers lined up across the two sets: the Smithsonian left matched the recovered right, and vice versa."
+      },
+      {
+        "text": "In 2024, collector Michael Shaw got the stolen shoes back at the museum that had borrowed them."
+      }
+    ],
+    "caption": "When police recovered Judy Garland’s stolen ruby slippers in 2018, the Smithsonian compared them with its own. Each left shoe matched the other set’s right. In 2024 the recovered shoes went back to their owner, Michael Shaw.",
+    "editorial_test": {
+      "recipient": "The friend who thought a museum label calling two shoes a pair meant they were made to match.",
+      "payoff": "Two stolen shoes completed two different pairs of a famous movie prop."
+    }
+  },
+  "supersedes": "cloud-dec05-verified-2963",
+  "models": [
+    {
+      "stage": "copy_editor",
+      "model": "gemini-3-flash-preview"
+    },
+    {
+      "stage": "critic",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "probe",
+      "model": "gemini-3.1-flash-lite"
+    }
+  ],
+  "photos": [
+    {
+      "page": "https://judygarlandmuseum.com/ruby-slippers/",
+      "url": "https://judygarlandmuseum.com/wp-content/uploads/bb-plugin/cache/ruby-slippers-return-square-f212327f7709dbcf4017061925212f18-zd29lnkr5c8f.jpg",
+      "title": "Recovered shoes photographed on a pedestal at the Judy Garland Museum."
+    },
+    {
+      "page": "https://judygarlandmuseum.com/ruby-slippers/",
+      "url": "https://judygarlandmuseum.com/wp-content/uploads/bb-plugin/cache/John-Michael-Janie-and-shoes-return-square-f4c139a24eab30914af0e91e94c10c87-vj59di7xgho4.jpg",
+      "title": "The recovered shoes at a later reunion in the Judy Garland Museum, not a photo of the break-in."
+    },
+    {
+      "path": "photos/2963/fig-1.jpg",
+      "page": "https://www.nature.com/articles/s40494-018-0214-1",
+      "url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1186%2Fs40494-018-0214-1/MediaObjects/40494_2018_214_Fig1_HTML.png",
+      "title": "Where to see the mismatch: the shapes of the lining at the back differ between the two shoes photographed side by side.",
+      "source_panel": null,
+      "source_dimensions": [
+        685,
+        685
+      ]
+    },
+    {
+      "path": "photos/2963/fig-2.jpg",
+      "page": "https://www.nature.com/articles/s40494-018-0214-1",
+      "url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1186%2Fs40494-018-0214-1/MediaObjects/40494_2018_214_Fig2_HTML.png",
+      "title": "Look at the right bow. Some stones were colorless and painted red. Researchers call them possible replacements; retain the uncertainty.",
+      "source_panel": [
+        127,
+        230,
+        564,
+        467
+      ],
+      "source_dimensions": [
+        685,
+        912
+      ]
+    },
+    {
+      "path": "photos/2963/fig-0.jpg",
+      "page": "https://www.nature.com/articles/s40494-018-0214-1",
+      "url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1186%2Fs40494-018-0214-1/MediaObjects/40494_2018_214_Fig3_HTML.png",
+      "title": "The left film shoe in profile; lead with the discovery that the Smithsonian pair did not match.",
+      "source_panel": [
+        0,
+        48,
+        262,
+        222
+      ],
+      "source_dimensions": [
+        685,
+        887
+      ]
+    },
+    {
+      "page": "https://judygarlandmuseum.com/ruby-slippers/",
+      "url": "https://judygarlandmuseum.com/wp-content/uploads/bb-plugin/cache/Owner-Presentation-2-resized-square-c5602df7ab23fd1bd4f28d11572d83db-ygf6ovd5eqtj.jpg",
+      "title": "Return of the recovered shoes to their owner Michael Shaw, a ceremony with law enforcement at the Judy Garland Museum in 2024."
+    }
+  ],
+  "sources": [
+    {
+      "slide": 0,
+      "results": [
+        {
+          "url": "https://americanhistory.si.edu/press/releases/fact-sheet-september-4-2018",
+          "title": "National Museum of American History, September 4, 2018, recovered Ruby Slippers",
+          "snippet": "On the retrieved pair, the inside labeling on one shoe appears to have been removed and the other is too faded to determine what it may have said. However, the shoe manufacturing numbers correspond so that the Smithsonian left shoe would go with the recovered right shoe and vice versa.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://judygarlandmuseum.com/ruby-slippers/",
+          "title": "Judy Garland Museum, stolen ruby slippers and their reunion",
+          "snippet": "The infamous phrase former Executive Director, John Kelsch heard over the phone the morning after the slippers went missing. It was August 2005, a pair of ruby slippers worn by Judy Garland in the 1939 film \"The Wizard of Oz\" were on exhibit at our museum. Hollywood memorabilia collector and slipper owner, Michael Shaw lent them to the museum several times; on the 4th visit, they were mysteriously stolen with only a small sequin on the museum floor left as evidence.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://judygarlandmuseum.com/ruby-slippers/",
+          "title": "Judy Garland Museum, stolen ruby slippers and their reunion",
+          "snippet": "After years of searching, in 2018 a sting operation orchestrated by the Grand Rapids Police Department with the Federal Bureau of Investigation led them to the stolen pair of slippers. The FBI took the slippers into evidence and vowed to find out \"who done it.\"",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 1,
+      "results": [
+        {
+          "url": "https://judygarlandmuseum.com/ruby-slippers/",
+          "title": "Judy Garland Museum, stolen ruby slippers and their reunion",
+          "snippet": "The infamous phrase former Executive Director, John Kelsch heard over the phone the morning after the slippers went missing. It was August 2005, a pair of ruby slippers worn by Judy Garland in the 1939 film \"The Wizard of Oz\" were on exhibit at our museum. Hollywood memorabilia collector and slipper owner, Michael Shaw lent them to the museum several times; on the 4th visit, they were mysteriously stolen with only a small sequin on the museum floor left as evidence.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "results": [
+        {
+          "url": "https://www.nature.com/articles/s40494-018-0214-1",
+          "title": "Smithsonian conservators and materials researchers, Heritage Science, figure 1",
+          "snippet": "As observed by NMAH’s staff prior to our study, the Ruby Slippers are comprised of two shoes from different pairs, as evidenced by some visual differences (Fig. 1 ). The shoes differ in the shape of the quarter linings, interior manufacturing marks, and the height of the throat. The proper right (p.r.) shoe’s quarter lining is “V” shaped, while the proper left (p.l.) shoe’s quarter lining has an “hourglass” shape. The interior manufacturing mark of the p.l. shoe is stamped with the model number “5 C 11869 D536”, while the p.r. shoe insole is stamped with a different model number, “5 BC 152504” and “INNES SHOE CO., LOS ANGELES, PASADENA & HOLLYWOOD”. The throat of the p.l. shoe appears larger and rises higher on the foot than that of the p.r. shoe. Finally, the p.r. shoe is 3 mm longer than the p.l. shoe.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.nature.com/articles/s40494-018-0214-1",
+          "title": "Smithsonian conservators and materials researchers, Heritage Science, figure 1",
+          "snippet": "Dorothy’s Ruby Slippers (NMAH, Accession No. 1979.1230; each shoe is 12.70 cm × 7.62 cm × 24.13 cm). Physical differences between the shoes indicate they are not a matched pair. Ruby Slippers from The Wizard of Oz used courtesy of Warner Bros. Entertainment Inc. TM and © Turner Entertainment Co.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "results": [
+        {
+          "url": "https://americanhistory.si.edu/press/releases/fact-sheet-september-4-2018",
+          "title": "National Museum of American History, the comparative bead examination",
+          "snippet": "There is also a “telltale” bead. It is a clear bead painted red that was found on the retrieved pair’s left shoe. The museum’s pair also has similar clear beads that were painted red, most likely done as a repair to the bow.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.nature.com/articles/s40494-018-0214-1",
+          "title": "Smithsonian conservators and materials researchers, Heritage Science, figure 2",
+          "snippet": "Possible later repairs were made on the p.r. shoe, including the replacement of red stones with colorless ones that are painted red. We might expect this type of mechanical damage to be present since the Ruby Slippers were probably heavily used during the filming. Documentation of these later amendments to the shoes help conservators understand change over time, and hence, more about their use as costume props.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.nature.com/articles/s40494-018-0214-1",
+          "title": "Smithsonian conservators and materials researchers, Heritage Science, figure 2",
+          "snippet": "The bows were handcrafted out of a stiff, loose weave red fabric support covered in the same red mesh, to which red beads and rhinestones (referred to here as “stones”) were attached. The beads (three large rectangular and many bugle) were sewn directly to the bow, while the stones were held by prong settings which are sewn to the bow. The finished bow is sewn at the top center of the vamp.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "results": [
+        {
+          "url": "https://americanhistory.si.edu/press/releases/fact-sheet-september-4-2018",
+          "title": "National Museum of American History, September 4, 2018, recovered Ruby Slippers",
+          "snippet": "On the retrieved pair, the inside labeling on one shoe appears to have been removed and the other is too faded to determine what it may have said. However, the shoe manufacturing numbers correspond so that the Smithsonian left shoe would go with the recovered right shoe and vice versa.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.fbi.gov/news/stories/stolen-ruby-slippers-recovered-090418",
+          "title": "FBI, recovery and Smithsonian forensic examination",
+          "snippet": "And it turns out the recovered shoes and the pair in the museum’s collection are mismatched twins.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.nature.com/articles/s40494-018-0214-1",
+          "title": "Smithsonian conservators and materials researchers, Heritage Science, figure 2",
+          "snippet": "As observed by NMAH’s staff prior to our study, the Ruby Slippers are comprised of two shoes from different pairs, as evidenced by some visual differences (Fig. 1 ). The shoes differ in the shape of the quarter linings, interior manufacturing marks, and the height of the throat. The proper right (p.r.) shoe’s quarter lining is “V” shaped, while the proper left (p.l.) shoe’s quarter lining has an “hourglass” shape. The interior manufacturing mark of the p.l. shoe is stamped with the model number “5 C 11869 D536”, while the p.r. shoe insole is stamped with a different model number, “5 BC 152504” and “INNES SHOE CO., LOS ANGELES, PASADENA & HOLLYWOOD”. The throat of the p.l. shoe appears larger and rises higher on the foot than that of the p.r. shoe. Finally, the p.r. shoe is 3 mm longer than the p.l. shoe.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.nature.com/articles/s40494-018-0214-1",
+          "title": "Smithsonian conservators and materials researchers, Heritage Science, figure 2",
+          "snippet": "Dorothy’s Ruby Slippers (NMAH, Accession No. 1979.1230; each shoe is 12.70 cm × 7.62 cm × 24.13 cm). Physical differences between the shoes indicate they are not a matched pair. Ruby Slippers from The Wizard of Oz used courtesy of Warner Bros. Entertainment Inc. TM and © Turner Entertainment Co.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.fbi.gov/news/stories/stolen-ruby-slippers-recovered-090418",
+          "title": "September 4, 2018 FBI recovery announcement",
+          "snippet": "Agents from the FBI’s Minneapolis Field Office transported the recovered slippers to the Smithsonian Institution’s National Museum of American History in Washington, D.C.—where another pair of the ruby slippers has been on display since 1979—for analysis and comparison.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "results": [
+        {
+          "url": "https://judygarlandmuseum.com/ruby-slippers/",
+          "title": "Judy Garland Museum, stolen ruby slippers and their reunion",
+          "snippet": "On February 1st, 2024, the Judy Garland Museum hosted a private reunion of the ruby slippers with owner, Michael Shaw with the FBI and GRPD. At the reunion, Shaw announced he will be taking the ruby slippers on a world tour with Heritage Auctions with a live auction in December 2024. The Judy Garland Museum wants to be a bidder at that auction to be the final home for this particular pair of Ruby Slippers, a place where their namesakes, life and legacy is celebrated.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://judygarlandmuseum.com/ruby-slippers/",
+          "title": "Judy Garland Museum, stolen ruby slippers and their reunion",
+          "snippet": "The infamous phrase former Executive Director, John Kelsch heard over the phone the morning after the slippers went missing. It was August 2005, a pair of ruby slippers worn by Judy Garland in the 1939 film \"The Wizard of Oz\" were on exhibit at our museum. Hollywood memorabilia collector and slipper owner, Michael Shaw lent them to the museum several times; on the 4th visit, they were mysteriously stolen with only a small sequin on the museum floor left as evidence.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    }
+  ],
+  "primary_domains": [
+    "nature.com",
+    "americanhistory.si.edu",
+    "fbi.gov",
+    "judygarlandmuseum.com"
+  ],
+  "slide_sha256": [
+    "d0e0d1e10ee6e0b6befd71606c87539f67142572dfc92e08fb206676b83d20a5",
+    "2881d4280f9d08e1a2654b03ea54d4b7af2e492f2bf89c9059c8bafd37a870d8",
+    "e734fce9175d88e1818a4652f1d2fdd4c68bf3bed39aab842d84e0f87466c4dd",
+    "df58051fc3f5d9acf973e35e940f73736ba0a34a4c2ae8c7adc53d6157a5935b",
+    "7786beb42014bba700170234d0f7077e9ea9ca8b834a61d22a741ffb55bc9972",
+    "2c5b838281f526e6c9c590d564b1cc0943810d2bd7cee9f37616957c40398dd9",
+    "bb81e7e7bc5a07556c7c8f8097de908a93f9be4438127ff0b1e10e2a5e240a20"
+  ]
+}

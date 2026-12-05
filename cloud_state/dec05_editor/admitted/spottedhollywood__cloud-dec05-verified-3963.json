@@ -1,0 +1,34 @@
+{
+  "account": "spottedhollywood",
+  "slug": "cloud-dec05-verified-3963",
+  "content_sha256": "fb6b2c244f69f53ce43c220b7a6b380ebbee7eacd3fc9586e6e05bd61359fcc9",
+  "caption_sha256": "e18072a7229bf22f0dfc461f67248e62f5f2b88e2b578f30c18d977ae026a747",
+  "slide_sha256": [
+    "d0e0d1e10ee6e0b6befd71606c87539f67142572dfc92e08fb206676b83d20a5",
+    "2881d4280f9d08e1a2654b03ea54d4b7af2e492f2bf89c9059c8bafd37a870d8",
+    "e734fce9175d88e1818a4652f1d2fdd4c68bf3bed39aab842d84e0f87466c4dd",
+    "df58051fc3f5d9acf973e35e940f73736ba0a34a4c2ae8c7adc53d6157a5935b",
+    "7786beb42014bba700170234d0f7077e9ea9ca8b834a61d22a741ffb55bc9972",
+    "2c5b838281f526e6c9c590d564b1cc0943810d2bd7cee9f37616957c40398dd9",
+    "bb81e7e7bc5a07556c7c8f8097de908a93f9be4438127ff0b1e10e2a5e240a20"
+  ],
+  "score": 7.4,
+  "parts": {
+    "stop": 8,
+    "spread": 7,
+    "follow": 7,
+    "fit": 8
+  },
+  "sources": [
+    "https://americanhistory.si.edu/press/releases/fact-sheet-september-4-2018",
+    "https://judygarlandmuseum.com/ruby-slippers/",
+    "https://www.nature.com/articles/s40494-018-0214-1"
+  ],
+  "critic_model": "gemini-3.1-flash-lite",
+  "fact_model": "gemini-3.1-flash-lite",
+  "fact_verified": true,
+  "qualified_at": "2026-12-05T00:54:45+00:00",
+  "edition": "2026-12-05",
+  "approval_status": "required",
+  "fact_check_path": "cloud_state/dec05_editor/fact_checks/3963-desk.json"
+}

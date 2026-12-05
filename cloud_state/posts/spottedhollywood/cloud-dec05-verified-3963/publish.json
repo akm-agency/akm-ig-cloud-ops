@@ -1,0 +1,35 @@
+{
+  "account": "spottedhollywood",
+  "id": "cloud-dec05-verified-3963",
+  "cover": "Each of these stolen Wizard of Oz slippers had a matching shoe at the Smithsonian.",
+  "title": "Each of these stolen Wizard of Oz slippers had a matching shoe at the Smithsonian.",
+  "topic": "The Smithsonian’s ruby slippers from The Wizard of Oz came from two different pairs",
+  "caption": "When police recovered Judy Garland’s stolen ruby slippers in 2018, the Smithsonian compared them with its own. Each left shoe matched the other set’s right. In 2024 the recovered shoes went back to their owner, Michael Shaw.",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg"
+  ],
+  "slide_sha256": [
+    "d0e0d1e10ee6e0b6befd71606c87539f67142572dfc92e08fb206676b83d20a5",
+    "2881d4280f9d08e1a2654b03ea54d4b7af2e492f2bf89c9059c8bafd37a870d8",
+    "e734fce9175d88e1818a4652f1d2fdd4c68bf3bed39aab842d84e0f87466c4dd",
+    "df58051fc3f5d9acf973e35e940f73736ba0a34a4c2ae8c7adc53d6157a5935b",
+    "7786beb42014bba700170234d0f7077e9ea9ca8b834a61d22a741ffb55bc9972",
+    "2c5b838281f526e6c9c590d564b1cc0943810d2bd7cee9f37616957c40398dd9",
+    "bb81e7e7bc5a07556c7c8f8097de908a93f9be4438127ff0b1e10e2a5e240a20"
+  ],
+  "sources": [
+    "https://americanhistory.si.edu/press/releases/fact-sheet-september-4-2018",
+    "https://judygarlandmuseum.com/ruby-slippers/",
+    "https://www.nature.com/articles/s40494-018-0214-1"
+  ],
+  "score": 7.4,
+  "status": "ready",
+  "requires_approval": true,
+  "created_at": "2026-12-05T00:54:12.994521+00:00"
+}
