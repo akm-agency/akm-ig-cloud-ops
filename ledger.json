@@ -440,19 +440,20 @@
       "message": 590758
     },
     "monstrousmovies/590739": {
-      "status": "processing",
+      "status": "publishing",
       "account": "monstrousmovies",
       "message": 590739,
       "quota": 0,
       "created_cairo": "2026-12-05T02:22:15+02:00",
-      "container_status": "ERROR",
+      "container_status": "FINISHED",
       "failed_containers": [
         "17974872513193079",
         "17974872753193079",
         "17974872900193079"
       ],
       "container_id": "17974873317193079",
-      "transport": "url"
+      "transport": "url",
+      "intent_cairo": "2026-12-05T02:23:26+02:00"
     },
     "monstrousmovies/590740": {
       "status": "pending",
@@ -760,7 +761,7 @@
       "message": 590758
     }
   },
-  "updated_cairo": "2026-12-05T02:22:15+02:00",
+  "updated_cairo": "2026-12-05T02:23:26+02:00",
   "identities": {
     "monstrousmovies": {
       "at": "2026-12-05T02:22:02+02:00",
