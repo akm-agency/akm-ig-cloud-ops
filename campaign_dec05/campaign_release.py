@@ -147,6 +147,11 @@ def run():
         maps=radar.inbox()
         with tempfile.TemporaryDirectory() as work:
             models=provider.Models(Path(work))
+            release_health=ROOT/"cloud_state/campaigns/2026-12-05/gemini_health.json"
+            editor_health=ROOT/"cloud_state/dec05_editor/gemini_health.json"
+            health_states=[provider.read(path,{}) for path in (release_health,editor_health)]
+            seed=max(health_states,key=lambda h:max(h.get("last_probe",0),h.get("recovered_at",0)))
+            if seed:provider.save(models.path,seed)
             today=dt.datetime.now(MSK)
             due=any((maps["decisions"].get(j.key) or {}).get("decision")=="approved" and
                     str((maps["decisions"].get(j.key) or {}).get("slot","")).startswith(DATE)
@@ -200,6 +205,9 @@ def run():
                 seconds=(max(approved)-dt.datetime.now(MSK)).total_seconds()+2
                 if seconds>0:time.sleep(min(seconds,65))
                 publish_due()
+            final_health=provider.read(models.path,{})
+            if final_health and final_health!=seed:
+                checkpoint(ROOT,release_health,final_health)
 
 
 if __name__=="__main__":run()
