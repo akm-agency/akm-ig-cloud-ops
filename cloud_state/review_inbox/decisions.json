@@ -80,5 +80,17 @@
     "cloud_version": "e8c95d1fca3211196219f907899486e556ae253b76a4dba7d8ef282d417a3b0a",
     "slot": "2026-12-05 04:00",
     "cloud_edit_at": null
+  },
+  "rockclimbermoments__cloud-dec05-verified-4965": {
+    "by": "AKM Dec 5 editorial campaign (owner instruction in Codex)",
+    "at": "2026-12-05T04:02:39.518554+03:00",
+    "campaign": "feed-2026-12-05",
+    "campaign_run": "47458630793",
+    "admission_digest": "7978419b70b4a4c364ed68212ae9ff846b7ce91de399728872c4c3c17990a545",
+    "decision": "approved",
+    "comment": "Owner authorized the Dec 5 campaign in Codex. Exact rendered version passed the independent editorial and fact checks, live history comparison and two-per-account limit.",
+    "cloud_version": "cead72009355bd6bbf47c1087e15cf61a0d59361c7bb6d4e059998be603d541a",
+    "slot": "2026-12-05 04:03",
+    "cloud_edit_at": null
   }
 }
