@@ -41,7 +41,7 @@ def source(item,domains):
 
 
 def work(job,models,scratch,attempt):
-    account=job["account"]; slug="dec05-verified-"+str(job["id"])
+    account=job["account"]; slug="cloud-dec05-verified-"+str(job["id"])
     final=ROOT/"cloud_state/posts"/account/slug
     if (final/"publish.json").exists(): return "already_admitted"
     chan=job["channel"]; originals=job["rows"]; domains=job["primary_domains"]
@@ -133,6 +133,7 @@ Texts {json.dumps(texts)}. Caption {cap}. Editor guardrails {job['direction']}. 
     save(stage/"editorial.json",{"spec":spec,"sources":passages,"models":models.used,"photos":photo_origins,"slide_sha256":hashes,"primary_domains":domains})
     final.parent.mkdir(parents=True,exist_ok=True)
     if not final.exists(): stage.rename(final)
+    save(STATE/"admitted"/f"{account}__{slug}.json",{"account":account,"slug":slug,"content_sha256":digest,"caption_sha256":hashlib.sha256(cap.encode()).hexdigest(),"slide_sha256":hashes,"score":score,"parts":review["parts"],"sources":list(dict.fromkeys(p["url"] for p in review["proofs"])),"critic_model":critic_model,"fact_model":models.used[-1]["model"],"fact_verified":True,"qualified_at":NOW(),"edition":"2026-12-05","approval_status":"required"})
     return "admitted"
 
 
@@ -152,7 +153,7 @@ def run():
         if not maximum or (selected!="all" and selected!=job["account"]): continue
         if len(outcomes)>=2 or any(e["state"] in ("admitted","already_admitted") for e in history): continue
         # Avoid additional work once two editions from this release exist on the account.
-        if len(list((ROOT/"cloud_state/posts"/job["account"]).glob("dec05-*/publish.json")))>=2: continue
+        if len(list((ROOT/"cloud_state/posts"/job["account"]).glob("cloud-dec05-*/publish.json")))>=2: continue
         models=provider.Models(STATE)
         try:
             with tempfile.TemporaryDirectory(dir=ROOT) as scratch:

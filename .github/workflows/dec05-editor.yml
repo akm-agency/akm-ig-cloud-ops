@@ -44,7 +44,7 @@ jobs:
           git config user.name 'AKM hosted editor'
           git config user.email 'akm-production@users.noreply.github.com'
           if [ -d cloud_state/dec05_editor ]; then git add -- cloud_state/dec05_editor; fi
-          find cloud_state/posts -mindepth 2 -maxdepth 2 -type d -name 'dec05-verified-*' -exec git add -- {} + || true
+          find cloud_state/posts -mindepth 2 -maxdepth 2 -type d -name 'cloud-dec05-verified-*' -exec git add -- {} + || true
           if git diff --cached --quiet; then exit 0; fi
           git commit -qm 'Checkpoint December 5 source-checked carousel production'
           for attempt in 1 2 3 4; do
