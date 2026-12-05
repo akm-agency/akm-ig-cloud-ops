@@ -1,0 +1,59 @@
+{
+  "time": "2026-12-05T02:22:48+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "3-0",
+      "4-0"
+    ],
+    "caption": "In 1965, John Young brought a corned-beef sandwich on Gemini III, which shed crumbs when he and Gus Grissom took a bite. NASA's official food kits, such as those for Gemini III (S65-10971) and Gemini IV (S65-24895), utilized specialized packaging to prevent debris. These images document the crew, the capsule environment, and the evolution of space-rated food technology."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "An astronaut inspects his helmet in the ready room in preparation for the launch.",
+        "page": "https://www.nasa.gov/missions/gemini/contraband-corned-beef-and-the-early-days-of-space-biology-the-gemini-iii-mission/"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Image of two male astronauts wearing silver spacesuits and white helmets.",
+        "page": "https://www.nasa.gov/history/60-years-ago-gemini-iii-americas-first-two-person-flight/"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Black and white image of two spacesuited astronauts inside their capsule, seen through the capsule's window.",
+        "page": "https://www.nasa.gov/history/60-years-ago-gemini-iii-americas-first-two-person-flight/"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "S65-10971 (March 1965 ) --- Food packets for use on the Gemini-3 flight including dehydrated beef pot roast, bacon and egg bites, toasted bread cubes, orange juice and a wet wipe. Water is being inserted into the pouch of dehydrated food.",
+        "page": "https://images-api.nasa.gov/search?nasa_id=s65-10971"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Food packages for use on the Gemini-Titan 4 (GT-4) flight. Packages include beef and gravy, peaches, strawberry cereal cubes and beef sandwiches. A water gun is used to reconstitute the dehydrated food.            MSC, HOUSTON, TX        CN",
+        "page": "https://images-api.nasa.gov/search?nasa_id=s65-24895"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "7821085e9286ac7ab858d90378962c863729c87e552db23910d288f83615c680",
+    "1-0": "14415ffba9609631e739195c76a6119e853e735431d4af0d6442b3785224652e",
+    "2-0": "576d1e4e9c0a8c7030eeb199e4e8703637597b15cce26bb85adaebaa8e04d072",
+    "3-0": "464ef357f05841a5d0bd309f31b1be409e0e7322622de6612233a4fc4f917ccf",
+    "4-0": "fb47d0605fea5f48df2f496f31d73defaa9e4ee46906911953aa1f313fbe1253"
+  },
+  "replayed_exact_photo_selection": null
+}
