@@ -192,30 +192,6 @@
 
 ## Одобрены
 
-### @coverededit · THE 1888 DRIVE THAT SAVED MERCEDES-BENZ
-
-Исходный балл критика **8.1** · балл очереди **8.1** · API · 2026-12-05 03:05 МСК
-
-[Обложка](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/01.jpg) · [2](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/02.jpg) · [3](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/03.jpg) · [4](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/04.jpg) · [5](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/05.jpg) · [6](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/06.jpg) · [7](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/07.jpg) · [8](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/08.jpg) · [9](../cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef/slides/09.jpg)
-
-**Подпись**
-
-    Karl Benz built the first patented automobile in 1886, yet nobody wanted to buy it.
-    
-    In August 1888, his wife Bertha decided to prove the machine worked. Without telling Karl, she woke her two sons before sunrise, rolled the Benz Patent-Motorwagen Model 3 out of the workshop in Mannheim, and drove 106 kilometers to Pforzheim.
-    
-    There were no gas stations, paved highways, or repair shops. She refueled with cleaning solvent at a town pharmacy, unclogged a fuel pipe with a hatpin, insulated a sparking wire with her garter, and had a local shoemaker nail leather onto the wooden brakes.
-    
-    Her drive turned an ignored invention into a commercial reality.
-    
-    Would you have trusted a brand-new machine on a 100-kilometer trip with zero mechanics around?
-    
-    Follow → @coverededit
-
-**Код версии для формы решения**
-
-    coverededit__cloud-stock-fbb9dfef5bf4340b17ef@02bc63b00656a69de2f7f0de3581d01c1364b1bbd40c092d1f6358452f9ef6a5.07474d06cc03cd7ede2b9a88
-
 ### @privatehoroscope · ZODIAC SIGNS AS YOUR UNHINGED COFFEE ORDER
 
 Исходный балл критика **9.1** · балл очереди **9.1** · API · 2026-12-05 03:05 МСК
@@ -236,4 +212,4 @@
 
     privatehoroscope__cloud-stock-d16723ad8f14f3a7bc76@2d7a6df798da61198f1af7cddc8cfdfd62f61cebb07374e090cac4af8737bd88.cd51975bde5538f786ab4975
 
-<!-- posts-tree e4c18d1b870dce5c837b5291133197eb29cb3d23 -->
+<!-- posts-tree 91dc704e4a7e17ad39c1dbc8fb9c218c2c17e12f -->
