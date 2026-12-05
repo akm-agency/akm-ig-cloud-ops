@@ -92,5 +92,17 @@
     "cloud_version": "cead72009355bd6bbf47c1087e15cf61a0d59361c7bb6d4e059998be603d541a",
     "slot": "2026-12-05 04:03",
     "cloud_edit_at": null
+  },
+  "monstrousmovies__cloud-dec05-verified-5404": {
+    "by": "AKM Dec 5 editorial campaign (owner instruction in Codex)",
+    "at": "2026-12-05T04:18:36.182169+03:00",
+    "campaign": "feed-2026-12-05",
+    "campaign_run": "47460440098",
+    "admission_digest": "23bb142c1a9b46ef0b661c7bf03fdf7c28cfe824afa0c4b9486291a9e569314d",
+    "decision": "approved",
+    "comment": "Owner authorized the Dec 5 campaign in Codex. Exact rendered version passed the independent editorial and fact checks, live history comparison and two-per-account limit.",
+    "cloud_version": "13be969350c077bb33934d5f2713e0df19c2bbf1d0b9feaeb6e2bf8608e6bd89",
+    "slot": "2026-12-05 04:19",
+    "cloud_edit_at": null
   }
 }
