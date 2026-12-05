@@ -178,8 +178,13 @@ def main():
          any(state["jobs"].get(f"{a}/{r['message']}",{}).get("status")!="confirmed" for a in targets)]
     if not due:
         print("No due Reels");return
-    r=due[0]
+    def wave_priority(wave):
+        remaining=sum(state["jobs"].get(f"{n}/{wave['message']}",{}).get("status")!="confirmed" for n in targets)
+        last=state.get("wave_attempts",{}).get(str(wave["message"]),"")
+        return -remaining,last,wave["publish_cairo"]
+    r=min(due,key=wave_priority)
     mid=r["message"]
+    state.setdefault("wave_attempts",{})[str(mid)]=stamp()
     print("Due wave",mid,"at",stamp(),flush=True)
     state["lease"]={"worker":uuid.uuid4().hex,"until":(now()+timedelta(minutes=12)).isoformat()}
     ledger.checkpoint("захвачен слот")
