@@ -1,0 +1,138 @@
+{
+  "time": "2026-12-05T00:50:21+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 7,
+      "follow": 7,
+      "fit": 9
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 4, which provides a direct, compelling quote from Kenyan Drake regarding the final defender, Rob Gronkowski, grounding the narrative in the player's own perspective.",
+    "worst": "Slide 5, which is somewhat redundant as the action of throwing the ball into the stands is already covered in the context of the final score and celebration in subsequent slides.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.0",
+        "reason": "The evidence confirms Rob Gronkowski was the last New England player to dive in an effort to stop Kenyan Drake.",
+        "url": "https://www.miamidolphins.com/news/the-miami-miracle-kenyan-drake-dolphins-stun-patriots",
+        "quote": "He got around two defenders before reaching the end zone and the last New England player to dive in vain in an effort to stop him was perennial Pro Bowl tight end Rob Gronkowski."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.0",
+        "reason": "The evidence confirms the Dolphins trailed by five with seven seconds remaining.",
+        "url": "https://www.miamidolphins.com/news/the-miami-miracle-an-oral-history",
+        "quote": "Down by five with exactly seven seconds of game time left, the Dolphins had the ball at their 31-yard line and were staring at a disappointing 33-28 loss."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.0",
+        "reason": "The evidence confirms the lateral sequence from Tannehill to Stills to Parker to Drake.",
+        "url": "https://www.miamidolphins.com/news/the-miami-miracle-an-oral-history",
+        "quote": "Drake completed the remarkable touchdown after taking a lateral from **DeVante Parker** at the Dolphins 48-yard line, where Parker had run after taking a lateral from **Kenny Stills** , who caught **Ryan Tannehill’s** 14-yard pass at the 45."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.1.2",
+        "reason": "The evidence confirms Ted Larsen made a block downfield that helped the play succeed.",
+        "url": "https://www.miamidolphins.com/news/the-miami-miracle-an-oral-history",
+        "quote": "I ended up making a block and it worked."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.0.1",
+        "reason": "The evidence confirms Kenyan Drake identified Rob Gronkowski as the only man in his way.",
+        "url": "https://www.miamidolphins.com/news/the-miami-miracle-an-oral-history",
+        "quote": "I just saw it was 'Gronk' (Rob Gronkowski) in front of me and I was just like, 'Look, I've got somewhere to be.' So I had to get in the end zone. … When I got up to 'Gronk' and I saw nobody else behind me, I knew I couldn't get caught from behind and 'Gronk' was the only person in front of me so I had to get in the end zone.\""
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "5.0.0",
+        "reason": "The evidence confirms Drake threw the ball into the stands after reaching the end zone.",
+        "url": "https://www.miamidolphins.com/news/the-miami-miracle-kenyan-drake-dolphins-stun-patriots",
+        "quote": "As he reached the back of the end zone, Drake threw the ball high into the stands as his teammates rushed from the sideline in celebration."
+      },
+      {
+        "slide": 6,
+        "status": "supported",
+        "evidence_id": "6.0.1",
+        "reason": "The evidence confirms the final score was 34-33.",
+        "url": "https://www.miamidolphins.com/news/the-miami-miracle-an-oral-history",
+        "quote": "Sixteen seconds later, after time had run out, **Kenyan Drake** was in the back of the end zone heaving the ball into the stands and the Dolphins had an incredible 34-33 victory."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "id": "0-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/dolphins/s3yxs6fkipytjrdfui2r.jpg",
+      "title": "Miami No. 32 reaching the end zone, a Patriots defender going to ground near the goal line. Introduce the tight end who stood between Drake and the end zone. | Miami Dolphins official play-by-play photograph #20",
+      "page": "https://www.miamidolphins.com/photos/dolphins-darkroom-the-miami-miracle-play-by-play"
+    },
+    {
+      "id": "1-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/dolphins/uggallbvrvsgvhjfte6w.jpg",
+      "title": "Back up to the snap in Miami. Seven seconds remained; the Dolphins trailed New England by five. | Miami Dolphins official play-by-play photograph #1",
+      "page": "https://www.miamidolphins.com/photos/dolphins-darkroom-the-miami-miracle-play-by-play"
+    },
+    {
+      "id": "2-1",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/dolphins/thzozfbh6yzaf7sguwfx.jpg",
+      "title": "The Dolphins move the ball laterally. Explain exactly: Tannehill to Stills, then Stills pitched to Parker and Parker pitched to Drake. | Miami Dolphins official play-by-play photograph #5",
+      "page": "https://www.miamidolphins.com/photos/dolphins-darkroom-the-miami-miracle-play-by-play"
+    },
+    {
+      "id": "3-1",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/dolphins/iezidbygqymfb3xlu1xn.jpg",
+      "title": "Mid-run blocking. Miami guard Ted Larsen got downfield to shield a Patriots defender during Drake’s run. | Miami Dolphins official play-by-play photograph #10",
+      "page": "https://www.miamidolphins.com/photos/dolphins-darkroom-the-miami-miracle-play-by-play"
+    },
+    {
+      "id": "4-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/dolphins/vnbqjglvnvwdlxdexyxk.jpg",
+      "title": "Kenyan Drake carrying the ball in the open. His own account says Rob Gronkowski was the only man left in front; do not invent a special defensive assignment. | Miami Dolphins official play-by-play photograph #12",
+      "page": "https://www.miamidolphins.com/photos/dolphins-darkroom-the-miami-miracle-play-by-play"
+    },
+    {
+      "id": "5-1",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/dolphins/ec2qejg8kdfezdqggb84.jpg",
+      "title": "After scoring, Drake threw the football into the stands and teammates celebrated. | Miami Dolphins official play-by-play photograph #28",
+      "page": "https://www.miamidolphins.com/photos/dolphins-darkroom-the-miami-miracle-play-by-play"
+    },
+    {
+      "id": "6-0",
+      "url": "https://static.clubs.nfl.com/image/private/t_new_photo_album/f_auto/dolphins/rfyudzszgx3jmzdvyew5.jpg",
+      "title": "The sideline aftermath. The final score was 34–33. The team quotes and identifies the participants. | Miami Dolphins official play-by-play photograph #30",
+      "page": "https://www.miamidolphins.com/photos/dolphins-darkroom-the-miami-miracle-play-by-play"
+    }
+  ],
+  "text": [
+    "A final defender stood between the end zone and victory.",
+    "Seven seconds remained when the play began.",
+    "The ball moved laterally through three sets of hands.",
+    "A guard cleared the path downfield.",
+    "Only one man stood in the runner's way.",
+    "The ball sailed into the stands as time expired.",
+    "The final score settled at thirty-four to thirty-three."
+  ],
+  "caption": "With seven seconds left, the Dolphins executed a lateral play to overcome a five-point deficit. Kenyan Drake reached the end zone after passing Rob Gronkowski, securing a 34–33 victory. The team celebrated as the clock hit zero."
+}

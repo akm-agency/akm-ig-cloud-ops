@@ -1,0 +1,108 @@
+{
+  "time": "2026-12-05T00:52:21+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 7,
+      "follow": 8,
+      "fit": 9
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 2, as it provides a specific, high-stakes historical detail about Eliška Junková's performance at the Targa Florio that is both surprising and highly shareable for automotive enthusiasts.",
+    "worst": "Slide 4, as it is a generic concluding statement about the car's reputation that lacks the narrative punch of the specific biographical anecdotes presented in the earlier slides.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.3",
+        "reason": "The source confirms she served as a riding mechanic before her husband's hand injury allowed her to take the wheel.",
+        "url": "https://www.fia.com/women-through-decades",
+        "quote": "She and her husband, Vincenc Junek, bought a Bugatti Type 30 in 1922 and initially Eliška served as a riding mechanic for her husband, before he suffered a hand injury that gave her the opportunity to take to the wheel."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.1.1",
+        "reason": "The source explicitly states that Eliška Junková chose to drive the Bugatti Type 35.",
+        "url": "https://newsroom.bugatti.com/en/press-releases/bugatti-type-35-the-world-s-most-successful-racing-car",
+        "quote": "Even female racing drivers such as Hellé Nice and Eliska Junkova chose to drive the Type 35."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.3.0",
+        "reason": "The source confirms she was in first or second place across four of the five laps at the 1928 Targa Florio.",
+        "url": "https://www.bugatti.com/en/about/racing-legends",
+        "quote": "At the 1928 Targa Florio in Sicily, she came in first or second in four of the five laps in her Type 35B."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.2.0",
+        "reason": "The source confirms she won the Coupe des Dames at Montlhéry in 1927 in her Type 35.",
+        "url": "https://newsroom.bugatti.com/en/press-releases/bugatti-type-35-epic-races-and-victories-that-created-a-legend",
+        "quote": "Elizabeth Junek, winning the Coupe des Dames at Montlhéry in 1927 in her Type 35 4 of 14 images are displayed."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "3.0.0",
+        "reason": "The source confirms that Eliška Junková was an iconic racer of the Type 35 who helped build its global notoriety.",
+        "url": "",
+        "quote": ""
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.5-flash"
+  },
+  "photos": [
+    {
+      "title": "Eliška Junková: The Fastest Girl in a Bugatti - Škoda Motorsport",
+      "url": "https://skoda-motorsport.s3.amazonaws.com/com/2018/04/eliska_junkova_02.jpg",
+      "page": "https://www.skoda-motorsport.com/en/eliska-junkova-fastest-girl-bugatti/",
+      "id": "0-0"
+    },
+    {
+      "title": "The Bugatti Type 35B Is A Sculpture That Happens To House A Supercharg -  Petrolicious",
+      "url": "https://petrolicious.com/cdn/shop/articles/Federico-Rocchini-Bugatti-Type-35-B-111-2.jpg?v=1742064184",
+      "page": "https://petrolicious.com/blogs/articles/the-bugatti-type-35b-is-a-sculpture-that-happens-to-house-a-supercharged-straight-eight?srsltid=AY6E960H_-5tDuHu0dAItVtrNfI2tHdzB2TcYJLrDL8ggzp1P02iLgzT",
+      "id": "1-1"
+    },
+    {
+      "title": "Legends of Motorsport: Eliška Junková - Hagerty Media",
+      "url": "https://hagerty-media-prod.imgix.net/2021/03/elisabethjunek_s77_lede.jpg?auto=format%2Ccompress&ixlib=php-3.3.0",
+      "page": "https://www.hagerty.com/media/automotive-history/legends-of-motorsport-eliska-junkova/",
+      "id": "2-2"
+    },
+    {
+      "title": "Bugatti Type 35 Grand Prix - Photos, History, Profile",
+      "url": "https://sportscardigest.com/wp-content/uploads/2016/06/35-4450-@Provence-001.jpg",
+      "page": "https://sportscardigest.com/1925-bugatti-type-35-grand-prix-profile/",
+      "id": "3-2"
+    },
+    {
+      "title": "Bonhams Cars : 1926 Bugatti Type 35A Grand Prix Two-Seater Chassis no. 4755  Engine no. 77A",
+      "url": "https://images1.bonhams.com/image?src=Images/live/2024-07/17/25533615-1-28.jpg",
+      "page": "https://cars.bonhams.com/auction/29935/lot/145P/1926-bugatti-type-35a-grand-prix-two-seater-chassis-no-4755-engine-no-77a/",
+      "id": "4-2"
+    }
+  ],
+  "text": [
+    "Eliška Junková began as a riding mechanic, taking the wheel after her husband suffered a hand injury.",
+    "She selected the Bugatti Type 35, an open-top Grand Prix racer.",
+    "At the 1928 Targa Florio, she ran in first or second place across four of the five laps in her Type 35B.",
+    "In 1927, she won the Coupe des Dames at Montlhéry behind the wheel of her Type 35.",
+    "Her competitive drives helped build the racing reputation of the Bugatti Type 35."
+  ],
+  "caption": "Eliška Junková took the wheel after her husband suffered a hand injury. She won the 1927 Coupe des Dames in a Bugatti Type 35 and ran first or second across four laps at the 1928 Targa Florio."
+}

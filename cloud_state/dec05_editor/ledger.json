@@ -599,5 +599,149 @@
         }
       ]
     }
+  ],
+  "3962": [
+    {
+      "time": "2026-12-05T00:49:36+00:00",
+      "account": "cookskillchief",
+      "state": "declined",
+      "reason": "Picture editor found fewer than five distinct, relevant real photos",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
+  ],
+  "3953": [
+    {
+      "time": "2026-12-05T00:49:50+00:00",
+      "account": "americanfootballfights",
+      "state": "declined",
+      "reason": "Picture editor found fewer than five distinct, relevant real photos",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
+    }
+  ],
+  "3952": [
+    {
+      "time": "2026-12-05T00:50:24+00:00",
+      "account": "americanfootballfights",
+      "state": "declined",
+      "reason": "Independent post-critic fact check declined",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
+  ],
+  "2232": [
+    {
+      "time": "2026-12-05T00:50:52+00:00",
+      "account": "anesthesiareactiontopeople",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
+    }
+  ],
+  "2240": [
+    {
+      "time": "2026-12-05T00:51:11+00:00",
+      "account": "womandrivings",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
+    }
+  ],
+  "2241": [
+    {
+      "time": "2026-12-05T00:52:21+00:00",
+      "account": "womandrivings",
+      "state": "declined",
+      "reason": "Unverified exact quotation for slide 4",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
+  ],
+  "2242": [
+    {
+      "time": "2026-12-05T00:52:52+00:00",
+      "account": "womandrivings",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
+    }
+  ],
+  "2250": [
+    {
+      "time": "2026-12-05T00:54:06+00:00",
+      "account": "foodservicecrash",
+      "state": "declined",
+      "reason": "Picture editor found fewer than five distinct, relevant real photos",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3-flash-preview"
+        }
+      ]
+    }
+  ],
+  "2251": [
+    {
+      "time": "2026-12-05T00:54:25+00:00",
+      "account": "foodservicecrash",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
+    }
+  ],
+  "2252": [
+    {
+      "time": "2026-12-05T00:54:57+00:00",
+      "account": "foodservicecrash",
+      "state": "declined",
+      "reason": "Picture editor found fewer than five distinct, relevant real photos",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
   ]
 }
