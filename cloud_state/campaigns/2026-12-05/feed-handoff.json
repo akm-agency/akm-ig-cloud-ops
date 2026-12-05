@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-05T00:24:29.402077+00:00",
+ "as_of": "2026-12-05T00:38:49.896894+00:00",
  "operator": "Codex, current Dec 5 workspace",
  "scope": "Two strong editorial feed carousels per account on December 5. The eight advertising Reels are a separate campaign.",
  "accounts": [
@@ -44,6 +44,17 @@
  ],
  "content_rules": "Owner explicitly approved publishing strong reviewed versions today. No new logins. Inspect literal on-image headline, principal numbers, causality and image identity against archival sources. Require total score, follow and spread each >=7, unique supporting photos, review on the final actual JPEGs. Search 30 days in the same IG account and both review inboxes. Do not publish reviewed-but-stale, rejected, previously published or duplicate home/cloud copies. A draft/approval is not a published receipt. Use an already writable account integration and no human-approved credential changes.",
  "versions": {
+  "basketballmomentsus__cloud-dec05-verified-1953": {
+   "slot": "2026-12-05 03:24",
+   "cloud_version": "87da2364cac0988d31df2c4c9f53e3b6734a6db07d9dc30776e3283b12e86f83",
+   "delivery": {
+    "status": "published",
+    "media_id": "17922594060537107",
+    "permalink": "https://www.instagram.com/p/Dgi_Hu1lvG_/",
+    "published_at": "2026-12-05T00:25:13+0000"
+   },
+   "folder": "cloud_state/posts/basketballmomentsus/cloud-dec05-verified-1953"
+  },
   "coverededit__cloud-stock-fbb9dfef5bf4340b17ef": {
    "slot": "2026-12-05 03:05",
    "cloud_version": "02bc63b00656a69de2f7f0de3581d01c1364b1bbd40c092d1f6358452f9ef6a5",
@@ -77,13 +88,16 @@
    },
    "folder": "cloud_state/posts/privatehoroscope/cloud-stock-d16723ad8f14f3a7bc76"
   },
-  "basketballmomentsus__cloud-dec05-verified-1953": {
-   "slot": "2026-12-05 03:24",
-   "cloud_version": "87da2364cac0988d31df2c4c9f53e3b6734a6db07d9dc30776e3283b12e86f83",
+  "rocksfalls__cloud-dec05-verified-1914": {
+   "slot": "2026-12-05 03:35",
+   "cloud_version": "30dc7fca480534dba235f39dce1e76fe4fcfecfecb9a02b91b125e649aeb8eab",
    "delivery": {
-    "status": "approved"
+    "status": "published",
+    "media_id": "18142646068654934",
+    "permalink": "https://www.instagram.com/p/DgjAbTmD8hP/",
+    "published_at": "2026-12-05T00:36:37+0000"
    },
-   "folder": "cloud_state/posts/basketballmomentsus/cloud-dec05-verified-1953"
+   "folder": "cloud_state/posts/rocksfalls/cloud-dec05-verified-1914"
   }
  },
  "skip_current_versions": {
