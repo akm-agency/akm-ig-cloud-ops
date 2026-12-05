@@ -2513,6 +2513,20 @@
         }
       ],
       "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T07:55:00+00:00",
+      "account": "cookskillchief",
+      "state": "provider_unavailable",
+      "reason": "Gemini unavailable, reserve gate closed: gemini-3.6-flash HTTP 429, gemini-3.5-flash HTTP 429, gemini-3.5-flash-lite HTTP 429, gemini-3-flash-preview HTTP 429, gemini-3.1-flash-lite HTTP 429",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3-flash-preview",
+          "replayed_exact_input": "ea987479a5feb9ba8285c394845fc4424f492c22dee2a5c47fc3f4a998abd47f"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "5416": [
