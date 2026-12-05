@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05T01:52:26.041929+00:00",
+  "as_of": "2026-12-05T01:59:20.634908+00:00",
   "operator": "Codex, current Dec 5 workspace",
   "scope": "Two strong editorial feed carousels per account on December 5. The eight advertising Reels are a separate campaign.",
   "accounts": [
@@ -246,7 +246,9 @@
         "permalink": "https://www.instagram.com/p/DgjI8sMDPNm/",
         "timestamp": "2026-12-05T01:51:01+0000",
         "slides": 6
-      }
+      },
+      "editorial_status": "published_with_material_error",
+      "counts_toward_editorial_target": false
     },
     "anesthesiareactiontopeople__cloud-dec05-verified-5409": {
       "slot": "2026-12-05 04:48",
@@ -397,5 +399,23 @@
     ]
   ],
   "source_accounts_feed_snapshot": "All 14 owned feeds read for last 31 days; all 3 additional public profiles read through Business Discovery.",
-  "notes": "Do not take all prior candidates marked ready at face value. Seven old display_name fields literally contain None; use verified live name or username on images."
+  "notes": "Do not take all prior candidates marked ready at face value. Seven old display_name fields literally contain None; use verified live name or username on images.",
+  "editorial_counts": {
+    "confirmed_publications": 13,
+    "confirmed_qualified": 12,
+    "published_with_material_error": 1
+  },
+  "post_publication_vetoes": {
+    "foodservicecrash__cloud-dec05-verified-4964": {
+      "status": "published_with_material_error",
+      "counts_toward_editorial_target": false,
+      "content_sha256": "e62d3c210e61f9b429f6f55bbb2bca32979241add0db12695440e3eb21c6b2e6",
+      "media_id": "18445243753195288",
+      "permalink": "https://www.instagram.com/p/DgjI8sMDPNm/",
+      "error": "Card 2 says nearly 200,000 people preferred the new formula in blind tests. Coca-Cola identifies nearly 200,000 as the number of participants in taste tests and does not give the number who preferred the new formula in that statement.",
+      "primary_source": "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever",
+      "public_correction": "The roughly 200,000 people on slide 2 were the participants in Coca-Cola's taste tests. The company says the new formula was preferred overall and does not say nearly 200,000 people selected it.",
+      "observed_publication_utc": "2026-12-05T01:51:01+00:00"
+    }
+  }
 }
