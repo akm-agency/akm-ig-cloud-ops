@@ -1,0 +1,33 @@
+{
+  "account": "monstrousmovies",
+  "slug": "cloud-dec05-verified-5404",
+  "content_sha256": "23bb142c1a9b46ef0b661c7bf03fdf7c28cfe824afa0c4b9486291a9e569314d",
+  "caption_sha256": "87a735e9d21d719f65a3e0e0f9ec1a510ee0a794b2e80af1488e76448e06cf4e",
+  "slide_sha256": [
+    "49267a37c22b8612f09d52dee054df4fb12944c735fe6856ce219a10d30aa45a",
+    "bfe508ed1b2d47e50e6bfc840953bfa134237a7f997ddb8f9e79d655b2bcdf83",
+    "5806d219afacc9a6b5a923e5748ff5d08224bd7b26abcb5bd88838baf980a560",
+    "bc30d5679e2e1f6f2d12490f369f8286c0424b6856a509a09c17b250a17ae453",
+    "3af7fdeaa4e3badf812cc999aa2713d503d8f510d5cc72daa0b30651e36146f3",
+    "a3ddde80e91b6c224e030854da1ada2aac7572f1b3bc1188a2e66e2dd17aefd8",
+    "9a6264c4f7dede14d38b83b94838738acee4bf9fa308ecca67de3cddfe063b90"
+  ],
+  "score": 8.4,
+  "parts": {
+    "stop": 9,
+    "spread": 8,
+    "follow": 8,
+    "fit": 9
+  },
+  "sources": [
+    "https://www.kqed.org/arts/13863681/jaws-shark-gets-his-bite-back-a-love-story",
+    "https://www.academymuseum.org/en/collection/bruce-the-shark-jaws"
+  ],
+  "critic_model": "gemini-3.1-flash-lite",
+  "fact_model": "gemini-3.1-flash-lite",
+  "fact_verified": true,
+  "qualified_at": "2026-12-05T01:16:56+00:00",
+  "edition": "2026-12-05",
+  "approval_status": "required",
+  "fact_check_path": "cloud_state/dec05_editor/fact_checks/5404-desk.json"
+}

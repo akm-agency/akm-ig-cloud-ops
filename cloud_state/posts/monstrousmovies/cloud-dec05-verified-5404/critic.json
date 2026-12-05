@@ -1,0 +1,78 @@
+{
+  "parts": {
+    "stop": 9,
+    "spread": 8,
+    "follow": 8,
+    "fit": 9
+  },
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true,
+    "safe": true
+  },
+  "blocking": [],
+  "best": "Slide 5, which provides a satisfying, expert-driven conclusion to the narrative arc by detailing the meticulous restoration process.",
+  "worst": "Slide 1, which is slightly generic compared to the specific, personal narrative established in the other slides.",
+  "proofs": [
+    {
+      "slide": 0,
+      "status": "supported",
+      "evidence_id": "0.0.0",
+      "reason": "Confirms Greg Nicotero's age and his visit to the Universal Studios shark.",
+      "url": "https://www.kqed.org/arts/13863681/jaws-shark-gets-his-bite-back-a-love-story",
+      "quote": "A 13-year-old Greg Nicotero, second from right, completes his pilgrimage to Universal Studios to see the last surviving Bruce. (Courtesy of Greg Nicotero)"
+    },
+    {
+      "slide": 1,
+      "status": "supported",
+      "evidence_id": "1.0.0",
+      "reason": "Confirms the image shows one of the original movie sharks and its machinery.",
+      "url": "https://www.kqed.org/arts/13863681/jaws-shark-gets-his-bite-back-a-love-story",
+      "quote": "One of the original Bruces, staying dry above just some of the equipment needed to bring it to life. (Courtesy of Jim Beller)"
+    },
+    {
+      "slide": 2,
+      "status": "supported",
+      "evidence_id": "2.1.0",
+      "reason": "Confirms the shark is the fourth cast and the last survivor from the original mold.",
+      "url": "https://www.academymuseum.org/en/collection/bruce-the-shark-jaws",
+      "quote": "Fourth shark cast and last one surviving from the original shark mold for Jaws (1975)."
+    },
+    {
+      "slide": 3,
+      "status": "supported",
+      "evidence_id": "3.0.1",
+      "reason": "Confirms the shark spent 25 years in a junkyard before being moved to the museum.",
+      "url": "https://www.kqed.org/arts/13863681/jaws-shark-gets-his-bite-back-a-love-story",
+      "quote": "After spending more than 25 years at a Los Angeles junkyard, “Bruce” is headed for a museum. (Todd Wawrychuk/Courtesy of AMPAS)"
+    },
+    {
+      "slide": 4,
+      "status": "supported",
+      "evidence_id": "4.1.0",
+      "reason": "Confirms Greg Nicotero volunteered to restore the shark for the Academy Museum.",
+      "url": "https://www.kqed.org/arts/13863681/jaws-shark-gets-his-bite-back-a-love-story",
+      "quote": "When Nicotero heard that the last Bruce was being donated, he eagerly reached out to the Academy Museum and volunteered to restore the shark."
+    },
+    {
+      "slide": 5,
+      "status": "supported",
+      "evidence_id": "5.0.2",
+      "reason": "Confirms new teeth were created using the original molds and placed with specific attention to detail.",
+      "url": "https://www.kqed.org/arts/13863681/jaws-shark-gets-his-bite-back-a-love-story",
+      "quote": "New teeth were created using the original molds."
+    }
+  ],
+  "score": 8.4,
+  "raw_score": 8.4,
+  "verdict": "ready",
+  "review_stage": "finished_carousel",
+  "model": "gemini-3.1-flash-lite",
+  "content_sha256": "23bb142c1a9b46ef0b661c7bf03fdf7c28cfe824afa0c4b9486291a9e569314d",
+  "independent_fact_audit": {
+    "ok": true
+  }
+}

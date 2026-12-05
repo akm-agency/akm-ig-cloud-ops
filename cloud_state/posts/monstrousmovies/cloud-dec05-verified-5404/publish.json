@@ -1,0 +1,34 @@
+{
+  "account": "monstrousmovies",
+  "id": "cloud-dec05-verified-5404",
+  "title": "That kid second from the right is 13-year-old Greg Nicotero. Remember him when you see this shark’s new mouth.",
+  "cover": "That kid second from the right is 13-year-old Greg Nicotero. Remember him when you see this shark’s new mouth.",
+  "topic": "The boy who posed with the Jaws shark and grew up to rebuild its mouth",
+  "caption": "Greg Nicotero was 13 when he posed beside the fiberglass shark at Universal Studios. Decades later, when that shark was headed for the Academy Museum, he volunteered to restore it. The mouth in the last photo was rebuilt by a team led by the kid in the first one.",
+  "status": "ready",
+  "requires_approval": true,
+  "created_at": "2026-12-05T01:16:56.312241+00:00",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg"
+  ],
+  "slide_sha256": [
+    "49267a37c22b8612f09d52dee054df4fb12944c735fe6856ce219a10d30aa45a",
+    "bfe508ed1b2d47e50e6bfc840953bfa134237a7f997ddb8f9e79d655b2bcdf83",
+    "5806d219afacc9a6b5a923e5748ff5d08224bd7b26abcb5bd88838baf980a560",
+    "bc30d5679e2e1f6f2d12490f369f8286c0424b6856a509a09c17b250a17ae453",
+    "3af7fdeaa4e3badf812cc999aa2713d503d8f510d5cc72daa0b30651e36146f3",
+    "a3ddde80e91b6c224e030854da1ada2aac7572f1b3bc1188a2e66e2dd17aefd8",
+    "9a6264c4f7dede14d38b83b94838738acee4bf9fa308ecca67de3cddfe063b90"
+  ],
+  "score": 8.4,
+  "sources": [
+    "https://www.kqed.org/arts/13863681/jaws-shark-gets-his-bite-back-a-love-story",
+    "https://www.academymuseum.org/en/collection/bruce-the-shark-jaws"
+  ]
+}

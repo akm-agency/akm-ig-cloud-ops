@@ -1,0 +1,179 @@
+{
+  "spec": {
+    "title": "That kid second from the right is 13-year-old Greg Nicotero. Remember him when you see this shark’s new mouth.",
+    "topic": "The boy who posed with the Jaws shark and grew up to rebuild its mouth",
+    "caption": "Greg Nicotero was 13 when he posed beside the fiberglass shark at Universal Studios. Decades later, when that shark was headed for the Academy Museum, he volunteered to restore it. The mouth in the last photo was rebuilt by a team led by the kid in the first one.",
+    "cards": [
+      {
+        "text": "That kid second from the right is 13-year-old Greg Nicotero. Remember him when you see this shark’s new mouth."
+      },
+      {
+        "text": "Here’s one of the original movie sharks. Look at the machinery underneath it. That’s what it took to bring Bruce to life."
+      },
+      {
+        "text": "The shark Greg visited was a fourth one, made of fiberglass. Universal used the original mold to give visitors a shark of their own."
+      },
+      {
+        "text": "That fourth shark spent more than 25 years in a Los Angeles junkyard. Here a crane lifts it out for the museum."
+      },
+      {
+        "text": "The kid in the first photo grew up to be a special-effects artist. Here’s Greg Nicotero sculpting that same shark a new mouth."
+      },
+      {
+        "text": "Even the angles of the new teeth mattered. The team used the original molds and photographs of the movie sharks to place them."
+      }
+    ],
+    "editorial_test": {
+      "recipient": "The friend who remembers movie-monster teeth and still has a photo from a childhood theme-park visit.",
+      "payoff": "Use the original family photograph and the Academy Museum's verified restoration images to tell the story of the same fourth fiberglass Bruce. This fourth replica was made for visitors using the original mold. Do not say the museum object was one of the three sharks used to make the film. Do not invent ages or numbers or say he restored the shark alone. Verify all attribution against each supplied photograph.",
+      "primary_metric": "shares_per_1000"
+    }
+  },
+  "sources": [
+    {
+      "slide": 0,
+      "results": [
+        {
+          "url": "https://www.kqed.org/arts/13863681/jaws-shark-gets-his-bite-back-a-love-story",
+          "title": "The reporter's interview with the conservator and firsthand visit, or Academy Museum collection object",
+          "snippet": "A 13-year-old Greg Nicotero, second from right, completes his pilgrimage to Universal Studios to see the last surviving Bruce. (Courtesy of Greg Nicotero)",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 1,
+      "results": [
+        {
+          "url": "https://www.kqed.org/arts/13863681/jaws-shark-gets-his-bite-back-a-love-story",
+          "title": "The reporter's interview with the conservator and firsthand visit, or Academy Museum collection object",
+          "snippet": "One of the original Bruces, staying dry above just some of the equipment needed to bring it to life. (Courtesy of Jim Beller)",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "results": [
+        {
+          "url": "https://www.kqed.org/arts/13863681/jaws-shark-gets-his-bite-back-a-love-story",
+          "title": "The reporter's interview with the conservator and firsthand visit, or Academy Museum collection object",
+          "snippet": "The studio had not, however, thrown away the mold that Alves, Mattey and their effects team had used to create the Bruces. So the studio quickly made an identical fourth shark, out of fiberglass, and hung him by his tail for visitors to see at Universal Studios. The next year, 1976, Nicotero was one of countless tourists who posed for a photo next to this last Bruce. Little did he know their paths would cross again.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.academymuseum.org/en/collection/bruce-the-shark-jaws",
+          "title": "The reporter's interview with the conservator and firsthand visit, or Academy Museum collection object",
+          "snippet": "Fourth shark cast and last one surviving from the original shark mold for Jaws (1975).",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "results": [
+        {
+          "url": "https://www.kqed.org/arts/13863681/jaws-shark-gets-his-bite-back-a-love-story",
+          "title": "The reporter's interview with the conservator and firsthand visit, or Academy Museum collection object",
+          "snippet": "Workers “sling” the last remaining shark cast from the original Jaws mold and lift it, by crane, to a nearby crate. After spending more than 25 years at a Los Angeles junkyard, “Bruce” is headed for a museum. (Todd Wawrychuk/Courtesy of AMPAS)",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "results": [
+        {
+          "url": "https://www.kqed.org/arts/13863681/jaws-shark-gets-his-bite-back-a-love-story",
+          "title": "The reporter's interview with the conservator and firsthand visit, or Academy Museum collection object",
+          "snippet": "Greg Nicotero risks his safety to sculpt a new mouth for the museum-bound Bruce. Notice the army of zombie heads on the floor to Nicotero’s left, awaiting use for an episode of ‘The Walking Dead’. (Courtesy of Greg Nicotero)",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.kqed.org/arts/13863681/jaws-shark-gets-his-bite-back-a-love-story",
+          "title": "The reporter's interview with the conservator and firsthand visit, or Academy Museum collection object",
+          "snippet": "When Nicotero heard that the last Bruce was being donated, he eagerly reached out to the Academy Museum and volunteered to restore the shark.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "results": [
+        {
+          "url": "https://www.kqed.org/arts/13863681/jaws-shark-gets-his-bite-back-a-love-story",
+          "title": "The reporter's interview with the conservator and firsthand visit, or Academy Museum collection object",
+          "snippet": "To recreate Bruce’s spine-tingling jaws, Nicotero and his team taped huge photos of the original sharks to the workshop’s walls and used them for reference. Nicotero sculpted new gums and a gullet while studying a blown-up still of the originals. New teeth were created using the original molds. Even their placement is faithful to the earlier sharks.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.kqed.org/arts/13863681/jaws-shark-gets-his-bite-back-a-love-story",
+          "title": "The reporter's interview with the conservator and firsthand visit, or Academy Museum collection object",
+          "snippet": "“I mocked up where all the teeth went using all the reference photos,” Nicotero says. “How the teeth are angled—it’s very specific in terms of the ones that are laying back, the ones that are pointing straight up, the ones that are out.”",
+          "contiguous_archive_passage": true
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "1",
+      "page": "https://www.kqed.org/arts/13863681/jaws-shark-gets-his-bite-back-a-love-story",
+      "url": "https://ww2.kqed.org/arts/wp-content/uploads/sites/2/2019/08/undefined_custom-128321a7075a9b88c01e0c046e33c8aa5ca712a1.jpe",
+      "title": "A 13-year-old Greg Nicotero, second from right, completes his pilgrimage to Universal Studios to see the last surviving Bruce. (Courtesy of Greg Nicotero)"
+    },
+    {
+      "id": "5",
+      "page": "https://www.kqed.org/arts/13863681/jaws-shark-gets-his-bite-back-a-love-story",
+      "url": "https://ww2.kqed.org/arts/wp-content/uploads/sites/2/2019/08/jaws08_custom-bf33a5c65436db6dfed48e99eea31b659828538b.jpg",
+      "title": "One of the original Bruces, staying dry above just some of the equipment needed to bring it to life. (Courtesy of Jim Beller)"
+    },
+    {
+      "id": "3",
+      "page": "https://www.kqed.org/arts/13863681/jaws-shark-gets-his-bite-back-a-love-story",
+      "url": "https://ww2.kqed.org/arts/wp-content/uploads/sites/2/2019/08/bruce_slide-8710c90f1e0c2ab638d7ff1ee2f222a43742c61f-800x533.jpg",
+      "title": "The Academy Museum has accepted into its collection the sole surviving full-scale model of the 1975 ‘Jaws’ shark, donated by Nathan Adlen. (Michael Palma/Courtesy of AMPAS)"
+    },
+    {
+      "id": "2",
+      "page": "https://www.kqed.org/arts/13863681/jaws-shark-gets-his-bite-back-a-love-story",
+      "url": "https://ww2.kqed.org/arts/wp-content/uploads/sites/2/2019/08/tw1_8414_slide-87c298dee3b12b6217a5d7c22c3faffd75f144e9-800x533.jpg",
+      "title": "Workers “sling” the last remaining shark cast from the original Jaws mold and lift it, by crane, to a nearby crate. After spending more than 25 years at a Los Angeles junkyard, “Bruce” is headed for a museum. (Todd Wawrychuk/Courtesy of AMPAS)"
+    },
+    {
+      "id": "4",
+      "page": "https://www.kqed.org/arts/13863681/jaws-shark-gets-his-bite-back-a-love-story",
+      "url": "https://ww2.kqed.org/arts/wp-content/uploads/sites/2/2019/08/img_8972_custom-604511e6b520f7792d2fe3e85b35613b2c3c95f6-s1300-c85-800x599.jpg",
+      "title": "Greg Nicotero risks his safety to sculpt a new mouth for the museum-bound Bruce. Notice the army of zombie heads on the floor to Nicotero’s left, awaiting use for an episode of ‘The Walking Dead’. (Courtesy of Greg Nicotero)"
+    },
+    {
+      "id": "0",
+      "page": "https://www.kqed.org/arts/13863681/jaws-shark-gets-his-bite-back-a-love-story",
+      "url": "https://ww2.kqed.org/arts/wp-content/uploads/sites/2/2019/08/190722b_145_slide-9bcae1171354f4ffc61d9ad1349660e65c1e8937-800x533.jpg",
+      "title": "They’re fake, right? (Troy Harvey/Courtesy of the Academy of Motion Picture Arts and Sciences)"
+    }
+  ],
+  "models": [
+    {
+      "stage": "critic",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "probe",
+      "model": "gemini-3.1-flash-lite"
+    }
+  ],
+  "slide_sha256": [
+    "49267a37c22b8612f09d52dee054df4fb12944c735fe6856ce219a10d30aa45a",
+    "bfe508ed1b2d47e50e6bfc840953bfa134237a7f997ddb8f9e79d655b2bcdf83",
+    "5806d219afacc9a6b5a923e5748ff5d08224bd7b26abcb5bd88838baf980a560",
+    "bc30d5679e2e1f6f2d12490f369f8286c0424b6856a509a09c17b250a17ae453",
+    "3af7fdeaa4e3badf812cc999aa2713d503d8f510d5cc72daa0b30651e36146f3",
+    "a3ddde80e91b6c224e030854da1ada2aac7572f1b3bc1188a2e66e2dd17aefd8",
+    "9a6264c4f7dede14d38b83b94838738acee4bf9fa308ecca67de3cddfe063b90"
+  ],
+  "primary_domains": [
+    "kqed.org",
+    "academymuseum.org"
+  ]
+}
