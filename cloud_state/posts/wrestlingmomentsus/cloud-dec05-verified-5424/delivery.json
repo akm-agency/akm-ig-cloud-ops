@@ -1,5 +1,9 @@
 {
-  "status": "ready",
+  "status": "approved",
   "caption": "Mark Henry defended the World Heavyweight Championship against Big Show in a match that ended in a no contest due to a ring collapse. The subsequent WWE Championship match between John Cena and Alberto Del Rio proceeded in the damaged ring. Alberto Del Rio retained his title after interference from The Miz and R-Truth.",
-  "updated": "2026-12-05T13:40:23.865141+00:00"
+  "updated": "2026-12-05T18:51:00.872317+00:00",
+  "decision_at": "2026-12-05T21:49:30.825733+03:00",
+  "comment": "Owner authorized the Dec 5 campaign in Codex. Exact rendered version passed the independent editorial and fact checks, live history comparison and two-per-account limit.",
+  "by": "AKM Dec 5 editorial campaign (owner instruction in Codex)",
+  "slot": "2026-12-05 21:50"
 }
