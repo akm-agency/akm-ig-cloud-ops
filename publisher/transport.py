@@ -125,5 +125,23 @@ def checkpoint(root, path, obj):
     rel = path.relative_to(root).as_posix()
     git(root, "add", "--", rel)
     git(root, "commit", "--only", "-m", "Состояние издателя IG", "--", rel)
-    # A lost push acknowledgement stops this invocation. Another worker reads remote state.
-    git(root, "push", "--quiet", "origin", "HEAD:refs/heads/main")
+    # A review or production job may advance unrelated files on main while Meta
+    # is preparing the carousel. Never merge two competing delivery records.
+    before = git(root, "rev-parse", "HEAD^").decode().strip()
+    previous_file = git(root, "ls-tree", before, "--", rel)
+    for attempt in range(3):
+        try:
+            git(root, "push", "--quiet", "origin", "HEAD:refs/heads/main")
+            return
+        except RuntimeError:
+            if attempt == 2:
+                raise
+        git(root, "fetch", "--quiet", "--no-tags", "origin", "refs/heads/main")
+        remote = git(root, "rev-parse", "FETCH_HEAD").decode().strip()
+        local = git(root, "rev-parse", "HEAD").decode().strip()
+        if remote == local:
+            return
+        if git(root, "ls-tree", remote, "--", rel) != previous_file:
+            raise RuntimeError("Remote delivery record changed; reconcile before sending")
+        git(root, "rebase", "--onto", remote, before)
+        before = remote
