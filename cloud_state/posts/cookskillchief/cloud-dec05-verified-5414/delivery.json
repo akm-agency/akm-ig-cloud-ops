@@ -1,5 +1,9 @@
 {
-  "status": "ready",
+  "status": "approved",
   "caption": "Food replicas are made to order, often using real ingredients as molds to ensure they faithfully represent a restaurant's dish. From resin casting to hand-painted details, these models are designed to look genuinely delicious.",
-  "updated": "2026-12-05T03:46:40.760817+00:00"
+  "updated": "2026-12-05T04:14:45.855826+00:00",
+  "decision_at": "2026-12-05T07:13:45.566309+03:00",
+  "comment": "Owner authorized the Dec 5 campaign in Codex. Exact rendered version passed the independent editorial and fact checks, live history comparison and two-per-account limit.",
+  "by": "AKM Dec 5 editorial campaign (owner instruction in Codex)",
+  "slot": "2026-12-05 07:14"
 }
