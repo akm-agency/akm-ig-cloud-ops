@@ -1155,5 +1155,61 @@
       "reason": "Fewer than five independently documented photo rows",
       "models": []
     }
+  ],
+  "6971": [
+    {
+      "time": "2026-12-05T01:31:23+00:00",
+      "account": "americanfootballfights",
+      "state": "declined",
+      "reason": "Visual QA declined: score 6.80, spread 6, follow 5; Slide 2 repeats the trophy lift image from Slide 1 without adding a fresh visual angle.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
+    }
+  ],
+  "6972": [
+    {
+      "time": "2026-12-05T01:31:41+00:00",
+      "account": "americanfootballfights",
+      "state": "declined",
+      "reason": "Independent post-critic fact check declined: Lane Johnson and Chris Long turned a locker-room joke into a fundraiser for the School District of Philadelphia. Fans purchased 3,000 'Home Dogs Gonna Eat' shirts in 24 hours to support the cause. In June, Coach Doug Pederson encouraged the team to move past the dog mask symbol a",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
   ]
 }

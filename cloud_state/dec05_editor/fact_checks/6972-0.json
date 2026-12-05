@@ -1,0 +1,16 @@
+{
+  "time": "2026-12-05T01:31:41+00:00",
+  "decision": {
+    "ok": false
+  },
+  "findings": {
+    "cards": [
+      "The claim that Jalen Mills helped secure the win that fueled the team's underdog identity is unsupported; the underdog identity was established by analysts labeling the No. 1 seed Eagles as underdogs against the Falcons.",
+      "The claim that fans brought masks to the stadium to support the team's run is inaccurate; the Eagles announced fans could wear masks during the game, but they were required to remove them before passing through security.",
+      "The claim that Coach Doug Pederson retired the symbol in June is imprecise; Pederson stated in June that it was time to 'toss the dog masks aside' to focus on the new season, rather than formally retiring the symbol.",
+      "The claim that the win fueled the underdog identity is causal speculation; the underdog narrative existed prior to the game due to outside analyst commentary."
+    ],
+    "caption": "Lane Johnson and Chris Long turned a locker-room joke into a fundraiser for the School District of Philadelphia. Fans purchased 3,000 'Home Dogs Gonna Eat' shirts in 24 hours to support the cause. In June, Coach Doug Pederson encouraged the team to move past the dog mask symbol as they prepared for the new season."
+  },
+  "model": "gemini-3.1-flash-lite"
+}
