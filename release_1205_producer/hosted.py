@@ -57,13 +57,18 @@ def decisions_at_start():
         return ReviewInbox(ROOT,Radar(Path(td),get_key())).inbox()['decisions']
 
 def counted(account,decisions,live_ids):
-    published=set(live_ids);pending=set()
+    published=set(live_ids);pending=set();disqualified_media=set()
     held=read(STATE/'editor_holds.json',{})
     for folder in (ROOT/'cloud_state/posts'/account).glob('cloud-*'):
         key=account+'__'+folder.name;state=read(folder/'delivery.json',{});decision=decisions.get(key,{})
         if state.get('published_at') and state.get('media_id'):
             dt=datetime.fromisoformat(state['published_at'].replace('Z','+00:00'))
-            if dt.astimezone(MSK).date().isoformat()==DATE:published.add(str(state['media_id']))
+            if dt.astimezone(MSK).date().isoformat()==DATE:
+                media_id=str(state['media_id'])
+                if key in held or decision.get('decision') in {'rework','reject'}:
+                    disqualified_media.add(media_id)
+                else:
+                    published.add(media_id)
             continue
         action=decision.get('decision')
         if action in {'rework','reject','unapprove','uploaded'} or key in held:continue
@@ -73,7 +78,7 @@ def counted(account,decisions,live_ids):
         key=account+'__'+known['slug'];archive=HERE/'manual-zips'/filename
         if known['account']!=account or key in held or not archive.is_file():continue
         if hashlib.sha256(archive.read_bytes()).hexdigest()==known['archive_sha256']:pending.add(key)
-    return len(published)+len(pending)
+    return len(published-disqualified_media)+len(pending)
 
 def today_graph(account,accounts):
     if account not in accounts:return set()
