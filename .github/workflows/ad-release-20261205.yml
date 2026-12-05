@@ -16,7 +16,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 13ecfc0793a73040ecfca16196bcb94e47829879
+          ref: 199125b1df7954f7a3ca492c20df1f7f5428162e
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
@@ -25,6 +25,9 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
           META_ACCOUNTS_JSON: ${{ secrets.META_ACCOUNTS_JSON }}
+          AD_TRANSIT_KEY: ${{ secrets.AD_TRANSIT_KEY_20261205 }}
+          AD_TRANSIT_LINKS: ${{ secrets.AD_TRANSIT_LINKS_20261205 }}
         run: |
-          python -m pip -q install requests
+          python -m pip -q install requests cryptography
+          python cloud_import.py
           python release.py
