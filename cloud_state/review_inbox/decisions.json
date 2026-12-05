@@ -140,5 +140,17 @@
     "cloud_version": "32db7a7b3968c8f7e6b02dbb987b31ba7f946fa09b5b815e2225abe4f9457658",
     "slot": "2026-12-05 04:48",
     "cloud_edit_at": null
+  },
+  "foodservicecrash__cloud-dec05-verified-4964": {
+    "by": "AKM Dec 5 editorial campaign (owner instruction in Codex)",
+    "at": "2026-12-05T04:47:17.176826+03:00",
+    "campaign": "feed-2026-12-05",
+    "campaign_run": "47463524389",
+    "admission_digest": "e62d3c210e61f9b429f6f55bbb2bca32979241add0db12695440e3eb21c6b2e6",
+    "decision": "approved",
+    "comment": "Owner authorized the Dec 5 campaign in Codex. Exact rendered version passed the independent editorial and fact checks, live history comparison and two-per-account limit.",
+    "cloud_version": "85aedeb9c49f9f33fd697d90c2d428cb3557cfa9af1df151c6e0a668ca209970",
+    "slot": "2026-12-05 04:48",
+    "cloud_edit_at": null
   }
 }
