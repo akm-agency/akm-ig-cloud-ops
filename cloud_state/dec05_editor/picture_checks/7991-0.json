@@ -1,16 +1,16 @@
 {
-  "time": "2026-12-05T02:14:52+00:00",
-  "model": "gemini-3.1-flash-lite",
+  "time": "2026-12-05T07:32:08+00:00",
+  "model": "gemini-3-flash-preview",
   "decision": {
     "cards": [
-      "1-0",
-      "2-0",
       "3-0",
+      "2-0",
+      "1-0",
       "4-0",
       "0-0",
       "5-0"
     ],
-    "caption": "Julia Child's kitchen was donated to the Smithsonian in 2001, but her copper collection had been lent to COPIA in Napa. Paul Child's clever tracings on the blue pegboard ensured every pan returned to its rightful spot. After COPIA closed in 2008, the pieces were reunited with the kitchen, culminating in the 2009 exhibition of the full collection."
+    "caption": "This sequence documents the 2009 reunion of Julia Child's copper cookware with her legendary kitchen at the Smithsonian. While the kitchen was donated in 2001, the blue pegboard and 30 French copper pots were initially lent to COPIA in Napa. Paul Child had originally traced the outlines of each pan so they could be easily returned to their specific spots after cooking, a system every home cook can appreciate. Following COPIA's closure in 2008, the pieces were offered to the Smithsonian, where they were finally reinstalled on their original board in July 2009. No images were omitted as each provided a unique chronological component of the story."
   },
   "labels": [
     [

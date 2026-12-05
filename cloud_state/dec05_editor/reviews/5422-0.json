@@ -1,0 +1,114 @@
+{
+  "time": "2026-12-05T07:31:38+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 7,
+      "follow": 8,
+      "fit": 9
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 3, as it provides a surprising, specific, and highly shareable historical fact about early automotive maintenance that perfectly fits the niche.",
+    "worst": "Slide 1, as it is a somewhat generic introductory slide that lacks the immediate 'hook' value of the specific tips provided in later slides.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "1.0.0",
+        "reason": "The slide accurately reflects the introduction of Levitt's book regarding her six years of daily driving experience.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "2.0.0",
+        "reason": "The slide correctly identifies Levitt's recommendation of a linen overall for protection while working on the car.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.1.2",
+        "reason": "The slide accurately lists the contents of the secret drawer as advised by Levitt, including hairpins and a mirror.",
+        "url": "https://www.gutenberg.org/files/58956/58956-h/58956-h.htm",
+        "quote": "A pair of clean gloves, an extra handkerchief, clean veil, powder-puff (unless you despise them), hair-pins and ordinary pins, a hand mirror—and"
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.0",
+        "reason": "The slide correctly cites the use of a hairpin to clear obstacles from a carburetter jet.",
+        "url": "https://www.gutenberg.org/files/58956/58956-h/58956-h.htm",
+        "quote": "It is a simple task to remove this with the carburetter jet spanner, and an ordinary hairpin would then remove every obstacle."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.0.3",
+        "reason": "The slide accurately describes Levitt's advice on using a hand mirror to see behind the vehicle without turning around.",
+        "url": "https://www.gutenberg.org/files/58956/58956-h/58956-h.htm",
+        "quote": "Sometimes you will wonder if you heard a car behind you—and while the necessity or inclination to look round is rare, you can, with the mirror, see in a flash what is in the rear without losing your forward way, and without releasing your right-hand grip of the steering-wheel. {30}"
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite",
+    "replayed_exact_input": "76b89c4ed22b89ea4438c6062482de0ddf73241f70994461d0f47adf71624c71"
+  },
+  "photos": [
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/the-woman-and-the-car/120928_0036.jpg",
+      "page": "https://publicdomainreview.org/collection/the-woman-and-the-car/",
+      "title": "Photo by H. W. Nicholls for the book, captioned ‘Drive your own car’.",
+      "photo_sha256": "e263a44e7d174f7c8c2dc5f9958e46bd486114af70aab1353f3ceeec101986a6",
+      "id": "4-0"
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/the-woman-and-the-car/120928_0009.jpg",
+      "page": "https://publicdomainreview.org/collection/the-woman-and-the-car/",
+      "title": "Original frontispiece portrait, credited to Foulsham & Banfield and captioned as Levitt's favourite photograph.",
+      "photo_sha256": "8e8ee766aaec5914ade2d2cb2cc9963e41752c1c93ffca3f1fd78dceb3554f90",
+      "id": "1-0"
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/the-woman-and-the-car/120928_0058.jpg",
+      "page": "https://publicdomainreview.org/collection/the-woman-and-the-car/",
+      "title": "The original book photograph headed ‘The useful overall’, showing Levitt and the car.",
+      "photo_sha256": "b28447414994fa40bd5dc166f211d247e56b161926da4b95d5ae28aa1d038fac",
+      "id": "2-0"
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/the-woman-and-the-car/120928_0100.jpg",
+      "page": "https://publicdomainreview.org/collection/the-woman-and-the-car/",
+      "title": "Levitt at the engine; the book captions this photo as a spark-plug repair. It is not a picture of the hairpin being used.",
+      "photo_sha256": "489b24aefa644caae0b1a71a844f3a6012c92821ec81378d6493a1c2ec5f00ce",
+      "id": "3-0"
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/the-woman-and-the-car/120928_0062.jpg",
+      "page": "https://publicdomainreview.org/collection/the-woman-and-the-car/",
+      "title": "Dorothy Levitt beside the open under-seat drawer in her car. Original book photograph by H. W. Nicholls.",
+      "photo_sha256": "874b11ffeed13cb11b6e7b567c3746fffd7b8e87c5543288adda3f24456e09a4",
+      "id": "0-0"
+    }
+  ],
+  "text": [
+    "Dorothy Levitt’s 1909 guide drew on six years of daily driving experience.",
+    "She recommended a linen overall to protect clothes from grease during repairs.",
+    "Her car featured a secret drawer stocked with essentials like hairpins and a mirror.",
+    "An ordinary hairpin could clear obstacles from a carburetter jet.",
+    "She suggested holding a hand mirror to see behind without turning around."
+  ],
+  "caption": "Dorothy Levitt’s 1909 book offered practical advice based on her six years of daily driving. She suggested keeping a hand mirror and hairpins in a car drawer for utility, noting that a mirror could help a driver see behind without turning."
+}
