@@ -253,5 +253,15 @@
     "time": "2026-12-05T08:35:29+00:00",
     "id": null,
     "model": []
+  },
+  "cookskillchief|sourdough starter discard browned butter experiment photos": {
+    "time": "2026-12-05T08:53:52+00:00",
+    "id": null,
+    "model": [
+      {
+        "stage": "copy_editor",
+        "model": "gemini-3.6-flash"
+      }
+    ]
   }
 }

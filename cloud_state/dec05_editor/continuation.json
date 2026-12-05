@@ -1,13 +1,10 @@
 {
-  "run_id": "47499860642",
+  "run_id": "47501377310",
   "continue": true,
-  "retry_delay_seconds": 900,
+  "retry_delay_seconds": 0,
   "remaining_accounts": [
-    "anesthesiareactiontopeople",
     "cookskillchief",
-    "coverededit",
-    "djtransitionsworlds",
     "womandrivings"
   ],
-  "time": "2026-12-05T08:38:03+00:00"
+  "time": "2026-12-05T08:56:46+00:00"
 }

@@ -1,0 +1,65 @@
+{
+  "time": "2026-12-05T08:56:19+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "decision": {
+    "cards": [
+      "SKIP",
+      "1-0",
+      "2-0",
+      "3-0",
+      "4-0"
+    ],
+    "caption": "The carousel features verified primary archival depictions of pioneering medical history, including James Blundell, Karl Koller, Julius Wagner-Jauregg, and historical resuscitation tools. Row 0 was skipped due to lack of a uniquely attributable and verifiable primary photograph for the specific general topic."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "The original drama of operating theatres | Wellcome Collection",
+        "page": "https://wellcomecollection.org/stories/the-original-drama-of-operating-theatres"
+      },
+      {
+        "id": "0-1",
+        "title": "Exposure: Operating Room by Augustine H. Folsom - DesignObserver",
+        "page": "https://designobserver.com/exposure-operating-room-by-augustine-h-folsom/"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "M0006687: Portrait of James Blundell (1790-1878) | Wellcome Collection",
+        "page": "https://wellcomecollection.org/works/jh5gy9ad"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "M0005140: Portrait of Karl Koller (1857-1944) | Wellcome Collection",
+        "page": "https://wellcomecollection.org/works/xcry8szm"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Julius Wagner-Jauregg – Documentary - NobelPrize.org",
+        "page": "https://www.nobelprize.org/prizes/medicine/1927/wagner-jauregg/documentary/"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "The Tobacco Smoke Enema,One of the First CPR Techniques?",
+        "page": "https://www.fibonaccimd.com/post/tobacco-smoke-enema-cpr"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "86b5a57e2ef877be04c743d7e08224a4adfe8c7d66602dfef13ca33350d61684",
+    "0-1": "34c91c5888eac616ba9f48461af62b5702a523c140b8a0168f8a158607066f60",
+    "1-0": "d041bf644801ff09c90c3456ca52ad175f5efd057e3f62891791c86d773af1d4",
+    "2-0": "6188a50ec6619d7e872163f452cdce519a3a6d8b57f8a53c48712999f0cea525",
+    "3-0": "f61abf7d1262336a52b32e716cda1e9a647feea52d907e9d3bda851dbccfa154",
+    "4-0": "2d7c3fd9344f50a34343b34fcc3693bb08cfcf85e1e628586d2273b77310a45e"
+  },
+  "replayed_exact_photo_selection": null
+}

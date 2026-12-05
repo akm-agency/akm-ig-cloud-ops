@@ -2320,6 +2320,27 @@
       "reason": "HTTP 500",
       "models": [],
       "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T08:56:46+00:00",
+      "account": "djtransitionsworlds",
+      "state": "declined",
+      "reason": "Copy desk did not preserve verified text in standard sentence case",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "306": [
@@ -2329,6 +2350,14 @@
       "state": "declined",
       "reason": "Fewer than five independently documented photo rows",
       "models": []
+    },
+    {
+      "time": "2026-12-05T08:54:02+00:00",
+      "account": "coverededit",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": [],
+      "picture_selection": "by_image_id"
     }
   ],
   "713": [
@@ -2343,6 +2372,27 @@
           "model": "gemini-3-flash-preview"
         }
       ]
+    },
+    {
+      "time": "2026-12-05T08:56:07+00:00",
+      "account": "cookskillchief",
+      "state": "declined",
+      "reason": "Visual QA declined: score 2.80, spread 3, follow 2; Niche mismatch: The content focuses on fast food toy safety recalls which does not align with the pro-chef kitchen secrets or cooking myth-busting promise of @cookskillchief.; Slide 2 factual support: The provided evidence (2.0.0-2.5.1) discusses infant cushions and bean bag chairs but contains no m",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3-flash-preview"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "769": [
@@ -2352,6 +2402,19 @@
       "state": "declined",
       "reason": "Fewer than five independently documented photo rows",
       "models": []
+    },
+    {
+      "time": "2026-12-05T08:56:19+00:00",
+      "account": "anesthesiareactiontopeople",
+      "state": "declined",
+      "reason": "Picture editor found fewer than five distinct, relevant real photos",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "1914": [
@@ -2370,6 +2433,23 @@
       "state": "declined",
       "reason": "Fewer than five independently documented photo rows",
       "models": []
+    },
+    {
+      "time": "2026-12-05T08:55:03+00:00",
+      "account": "womandrivings",
+      "state": "declined",
+      "reason": "Author did not deliver the assigned count/caption",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.6-flash"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "5407": [

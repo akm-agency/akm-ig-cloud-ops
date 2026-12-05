@@ -1,0 +1,203 @@
+{
+  "time": "2026-12-05T08:54:51+00:00",
+  "model": "gemini-3.6-flash",
+  "decision": {
+    "cards": [
+      "0-3",
+      "1-1",
+      "2-0",
+      "3-0",
+      "4-0",
+      "5-2",
+      "6-1"
+    ],
+    "caption": "Selected authentic historical photographs for early motor races and clear modern editorial views for ongoing circuit events. Omitted studio restorations, artwork prints, promotional posters, modern reenactment displays, and track diagrams."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "19 pre-war race and record cars | Classic & Sports Car",
+        "page": "https://www.classicandsportscar.com/en-US/gallery/19-pre-war-race-and-record-cars"
+      },
+      {
+        "id": "0-1",
+        "title": "19 pre-war race and record cars | Classic & Sports Car",
+        "page": "https://www.classicandsportscar.com/en-US/gallery/19-pre-war-race-and-record-cars"
+      },
+      {
+        "id": "0-2",
+        "title": "19 pre-war race and record cars | Classic & Sports Car",
+        "page": "https://www.classicandsportscar.com/en-US/gallery/19-pre-war-race-and-record-cars"
+      },
+      {
+        "id": "0-3",
+        "title": "19 pre-war race and record cars | Classic & Sports Car",
+        "page": "https://www.classicandsportscar.com/en-ca/gallery/19-pre-war-race-and-record-cars"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Targa Florio - Wikipedia",
+        "page": "https://en.wikipedia.org/wiki/Targa_Florio"
+      },
+      {
+        "id": "1-1",
+        "title": "The Last Great Road Race | Issue 211 | Forza | The Magazine About Ferrari",
+        "page": "https://www.forza-mag.com/issues/211/articles/the-last-great-road-race"
+      },
+      {
+        "id": "1-2",
+        "title": "The Last Great Road Race | Issue 211 | Forza | The Magazine About Ferrari",
+        "page": "https://www.forza-mag.com/issues/211/articles/the-last-great-road-race"
+      },
+      {
+        "id": "1-3",
+        "title": "Driving the Remains of Sicily's Targa Florio Circuit - The New York Times",
+        "page": "https://archive.nytimes.com/wheels.blogs.nytimes.com/2011/10/06/driving-the-remains-of-sicilys-targa-florio-circuit/"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Mexico's greatest race: The 1950 Carrera Panamericana - Mexico News Daily",
+        "page": "https://mexiconewsdaily.com/sports/mexicos-greatest-race-the-1950-carrera-panamericana/"
+      },
+      {
+        "id": "2-1",
+        "title": "BOOK OF THE 1950 CARRERA PANAMERICANA - MEXICAN ROAD RACE",
+        "page": "https://www.autobooks-aerobooks.com/product/13453/"
+      },
+      {
+        "id": "2-2",
+        "title": "Tough, terrifying and deadly — five years of the Carrera Panamericana  August 2023 - Motor Sport Magazine",
+        "page": "https://www.motorsportmagazine.com/archive/article/august-2023/80/tough-terrifying-and-deadly-five-years-of-the-carrera-panamericana/?srsltid=AY6E963XOC5i3JVxvycHIbACFm6oyw7WuAm4SAhvePUZ9hemxHfqethB"
+      },
+      {
+        "id": "2-3",
+        "title": "Carrera Panamericana (1950-1954) (Video 2012) - IMDb",
+        "page": "https://www.imdb.com/title/tt2379739/"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "A RED MILLE MIGLIA: Ferrari History",
+        "page": "https://www.ferrari.com/en-EN/history/moments/1950/a-red-mille-miglia/more"
+      },
+      {
+        "id": "3-1",
+        "title": "Four59: A Mille Miglia Story | The Vintagent",
+        "page": "https://thevintagent.com/2021/12/15/four59-a-mille-miglia-story/"
+      },
+      {
+        "id": "3-2",
+        "title": "1957 Ferrari 315 S #535: The V12 That Won The Final Mille Miglia - The  Gentleman Racer",
+        "page": "https://thegentlemanracer.com/2026/05/ferrari-315/"
+      },
+      {
+        "id": "3-3",
+        "title": "Group Of 8 Classic Ferraris Takes The 1000 Miglia By Storm -  collectorscarworld",
+        "page": "https://collectorscarworld.com/group-of-8-classic-ferraris-takes-the-1000-miglia-by-storm/"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "1955 - 24 Hours of Le Mans photographic print, Fangio in the Mercedes 300  SLR",
+        "page": "https://arteauto.com/products/2-1955-24-hours-of-le-mans-photographic-print-fangio-in-the-mercedes-300-slr-1?srsltid=AY6E962Cdad6OI6Co9X-sLAIQZZmblDPkfoMOz_VT468ZfvpF8poG5LE"
+      },
+      {
+        "id": "4-1",
+        "title": "1955 - 24 Hours of Le Mans photographic print, Fangio in the Mercedes 300  SLR",
+        "page": "https://arteauto.com/products/2-1955-24-hours-of-le-mans-photographic-print-fangio-in-the-mercedes-300-slr-1?srsltid=AY6E962w2DTdLCdv0r11tDHH71t3qERYD2oZaEYwY7u601WM1TiDdzPt"
+      },
+      {
+        "id": "4-2",
+        "title": "1955 24 Hours of Le Mans – J. M. Fangio Mercedes-Benz 300 SLR Painting by  Alex Book | Saatchi Art Canada",
+        "page": "https://www.saatchiart.com/en-ca/art/Painting-1955-24-Hours-of-Le-Mans-J-M-Fangio-Mercedes-Benz-300-SLR/2133775/10035541/view?srsltid=AY6E962T1oe7_Cxq2AIcx16CMS4Dq5ygFniyr8ePEV86EfHZnEAA5BSw"
+      },
+      {
+        "id": "4-3",
+        "title": "START OF LE MANS 24H - 1955",
+        "page": "https://wheelsonwalls.shop/artwork/start-of-le-mans-24h-1955/?wmc-currency=GBP&srsltid=AY6E962ypTnZ1SOaZFQxizyAb6hweBjEHh2e5iiX4Af67zXOcoTSTB73"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "Tour Auto – Small Roads, Fast Cars - Collier Auto Media",
+        "page": "https://automedia.revsinstitute.org/tour-auto-small-roads-fast-cars"
+      },
+      {
+        "id": "5-1",
+        "title": "Tour Auto – Small Roads, Fast Cars - Collier Auto Media",
+        "page": "https://automedia.revsinstitute.org/tour-auto-small-roads-fast-cars"
+      },
+      {
+        "id": "5-2",
+        "title": "Tour Auto – Small Roads, Fast Cars - Collier Auto Media",
+        "page": "https://automedia.revsinstitute.org/tour-auto-small-roads-fast-cars"
+      },
+      {
+        "id": "5-3",
+        "title": "Tour Auto – Small Roads, Fast Cars - Collier Auto Media",
+        "page": "https://automedia.revsinstitute.org/tour-auto-small-roads-fast-cars"
+      }
+    ],
+    [
+      {
+        "id": "6-0",
+        "title": "Here's everything you need to know about Macao's Guia Circuit",
+        "page": "https://macaonews.org/life/macau-macao-grand-prix-guia-circuit/"
+      },
+      {
+        "id": "6-1",
+        "title": "Here's everything you need to know about Macao's Guia Circuit",
+        "page": "https://macaonews.org/life/macau-macao-grand-prix-guia-circuit/"
+      },
+      {
+        "id": "6-2",
+        "title": "Macau Guia - RacingCircuits.info",
+        "page": "https://www.racingcircuits.info/asia/macau/macau-guia.html"
+      },
+      {
+        "id": "6-3",
+        "title": "Here's everything you need to know about Macao's Guia Circuit",
+        "page": "https://macaonews.org/life/macau-macao-grand-prix-guia-circuit/"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "5ff53a0cf8ebd6b053a9d09f2227d3ea73a659333d93b655c7b9e0bb0462c89e",
+    "0-1": "63e71e63f63548e42fb1fb018529a869c5579334b533c8b85308c9651ac154aa",
+    "0-2": "30e78ba47e7f3b5d7679226567f603814d1c1a8bfe6584d8adc911608850cd22",
+    "0-3": "428f65f2574f985187b81f1d6797b5179a6ce8e4a607d751371a779675708616",
+    "1-0": "d25b8432f56a534dbfe9fe38470b357034cdb68e56980f2a7d2c6224b60a6863",
+    "1-1": "4de3ae20133cd7835325cc601ad8e3733e0a06bdb1fbea4836af65f35afc06b6",
+    "1-2": "e36c5d2509e843e24741856baf94070689f100917c242753edd357328eaa0021",
+    "1-3": "070ab080a7750cf2977b5b71b5ab101d80376e75abae0bd64b4cea70e02ab09d",
+    "2-0": "60c298027d744460231da16634c826fc8203970c10891293248d2b18defaecca",
+    "2-1": "a6682b7788b755537361872337e43f911509eacf6e68a53f5309db1a9c81a5b6",
+    "2-2": "3c02fbd9180933a3a19b2802883dd0128ecbdec0fff632fae6c7ed3b24f963c4",
+    "2-3": "0a3fd7b670bb626e875e12fe2fc4e8452bfffe7d9174c5d45121f2d92a43070e",
+    "3-0": "34c8374c15b19da715e908f81e9772c06c5fdc20c24f165b32025a9d22503e5a",
+    "3-1": "a97818df40ac9f1fa53b19848a795acc271e0cababbb9950fb1c2a4b3636917d",
+    "3-2": "6012d5091532b3cdc4cb77c49c9e0020812257ac5651b2e3a5d4444d3754ec77",
+    "3-3": "e446997a6aee1c5327a0fa25d2cb95f9b8d94940ce4ccbdd81d7df23358a1388",
+    "4-0": "73e5fbdf115709b0d73ef42eef4a782305abfd75e0c4d38cd69d2f835bf95a76",
+    "4-1": "4d33e821904ffb28b27882a62f2f74bc156d43635ae6ac8cb62563b631ddaa3a",
+    "4-2": "9638fb5c63ac9ba4184d2e16091f7192690113c64decf6d724b1ac0043dfe56a",
+    "4-3": "839cf8de7c8b3d6419747785e154ee99399d7ae28fb51586c18be07b05b9bc28",
+    "5-0": "c1887164883d307644ccdf747dbbc77890ad5828b09085cc74478f767e28fdbb",
+    "5-1": "7899cda4e00c14d075aaefd11221b85325152a1e48be13056d0cea5a2b3dd7cc",
+    "5-2": "227efc9f1cac6be73146369da9c91f53c7695ffa982a465ae80e3632f44888df",
+    "5-3": "e981bb5ad358710df885ef64c1a292dd0075b417af61479a6519d89ee598d5ff",
+    "6-0": "edef276a4e49a5847cc85d0c3441c8afc8c0439b769fc81d97c0cab3a14cd7b0",
+    "6-1": "19d26dd23d827f9d3bef293f949ebdca5c63e5b9d8f0ab35662b1d40511fc24a",
+    "6-2": "48ea988f058a512d1ec0ceeb4d5363c80cb9a8f2a90ac286a432bbaacc5f32d6",
+    "6-3": "b9897b57f634213895bc0affb5c4e79a0e4ac77024da7d08bb4e5bca5d043031"
+  },
+  "replayed_exact_photo_selection": null
+}

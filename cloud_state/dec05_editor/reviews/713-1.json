@@ -1,0 +1,127 @@
+{
+  "time": "2026-12-05T08:56:07+00:00",
+  "critic": {
+    "parts": {
+      "stop": 4,
+      "spread": 3,
+      "follow": 2,
+      "fit": 1
+    },
+    "checks": {
+      "factual": false,
+      "readable": true,
+      "images_match": false,
+      "story": false,
+      "niche_fit": false,
+      "safe": true
+    },
+    "blocking": [
+      "Niche mismatch: The content focuses on fast food toy safety recalls which does not align with the pro-chef kitchen secrets or cooking myth-busting promise of @cookskillchief.",
+      "Slide 2 factual support: The provided evidence (2.0.0-2.5.1) discusses infant cushions and bean bag chairs but contains no mention of Teenie Beanie Babies or their safety testing.",
+      "Slide 3 image mismatch: The text describes a toy with a crank and beads, but the image (3-0) is a Jack in the Box antenna ball which lacks those features."
+    ],
+    "best": "Slide 1 because it provides a specific, well-documented historical recall that matches the text and image perfectly.",
+    "worst": "Slide 3 because of the direct contradiction between the text describing a crank/bead mechanism and the image showing a solid antenna ball.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.1",
+        "reason": "The source confirms that Pokémon balls from Burger King were pulled due to suffocation hazards, supporting the general claim of fast food toy safety risks.",
+        "url": "https://www.cpsc.gov/Recalls/2000/In-Wake-of-Second-Death-CPSC-and-Burger-King-Again-Urge-Consumers-to-Destroy-and-Discard-Pokemon-Balls",
+        "quote": "Hazard: The balls pose a suffocation hazard to children under three years of age."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.1",
+        "reason": "The source explicitly states that Burger King Pokémon balls posed a suffocation hazard to children under three.",
+        "url": "https://www.cpsc.gov/Recalls/2000/In-Wake-of-Second-Death-CPSC-and-Burger-King-Again-Urge-Consumers-to-Destroy-and-Discard-Pokemon-Balls",
+        "quote": "Hazard: The balls pose a suffocation hazard to children under three years of age."
+      },
+      {
+        "slide": 2,
+        "status": "unclear",
+        "evidence_id": "",
+        "reason": "None of the provided evidence mentions Teenie Beanie Babies; the sources focus on infant support cushions and bean bag chairs.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.0",
+        "reason": "The text claim about beads on a crank detaching is verified by the source, although the image provided is an antenna ball.",
+        "url": "https://www.cpsc.gov/Recalls/2003/cpsc-schylling-associates-inc-announce-recall-of-more-jack-in-the-box-type-toys",
+        "quote": "Hazard: The bead on the crank of the toy can detach, posing a choking hazard to young children."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.0.0",
+        "reason": "The source confirms Taco Bell recalled promotional items for violating the small parts ban for children under three.",
+        "url": "https://www.cpsc.gov/Recalls/1993/Taco-Bell-Corp-Announces-Voluntary-Recall-Of-Promotional-Items",
+        "quote": "The recalled toy sets violate the small parts ban because they are intended for children under three years old and the purple and orange knobs can detach from ..."
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "5.0.0",
+        "reason": "The source verifies that current toy safety standards include mandatory regulations regarding accessible button cell batteries.",
+        "url": "https://www.cpsc.gov/Recalls/2026/ZMC-Group-Expands-Recall-of-Light-Up-Childrens-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys",
+        "quote": "The recalled light-up toys violate the mandatory safety standard for children's toys because the toys contain button cell batteries that can be easily accessed ..."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3-flash-preview"
+  },
+  "photos": [
+    {
+      "id": "0-1",
+      "url": "https://i.ebayimg.com/images/g/y5IAAOSw9JllZ8vi/s-l400.jpg",
+      "title": "McDonald's Vintage McDino Changeables Happy Meal Display Case w/ Toys | eBay",
+      "page": "https://www.ebay.com/itm/315048802532"
+    },
+    {
+      "title": "1999 Pokemon Burger King Pokeball Toy Lot 7 Figures Keychains Poketrivia  Cards",
+      "url": "https://i.ebayimg.com/images/g/Da8AAeSw9IJq99Q6/s-l1200.jpg",
+      "page": "https://www.ebay.com/itm/820352723109",
+      "id": "1-1"
+    },
+    {
+      "id": "2-0",
+      "url": "https://i.ebayimg.com/images/g/kTIAAOSwRb9neU80/s-l1200.jpg",
+      "title": "1998 McDonald's Teenie Beanie Baby Happy Meal Complete Set Sealed with HM  Bags | eBay",
+      "page": "https://www.ebay.com/itm/375904601063"
+    },
+    {
+      "id": "3-0",
+      "url": "https://m.media-amazon.com/images/I/21R215Xc2pL.jpg",
+      "title": "Amazon.com: Authentic Original Jack in the Box Antenna Ball / Mirror",
+      "page": "https://www.amazon.com/clp/B00AH4GX4G"
+    },
+    {
+      "id": "4-0",
+      "url": "https://i.ytimg.com/vi/RmAz4OXq7Hs/maxresdefault.jpg",
+      "title": "Talking Taco Bell Dog Chihuahua Toy",
+      "page": "https://www.youtube.com/watch?v=RmAz4OXq7Hs"
+    },
+    {
+      "id": "5-1",
+      "url": "https://i.ebayimg.com/images/g/MkgAAeSwTXVpH2mQ/s-l1200.png",
+      "title": "Wendy's Kids Meal Toys - 2000 to 2021 - Your Choice - Choose What You Need  or Wa | eBay",
+      "page": "https://www.ebay.com/itm/304172440331"
+    }
+  ],
+  "text": [
+    "Many popular fast food toys were eventually pulled for safety risks.",
+    "Burger King urged consumers to discard Pokémon balls after reports of suffocation hazards.",
+    "High-volume promotions like Teenie Beanie Babies required rigorous safety testing.",
+    "Certain Jack in the Box toys were recalled because beads on the crank could detach.",
+    "Taco Bell recalled items that violated the small parts ban for children under three.",
+    "Current regulations focus on preventing the ingestion of button cell batteries in toys."
+  ],
+  "caption": "Burger King recalled Pokémon balls due to reported suffocation hazards. Certain Jack in the Box toys and Taco Bell promotional items were also recalled for small parts. Current safety standards strictly regulate button batteries in children's toys."
+}

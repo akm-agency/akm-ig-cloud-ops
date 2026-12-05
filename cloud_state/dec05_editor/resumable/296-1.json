@@ -1,0 +1,52 @@
+{
+  "3857455e6d2d36f200d719e6a1a4b62d6c079d7c6ac0dfdde308c51749406c00": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "SKIP",
+        "SKIP",
+        "2-0",
+        "3-0",
+        "4-0",
+        "5-0",
+        "6-0"
+      ],
+      "caption": "The carousel traces iconic moments in club history. Rows 0 and 1 were skipped due to generic stock imagery and period-inaccurate gear lacking specific primary records of the claimed events. Slides 2 through 6 successfully utilize authentic booth photography and interior documentation."
+    }
+  },
+  "d0744fe758832040dd6749762ea06ee5b08d279fe60856d6e8c03ac2e379eb85": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "sven väth brought freedom to dance on ibiza",
+        "the hacienda built a revolutionary aesthetic",
+        "larry levan defined the art of djing at paradise garage",
+        "carl cox played a successful residency at space ibiza",
+        "artists delivered immersive mixes for fabric"
+      ],
+      "caption": "Legendary residencies and spaces shaped club culture. Larry Levan defined the art of DJing during his residency at Paradise Garage. Carl Cox and Sven Väth played notable sets in Ibiza."
+    }
+  },
+  "72d3a9ad4f520288d5a2056aef2e2a9a50f79c9d0e3f8b55863cd5574366c9d9": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "Sven Väth brought freedom to dance on Ibiza",
+        "The Haçienda built a revolutionary aesthetic",
+        "Larry Levan defined the art of DJing at Paradise Garage",
+        "Carl Cox played a successful residency at Space Ibiza",
+        "Artists delivered immersive mixes for Fabric"
+      ],
+      "caption": "Legendary residencies and spaces shaped club culture. Larry Levan defined the art of DJing during his residency at Paradise Garage. Carl Cox and Sven Väth played notable sets in Ibiza."
+    }
+  }
+}

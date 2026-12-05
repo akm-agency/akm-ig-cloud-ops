@@ -1,0 +1,30 @@
+{
+  "e4985b4fa36ce9f8c833b52b61b918861ce7838440f7b52e2de270778d801f7c": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.6-flash"
+    },
+    "answer": {
+      "cards": [
+        "0-3",
+        "1-1",
+        "2-0",
+        "3-0",
+        "4-0",
+        "5-2",
+        "6-1"
+      ],
+      "caption": "Selected authentic historical photographs for early motor races and clear modern editorial views for ongoing circuit events. Omitted studio restorations, artwork prints, promotional posters, modern reenactment displays, and track diagrams."
+    }
+  },
+  "d0c8f021bf2868d0ca0d97facec106ceedf5883e39e67ee28afb640f7fc67ae0": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.6-flash"
+    },
+    "answer": {
+      "cards": [],
+      "caption": ""
+    }
+  }
+}

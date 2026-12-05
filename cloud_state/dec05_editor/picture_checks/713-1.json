@@ -1,0 +1,116 @@
+{
+  "time": "2026-12-05T08:55:13+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "decision": {
+    "cards": [
+      "0-1",
+      "1-1",
+      "2-0",
+      "3-0",
+      "4-0",
+      "5-1"
+    ],
+    "caption": "The carousel showcases iconic fast food meal toys that faced safety concerns and recalls. Image 0-1 displays McDonald's Changeables; 1-1 shows Burger King's Pokéballs; 2-0 shows McDonald's Teenie Beanie Babies; 3-0 displays the Jack in the Box antenna topper; 4-0 presents the Taco Bell Chihuahua plush; and 5-1 highlights Wendy's kids meal toys."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Lot of 31 Vintage 80s 90s 2000s Fast Food Toys Mcdonalds, Burger King and  More | eBay",
+        "page": "https://www.ebay.com/itm/165863580250"
+      },
+      {
+        "id": "0-1",
+        "title": "McDonald's Vintage McDino Changeables Happy Meal Display Case w/ Toys | eBay",
+        "page": "https://www.ebay.com/itm/315048802532"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "1999 Pokemon Burger King Pokeball Toy Lot 7 Figures Keychains Poketrivia  Cards | eBay",
+        "page": "https://www.ebay.com/itm/820352723109"
+      },
+      {
+        "id": "1-1",
+        "title": "1999 Pokemon Burger King Pokeball Toy Lot 7 Figures Keychains Poketrivia  Cards",
+        "page": "https://www.ebay.com/itm/820352723109"
+      },
+      {
+        "id": "1-2",
+        "title": "Vintage 1999 Burger King Pokemon Pokeball Toys Sealed Set of 7 | eBay",
+        "page": "https://www.ebay.com/itm/187587286523"
+      },
+      {
+        "id": "1-3",
+        "title": "Pokemon 1999 Burger King Pokeball And Toy/keychainsLot of 7",
+        "page": "https://www.ebay.com/itm/115153523209"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "1998 McDonald's Teenie Beanie Baby Happy Meal Complete Set Sealed with HM  Bags | eBay",
+        "page": "https://www.ebay.com/itm/375904601063"
+      },
+      {
+        "id": "2-1",
+        "title": "TY McDonald's Teenie Beanies - Complete Bagged Set of 10 (1997 - First Year)",
+        "page": "https://www.walmart.com/ip/TY-McDonald-s-Teenie-Beanies-Complete-Bagged-Set-of-10-1997-First-Year/493654316"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Amazon.com: Authentic Original Jack in the Box Antenna Ball / Mirror",
+        "page": "https://www.amazon.com/clp/B00AH4GX4G"
+      },
+      {
+        "id": "3-1",
+        "title": "Jack in the Box ANTENNA TOPPERS Tenna Topper CAR 'tenna YOUR CHOICE | eBay",
+        "page": "https://www.ebay.com/itm/267142649928"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Talking Taco Bell Dog Chihuahua Toy",
+        "page": "https://www.youtube.com/watch?v=RmAz4OXq7Hs"
+      },
+      {
+        "id": "4-1",
+        "title": "Yo Quiero Taco Bell Plush Chihuahua Dog Talking Toy Collectible No Sound",
+        "page": "https://www.ebay.com/itm/168272046005"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "Vintage 90s Toys McDonald's Burger King Taco Bell PEZ Toy Story Space Jam  Ken | eBay",
+        "page": "https://www.ebay.com/itm/206191584345"
+      },
+      {
+        "id": "5-1",
+        "title": "Wendy's Kids Meal Toys - 2000 to 2021 - Your Choice - Choose What You Need  or Wa | eBay",
+        "page": "https://www.ebay.com/itm/304172440331"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "c92a7ea01d9c8a554ef7f569c1b9dcd2f8e0f8083a06c3aa90df8c0a4b34b014",
+    "0-1": "a0144198e357608feecbb02d4feb11c1b4b9a602c26a9ba41fc6f12c7c6acc05",
+    "1-0": "984a38f7f022ca841d777d6d3d7f7dd85d60c3b1c2ef7d202183d88116e52e4e",
+    "1-1": "e34576a416c4e7f37575e240a734bfdb05e6c75db7d8db5486c1a2c4033fdf52",
+    "1-2": "209883b62e308879b098ee41854939693977c061b12191fd2d762ce5ccebbfe2",
+    "1-3": "4b28eace9325960cccd61987c492ce4bbdf13f93f939b5ee709bced1aca990e5",
+    "2-0": "8f9b22d7cf22e89814ad964bcbe17523902b5f4f50270b0d98ef51948d64dfb4",
+    "2-1": "496c06473296a99fb35dafe66d59ca2fc701ccb0888afe2b73234737f765d930",
+    "3-0": "5a26a4a849c15a8bbe2dab6dafe72664bf94e57a719d7d448ded095b8746f93e",
+    "3-1": "1b01bb0fd81f4aeb403e918332f2e534b6ccff233dea988ce58ba89154c6a125",
+    "4-0": "a6690def2505b7bed79c2d32a50ebfb0e39550ed0927f01979c2a77cd438cf73",
+    "4-1": "bc0727212b60ce9452cdf1a2b361a6ef27a2ba30b7d6f18309b47ba9e59de8e3",
+    "5-0": "aeb00952f4920796bee936fc85e35120ee1a285d45fc50582867b8e3126c5ea1",
+    "5-1": "b4e9e4f844c9b48a3169f5aa9604a1a5038d6ce9df9e47f765a8635347c4d4ac"
+  },
+  "replayed_exact_photo_selection": null
+}

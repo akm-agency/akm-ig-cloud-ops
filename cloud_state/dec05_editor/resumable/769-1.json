@@ -1,0 +1,18 @@
+{
+  "e69f95453d0fb04b403202897e2b2efcb988bd1938caf122c397105a7b9f1ff6": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "SKIP",
+        "1-0",
+        "2-0",
+        "3-0",
+        "4-0"
+      ],
+      "caption": "The carousel features verified primary archival depictions of pioneering medical history, including James Blundell, Karl Koller, Julius Wagner-Jauregg, and historical resuscitation tools. Row 0 was skipped due to lack of a uniquely attributable and verifiable primary photograph for the specific general topic."
+    }
+  }
+}
