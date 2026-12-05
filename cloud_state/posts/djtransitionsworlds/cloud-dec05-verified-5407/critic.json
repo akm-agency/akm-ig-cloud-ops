@@ -1,0 +1,70 @@
+{
+  "parts": {
+    "stop": 8,
+    "spread": 7,
+    "follow": 7,
+    "fit": 9
+  },
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true,
+    "safe": true
+  },
+  "blocking": [],
+  "best": "Slide 3, which effectively uses the primary source poster to ground the narrative in specific, verifiable historical details.",
+  "worst": "Slide 0, as the image is a generic dance floor shot from 1981, which does not document the specific 1982 benefit event mentioned in the text.",
+  "proofs": [
+    {
+      "slide": 0,
+      "status": "supported",
+      "evidence_id": "0.1.0",
+      "reason": "The claim that the Showers benefit netted $32,000 is directly supported by the GMHC annual report.",
+      "url": "https://gmhc.org/wp-content/uploads/2020/10/annual-report_1989.pdf#page=2",
+      "quote": "In April, \"Showers,\" the first successful GMHC benefit, is held at the Paradise Garage, netting the fledgling organization $32,000."
+    },
+    {
+      "slide": 1,
+      "status": "supported",
+      "evidence_id": "1.0.1",
+      "reason": "The membership-only nature of the club is confirmed by the source.",
+      "url": "https://www.nyclgbtsites.org/site/paradise-garage/",
+      "quote": "Unlike many other clubs at the time, it was membership only – not open to the general public."
+    },
+    {
+      "slide": 2,
+      "status": "supported",
+      "evidence_id": "2.0.0",
+      "reason": "The entrance through a garage door and the ramp to the second floor are explicitly described in the source.",
+      "url": "https://www.nyclgbtsites.org/site/paradise-garage/",
+      "quote": "Only open on weekends, patrons entered the club through a first-floor garage door entrance and walked up a long ramp to the second floor."
+    },
+    {
+      "slide": 3,
+      "status": "supported",
+      "evidence_id": "3.1.0",
+      "reason": "The ticket prices of $20 advance and $25 at the door are verified by the benefit poster details.",
+      "url": "https://www.nyclgbtsites.org/wp-content/uploads/2021/06/Paradise-6.jpeg",
+      "quote": "tickets at above locations or through the mail are $20.00, at the door $25.00, additional contribution can be made at the door"
+    },
+    {
+      "slide": 4,
+      "status": "supported",
+      "evidence_id": "4.1.0",
+      "reason": "The $32,000 net figure from the Showers benefit is confirmed by the GMHC record.",
+      "url": "https://gmhc.org/wp-content/uploads/2020/10/annual-report_1989.pdf#page=2",
+      "quote": "In April, \"Showers,\" the first successful GMHC benefit, is held at the Paradise Garage, netting the fledgling organization $32,000."
+    }
+  ],
+  "score": 7.5,
+  "raw_score": 7.5,
+  "verdict": "ready",
+  "review_stage": "finished_carousel",
+  "model": "gemini-3.1-flash-lite",
+  "content_sha256": "b0d2e94a7464efff97e4e78acbc099884359c58d1fada6f20d0f7325859a4fbd",
+  "independent_fact_audit": {
+    "ok": true
+  }
+}

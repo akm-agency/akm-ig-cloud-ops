@@ -1,0 +1,33 @@
+{
+  "account": "djtransitionsworlds",
+  "slug": "cloud-dec05-verified-5407",
+  "content_sha256": "b0d2e94a7464efff97e4e78acbc099884359c58d1fada6f20d0f7325859a4fbd",
+  "caption_sha256": "37e455928b68d29c74e1b733e002a5777bcc35a0b4039b32667278112380c382",
+  "slide_sha256": [
+    "c8156333d9e50c6301a77946a4d3f0b0a33959586b085bfb86160eb7a2112f0c",
+    "6f0abafd61f96cd9e9bb955f70e999624f2b3419d5acb8fe8757a636cb40aded",
+    "43a047b509be960ccd45fe85318e9102e3724de50488663e131b581508380123",
+    "58f5db9e7902d8695d519b177ce7774d437fd099dbd6e4997e4382de875c3c33",
+    "5deb5515f9e4d6d258925322ca8820b350a33e8903d043f9dc4c90dfa2d914f3",
+    "881d1683dca32a8b358de9071956f0c28abbc42bb29ca7c87577e97b3cc681b2"
+  ],
+  "score": 7.5,
+  "parts": {
+    "stop": 8,
+    "spread": 7,
+    "follow": 7,
+    "fit": 9
+  },
+  "sources": [
+    "https://gmhc.org/wp-content/uploads/2020/10/annual-report_1989.pdf#page=2",
+    "https://www.nyclgbtsites.org/site/paradise-garage/",
+    "https://www.nyclgbtsites.org/wp-content/uploads/2021/06/Paradise-6.jpeg"
+  ],
+  "critic_model": "gemini-3.1-flash-lite",
+  "fact_model": "gemini-3.1-flash-lite",
+  "fact_verified": true,
+  "qualified_at": "2026-12-05T01:35:57+00:00",
+  "edition": "2026-12-05",
+  "approval_status": "required",
+  "fact_check_path": "cloud_state/dec05_editor/fact_checks/5407-desk.json"
+}

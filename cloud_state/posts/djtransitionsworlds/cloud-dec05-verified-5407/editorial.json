@@ -1,0 +1,195 @@
+{
+  "spec": {
+    "title": "This New York club didn’t sell drinks. A single dance there netted a new AIDS charity $32,000.",
+    "topic": "The ticket, the door prize and the sum a Thursday benefit dance at Paradise Garage netted for GMHC",
+    "caption": "The 1982 invitation had room for one more surprise: a door prize of a week for two in Key West. The night at Paradise Garage was a fundraiser for Gay Men’s Health Crisis. The dance-floor photograph shows the club in 1981, a year before the benefit. The ticket prices and the holiday offer come from the original poster.",
+    "cards": [
+      {
+        "text": "This New York club didn’t sell drinks. A single dance there netted a new AIDS charity $32,000."
+      },
+      {
+        "text": "Paradise Garage was a members’ club. Here’s the card that marked someone as part of the crowd."
+      },
+      {
+        "text": "You entered through a garage door. This was the climb to the dance floor upstairs."
+      },
+      {
+        "text": "On Thursday, April 8, 1982, Gay Men’s Health Crisis threw a benefit there called Showers. The poster offered $20 advance tickets, or $25 at the door."
+      },
+      {
+        "text": "Five years after that dance, the club sent this farewell. The group it had helped kept its own record: $32,000 net from Showers."
+      }
+    ],
+    "editorial_test": {
+      "recipient": "The friend who keeps old club tickets and asks what a cover charge used to buy.",
+      "payoff": "This is the April 8, 1982 Showers benefit, not a Larry Levan DJ set or a general biography of the club. GMHC's 1989 annual report explicitly describes $32,000 NET. The historic site says over $50,000 was raised; these are not interchangeable. Only use the net figure and attribute it to GMHC. The original poster prints $20 in advance, $25 at the door, and the prize of a week for two at Big Ruby's in Key West. The archive candid is from 1981, NOT from the benefit itself; do not say it shows the event. Depict the poster's ticket information as a genuine detail.",
+      "primary_metric": "shares_per_1000"
+    }
+  },
+  "sources": [
+    {
+      "slide": 0,
+      "results": [
+        {
+          "url": "https://findingaids.library.nyu.edu/fales/mss_483/all/",
+          "title": "GMHC 1989 annual report, NYU's original archive, NYC LGBT Historic Sites curator or the original poster as appropriate",
+          "snippet": "The Paradise Garage, also known as \"the Garage\" or the \"Gay-rage,\" was a discotheque in New York City, located at 84 King Street, in the Hudson Square neighborhood. The club is notable in the history of modern dance and house music, as well as LGBT and nightclub cultures. Founded by Michael Brody, with financial support from record executive Mel Cheren, the club open in 1977 and closed after a 48 hour party in September 1987. The Paradise Garage's business model was largely inspired by David Mancuso's private, invitation-only DJ parties at The Loft in New York City: no liquor was served, there were no sales of food or beverages, and the club was not open to the general public. Unlike other clubs of its time, the Paradise Garage was focused on dancing, with the DJ as the center of attention. The club also hosted live performances with notable musicians, including Diana Ross and Madonna. In 1979, Tim Curry released the album Fearless, containing the single, \"Paradise Garage,\" whose lyrics narrate visiting the club.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://gmhc.org/wp-content/uploads/2020/10/annual-report_1989.pdf#page=2",
+          "title": "GMHC 1989 annual report, NYU's original archive, NYC LGBT Historic Sites curator or the original poster as appropriate",
+          "snippet": "In April, \"Showers,\" the first successful GMHC benefit, is held at the Paradise Garage, netting the fledgling organization $32,000.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.nyclgbtsites.org/site/paradise-garage/",
+          "title": "GMHC 1989 annual report, NYU's original archive, NYC LGBT Historic Sites curator or the original poster as appropriate",
+          "snippet": "Dance floor of the Paradise Garage, 1981.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 1,
+      "results": [
+        {
+          "url": "https://www.nyclgbtsites.org/site/paradise-garage/",
+          "title": "GMHC 1989 annual report, NYU's original archive, NYC LGBT Historic Sites curator or the original poster as appropriate",
+          "snippet": "Paradise Garage was a semi-underground club focused solely on music and dance. Unlike many other clubs at the time, it was membership only – not open to the general public.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.nyclgbtsites.org/site/paradise-garage/",
+          "title": "GMHC 1989 annual report, NYU's original archive, NYC LGBT Historic Sites curator or the original poster as appropriate",
+          "snippet": "Front side of a Paradise Garage membership card. Courtesy of Angel A.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://findingaids.library.nyu.edu/fales/mss_483/all/",
+          "title": "GMHC 1989 annual report, NYU's original archive, NYC LGBT Historic Sites curator or the original poster as appropriate",
+          "snippet": "The Paradise Garage, also known as \"the Garage\" or the \"Gay-rage,\" was a discotheque in New York City, located at 84 King Street, in the Hudson Square neighborhood. The club is notable in the history of modern dance and house music, as well as LGBT and nightclub cultures. Founded by Michael Brody, with financial support from record executive Mel Cheren, the club open in 1977 and closed after a 48 hour party in September 1987. The Paradise Garage's business model was largely inspired by David Mancuso's private, invitation-only DJ parties at The Loft in New York City: no liquor was served, there were no sales of food or beverages, and the club was not open to the general public. Unlike other clubs of its time, the Paradise Garage was focused on dancing, with the DJ as the center of attention. The club also hosted live performances with notable musicians, including Diana Ross and Madonna. In 1979, Tim Curry released the album Fearless, containing the single, \"Paradise Garage,\" whose lyrics narrate visiting the club.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "results": [
+        {
+          "url": "https://www.nyclgbtsites.org/site/paradise-garage/",
+          "title": "GMHC 1989 annual report, NYU's original archive, NYC LGBT Historic Sites curator or the original poster as appropriate",
+          "snippet": "Only open on weekends, patrons entered the club through a first-floor garage door entrance and walked up a long ramp to the second floor.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.nyclgbtsites.org/site/paradise-garage/",
+          "title": "GMHC 1989 annual report, NYU's original archive, NYC LGBT Historic Sites curator or the original poster as appropriate",
+          "snippet": "Ramp leading to the second floor, 1979. Photo by and courtesy of Bill Bernstein, www.billbernstein.com.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "results": [
+        {
+          "url": "https://www.nyclgbtsites.org/site/paradise-garage/",
+          "title": "GMHC 1989 annual report, NYU's original archive, NYC LGBT Historic Sites curator or the original poster as appropriate",
+          "snippet": "paradise garage   thursday april 8, 1982   84 king street   9pm to 3am",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.nyclgbtsites.org/wp-content/uploads/2021/06/Paradise-6.jpeg",
+          "title": "GMHC 1989 annual report, NYU's original archive, NYC LGBT Historic Sites curator or the original poster as appropriate",
+          "snippet": "tickets at above locations or through the mail are $20.00, at the door $25.00, additional contribution can be made at the door",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://gmhc.org/wp-content/uploads/2020/10/annual-report_1989.pdf#page=2",
+          "title": "GMHC 1989 annual report, NYU's original archive, NYC LGBT Historic Sites curator or the original poster as appropriate",
+          "snippet": "In April, \"Showers,\" the first successful GMHC benefit, is held at the Paradise Garage, netting the fledgling organization $32,000.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.nyclgbtsites.org/wp-content/uploads/2021/06/Paradise-6.jpeg",
+          "title": "GMHC 1989 annual report, NYU's original archive, NYC LGBT Historic Sites curator or the original poster as appropriate",
+          "snippet": "door prizes—a week for two at big ruby’s guest house in key west florida and other prizes",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "results": [
+        {
+          "url": "https://www.nyclgbtsites.org/site/paradise-garage/",
+          "title": "GMHC 1989 annual report, NYU's original archive, NYC LGBT Historic Sites curator or the original poster as appropriate",
+          "snippet": "Closing card for the Paradise Garage, September 1987.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://gmhc.org/wp-content/uploads/2020/10/annual-report_1989.pdf#page=2",
+          "title": "GMHC 1989 annual report, NYU's original archive, NYC LGBT Historic Sites curator or the original poster as appropriate",
+          "snippet": "In April, \"Showers,\" the first successful GMHC benefit, is held at the Paradise Garage, netting the fledgling organization $32,000.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "1",
+      "page": "https://www.nyclgbtsites.org/site/paradise-garage/",
+      "url": "https://www.nyclgbtsites.org/wp-content/uploads/2021/06/Paradise-5.jpeg",
+      "title": "The dance floor in 1981, the year before the benefit. This is not a photograph of the benefit."
+    },
+    {
+      "id": "2",
+      "page": "https://www.nyclgbtsites.org/site/paradise-garage/",
+      "url": "https://www.nyclgbtsites.org/wp-content/uploads/2021/06/Paradise-Front-Card.jpeg",
+      "title": "Front of a genuine Paradise Garage membership card, courtesy of Angel A."
+    },
+    {
+      "id": "0",
+      "page": "https://www.nyclgbtsites.org/site/paradise-garage/",
+      "url": "https://www.nyclgbtsites.org/wp-content/uploads/2021/06/Paradise-Garage-2.jpeg",
+      "title": "1979 photograph of people on the entrance ramp. Photo by Bill Bernstein."
+    },
+    {
+      "id": "poster-details",
+      "page": "https://www.nyclgbtsites.org/site/paradise-garage/",
+      "url": "https://www.nyclgbtsites.org/wp-content/uploads/2021/06/Paradise-6.jpeg",
+      "title": "Lettering and ticket information detail, from the actual 1982 benefit poster. Source: Manuscripts and Archives Division, The New York Public Library."
+    },
+    {
+      "id": "4",
+      "page": "https://www.nyclgbtsites.org/site/paradise-garage/",
+      "url": "https://www.nyclgbtsites.org/wp-content/uploads/2021/06/Paradise-Garage-Closing-Party-Card-1987.jpeg",
+      "title": "The club's 1987 farewell card, signed Michael Brody and the Staff of Paradise Garage."
+    }
+  ],
+  "models": [
+    {
+      "stage": "critic",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "probe",
+      "model": "gemini-3.1-flash-lite"
+    }
+  ],
+  "slide_sha256": [
+    "c8156333d9e50c6301a77946a4d3f0b0a33959586b085bfb86160eb7a2112f0c",
+    "6f0abafd61f96cd9e9bb955f70e999624f2b3419d5acb8fe8757a636cb40aded",
+    "43a047b509be960ccd45fe85318e9102e3724de50488663e131b581508380123",
+    "58f5db9e7902d8695d519b177ce7774d437fd099dbd6e4997e4382de875c3c33",
+    "5deb5515f9e4d6d258925322ca8820b350a33e8903d043f9dc4c90dfa2d914f3",
+    "881d1683dca32a8b358de9071956f0c28abbc42bb29ca7c87577e97b3cc681b2"
+  ],
+  "primary_domains": [
+    "nyclgbtsites.org",
+    "library.nyu.edu",
+    "gmhc.org"
+  ]
+}
