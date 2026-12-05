@@ -1,0 +1,123 @@
+{
+  "time": "2026-12-05T00:46:21+00:00",
+  "critic": {
+    "parts": {
+      "stop": 7,
+      "spread": 6,
+      "follow": 5,
+      "fit": 8
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 3, as it effectively connects the historical curiosity of early X-ray testing with the physical consequences, providing a clear narrative arc.",
+    "worst": "Slide 1, as the image of a modern growth plate exam is a generic medical stock photo that does not document the historical incident described.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.2.0",
+        "reason": "Confirms Wilhelm Roentgen captured his wife Anna's hand with a ring in 1895.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8597495/",
+        "quote": "by M Sen · 2021 · Cited by 10 — Röntgen's most famous radiographs – the X-ray of his wife Anna's hand with a ring[12]."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.2.0",
+        "reason": "Confirms the historical context of Roentgen's 1895 hand radiograph.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5216491/",
+        "quote": "by J D HOWELL · 2016 · Cited by 117 — a physicist named William Conrad Röntgen, He sent the image of his wife's hand around the world on Christmas Day 1895 (4). a systematic sample of 400 case ..."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.3.0",
+        "reason": "Confirms the first X-rays included the hand of Roentgen's wife.",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK546155/",
+        "quote": "One of the first X-rays, taken from Wilhelm Röntgen of his wifes hand. ..."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "0.0.3",
+        "reason": "Confirms early users tested tubes by looking for a glow in their hands.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "0.0.3",
+        "reason": "Confirms the testing method led to deleterious consequences (burns).",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "0.0.2",
+        "reason": "Confirms the X-ray machine was dangerous for early users.",
+        "url": "",
+        "quote": ""
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "title": "Radiograph Wilhelm Roentgen Hand",
+      "url": "https://caferoentgen.com/wp-content/uploads/2023/10/radpract-slide3.jpg?w=900",
+      "page": "https://caferoentgen.com/2023/10/07/a-tale-of-two-hands-the-story-behind-the-two-famous-radiographs-captured-by-wilhelm-roentgen/",
+      "id": "0-0"
+    },
+    {
+      "title": "Bone Age X-Ray: What Growth Plate Exam Results Mean",
+      "url": "https://igrowclinic.com/wp-content/uploads/2026/03/image-1-1024x511.png",
+      "page": "https://igrowclinic.com/blog/growth-plate-x-ray-interpretation/",
+      "id": "1-0"
+    },
+    {
+      "title": "The first ever X-ray taken of a human, on December 22, 1895 - showing the  left hand, with wedding and engagement rings, belonging to the wife of  German physicist Wilhelm Conrad Roentgen (",
+      "url": "https://preview.redd.it/the-first-ever-x-ray-taken-of-a-human-on-december-22-1895-v0-jowykm2u7fhb1.jpg?auto=webp&s=c68db26dbbc5c104b3b84f85285bef8e9c269ac8",
+      "page": "https://www.reddit.com/r/interestingasfuck/comments/15o0bgh/the_first_ever_xray_taken_of_a_human_on_december/",
+      "id": "2-0"
+    },
+    {
+      "title": "Radiographic Atlas of Skeletal Development of the Hand and Wrist | Stanford  University Press",
+      "url": "https://supress.sites-pro.stanford.edu/sites/supress/files/styles/breakpoint_sm_1x/public/media/covers/2696.jpg?itok=4Qh1rpXs",
+      "page": "https://www.sup.org/books/science/radiographic-atlas-skeletal-development-hand-and-wrist",
+      "id": "3-0"
+    },
+    {
+      "title": "The bones of a hand, with a ring on one finger, viewed through x-ray.  Photoprint from radiograph after Sir Arthur Schuster, 1896. | Wellcome  Collection",
+      "url": "https://iiif.wellcomecollection.org/image/V0029534/full/800%2C/0/default.jpg",
+      "page": "https://wellcomecollection.org/works/p8sgse95",
+      "id": "4-1"
+    },
+    {
+      "title": "Side Effects | SPARK Museum of Electrical Invention",
+      "url": "https://www.sparkmuseum.org/wp-content/uploads/First_medical_X-ray_by_Wilhelm_Rontgen_of_his_wife_Anna_Bertha_Ludwigs_hand_-_18951222-712x1024.jpg",
+      "page": "https://www.sparkmuseum.org/side-effects/",
+      "id": "5-3"
+    }
+  ],
+  "text": [
+    "The first human X-ray was a shock to the system.",
+    "Wilhelm Roentgen captured his wife's hand in 1895.",
+    "The image revealed bones and a wedding ring.",
+    "Early users tested tubes by watching their own hands glow.",
+    "This practice led to severe, unintended physical burns.",
+    "The discovery changed medicine but carried hidden costs."
+  ],
+  "caption": "When Wilhelm Roentgen first imaged his wife's hand in 1895, the world saw bones for the first time. Early adopters later used their own hands to test tube output, a method that suggested dangerous, deleterious consequences for the pioneers."
+}

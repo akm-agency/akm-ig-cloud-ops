@@ -414,5 +414,164 @@
       "reason": "Fewer than five independently documented photo rows",
       "models": []
     }
+  ],
+  "2963": [
+    {
+      "time": "2026-12-05T00:41:50+00:00",
+      "account": "spottedhollywood",
+      "state": "declined",
+      "reason": "Independent post-critic fact check declined",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
+  ],
+  "2200": [
+    {
+      "time": "2026-12-05T00:42:33+00:00",
+      "account": "cookskillchief",
+      "state": "declined",
+      "reason": "Visual QA declined: score 5.60, spread 5, follow 5; Slide 4 claims the room was moved 'intact', but the Smithsonian source explicitly states the walls and floor were fabricated by the museum, contradicting the claim of the room being moved intact.; Slide 0 implies the kitchen is a museum exhibit where she cooked, but the exhibit is a reconstruction o",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
+  ],
+  "2201": [
+    {
+      "time": "2026-12-05T00:43:02+00:00",
+      "account": "cookskillchief",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
+    }
+  ],
+  "2202": [
+    {
+      "time": "2026-12-05T00:43:26+00:00",
+      "account": "cookskillchief",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
+    }
+  ],
+  "2210": [
+    {
+      "time": "2026-12-05T00:43:47+00:00",
+      "account": "rockclimbermoments",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
+    }
+  ],
+  "2211": [
+    {
+      "time": "2026-12-05T00:44:06+00:00",
+      "account": "rockclimbermoments",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
+    }
+  ],
+  "2212": [
+    {
+      "time": "2026-12-05T00:44:29+00:00",
+      "account": "rockclimbermoments",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
+    }
+  ],
+  "2220": [
+    {
+      "time": "2026-12-05T00:44:51+00:00",
+      "account": "djtransitionsworlds",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
+    }
+  ],
+  "2221": [
+    {
+      "time": "2026-12-05T00:45:14+00:00",
+      "account": "djtransitionsworlds",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
+    }
+  ],
+  "2222": [
+    {
+      "time": "2026-12-05T00:45:29+00:00",
+      "account": "djtransitionsworlds",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
+    }
+  ],
+  "2230": [
+    {
+      "time": "2026-12-05T00:45:45+00:00",
+      "account": "anesthesiareactiontopeople",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
+    }
+  ],
+  "2231": [
+    {
+      "time": "2026-12-05T00:46:21+00:00",
+      "account": "anesthesiareactiontopeople",
+      "state": "declined",
+      "reason": "Visual QA declined: score 6.20, spread 6, follow 5; Slide 1, as the image of a modern growth plate exam is a generic medical stock photo that does not document the historical incident described.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
   ]
 }

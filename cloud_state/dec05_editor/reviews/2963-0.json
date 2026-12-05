@@ -1,0 +1,178 @@
+{
+  "time": "2026-12-05T00:41:44+00:00",
+  "critic": {
+    "parts": {
+      "stop": 9,
+      "spread": 8,
+      "follow": 7,
+      "fit": 9
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 1, which provides a clear, side-by-side visual comparison that perfectly illustrates the technical mismatch described in the text.",
+    "worst": "Slide 5, which is slightly repetitive in its phrasing compared to the preceding slides, though still factually accurate.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.0",
+        "reason": "The source confirms the Smithsonian's Ruby Slippers are comprised of two shoes from different pairs.",
+        "url": "https://www.nature.com/articles/s40494-018-0214-1",
+        "quote": "As observed by NMAH’s staff prior to our study, the Ruby Slippers are comprised of two shoes from different pairs, as evidenced by some visual differences (Fig."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.3",
+        "reason": "The source explicitly identifies the V-shaped lining on the right shoe and the hourglass shape on the left.",
+        "url": "https://www.nature.com/articles/s40494-018-0214-1",
+        "quote": "The proper right (p.r.) shoe’s quarter lining is “V” shaped, while the proper left (p.l.) shoe’s quarter lining has an “hourglass” shape."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.0",
+        "reason": "The source confirms the replacement of red stones with colorless ones painted red on the right shoe.",
+        "url": "https://www.nature.com/articles/s40494-018-0214-1",
+        "quote": "Possible later repairs were made on the p.r. shoe, including the replacement of red stones with colorless ones that are painted red."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.0",
+        "reason": "The source confirms orange felt was glued to the soles to dampen the sound of dancing.",
+        "url": "https://www.nature.com/articles/s40494-018-0214-1",
+        "quote": "A layer of orange felt was glued to the shoe’s sole presumably to dampen the sound during dancing."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.1.2",
+        "reason": "The source confirms the presence of a thin silver layer on the sequins that contributes to their reflective properties.",
+        "url": "https://www.nature.com/articles/s40494-018-0214-1",
+        "quote": "Top: Reflective side, and a detail showing the presence of a thin silver layer in areas where the cellulose nitrate/Rhodamine B layer has been lost due to degradation."
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "5.0.0",
+        "reason": "The FBI source confirms the recovered shoes and the museum pair are mismatched twins.",
+        "url": "https://www.fbi.gov/news/stories/stolen-ruby-slippers-recovered-090418",
+        "quote": "And it turns out the recovered shoes and the pair in the museum’s collection are mismatched twins."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3-flash-preview"
+  },
+  "photos": [
+    {
+      "page": "https://www.nature.com/articles/s40494-018-0214-1",
+      "url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1186%2Fs40494-018-0214-1/MediaObjects/40494_2018_214_Fig3_HTML.png",
+      "title": "The left film shoe in profile; lead with the discovery that the Smithsonian pair did not match.",
+      "source_panel": [
+        0,
+        48,
+        262,
+        222
+      ],
+      "source_dimensions": [
+        685,
+        887
+      ],
+      "id": "0-0"
+    },
+    {
+      "page": "https://www.nature.com/articles/s40494-018-0214-1",
+      "url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1186%2Fs40494-018-0214-1/MediaObjects/40494_2018_214_Fig1_HTML.png",
+      "title": "Where to see the mismatch: the shapes of the lining at the back differ between the two shoes photographed side by side.",
+      "source_panel": null,
+      "source_dimensions": [
+        685,
+        685
+      ],
+      "id": "1-0"
+    },
+    {
+      "page": "https://www.nature.com/articles/s40494-018-0214-1",
+      "url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1186%2Fs40494-018-0214-1/MediaObjects/40494_2018_214_Fig2_HTML.png",
+      "title": "Look at the right bow. Some stones were colorless and painted red. Researchers call them possible replacements; retain the uncertainty.",
+      "source_panel": [
+        127,
+        230,
+        564,
+        467
+      ],
+      "source_dimensions": [
+        685,
+        912
+      ],
+      "id": "2-0"
+    },
+    {
+      "page": "https://www.nature.com/articles/s40494-018-0214-1",
+      "url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1186%2Fs40494-018-0214-1/MediaObjects/40494_2018_214_Fig3_HTML.png",
+      "title": "The underside reveals orange felt. The researchers thought it probably dampened dancing footsteps.",
+      "source_panel": [
+        42,
+        615,
+        651,
+        810
+      ],
+      "source_dimensions": [
+        685,
+        887
+      ],
+      "id": "3-0"
+    },
+    {
+      "page": "https://www.nature.com/articles/s40494-018-0214-1",
+      "url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1186%2Fs40494-018-0214-1/MediaObjects/40494_2018_214_Fig10_HTML.png",
+      "title": "A detached sequin from the museum shoes under the microscope is the object seen here. Discuss what supplied its sparkle, without claiming the sequin came from the crime scene.",
+      "source_panel": [
+        5,
+        0,
+        358,
+        304
+      ],
+      "source_dimensions": [
+        685,
+        952
+      ],
+      "id": "4-0"
+    },
+    {
+      "page": "https://www.nature.com/articles/s40494-018-0214-1",
+      "url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1186%2Fs40494-018-0214-1/MediaObjects/40494_2018_214_Fig2_HTML.png",
+      "title": "The Smithsonian shoe shown here had a mate in the pair recovered by the FBI; the recovered shoes are not pictured in this paper.",
+      "source_panel": [
+        0,
+        51,
+        263,
+        215
+      ],
+      "source_dimensions": [
+        685,
+        912
+      ],
+      "id": "5-0"
+    }
+  ],
+  "text": [
+    "Researchers discovered the Smithsonian's famous Ruby Slippers are not a matched pair.",
+    "The right shoe has a V-shaped lining, while the left shoe features an hourglass shape.",
+    "Some stones on the right bow are colorless glass painted red, which may be later replacements.",
+    "Orange felt was added to the soles, probably to dampen the sound of dancing on the yellow brick road.",
+    "A microscopic view of a museum sequin reveals the silver layer that helped create the film's sparkle.",
+    "When the FBI recovered a stolen pair, they found the exact mates for each of the Smithsonian's shoes."
+  ],
+  "caption": "The Smithsonian's Ruby Slippers are a mismatched pair with different linings. Researchers found orange felt on the soles likely used to muffle dance steps. The FBI later recovered a stolen pair that contained the matching mates for the museum's shoes."
+}

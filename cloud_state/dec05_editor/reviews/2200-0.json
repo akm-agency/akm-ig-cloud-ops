@@ -1,0 +1,111 @@
+{
+  "time": "2026-12-05T00:42:33+00:00",
+  "critic": {
+    "parts": {
+      "stop": 6,
+      "spread": 5,
+      "follow": 5,
+      "fit": 8
+    },
+    "checks": {
+      "factual": false,
+      "readable": true,
+      "images_match": false,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [
+      "Slide 4 claims the room was moved 'intact', but the Smithsonian source explicitly states the walls and floor were fabricated by the museum, contradicting the claim of the room being moved intact.",
+      "Slide 0 implies the kitchen is a museum exhibit where she cooked, but the exhibit is a reconstruction of her home kitchen, not a functional kitchen where she cooked in the museum."
+    ],
+    "best": "Slide 2, which provides a clear, specific, and verified detail about the organization of her kitchen tools.",
+    "worst": "Slide 4, which makes a factually incorrect claim about the kitchen being moved 'intact' to the museum.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.4.0",
+        "reason": "Confirms the kitchen was disassembled and reassembled at the museum.",
+        "url": "https://americanhistory.si.edu/press/releases/bon-appetit-julia-childs-kitchen-display-smithsonian",
+        "quote": "Museum staff carefully disassembled and catalogued the contents in Child's home and reassembled the 14-foot-by-20 foot kitchen in the museum ..."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.1.0",
+        "reason": "Confirms Paul Child traced outlines on the pegboard for pan placement.",
+        "url": "https://americanhistory.si.edu/explore/exhibitions/food/online/julia-childs-kitchen/julias-kitchen-design",
+        "quote": "Outlines Paul traced on the pegboard advised where that pan belonged after it had been used."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.0",
+        "reason": "Confirms knives were arranged on magnetic strips near the sink.",
+        "url": "https://americanhistory.si.edu/press/fact-sheets/julia-childs-kitchen",
+        "quote": "Julia's knives are arranged on magnetic strips mounted between the kitchen windows and above the sink."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.4.0",
+        "reason": "Identifies the stove as a Model 182 Garland Commercial Range.",
+        "url": "https://www.si.edu/es/object/julia-childs-model-182-garland-commercial-range:nmah_892462",
+        "quote": "The huge six-burner stove, a Model 182 Garland Commercial Range, was built in the early 1950s by the Detroit Division of the Welbilt Corporation,"
+      },
+      {
+        "slide": 4,
+        "status": "unclear",
+        "evidence_id": "4.0.1",
+        "reason": "The claim that the room was moved 'intact' is contradicted by the evidence that walls and floors were fabricated by the museum.",
+        "url": "https://americanhistory.si.edu/press/fact-sheets/julia-childs-kitchen",
+        "quote": "Only the walls and floor were fabricated by the museum ..."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "title": "Inside Julia Child's Actual Home Kitchen Recipe | Bon Appétit",
+      "url": "http://assets.bonappetit.com/photos/57f14c7bfb0a0ef673e564c6/master/pass/julia-child-kitchen-6.jpg",
+      "page": "https://www.bonappetit.com/entertaining-style/slideshow/julia-child-kitchen-photos?srsltid=AY6E963GEPVT5OKzOb-2Jm4MRuhv9Hno67HjFP0Zskj03OiqtAy8vHtR",
+      "id": "0-0"
+    },
+    {
+      "title": "Inside Julia Child's Actual Home Kitchen Recipe | Bon Appétit",
+      "url": "https://assets.bonappetit.com/photos/57eda44fa888f9c01974e69b/1:1/w_1024%2Cc_limit/julia-child-kitchen-4.jpg",
+      "page": "https://www.bonappetit.com/entertaining-style/slideshow/julia-child-kitchen-photos?srsltid=AY6E960TXeYh8I8svmTBfTm4gSt02FDE78ESpJpVLXesib8MZd9CrBck",
+      "id": "1-2"
+    },
+    {
+      "title": "Literary Hub » How to Arrange Your Kitchen: According to Julia Child",
+      "url": "https://s26162.pcdn.co/wp-content/uploads/2016/08/Pl-8a.jpg",
+      "page": "https://lithub.com/how-to-arrange-your-kitchen-according-to-julia-child/",
+      "id": "2-0"
+    },
+    {
+      "title": "See the Tools and Gadgets From Julia Child's Kitchen That Reveal How the  Beloved Chef Cooked",
+      "url": "https://th-thumbnailer.cdn-si-edu.com/v_MhqrLf3mCYhkEbMx0-SU4bXC4=/fit-in/1072x0/filters:focal(1415x1590:1416x1591)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/13/f5/13f590b7-721e-4569-af30-36c583b14097/juliachildskitchen_microwave_p119a.jpg",
+      "page": "https://www.smithsonianmag.com/smithsonian-institution/see-the-tools-and-gadgets-from-julia-childs-kitchen-that-reveal-how-the-beloved-chef-cooked-180985184/",
+      "id": "3-3"
+    },
+    {
+      "title": "Julia Child Exhibition at the Minnesota History Center Honors a Culinary  Icon - Mpls.St.Paul Magazine",
+      "url": "https://mspmag.com/downloads/72946/download/IMG_1670.jpg?cb=6d9e34475a1093a2e1b01664cfa3c87b&w=1200",
+      "page": "https://mspmag.com/arts-and-culture/julia-child-exhibition-at-the-minnesota-history-center/",
+      "id": "4-2"
+    }
+  ],
+  "text": [
+    "Did Julia Child actually cook in a museum exhibit?",
+    "Her kitchen was organized by work zones, not aesthetics.",
+    "Paul Child traced pan outlines on the wall for order.",
+    "Knives were kept on magnetic strips near the sink.",
+    "The entire room was moved to the Smithsonian intact."
+  ],
+  "caption": "Julia Child's kitchen was reassembled at the Smithsonian, preserving the exact layout she used in Cambridge. Her tools were placed by work zones, with pan outlines traced on pegboards to ensure everything returned to its designated spot after use."
+}
