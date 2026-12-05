@@ -1,0 +1,33 @@
+name: AKM Dec 5 approve and publish qualified carousels
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "7,22,37,52 * 5 12 *"
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: dec05-editorial-release-decisions
+  cancel-in-progress: false
+jobs:
+  release:
+    if: github.repository == 'akm-agency/akm-ig-cloud-ops' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 8
+      - run: python3 -m pip -q install requests Pillow
+      - name: Qualify the exact campaign version and dispatch the ordinary publisher
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          AKM_SITE_PIN: ${{ secrets.AKM_SITE_PIN }}
+          META_ACCOUNTS_JSON: ${{ secrets.META_ACCOUNTS_JSON }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ROUTERAI_API_KEY: ${{ secrets.ROUTERAI_API_KEY }}
+        run: |
+          git config user.name "AKM dated editorial campaign"
+          git config user.email "editorial-campaign@users.noreply.github.com"
+          python3 campaign_dec05/campaign_release.py
