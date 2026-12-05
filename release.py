@@ -104,53 +104,17 @@ def confirm(rec,p):
     rec.update(status="confirmed",media_id=p["id"],permalink=p["permalink"],published_at=p["timestamp"],verified_cairo=stamp())
     rec.pop("error",None)
 
-def asset(token,revision,r):
-    try:
-        doc=github("GET",f"{GH}/contents/{r['file']}",token,params={"ref":revision})
-    except RuntimeError:
-        ready_ref="ad-verified-20261205-"+str(r["message"])
-        try:
-            doc=github("GET",f"{GH}/contents/{r['file']}",token,params={"ref":ready_ref})
-        except RuntimeError:
-            if not os.environ.get("GITHUB_ACTIONS"):raise
-            parts=github("GET",GH+"/git/trees/ad-parts-20261205-"+str(r["message"]),token)["tree"]
-            def part(p):
-                return base64.b64decode(github("GET",GH+"/git/blobs/"+p["sha"],token)["content"])
-            with ThreadPoolExecutor(max_workers=4) as pool:
-                raw=b"".join(pool.map(part,sorted(parts,key=lambda p:p["path"])))
-            blob=hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()
-            if blob!=r["compact_blob"]:raise RuntimeError("Assembled source hash differs")
-            assert github("POST",GH+"/git/blobs",token,json={"encoding":"base64","content":base64.b64encode(raw).decode()})["sha"]==blob
-            tree=github("POST",GH+"/git/trees",token,json={"tree":[{"type":"blob","mode":"100644","path":r["file"],"sha":blob}]})["sha"]
-            commit=github("POST",GH+"/git/commits",token,json={"tree":tree,"message":"Рекламный ролик "+str(r["message"]),"parents":[]})["sha"]
-            try:github("POST",GH+"/git/refs",token,json={"ref":"refs/heads/"+ready_ref,"sha":commit})
-            except RuntimeError:pass
-            doc=github("GET",f"{GH}/contents/{r['file']}",token,params={"ref":ready_ref})
+def asset(token,r):
+    ready_ref="ad-verified-20261205-"+str(r["message"])
+    doc=github("GET",f"{GH}/contents/{r['file']}",token,params={"ref":ready_ref})
     url=doc["download_url"]
     if (not url.startswith(f"https://raw.githubusercontent.com/{REPO}/") or "?" not in url or
-        not doc["size"] or doc["name"]!=r["file"] or doc["sha"] not in {r["git_blob"],r.get("compact_blob")}):
+        not doc["size"] or doc["name"]!=r["file"] or doc["sha"]!=r["compact_blob"]):
         raise RuntimeError("Missing signed source")
-    return url
-
-def checked_meta_source(a,r):
-    evidence_path=HERE/"reference_checks.json"
-    if not evidence_path.is_file():raise RuntimeError("No verified copy in the network")
-    candidates=[v for v in json.loads(evidence_path.read_text(encoding="utf-8")) if v["approved"] and v["message"]==r["message"]]
-    if len(candidates)!=1:raise RuntimeError("No verified copy in the network")
-    record=candidates[0]
-    q=f"business_discovery.username({record['page']}){{media.limit(100){{id,media_url,media_product_type}}}}"
-    media=meta(a,"GET",a["ig_id"],{"fields":q})["business_discovery"]["media"]["data"]
-    url=next((p["media_url"] for p in media if p["id"]==record["media_id"] and p["media_product_type"]=="REELS"),None)
-    if not url:raise RuntimeError("Meta source unavailable")
-    host=urlsplit(url)
-    if host.scheme!="https" or not host.hostname.endswith((".fbcdn.net",".cdninstagram.com")):raise RuntimeError("Unexpected Meta video host")
-    response=requests.get(url,timeout=45)
-    if response.status_code!=200 or hashlib.sha256(response.content).hexdigest()!=record["sha256"]:raise RuntimeError("Meta source checksum differs")
     return url
 
 def main():
     plan=json.loads((HERE/"plan.json").read_text(encoding="utf-8"))
-    revision=(HERE/"asset_revision.txt").read_text().strip()
     targets=plan["accounts"]
     reels=plan["reels"]
     assert len(set(targets))==14 and [r["message"] for r in reels]==IDS
@@ -238,14 +202,14 @@ def main():
     available=group(list(tasks),gate)
     try:
         url=None
-        if any(not tasks[n].get("container_id") for n in available):url=asset(token,revision,r)
+        if any(not tasks[n].get("container_id") for n in available):url=asset(token,r)
         payload=None
-        if url and os.environ.get("GITHUB_ACTIONS"):
+        if url and os.environ.get("GITHUB_ACTIONS") and any(tasks[n].get("failed_containers") for n in available):
             source=requests.get(url,timeout=50)
             if source.status_code!=200:raise RuntimeError("Private source is unavailable for transfer")
             payload=source.content
             oid=hashlib.sha1(b"blob "+str(len(payload)).encode()+b"\0"+payload).hexdigest()
-            if oid not in {r["git_blob"],r.get("compact_blob")}:raise RuntimeError("Private transfer hash mismatch")
+            if oid!=r["compact_blob"]:raise RuntimeError("Private transfer hash mismatch")
     except RuntimeError:
         state["lease"]=None
         ledger.checkpoint("ожидание исходника")
@@ -253,7 +217,7 @@ def main():
     def prepare(name,rec,a):
         if not rec.get("container_id"):
             fields={"media_type":"REELS","caption":r["caption"],"share_to_feed":"true"}
-            if payload is not None:
+            if payload is not None and rec.get("failed_containers"):
                 try:obj=meta(a,"POST",a["ig_id"]+"/media",{**fields,"upload_type":"resumable"})
                 except MetaError as exc:
                     if exc.code!=100:raise
