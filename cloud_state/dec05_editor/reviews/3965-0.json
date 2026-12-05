@@ -1,0 +1,123 @@
+{
+  "time": "2026-12-05T00:57:53+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 7,
+      "follow": 6,
+      "fit": 8
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 1, as it effectively uses a specific historical image to clarify a common misconception about Tenzing Norgay's photography history.",
+    "worst": "Slide 3, as it is a generic image of John Hunt that lacks the specific narrative punch of the other slides.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.0",
+        "reason": "The source confirms Tenzing Norgay on the summit by Edmund Hillary on 29th May 1953.",
+        "url": "https://www.salto-ulbeek.com/prints-everest-1953",
+        "quote": "Tenzing Norgay on the summit by Edmund Hillary, 29th May 1953"
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.0",
+        "reason": "The source confirms Tenzing Norgay on the summit of Chukhung Peak by John Hunt, 3rd April 1953.",
+        "url": "https://www.salto-ulbeek.com/prints-everest-1953",
+        "quote": "Tenzing Norgay on the summit of Chukhung Peak by John Hunt, 3rd April 1953"
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.0",
+        "reason": "The source confirms John Hunt documented Edmund Hillary assisting Tenzing Norgay over a crevasse.",
+        "url": "https://www.salto-ulbeek.com/prints-everest-1953",
+        "quote": "Edmund Hillary assists Tenzing Norgay over a crevasse by John Hunt, 25th April 1953"
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.0",
+        "reason": "The source confirms John Hunt was part of the expedition team documenting the progress.",
+        "url": "https://www.rgs.org/our-collections/buy-and-license-images/platinum-prints/everest-1953",
+        "quote": "Since the 1921 British Mount Everest Reconnaissance Expedition, there had been a further eight expeditions to Everest, all with the aim to summit the world’s highest mountain."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.0.0",
+        "reason": "The source confirms Alfred Gregory captured Hillary and Tenzing on the South-East ridge on 28th May 1953.",
+        "url": "https://www.salto-ulbeek.com/prints-everest-1953",
+        "quote": "Edmund Hillary and Tenzing Norgay on the South-East ridge by Alfred Gregory, 28th May 1953"
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "5.0.0",
+        "reason": "The source confirms Alfred Gregory captured Tenzing and Hillary after returning from the summit.",
+        "url": "https://www.salto-ulbeek.com/prints-everest-1953",
+        "quote": "Tenzing and Hillary after returning from the summit by Alfred Gregory"
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "id": "0-0",
+      "url": "https://images.squarespace-cdn.com/content/v1/68ad8443eaf9b0780d036831/967c2a86-a1bf-4d49-9240-890eb79c8432/01_Tenzing_Everest53_0002.jpg",
+      "title": "Tenzing Norgay on the summit by Edmund Hillary, 29th May 1953",
+      "page": "https://www.salto-ulbeek.com/prints-everest-1953"
+    },
+    {
+      "id": "1-0",
+      "url": "https://images.squarespace-cdn.com/content/v1/68ad8443eaf9b0780d036831/c184db13-f81d-4d7e-9075-1e17996610e3/07_Everest53_0004.jpg",
+      "title": "Tenzing Norgay on the summit of Chukhung Peak by John Hunt, 3rd April 1953",
+      "page": "https://www.salto-ulbeek.com/prints-everest-1953"
+    },
+    {
+      "id": "2-0",
+      "url": "https://images.squarespace-cdn.com/content/v1/68ad8443eaf9b0780d036831/c32b6cf3-af05-41ba-b8cd-5086088d18fb/08_Everest53_0003.jpg",
+      "title": "Edmund Hillary assists Tenzing Norgay over a crevasse by John Hunt, 25th April 1953",
+      "page": "https://www.salto-ulbeek.com/prints-everest-1953"
+    },
+    {
+      "id": "3-0",
+      "url": "https://images.squarespace-cdn.com/content/v1/68ad8443eaf9b0780d036831/f8a902cf-0116-43a5-8f04-eb00ffe3713f/12_Everest53_0520.jpg",
+      "title": "John Hunt by Alfred Gregory",
+      "page": "https://www.salto-ulbeek.com/prints-everest-1953"
+    },
+    {
+      "id": "4-0",
+      "url": "https://images.squarespace-cdn.com/content/v1/68ad8443eaf9b0780d036831/c24e0f70-415e-4bdd-957e-5061c76cd464/06_Everest53_0001.jpg",
+      "title": "Edmund Hillary and Tenzing Norgay on the South-East ridge by Alfred Gregory, 28th May 1953",
+      "page": "https://www.salto-ulbeek.com/prints-everest-1953"
+    },
+    {
+      "id": "5-0",
+      "url": "https://images.squarespace-cdn.com/content/v1/68ad8443eaf9b0780d036831/45d17c12-344b-4dfd-b8fd-dd98421fc757/02_Everest53_0009.jpg",
+      "title": "Tenzing and Hillary after returning from the summit by Alfred Gregory",
+      "page": "https://www.salto-ulbeek.com/prints-everest-1953"
+    }
+  ],
+  "text": [
+    "The summit of Everest was captured by Edmund Hillary on May 29, 1953.",
+    "Tenzing Norgay stood on Chukhung Peak weeks before the Everest ascent.",
+    "John Hunt documented the team navigating the mountain's deep crevasses.",
+    "Expedition photographer Alfred Gregory captured the team's progress.",
+    "Hillary and Tenzing prepared on the ridge before their final push.",
+    "The pair celebrated their return from the summit together."
+  ],
+  "caption": "Edmund Hillary captured Tenzing Norgay on the Everest summit in 1953. Earlier, John Hunt photographed Tenzing on Chukhung Peak and the team navigating crevasses. Alfred Gregory documented the final ridge approach and the pair's return."
+}

@@ -757,5 +757,31 @@
         }
       ]
     }
+  ],
+  "3965": [
+    {
+      "time": "2026-12-05T00:57:53+00:00",
+      "account": "rockclimbermoments",
+      "state": "declined",
+      "reason": "Visual QA declined: score 7.10, spread 7, follow 6; Slide 3, as it is a generic image of John Hunt that lacks the specific narrative punch of the other slides.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
   ]
 }
