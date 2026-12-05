@@ -1,0 +1,113 @@
+{
+  "time": "2026-12-05T02:37:19+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 7,
+      "follow": 7,
+      "fit": 9
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 1, as it provides the direct transcript excerpt that anchors the historical narrative in a primary source.",
+    "worst": "Slide 3, as the image is a generic technical report figure that does not document the specific Gemini III incident described.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.1.1",
+        "reason": "Confirms the use of gel-coated food to prevent crumb debris.",
+        "url": "https://www.nasa.gov/missions/gemini/contraband-corned-beef-and-the-early-days-of-space-biology-the-gemini-iii-mission/",
+        "quote": "That box contained items like cubed food covered in a layer of gel, preventing the kind of crumb mess that quickly became obvious with the sandwich."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.1",
+        "reason": "Verifies the transcript excerpt of the sandwich discovery.",
+        "url": "https://ccspacemuseum.org/wp-content/uploads/2025_3-Trajectories-Newsletter.pdf#page=3",
+        "quote": "Young: Corn beef sandwich."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.3",
+        "reason": "Confirms the risk of crumbs floating into instruments.",
+        "url": "https://www.nasa.gov/missions/gemini/contraband-corned-beef-and-the-early-days-of-space-biology-the-gemini-iii-mission/",
+        "quote": "The exchange over the sandwich lasted less than a minute and ended with Grissom putting the unfinished sandwich away in his own spacesuit pocket so the breadcrumbs that were breaking off would be less likely to float behind an instrument panel or into one of the astronaut’s eyes."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.1",
+        "reason": "Identifies the contents of the Gemini food packages.",
+        "url": "https://images-api.nasa.gov/search?nasa_id=s65-24895",
+        "quote": "Packages include beef and gravy, peaches, strawberry cereal cubes and beef sandwiches."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.2.0",
+        "reason": "Identifies the technical figure as typical mission food.",
+        "url": "https://ntrs.nasa.gov/api/citations/19690012845/downloads/19690012845.pdf#page=10",
+        "quote": "Figure 1. - Typical Gemini mission foods, in containers, and overwrapped."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "page": "https://images-api.nasa.gov/search?nasa_id=s65-10971",
+      "url": "https://images-assets.nasa.gov/image/s65-10971/s65-10971~medium.jpg",
+      "title": "S65-10971 (March 1965 ) --- Food packets for use on the Gemini-3 flight including dehydrated beef pot roast, bacon and egg bites, toasted bread cubes, orange juice and a wet wipe. Water is being inserted into the pouch of dehydrated food.",
+      "photo_sha256": "464ef357f05841a5d0bd309f31b1be409e0e7322622de6612233a4fc4f917ccf",
+      "id": "3-0"
+    },
+    {
+      "page": "https://ccspacemuseum.org/wp-content/uploads/2025_3-Trajectories-Newsletter.pdf#page=3",
+      "url": "https://ccspacemuseum.org/wp-content/uploads/2025_3-Trajectories-Newsletter.pdf#page=3",
+      "title": "Three-line excerpt of the flight conversation as reproduced by the Cape Canaveral Space Force Museum curator, clearly identified as a transcript.",
+      "photo_sha256": "abed5926ed94ec82e44e03183559177b54dd75e17e371e2d2d9d1072ec4bff03",
+      "id": "1-0"
+    },
+    {
+      "page": "https://www.nasa.gov/history/60-years-ago-gemini-iii-americas-first-two-person-flight/",
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/03/gemini-3-3-crew-in-capsule-before-launch-s65-24729.jpg",
+      "title": "Black and white image of two spacesuited astronauts inside their capsule, seen through the capsule's window.",
+      "photo_sha256": "576d1e4e9c0a8c7030eeb199e4e8703637597b15cce26bb85adaebaa8e04d072",
+      "id": "2-0"
+    },
+    {
+      "page": "https://images-api.nasa.gov/search?nasa_id=s65-24895",
+      "url": "https://images-assets.nasa.gov/image/s65-24895/s65-24895~orig.jpg",
+      "title": "Food packages for use on the Gemini-Titan 4 (GT-4) flight. Packages include beef and gravy, peaches, strawberry cereal cubes and beef sandwiches. A water gun is used to reconstitute the dehydrated food.            MSC, HOUSTON, TX        CN",
+      "photo_sha256": "fb47d0605fea5f48df2f496f31d73defaa9e4ee46906911953aa1f313fbe1253",
+      "id": "0-0"
+    },
+    {
+      "page": "https://ntrs.nasa.gov/api/citations/19690012845/downloads/19690012845.pdf#page=10",
+      "url": "https://ntrs.nasa.gov/api/citations/19690012845/downloads/19690012845.pdf#page=10",
+      "title": "NASA technical report, Figure 1: typical Gemini mission foods in containers and overwrapped; this is not identified as a Gemini III flight photo.",
+      "photo_sha256": "2aef5180c03911ee43c5149608abfca89805556a99fbe1bc868d012a1b27dce7",
+      "id": "4-0"
+    }
+  ],
+  "text": [
+    "The first sandwich in orbit was a surprise stowaway.",
+    "A smuggled corned beef on rye broke flight protocol.",
+    "Floating crumbs posed a real risk to the cabin instruments.",
+    "Official rations used gel coatings to prevent such debris.",
+    "Pro cooking means knowing why the menu is strictly engineered."
+  ],
+  "caption": "In 1965, astronaut John Young smuggled a corned beef sandwich onto Gemini III. The rye bread shed crumbs that threatened the spacecraft's sensitive instruments, leading the crew to quickly stow the contraband. NASA mission food was specifically designed with gel-coated cubes to prevent this exact hazard."
+}

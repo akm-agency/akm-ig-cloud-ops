@@ -1,0 +1,59 @@
+{
+  "time": "2026-12-05T02:37:13+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "3-0",
+      "1-0",
+      "2-0",
+      "0-0",
+      "4-0"
+    ],
+    "caption": "This sequence documents the Gemini III food kit, the famous transcript of the corned beef sandwich incident, the capsule environment, and the technical distinction between the Gemini III toast cubes and later mission food packaging. No images were omitted."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Food packages for use on the Gemini-Titan 4 (GT-4) flight. Packages include beef and gravy, peaches, strawberry cereal cubes and beef sandwiches. A water gun is used to reconstitute the dehydrated food.            MSC, HOUSTON, TX        CN",
+        "page": "https://images-api.nasa.gov/search?nasa_id=s65-24895"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Three-line excerpt of the flight conversation as reproduced by the Cape Canaveral Space Force Museum curator, clearly identified as a transcript.",
+        "page": "https://ccspacemuseum.org/wp-content/uploads/2025_3-Trajectories-Newsletter.pdf#page=3"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Black and white image of two spacesuited astronauts inside their capsule, seen through the capsule's window.",
+        "page": "https://www.nasa.gov/history/60-years-ago-gemini-iii-americas-first-two-person-flight/"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "S65-10971 (March 1965 ) --- Food packets for use on the Gemini-3 flight including dehydrated beef pot roast, bacon and egg bites, toasted bread cubes, orange juice and a wet wipe. Water is being inserted into the pouch of dehydrated food.",
+        "page": "https://images-api.nasa.gov/search?nasa_id=s65-10971"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "NASA technical report, Figure 1: typical Gemini mission foods in containers and overwrapped; this is not identified as a Gemini III flight photo.",
+        "page": "https://ntrs.nasa.gov/api/citations/19690012845/downloads/19690012845.pdf#page=10"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "fb47d0605fea5f48df2f496f31d73defaa9e4ee46906911953aa1f313fbe1253",
+    "1-0": "abed5926ed94ec82e44e03183559177b54dd75e17e371e2d2d9d1072ec4bff03",
+    "2-0": "576d1e4e9c0a8c7030eeb199e4e8703637597b15cce26bb85adaebaa8e04d072",
+    "3-0": "464ef357f05841a5d0bd309f31b1be409e0e7322622de6612233a4fc4f917ccf",
+    "4-0": "2aef5180c03911ee43c5149608abfca89805556a99fbe1bc868d012a1b27dce7"
+  },
+  "replayed_exact_photo_selection": null
+}
