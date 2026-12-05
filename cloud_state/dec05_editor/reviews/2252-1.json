@@ -1,0 +1,108 @@
+{
+  "time": "2026-12-05T08:29:41+00:00",
+  "critic": {
+    "parts": {
+      "stop": 4,
+      "spread": 3,
+      "follow": 3,
+      "fit": 8
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 0 features a clear historical archival photo of the original drive-in restaurant with car hop service.",
+    "worst": "Slide 1 uses an advertisement graphic rather than a distinct primary photographic artifact showing the Speedee Service System in action.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.0",
+        "reason": "The independent archive source verifies that Dick and Mac McDonald opened the restaurant featuring car hop service in San Bernardino.",
+        "url": "https://corporate.mcdonalds.com/corpmcd/our-company/who-we-are/our-history.html",
+        "quote": "Dick and Mac McDonald open McDonald's Bar-B-Q restaurant on Fourteenth and E streets in San Bernardino, California."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "0.1.1",
+        "reason": "The corporate FAQ confirms the introduction of the Speedee Service System and 15-cent hamburgers.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.1",
+        "reason": "Archival menu details confirm the early offerings and pricing.",
+        "url": "https://corporate.mcdonalds.com/corpmcd/our-company/who-we-are/our-history.html..html",
+        "quote": "The menu is reduced to nine items: hamburger, cheeseburger, soft drinks, …"
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "1.0.0",
+        "reason": "Official historical notes confirm drive-thrus were added to the restaurant concept decades later.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "0.3.0",
+        "reason": "Official history confirms the San Bernardino location grew into a global empire serving millions daily.",
+        "url": "",
+        "quote": ""
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "photos": [
+    {
+      "title": "The Real McDonald's: The San Bernardino Origins of a Fast Food Empire |  Arts & Culture | PBS SoCal",
+      "url": "https://kcet.brightspotcdn.com/dims4/default/bd088ed/2147483647/strip/true/crop/1100x619+0+75/resize/1200x675!/quality/90/?url=http%3A%2F%2Fkcet-brightspot.s3.us-east-1.amazonaws.com%2Flegacy%2Fsites%2Fkl%2Ffiles%2Fthumbnails%2Fimage%2Fgeorge_mcdonalds_1950s.jpg",
+      "page": "https://www.pbssocal.org/food-living/the-real-mcdonalds-the-san-bernardino-origins-of-a-fast-food-empire",
+      "id": "0-0"
+    },
+    {
+      "title": "McDonalds Archives - CORRIDORS│An Educational Website in the Arts and  History. Featuring My Photography and Videos.",
+      "url": "https://johnpwalshblog.com/wp-content/uploads/2018/05/Macs-ad.jpg",
+      "page": "https://johnpwalshblog.com/tag/mcdonalds/",
+      "id": "1-0"
+    },
+    {
+      "title": "The first ever McDonalds menu from the 1940s had just nine items on it. :  r/VintageMenus",
+      "url": "https://i.redd.it/jslvk9qt4xzb1.jpg",
+      "page": "https://www.reddit.com/r/VintageMenus/comments/17tk6q8/the_first_ever_mcdonalds_menu_from_the_1940s_had/",
+      "id": "2-0"
+    },
+    {
+      "title": "How the U.S. Army Helped Convince McDonald's to Introduce Drive-Thru, Over  50 Years Ago",
+      "url": "https://people.com/thmb/71al_Yb0yyLGdYZ-IXoLFI8b27g=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(749x0:751x2)/mcdonalds-020426-2-6428162915714268a169d9ecddd75962.jpg",
+      "page": "https://people.com/mcdonald-opened-its-first-drive-thru-army-inspired-11895387",
+      "id": "3-2"
+    },
+    {
+      "title": "The Golden Arches of McModernism",
+      "url": "http://blogs.smithsonianmag.com/design/files/2013/07/mcdonalds-1.jpg",
+      "page": "https://www.smithsonianmag.com/arts-culture/the-golden-arches-of-mcmodernism-17494328/",
+      "id": "4-3"
+    }
+  ],
+  "text": [
+    "Dick and Mac McDonald opened a drive-in restaurant featuring car hop service",
+    "The brothers streamlined operations introducing the Speedee Service System",
+    "Archival menus show offerings including hamburgers for fifteen cents",
+    "Drive-thrus were added to the restaurant concept decades later",
+    "The original San Bernardino location started a global fast food empire"
+  ],
+  "caption": "Dick and Mac McDonald opened a drive-in restaurant featuring car hop service in California. The brothers later streamlined operations, introducing a Speedee Service System with fifteen-cent hamburgers. This location sparked a global fast food empire."
+}

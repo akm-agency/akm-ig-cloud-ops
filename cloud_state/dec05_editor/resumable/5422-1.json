@@ -1,0 +1,91 @@
+{
+  "a157a5164972ef0dc6f48436385b992ce96ba4951e15eab97c4364f9df5a3c56": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "dorothy levitt drew on six years of daily driving to advise motorists in her book.",
+        "she suggested keeping a hand mirror in a little drawer to check traffic behind.",
+        "an overall of butcher-blue or brown linen protected clothes from grease spots.",
+        "levitt reported that an ordinary hairpin could clear carburettor jet obstacles.",
+        "the hand mirror let drivers see the rear without losing forward way."
+      ],
+      "caption": "dorothy levitt advocated for practical material culture based on six years of daily driving. she suggested carrying a hand mirror to monitor traffic and using hairpins for mechanical tasks."
+    }
+  },
+  "d5a81d51120c6377a2120f6fc1e930edf8df8d88dc73335ddad73de29043fe0f": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "Dorothy Levitt drew on six years of daily driving to advise motorists in her book.",
+        "She suggested keeping a hand mirror in a little drawer to check traffic behind.",
+        "An overall of butcher-blue or brown linen protected clothes from grease spots.",
+        "Levitt reported that an ordinary hairpin could clear carburettor jet obstacles.",
+        "The hand mirror let drivers see the rear without losing forward way."
+      ],
+      "caption": "Dorothy Levitt advocated for practical material culture based on six years of daily driving. She suggested carrying a hand mirror to monitor traffic and using hairpins for mechanical tasks."
+    }
+  },
+  "4bb727c429353eacc5d712f0650184b0e5411a34be2f83d27e6ee4ccd1a2088f": {
+    "provider": {
+      "stage": "critic",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "parts": {
+        "stop": 8,
+        "spread": 5,
+        "follow": 5,
+        "fit": 8
+      },
+      "checks": {
+        "factual": true,
+        "readable": true,
+        "images_match": true,
+        "story": true,
+        "niche_fit": true,
+        "safe": true
+      },
+      "blocking": [],
+      "best": "Slide 4 clearly explains the practical use of the hand mirror to monitor traffic without losing forward momentum.",
+      "worst": "Slide 1 is a bit generic as an introductory hook compared to the specific utility details in subsequent slides.",
+      "proofs": [
+        {
+          "slide": 0,
+          "status": "supported",
+          "evidence_id": "1.0.0",
+          "reason": "The quote directly confirms Dorothy Levitt drew on six years of daily driving."
+        },
+        {
+          "slide": 1,
+          "status": "supported",
+          "evidence_id": "0.0.2",
+          "reason": "The quote verifies keeping the mirror in the little drawer and using it to check behind."
+        },
+        {
+          "slide": 2,
+          "status": "supported",
+          "evidence_id": "2.0.1",
+          "reason": "The quote establishes the butcher-blue or brown linen overall protecting clothes."
+        },
+        {
+          "slide": 3,
+          "status": "supported",
+          "evidence_id": "3.0.0",
+          "reason": "The quote documents that an ordinary hairpin could clear carburettor jet obstacles."
+        },
+        {
+          "slide": 4,
+          "status": "supported",
+          "evidence_id": "0.0.3",
+          "reason": "The quote confirms seeing the rear without losing forward way using the mirror."
+        }
+      ]
+    }
+  }
+}

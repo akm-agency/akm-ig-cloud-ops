@@ -233,5 +233,10 @@
         "model": "gemini-3.5-flash-lite"
       }
     ]
+  },
+  "anesthesiareactiontopeople|iron lung polio patient life inside museum photographs": {
+    "time": "2026-12-05T08:25:26+00:00",
+    "id": null,
+    "model": []
   }
 }

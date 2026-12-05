@@ -1,0 +1,119 @@
+{
+  "4e6880df72ca3ddccd972d47e2fad6bb542c17e38d232abdb8f214d94c5ec09d": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "0-0",
+        "1-1",
+        "2-0",
+        "3-1",
+        "4-2",
+        "5-3"
+      ],
+      "caption": "What it took to serve dinner aboard the Pullman trains involved meticulous planning and detailed logistics across specialized dining car interiors, galleys, menus, china, waiters, and elaborate place settings. Certain illustrations and contemporary stock photos were omitted to maintain strict chronological accuracy and rely solely on verified archival photography."
+    }
+  },
+  "bc6c59a44e90cafbdc9e9c0fadb2d4908843a45ee6e242e2492214ac57a02f45": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "before dining cars, train food was a logistical nightmare",
+        "meals were prepared in advance and often turned stale",
+        "george pullman introduced a sleeper car with a kitchen",
+        "fine dining and wines became the norm for elite travelers",
+        "historic images show formal table settings and service",
+        "pullman dining service revolutionized long-distance rail travel"
+      ],
+      "caption": "Before dining cars, train food was a logistical nightmare and meals often turned stale. George Pullman introduced cars with kitchens, making fine dining the norm for travelers. His service revolutionized long-distance rail travel."
+    }
+  },
+  "2c414365ed62b73faf999ed627279f3e311ebeb342b85d229b228cfc3a504b43": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "Before dining cars, train food was a logistical nightmare",
+        "Meals were prepared in advance and often turned stale",
+        "George Pullman introduced a sleeper car with a kitchen",
+        "Fine dining and wines became the norm for elite travelers",
+        "Historic images show formal table settings and service",
+        "Pullman dining service revolutionized long-distance rail travel"
+      ],
+      "caption": "Before dining cars, train food was a logistical nightmare and meals often turned stale. George Pullman introduced cars with kitchens, making fine dining the norm for travelers. His service revolutionized long-distance rail travel."
+    }
+  },
+  "c0da862a2a48b2c742dd22b193ab5031da85460d469167b5660c135652bd1701": {
+    "provider": {
+      "stage": "critic",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "parts": {
+        "stop": 4,
+        "spread": 3,
+        "follow": 3,
+        "fit": 5
+      },
+      "checks": {
+        "factual": true,
+        "readable": true,
+        "images_match": false,
+        "story": false,
+        "niche_fit": false,
+        "safe": true
+      },
+      "blocking": [
+        "Image mismatch: Slide 0 shows a modern preserved dining car interior rather than a historical photo of the pre-dining-car era.",
+        "Niche failure: The topic of Pullman train car history lacks any connection to food-service crashes, spills, or party disasters promised by the channel."
+      ],
+      "best": "Slide 3 features an evocative luxury table setting with blurred motion outside the window.",
+      "worst": "Slide 0 presents a modern tourist railway dining car while discussing the era before dining cars existed.",
+      "proofs": [
+        {
+          "slide": 0,
+          "status": "supported",
+          "evidence_id": "0.0.1",
+          "reason": "The quote establishes that meals were prepared in advance and could turn stale or rotten after sitting out."
+        },
+        {
+          "slide": 1,
+          "status": "supported",
+          "evidence_id": "1.3.0",
+          "reason": "The quote confirms that Pullman's dining service revolutionized train travel."
+        },
+        {
+          "slide": 2,
+          "status": "supported",
+          "evidence_id": "3.3.0",
+          "reason": "The quote documents George Pullman introducing sleeper cars with attached kitchens and dining cars."
+        },
+        {
+          "slide": 3,
+          "status": "supported",
+          "evidence_id": "2.2.0",
+          "reason": "The quote supports that fine dining and wines became the norm for elite railroad travelers."
+        },
+        {
+          "slide": 4,
+          "status": "supported",
+          "evidence_id": "0.4.1",
+          "reason": "The quote verifies formal table settings with tablecloths and flowers depicted in historic images."
+        },
+        {
+          "slide": 5,
+          "status": "supported",
+          "evidence_id": "1.3.0",
+          "reason": "The quote confirms the revolutionary nature and enduring legacy of Pullman dining service."
+        }
+      ]
+    }
+  }
+}

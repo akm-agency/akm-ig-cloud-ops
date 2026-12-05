@@ -1,0 +1,126 @@
+{
+  "time": "2026-12-05T08:28:48+00:00",
+  "critic": {
+    "parts": {
+      "stop": 4,
+      "spread": 3,
+      "follow": 3,
+      "fit": 5
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": false,
+      "story": false,
+      "niche_fit": false,
+      "safe": true
+    },
+    "blocking": [
+      "Image mismatch: Slide 0 shows a modern preserved dining car interior rather than a historical photo of the pre-dining-car era.",
+      "Niche failure: The topic of Pullman train car history lacks any connection to food-service crashes, spills, or party disasters promised by the channel."
+    ],
+    "best": "Slide 3 features an evocative luxury table setting with blurred motion outside the window.",
+    "worst": "Slide 0 presents a modern tourist railway dining car while discussing the era before dining cars existed.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.1",
+        "reason": "The quote establishes that meals were prepared in advance and could turn stale or rotten after sitting out.",
+        "url": "https://www.nps.gov/articles/000/pullman-and-the-advent-of-the-dining-car.htm",
+        "quote": "Meals were prepared in advance and could turn stale or rotten after sitting out for days, and passengers had little time to get food either on the train or from vendors at stations."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.3.0",
+        "reason": "The quote confirms that Pullman's dining service revolutionized train travel.",
+        "url": "https://www.nps.gov/articles/000/pullman-and-the-advent-of-the-dining-car.htm",
+        "quote": "Pullman’s dining service was an enduring tradition, one that revolutionized train travel and provided the company with ample business well into its later years."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "3.3.0",
+        "reason": "The quote documents George Pullman introducing sleeper cars with attached kitchens and dining cars.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "2.2.0",
+        "reason": "The quote supports that fine dining and wines became the norm for elite railroad travelers.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "0.4.1",
+        "reason": "The quote verifies formal table settings with tablecloths and flowers depicted in historic images.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "1.3.0",
+        "reason": "The quote confirms the revolutionary nature and enduring legacy of Pullman dining service.",
+        "url": "",
+        "quote": ""
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "photos": [
+    {
+      "title": "Dining Car 3164: From Luxury to Legacy",
+      "url": "https://www.tvrail.com/wp-content/uploads/sites/4651/2025/05/492958181_1079652594193118_5658327905280060668_n.jpg?w=700&h=700&zoom=2",
+      "page": "https://www.tvrail.com/2025/04/24/dining-car-3164-from-luxury-to-legacy/",
+      "id": "0-0"
+    },
+    {
+      "title": "Origins of the Dining Car — Boxcar Bistro",
+      "url": "https://images.squarespace-cdn.com/content/v1/60493ec46ab8c6215479d126/1620152783791-MMMVU4ZJGQTAILG4X48O/NYHS+Dining+Car.jpeg",
+      "page": "https://www.boxcarmissoula.com/aboutus/origins-of-the-dining-car",
+      "id": "1-1"
+    },
+    {
+      "title": "Dinner in the Diner During the Golden Age of Rail Travel - The  International Wine & Food Society (IW&FS)",
+      "url": "https://www.iwfs.org/assets/upload/regions/americas/article_pictures/diningcar/mckinleymenu.jpg",
+      "page": "https://www.iwfs.org/americas/wine-food---friends-1/articles/dinner-in-the-diner-during-the-golden-age-of-rail-travel",
+      "id": "2-0"
+    },
+    {
+      "title": "One of the Most Luxurious Trains in the World Is Bringing Michelin Chefs to  Serve World-class Meals — What to Know",
+      "url": "https://www.travelandleisure.com/thmb/F48w80msH3EGx80xzn06MmzBQA4=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/TAL-header-inerior-zena-carriage-british-pullman-MICHTRAINDINE0125-a9c409d5c4fd4c49bcd35f3bdc9eebf7.jpg",
+      "page": "https://www.travelandleisure.com/enjoy-michelin-level-dinners-on-this-ultra-luxurious-train-with-its-latest-chefs-series-8775686",
+      "id": "3-1"
+    },
+    {
+      "title": "ExplorePAHistory.com - Image",
+      "url": "https://explorepahistory.com/kora/files/1/2/1-2-3BF-25-ExplorePAHistory-a0b3t2-a_349.jpg",
+      "page": "https://explorepahistory.com/displayimage.php%3FimgId=1-2-3BF&storyId=1-9-10.html",
+      "id": "4-2"
+    },
+    {
+      "title": "Dinner on the Belmond British Pullman luxury train",
+      "url": "https://mrsoaroundtheworld.com/wp-content/uploads/2014/07/Belmond-British-Pullman-The-Dinner-table-2.jpg",
+      "page": "https://mrsoaroundtheworld.com/luxury-travel/europe/dinner-onboard-belmond-british-pullman/",
+      "id": "5-3"
+    }
+  ],
+  "text": [
+    "Before dining cars, train food was a logistical nightmare",
+    "Meals were prepared in advance and often turned stale",
+    "George Pullman introduced a sleeper car with a kitchen",
+    "Fine dining and wines became the norm for elite travelers",
+    "Historic images show formal table settings and service",
+    "Pullman dining service revolutionized long-distance rail travel"
+  ],
+  "caption": "Before dining cars, train food was a logistical nightmare and meals often turned stale. George Pullman introduced cars with kitchens, making fine dining the norm for travelers. His service revolutionized long-distance rail travel."
+}

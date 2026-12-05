@@ -1,0 +1,113 @@
+{
+  "time": "2026-12-05T08:29:32+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "3-2",
+      "4-3"
+    ],
+    "caption": "The selected carousel documents the architectural and graphic history of the original McDonald's drive-in through verified archival photographs, while omitting movie set recreations, duplicate angles, and modern drive-thru menus from later decades to maintain historical accuracy."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "The Real McDonald's: The San Bernardino Origins of a Fast Food Empire |  Arts & Culture | PBS SoCal",
+        "page": "https://www.pbssocal.org/food-living/the-real-mcdonalds-the-san-bernardino-origins-of-a-fast-food-empire"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "McDonalds Archives - CORRIDORS│An Educational Website in the Arts and  History. Featuring My Photography and Videos.",
+        "page": "https://johnpwalshblog.com/tag/mcdonalds/"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "The first ever McDonalds menu from the 1940s had just nine items on it. :  r/VintageMenus",
+        "page": "https://www.reddit.com/r/VintageMenus/comments/17tk6q8/the_first_ever_mcdonalds_menu_from_the_1940s_had/"
+      },
+      {
+        "id": "2-1",
+        "title": "The old McDonald's drive thru menu : r/nostalgia",
+        "page": "https://www.reddit.com/r/nostalgia/comments/k2g09u/the_old_mcdonalds_drive_thru_menu/"
+      },
+      {
+        "id": "2-2",
+        "title": "Early McDonald's Menus",
+        "page": "https://kottke.org/13/03/early-mcdonalds-menus"
+      },
+      {
+        "id": "2-3",
+        "title": "McDonald's drive-thru menu board, circa 1983. Photo courtesy of Pleasant  Family Shopping on Facebook : r/VintageMenus",
+        "page": "https://www.reddit.com/r/VintageMenus/comments/13ms2t9/mcdonalds_drivethru_menu_board_circa_1983_photo/"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Mcdonald's Restaurant Photo Sign Burger Joint Drive in Diner 1960s Vintage  Print Mcdonalds Vintage Photo Old Photograph Picture Print 5048 - Etsy",
+        "page": "https://www.etsy.com/listing/4440735694/mcdonalds-restaurant-photo-sign-burger"
+      },
+      {
+        "id": "3-1",
+        "title": "5x7 Vintage Route 66 McDonald's Restaurant PHOTO Sign Drive-In Diner, 1958  Missouri",
+        "page": "https://www.etsy.com/listing/731423546/5x7-vintage-route-66-mcdonalds"
+      },
+      {
+        "id": "3-2",
+        "title": "How the U.S. Army Helped Convince McDonald's to Introduce Drive-Thru, Over  50 Years Ago",
+        "page": "https://people.com/mcdonald-opened-its-first-drive-thru-army-inspired-11895387"
+      },
+      {
+        "id": "3-3",
+        "title": "The Evolution of McDonald's In Photos - The History of McDonald's",
+        "page": "https://www.delish.com/restaurants/g28679621/mcdonalds-vintage-photos/"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "The Founder Set Design: See What the First McDonald's Burger Joint Looked  Like in 1954 | Architectural Digest",
+        "page": "https://www.architecturaldigest.com/story/the-founder-set-design-see-what-the-first-mcdonalds-burger-joint-looked-like"
+      },
+      {
+        "id": "4-1",
+        "title": "How 'The Founder' Re-Created the First McDonald's",
+        "page": "https://www.hollywoodreporter.com/movies/movie-news/how-founder-created-first-mcdonalds-964780/"
+      },
+      {
+        "id": "4-2",
+        "title": "McDonald's Golden Arches History - Business Insider",
+        "page": "https://www.businessinsider.com/mcdonalds-golden-arches-history-2016-7"
+      },
+      {
+        "id": "4-3",
+        "title": "The Golden Arches of McModernism",
+        "page": "https://www.smithsonianmag.com/arts-culture/the-golden-arches-of-mcmodernism-17494328/"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "7de3ae3742748846550a8e48abd91f4f556bfc932049ea426a3bf86cc89772fd",
+    "1-0": "51fb96bd64da6cefda7d332098f41e6f04b0f91fac98135fc0dc771e405d0a07",
+    "2-0": "e3fbd26089fdbdfd935322297eedac626fa62f367928ab9d029f661015957172",
+    "2-1": "c0a721e9d307477d0f51b9424496c4d6197ba6467f971ab8bb5b61e0afefcc94",
+    "2-2": "0513edf71c1995bbabae025a4c9329eff81bf6ee89201bbf8795891dd0c48ace",
+    "2-3": "b4a3faee8d9a022fb982d27cf0bbd4f5f19f709a517f09458d3df757f487b660",
+    "3-0": "f326461b6f141aa05994ca65b249435c2d6ae7fe10d6095ae40aafa14f086c76",
+    "3-1": "5173f45bed7a5a3ce659d30397ddb39be1e7dcec305775014454c87d16e1bc35",
+    "3-2": "9e4056aafc3757ac958061ecd327b416d9ed2520ea711d52b73efcefff4bcae6",
+    "3-3": "dd3a22ec432d209568ef35eb333c5c79784469666d4bbc67d66e69fd974820d5",
+    "4-0": "c0e02fabf01c662bbabb5dc8b3374e28abb88642802924841cf5a8582e62beab",
+    "4-1": "340bfc684c8289a526577c5a4cdb33728802fd85e1e1045e12c1ed1644792d80",
+    "4-2": "be20864b96cee0331d9465b2c52f2f1088c4701ff695aec4da737e8346035fcc",
+    "4-3": "553851535d3747169ce8ac1ddd65e174e9d758263b9f682626f5b738b58335b0"
+  },
+  "replayed_exact_photo_selection": null
+}

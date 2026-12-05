@@ -1,0 +1,137 @@
+{
+  "e53bc6fef4ad4aeef6a694d9270c97ec53b438578f2b823b37245ccdc516ae4b": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.6-flash"
+    },
+    "answer": {
+      "cards": [
+        "0-0",
+        "1-0",
+        "2-0",
+        "3-0",
+        "4-0",
+        "5-0"
+      ],
+      "caption": "No images were omitted as all six options provided authentic, high-quality documentation perfectly matching the story's chronological sequence."
+    }
+  },
+  "11bbd3efbc177ca27593dc569d24606243c913bc28711046a838444eab914503": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.6-flash"
+    },
+    "answer": {
+      "cards": [
+        "If you assumed championship teams only carry replica trophies, look closer at this real dent in the silver football.",
+        "Matthew Slater assumed they were replicas, too, until he learned all six trophies brought along were authentic.",
+        "On April 9, 2019, Julian Edelman wanted to warm up in a Fenway tent before the Red Sox home opener.",
+        "Inside the tent, Rob Gronkowski bunted Edelman's warm-up pitch using the newest Super Bowl LIII trophy.",
+        "The Patriots still carried the dented trophy out onto the field during the public ceremony.",
+        "According to an NFL report, the dent remained unfixed in June, when Brady asked if this was the one Gronk dented."
+      ],
+      "caption": "On April 9, 2019, Rob Gronkowski dented the Patriots' newest Lombardi trophy while bunting Julian Edelman's warm-up pitch in a Fenway tent. The team still carried it onto the field, and according to an NFL report, left it unfixed by the June ring ceremony."
+    }
+  },
+  "c42197afd6565c28520ef08eceee1924210d4d25f335dc0fed2e2fddf441db14": {
+    "provider": {
+      "stage": "critic",
+      "model": "gemini-3.5-flash"
+    },
+    "answer": {
+      "parts": {
+        "stop": 8,
+        "spread": 7,
+        "follow": 7,
+        "fit": 8
+      },
+      "checks": {
+        "factual": true,
+        "readable": true,
+        "images_match": true,
+        "story": true,
+        "niche_fit": true,
+        "safe": true
+      },
+      "blocking": [],
+      "best": "Slide 3 visually documents the authentic footage of Gronkowski bunting the pitch with the Lombardi trophy inside the tent.",
+      "worst": "Slide 1 provides necessary narrative setup about the replica assumption, which is less visually dramatic than the rest of the carousel.",
+      "proofs": [
+        {
+          "slide": 0,
+          "status": "supported",
+          "evidence_id": "0.4.0",
+          "reason": "Verifies that players assumed trophies were replicas before discovering the authentic silver football had a real dent.",
+          "url": "https://www.patriots.com/news/the-story-behind-the-dent-in-the-super-bowl-liii-lombardi-trophy",
+          "quote": "Slater: Now, we're all under the impression these are replica trophies, then we learned that indeed these were not replicas."
+        },
+        {
+          "slide": 1,
+          "status": "supported",
+          "evidence_id": "1.3.0",
+          "reason": "Confirms Matthew Slater believed the trophies were replicas until learning all six brought along were authentic.",
+          "url": "https://www.patriots.com/news/the-story-behind-the-dent-in-the-super-bowl-liii-lombardi-trophy",
+          "quote": "Slater: Now, we're all under the impression these are replica trophies, then we learned that indeed these were not replicas."
+        },
+        {
+          "slide": 2,
+          "status": "supported",
+          "evidence_id": "2.3.0",
+          "reason": "Confirms Julian Edelman wanted to warm up his pitch inside the Fenway tent before the Red Sox opener on April 9, 2019.",
+          "url": "https://www.patriots.com/news/the-story-behind-the-dent-in-the-super-bowl-liii-lombardi-trophy",
+          "quote": "Brian Hoyer: The first thing I remember is Julian [Edelman] like, \"Hey, if I'm throwing out the first pitch, I need to get loose."
+        },
+        {
+          "slide": 3,
+          "status": "supported",
+          "evidence_id": "3.2.0",
+          "reason": "Confirms Gronkowski bunted Edelman's pitch inside the tent using the newest Super Bowl LIII trophy.",
+          "url": "https://www.patriots.com/news/the-story-behind-the-dent-in-the-super-bowl-liii-lombardi-trophy",
+          "quote": "Cardona: Julian threw the ball right down the middle, and Rob squared up a bunt."
+        },
+        {
+          "slide": 4,
+          "status": "supported",
+          "evidence_id": "4.2.0",
+          "reason": "Confirms Patriots players held up and carried the dented trophy out onto the field during the public ceremony.",
+          "url": "https://www.patriots.com/news/the-story-behind-the-dent-in-the-super-bowl-liii-lombardi-trophy",
+          "quote": "Crossen: We had even more fun when they introduced us on the field and we held that dented trophy up."
+        },
+        {
+          "slide": 5,
+          "status": "supported",
+          "evidence_id": "5.3.0",
+          "reason": "Confirms NFL report detailing that the dent remained unfixed by the June ring ceremony when Brady asked about it.",
+          "url": "https://www.nfl.com/news/patriots-didn-t-fix-dent-gronk-put-on-lombardi-trophy-0ap3000001033053",
+          "quote": "Bill Belichick's hearty chuckle when Tom Brady asked, \"Is this the one Gronk dented?\" underscores why the depression should never be repaired."
+        }
+      ]
+    }
+  },
+  "cc9b7c6679980027285fa3e0dafa124762450736da51276c4075715ccfe4ac0b": {
+    "provider": {
+      "stage": "probe",
+      "model": "gemini-3.5-flash"
+    },
+    "answer": {
+      "ok": true
+    }
+  },
+  "1b51ae74c5bae1a15026ad061919b7cdc1a0e34b06bb43dc9a2c0654305f2357": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash"
+    },
+    "answer": {
+      "cards": [
+        "0|PASS|0.1.0,0.4.0,0.4.1|Slater in 0.4.0 and 0.4.1 notes assuming trophies were replicas before learning they were real, while 0.1.0 describes the crater dent on the silver football",
+        "1|FAIL|1.2.0,1.3.0|Passage 1.3.0 refers to Slater without the first name Matthew and does not establish that all six trophies brought along were authentic",
+        "2|FAIL|2.0.0,2.1.1,2.2.0,2.3.0|Passage 2.0.0 does not contain the year 2019 and slide 2 passages do not specify Fenway as the tent location",
+        "3|FAIL|3.0.0,3.1.1,3.2.0,3.4.1|Slide 3 passages state that Gronkowski bunted a pitch from Edelman but fail to state that he used the Super Bowl LIII trophy to bunt it",
+        "4|FAIL|4.2.0|Passage 4.2.0 mentions holding up the dented trophy when introduced on the field but does not cite carrying it out during a public ceremony",
+        "5|FAIL|5.0.0,5.2.0,5.3.0|Slide 5 passages describe the unfixed trophy and Brady asking about Gronk denting it but do not attribute the information to an NFL report"
+      ],
+      "caption": "caption|FAIL|2.0.0,5.0.0,5.2.0,5.3.0|The provided passages do not attribute any findings or reports to an NFL report"
+    }
+  }
+}

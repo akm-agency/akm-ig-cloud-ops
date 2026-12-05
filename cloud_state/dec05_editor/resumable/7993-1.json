@@ -1,0 +1,19 @@
+{
+  "5649f0373308edd5782dcdb74a23642b0984de38cdd553ab70e0e5a2ce54ac99": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.6-flash"
+    },
+    "answer": {
+      "cards": [
+        "0-0",
+        "1-0",
+        "2-0",
+        "SKIP",
+        "4-0",
+        "5-0"
+      ],
+      "caption": "Toyama transforms infrastructure into local art with collectible manhole cards. We start at the castle moat with a Pokémon cover, view the City Hall display, and highlight the Mizuhashi festival card. We omit the tram information center frame because it shows a building counter rather than the character card, then feature the English tram card and finish on the street cover aligned with a matching live tram."
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "time": "2026-12-05T08:28:12+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 5,
+      "follow": 5,
+      "fit": 8
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 4 clearly explains the practical use of the hand mirror to monitor traffic without losing forward momentum.",
+    "worst": "Slide 1 is a bit generic as an introductory hook compared to the specific utility details in subsequent slides.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "1.0.0",
+        "reason": "The quote directly confirms Dorothy Levitt drew on six years of daily driving.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "0.0.2",
+        "reason": "The quote verifies keeping the mirror in the little drawer and using it to check behind.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.1",
+        "reason": "The quote establishes the butcher-blue or brown linen overall protecting clothes.",
+        "url": "https://www.gutenberg.org/files/58956/58956-h/58956-h.htm",
+        "quote": "This should be made of butcher-blue or brown linen, to fasten at the back—the same shape as an artist’s overall."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.0",
+        "reason": "The quote documents that an ordinary hairpin could clear carburettor jet obstacles.",
+        "url": "https://www.gutenberg.org/files/58956/58956-h/58956-h.htm",
+        "quote": "It is a simple task to remove this with the carburetter jet spanner, and an ordinary hairpin would then remove every obstacle."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "0.0.3",
+        "reason": "The quote confirms seeing the rear without losing forward way using the mirror.",
+        "url": "",
+        "quote": ""
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "photos": [
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/the-woman-and-the-car/120928_0036.jpg",
+      "page": "https://publicdomainreview.org/collection/the-woman-and-the-car/",
+      "title": "Photo by H. W. Nicholls for the book, captioned ‘Drive your own car’.",
+      "photo_sha256": "e263a44e7d174f7c8c2dc5f9958e46bd486114af70aab1353f3ceeec101986a6",
+      "id": "4-0"
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/the-woman-and-the-car/120928_0009.jpg",
+      "page": "https://publicdomainreview.org/collection/the-woman-and-the-car/",
+      "title": "Original frontispiece portrait, credited to Foulsham & Banfield and captioned as Levitt's favourite photograph.",
+      "photo_sha256": "8e8ee766aaec5914ade2d2cb2cc9963e41752c1c93ffca3f1fd78dceb3554f90",
+      "id": "1-0"
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/the-woman-and-the-car/120928_0058.jpg",
+      "page": "https://publicdomainreview.org/collection/the-woman-and-the-car/",
+      "title": "The original book photograph headed ‘The useful overall’, showing Levitt and the car.",
+      "photo_sha256": "b28447414994fa40bd5dc166f211d247e56b161926da4b95d5ae28aa1d038fac",
+      "id": "2-0"
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/the-woman-and-the-car/120928_0100.jpg",
+      "page": "https://publicdomainreview.org/collection/the-woman-and-the-car/",
+      "title": "Levitt at the engine; the book captions this photo as a spark-plug repair. It is not a picture of the hairpin being used.",
+      "photo_sha256": "489b24aefa644caae0b1a71a844f3a6012c92821ec81378d6493a1c2ec5f00ce",
+      "id": "3-0"
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/the-woman-and-the-car/120928_0062.jpg",
+      "page": "https://publicdomainreview.org/collection/the-woman-and-the-car/",
+      "title": "Dorothy Levitt beside the open under-seat drawer in her car. Original book photograph by H. W. Nicholls.",
+      "photo_sha256": "874b11ffeed13cb11b6e7b567c3746fffd7b8e87c5543288adda3f24456e09a4",
+      "id": "0-0"
+    }
+  ],
+  "text": [
+    "Dorothy Levitt drew on six years of daily driving to advise motorists in her book.",
+    "She suggested keeping a hand mirror in a little drawer to check traffic behind.",
+    "An overall of butcher-blue or brown linen protected clothes from grease spots.",
+    "Levitt reported that an ordinary hairpin could clear carburettor jet obstacles.",
+    "The hand mirror let drivers see the rear without losing forward way."
+  ],
+  "caption": "Dorothy Levitt advocated for practical material culture based on six years of daily driving. She suggested carrying a hand mirror to monitor traffic and using hairpins for mechanical tasks."
+}

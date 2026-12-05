@@ -1,0 +1,59 @@
+{
+  "time": "2026-12-05T08:28:04+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "4-0",
+      "1-0",
+      "2-0",
+      "3-0",
+      "0-0"
+    ],
+    "caption": "Dorothy Levitt’s 1909 handbook, informed by six years of daily driving, advocated for practical material culture. She suggested carrying a hand mirror to monitor traffic and using hairpins for mechanical tasks like clearing carburettor jets. The selected images illustrate her driving attire, the car's storage, and maintenance, though no surviving photograph depicts her holding the mirror."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Dorothy Levitt beside the open under-seat drawer in her car. Original book photograph by H. W. Nicholls.",
+        "page": "https://publicdomainreview.org/collection/the-woman-and-the-car/"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Original frontispiece portrait, credited to Foulsham & Banfield and captioned as Levitt's favourite photograph.",
+        "page": "https://publicdomainreview.org/collection/the-woman-and-the-car/"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "The original book photograph headed ‘The useful overall’, showing Levitt and the car.",
+        "page": "https://publicdomainreview.org/collection/the-woman-and-the-car/"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Levitt at the engine; the book captions this photo as a spark-plug repair. It is not a picture of the hairpin being used.",
+        "page": "https://publicdomainreview.org/collection/the-woman-and-the-car/"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Photo by H. W. Nicholls for the book, captioned ‘Drive your own car’.",
+        "page": "https://publicdomainreview.org/collection/the-woman-and-the-car/"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "874b11ffeed13cb11b6e7b567c3746fffd7b8e87c5543288adda3f24456e09a4",
+    "1-0": "8e8ee766aaec5914ade2d2cb2cc9963e41752c1c93ffca3f1fd78dceb3554f90",
+    "2-0": "b28447414994fa40bd5dc166f211d247e56b161926da4b95d5ae28aa1d038fac",
+    "3-0": "489b24aefa644caae0b1a71a844f3a6012c92821ec81378d6493a1c2ec5f00ce",
+    "4-0": "e263a44e7d174f7c8c2dc5f9958e46bd486114af70aab1353f3ceeec101986a6"
+  },
+  "replayed_exact_photo_selection": 0
+}

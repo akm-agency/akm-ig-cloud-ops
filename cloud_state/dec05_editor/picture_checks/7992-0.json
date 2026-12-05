@@ -1,0 +1,68 @@
+{
+  "time": "2026-12-05T08:25:35+00:00",
+  "model": "gemini-3.6-flash",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "3-0",
+      "4-0",
+      "5-0"
+    ],
+    "caption": "No images were omitted as all six options provided authentic, high-quality documentation perfectly matching the story's chronological sequence."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Dwight Darian’s close-up of the actual round dent in the back of the football on the silver Super Bowl LIII trophy.",
+        "page": "https://www.patriots.com/news/the-story-behind-the-dent-in-the-super-bowl-liii-lombardi-trophy"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "The team film shows its lined-up trophies. There were six at Fenway, and teammate Matthew Slater said he initially thought they were replicas. The featured newest one was the real Super Bowl LIII award.",
+        "page": "https://www.patriots.com/video/how-gronk-dented-the-super-bowl-53-trophy"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Original team footage inside the left-field tent. Julian Edelman and other Patriots waited for the Red Sox ceremony. Edelman wanted to warm up for his ceremonial first pitch.",
+        "page": "https://www.patriots.com/video/how-gronk-dented-the-super-bowl-53-trophy"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Original color action footage of Gronk using the trophy to bunt the warm-up pitch Julian Edelman threw in the tent.",
+        "page": "https://www.patriots.com/video/how-gronk-dented-the-super-bowl-53-trophy"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Eric Adler’s photograph of Gronkowski lifting a Lombardi on the field at Fenway. The Patriots still brought the dented trophy in front of the crowd.",
+        "page": "https://www.patriots.com/news/the-story-behind-the-dent-in-the-super-bowl-liii-lombardi-trophy"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "The Patriots identify Rob Gronkowski in the June 6 ring ceremony photograph. The dent was still present at that ceremony, when Brady asked whether this was the one Gronk dented. This portrait shows Gronk, not Brady speaking.",
+        "page": "https://www.patriots.com/photos/best-images-from-the-patriots-super-bowl-liii-ring-ceremony-presented-by-encore"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "113be8baf65049103ff2b49bb7656c310a3ce5568c61dce7b9445e230ac80347",
+    "1-0": "6d4fcfe5b206293200dc04df0fb07221a833f15d2a2b047cd96abdad809fa4d4",
+    "2-0": "3e73491cc5583db102ab820fac0a9507c84bfcea877d2f41fdcb01091c691926",
+    "3-0": "0f0cfa52a70d1c4ef5ff709a7ec010503b7d34d568c180a16c5e8079ac009a26",
+    "4-0": "4fc547fb203ffc8f354893ba81517649f48418ed2426c730a40537f3392c663e",
+    "5-0": "959b3627845fb18c3fcd0b096fb83d0eb15654ba78503dd0fef68233ee37e65c"
+  },
+  "replayed_exact_photo_selection": null
+}

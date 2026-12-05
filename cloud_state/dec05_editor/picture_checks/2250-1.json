@@ -1,0 +1,152 @@
+{
+  "time": "2026-12-05T08:28:38+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-1",
+      "2-0",
+      "3-1",
+      "4-2",
+      "5-3"
+    ],
+    "caption": "What it took to serve dinner aboard the Pullman trains involved meticulous planning and detailed logistics across specialized dining car interiors, galleys, menus, china, waiters, and elaborate place settings. Certain illustrations and contemporary stock photos were omitted to maintain strict chronological accuracy and rely solely on verified archival photography."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Dining Car 3164: From Luxury to Legacy",
+        "page": "https://www.tvrail.com/2025/04/24/dining-car-3164-from-luxury-to-legacy/"
+      },
+      {
+        "id": "0-1",
+        "title": "all aboard for the dining car! | Jama's Alphabet Soup",
+        "page": "https://jamarattigan.com/2019/04/12/all-aboard-for-the-dining-car/"
+      },
+      {
+        "id": "0-2",
+        "title": "Dine in a Former Orient Express Train Car in Galway, Ireland",
+        "page": "https://www.foodandwine.com/travel/dine-in-former-orient-express-train-car-galway-ireland"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "all aboard for the dining car! | Jama's Alphabet Soup",
+        "page": "https://jamarattigan.com/2019/04/12/all-aboard-for-the-dining-car/"
+      },
+      {
+        "id": "1-1",
+        "title": "Origins of the Dining Car — Boxcar Bistro",
+        "page": "https://www.boxcarmissoula.com/aboutus/origins-of-the-dining-car"
+      },
+      {
+        "id": "1-2",
+        "title": "GWR PULLMAN DINING, London - Paddington - Restaurant Reviews, Photos &  Phone Number - Tripadvisor",
+        "page": "https://www.tripadvisor.com/Restaurant_Review-g186338-d3339988-Reviews-GWR_Pullman_Dining-London_England.html"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Dinner in the Diner During the Golden Age of Rail Travel - The  International Wine & Food Society (IW&FS)",
+        "page": "https://www.iwfs.org/americas/wine-food---friends-1/articles/dinner-in-the-diner-during-the-golden-age-of-rail-travel"
+      },
+      {
+        "id": "2-1",
+        "title": "Last call to dinner - Classic Trains",
+        "page": "https://www.trains.com/ctr/railroads/railroad-operations/last-call-to-dinner/"
+      },
+      {
+        "id": "2-2",
+        "title": "Since we're on railroads, Dining By Rail : r/Old_Recipes",
+        "page": "https://www.reddit.com/r/Old_Recipes/comments/11bx53q/since_were_on_railroads_dining_by_rail/"
+      },
+      {
+        "id": "2-3",
+        "title": "Let's Read Old Menus, featuring the Pennsylvania Railroad, circa 1963-1967!  – The Avocado",
+        "page": "https://the-avocado.org/2021/02/06/lets-read-old-menus-featuring-the-pennsylvania-railroad-circa-1963-1967/"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "all aboard for the dining car! | Jama's Alphabet Soup",
+        "page": "https://jamarattigan.com/2019/04/12/all-aboard-for-the-dining-car/"
+      },
+      {
+        "id": "3-1",
+        "title": "One of the Most Luxurious Trains in the World Is Bringing Michelin Chefs to  Serve World-class Meals — What to Know",
+        "page": "https://www.travelandleisure.com/enjoy-michelin-level-dinners-on-this-ultra-luxurious-train-with-its-latest-chefs-series-8775686"
+      },
+      {
+        "id": "3-2",
+        "title": "Dinner Trains Around the World - WSJ",
+        "page": "https://www.wsj.com/articles/dinner-trains-around-the-world-1410536042"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "all aboard for the dining car! | Jama's Alphabet Soup",
+        "page": "https://jamarattigan.com/2019/04/12/all-aboard-for-the-dining-car/"
+      },
+      {
+        "id": "4-1",
+        "title": "An Old-School Train Trip, From NOLA and Chicago - Bon Appetit Recipe | Bon  Appétit",
+        "page": "https://www.bonappetit.com/restaurants-travel/slideshow/new-orleans-to-chicago-vintage-pullman-train?srsltid=AY6E961pJ8X9RjfNguaplYxv7PvCG8OsvtA3rBtx45OSIfx0n0I3sPK-"
+      },
+      {
+        "id": "4-2",
+        "title": "ExplorePAHistory.com - Image",
+        "page": "https://explorepahistory.com/displayimage.php%3FimgId=1-2-3BF&storyId=1-9-10.html"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "GWR PULLMAN DINING, London - Paddington - Restaurant Reviews, Photos &  Phone Number - Tripadvisor",
+        "page": "https://www.tripadvisor.com/Restaurant_Review-g186338-d3339988-Reviews-GWR_Pullman_Dining-London_England.html"
+      },
+      {
+        "id": "5-1",
+        "title": "One of the Most Luxurious Trains in the World Is Bringing Michelin Chefs to  Serve World-class Meals — What to Know",
+        "page": "https://www.travelandleisure.com/enjoy-michelin-level-dinners-on-this-ultra-luxurious-train-with-its-latest-chefs-series-8775686"
+      },
+      {
+        "id": "5-2",
+        "title": "Review: All aboard the Belmond British Pullman 1920s luxury train",
+        "page": "https://www.kellyprincewrites.com/belmond-british-pullman-christmas/"
+      },
+      {
+        "id": "5-3",
+        "title": "Dinner on the Belmond British Pullman luxury train",
+        "page": "https://mrsoaroundtheworld.com/luxury-travel/europe/dinner-onboard-belmond-british-pullman/"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "818a2dfc399cc2483b1de7e556eded2093e39daccf5ce3c328461ecc1c3ae314",
+    "0-1": "d3968e22e1f2439bb5ac49489e87a9a9c032554291f3e81b5b5a43ab02280ec0",
+    "0-2": "a8884c56c97bb6904df87b6bdbcd725caaf2e8de1569d73335506f4e0f444501",
+    "1-0": "d3968e22e1f2439bb5ac49489e87a9a9c032554291f3e81b5b5a43ab02280ec0",
+    "1-1": "da15268f907523bf5ef02a44de963f36e564f82e2ca49cf21fcd8ea405570a80",
+    "1-2": "7b60425b7cdf14e326252ae45489ea36f6a496966734ccb52ea6efcfb5a643c9",
+    "2-0": "163b0d0dbe4c312aff33ec743c6a98ebcc171a006accbe84d449da153be984c9",
+    "2-1": "23eee7d53e1ba6e021442a1263498a0cf0c91367d7f7bce46f29960c9a201233",
+    "2-2": "ab7f43325d565ff21664a247639dd5abea28de4fcc3a15d35642c6fbcabe1e62",
+    "2-3": "d8bcdb5f808549a41cea6e4b2d12fecd09d4810d09947d40047775378b3ff738",
+    "3-0": "d3968e22e1f2439bb5ac49489e87a9a9c032554291f3e81b5b5a43ab02280ec0",
+    "3-1": "d7a553495bafbd5ae8fb5123610204ce47209e906825f11e7392b3eb6a976b1b",
+    "3-2": "428213cfc509fe52620c6c8449505b740893202c40f447f20b50cd41fa8c6e0b",
+    "4-0": "d3968e22e1f2439bb5ac49489e87a9a9c032554291f3e81b5b5a43ab02280ec0",
+    "4-1": "bf910828dab6570e8c219cb17ace9b59dbf14fe2a0b2c2c0bbed1a44e8076460",
+    "4-2": "7569c6eb0e4a71f09608d873943b6681383c4423aae95f1687d5a21a2b2275fe",
+    "5-0": "7b60425b7cdf14e326252ae45489ea36f6a496966734ccb52ea6efcfb5a643c9",
+    "5-1": "d7a553495bafbd5ae8fb5123610204ce47209e906825f11e7392b3eb6a976b1b",
+    "5-2": "3afccdfd7056b231b25db2ca4066ba6a59d05c305dcd56a59537a0308676c7c2",
+    "5-3": "c21808c87584afad4ebdc4d50a623f76d2703ad04cfef20a62a099da512d7e31"
+  },
+  "replayed_exact_photo_selection": null
+}

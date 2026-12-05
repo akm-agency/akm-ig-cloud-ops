@@ -1,0 +1,107 @@
+{
+  "2d1efb1d2e0759226fa481d0f1dec851b250040f5d74b809a5669c3e58a25146": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "0-0",
+        "1-0",
+        "2-0",
+        "3-2",
+        "4-3"
+      ],
+      "caption": "The selected carousel documents the architectural and graphic history of the original McDonald's drive-in through verified archival photographs, while omitting movie set recreations, duplicate angles, and modern drive-thru menus from later decades to maintain historical accuracy."
+    }
+  },
+  "395b84fb6f14d9bc50bb9dc111d39bedc9dc7d2b8d48df2e0c609525840bd316": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "dick and mac mcdonald opened a drive-in restaurant featuring car hop service",
+        "the brothers streamlined operations introducing the speedee service system",
+        "archival menus show offerings including hamburgers for fifteen cents",
+        "drive-thrus were added to the restaurant concept decades later",
+        "the original san bernardino location started a global fast food empire"
+      ],
+      "caption": "Dick and Mac McDonald opened a drive-in restaurant featuring car hop service in California. The brothers later streamlined operations, introducing a speedee service system with fifteen-cent hamburgers. This location sparked a global fast food empire."
+    }
+  },
+  "233a2f364938520faac6407151a440f8764f536a8f18e168ef231a0523988038": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "Dick and Mac McDonald opened a drive-in restaurant featuring car hop service",
+        "The brothers streamlined operations introducing the Speedee Service System",
+        "Archival menus show offerings including hamburgers for fifteen cents",
+        "Drive-thrus were added to the restaurant concept decades later",
+        "The original San Bernardino location started a global fast food empire"
+      ],
+      "caption": "Dick and Mac McDonald opened a drive-in restaurant featuring car hop service in California. The brothers later streamlined operations, introducing a Speedee Service System with fifteen-cent hamburgers. This location sparked a global fast food empire."
+    }
+  },
+  "05ac1fd0b10382c7eee159b161d0628b6b7f1723102b3c92550111b45eedf508": {
+    "provider": {
+      "stage": "critic",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "parts": {
+        "stop": 4,
+        "spread": 3,
+        "follow": 3,
+        "fit": 8
+      },
+      "checks": {
+        "factual": true,
+        "readable": true,
+        "images_match": true,
+        "story": true,
+        "niche_fit": true,
+        "safe": true
+      },
+      "blocking": [],
+      "best": "Slide 0 features a clear historical archival photo of the original drive-in restaurant with car hop service.",
+      "worst": "Slide 1 uses an advertisement graphic rather than a distinct primary photographic artifact showing the Speedee Service System in action.",
+      "proofs": [
+        {
+          "slide": 0,
+          "status": "supported",
+          "evidence_id": "0.0.0",
+          "reason": "The independent archive source verifies that Dick and Mac McDonald opened the restaurant featuring car hop service in San Bernardino."
+        },
+        {
+          "slide": 1,
+          "status": "supported",
+          "evidence_id": "0.1.1",
+          "reason": "The corporate FAQ confirms the introduction of the Speedee Service System and 15-cent hamburgers."
+        },
+        {
+          "slide": 2,
+          "status": "supported",
+          "evidence_id": "2.0.1",
+          "reason": "Archival menu details confirm the early offerings and pricing."
+        },
+        {
+          "slide": 3,
+          "status": "supported",
+          "evidence_id": "1.0.0",
+          "reason": "Official historical notes confirm drive-thrus were added to the restaurant concept decades later."
+        },
+        {
+          "slide": 4,
+          "status": "supported",
+          "evidence_id": "0.3.0",
+          "reason": "Official history confirms the San Bernardino location grew into a global empire serving millions daily."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "time": "2026-12-05T08:28:04+00:00",
+  "model": "gemini-3.6-flash",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "SKIP",
+      "4-0",
+      "5-0"
+    ],
+    "caption": "Toyama transforms infrastructure into local art with collectible manhole cards. We start at the castle moat with a Pokémon cover, view the City Hall display, and highlight the Mizuhashi festival card. We omit the tram information center frame because it shows a building counter rather than the character card, then feature the English tram card and finish on the street cover aligned with a matching live tram."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Real Pokémon sewer cover installed by the moat of Toyama Castle. The city also has free collector cards for some manholes. This specific Pokémon cover is not established as a card.",
+        "page": "https://www.toyamashi-kankoukyoukai.jp/en/model-course/toyama-manhole-card-walk/"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "An actual display of full-size decorated covers at City Hall. The 2024 Manhole Summit in Toyama had a commemorative cover; do not assert that every object in the display has a card.",
+        "page": "https://www.toyamashi-kankoukyoukai.jp/en/model-course/toyama-manhole-card-walk/"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Official reproduction of the Mizuhashi Bridge Festival card. The picture is a sewer cover showing its local festival, cherry blossoms and fireworks. The cards give the story behind designs on the back.",
+        "page": "https://www.toyamashi-kankoukyoukai.jp/en/model-course/toyama-manhole-card-walk/"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "The real tram information center inside Toyama Station hands out a different card featuring the manga character Akaza Akari. This image is the counter, not the manga character.",
+        "page": "https://www.toyamashi-kankoukyoukai.jp/en/model-course/toyama-manhole-card-walk/"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "An actual English-language Toyama Castle and Tram card shown by the local tourist board. Geographic coordinates printed on cards point to the cover. The photo on the front identifies the real object.",
+        "page": "https://www.toyamashi-kankoukyoukai.jp/en/model-course/toyama-manhole-card-walk/"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "Actual close-up of the streetcar manhole just outside Toyama Civic Plaza with a real white streetcar in the background. The Japanese-language version of the matching card is available inside the plaza; it is the same cover design as the English card, whose pickup point is elsewhere.",
+        "page": "https://www.toyamashi-kankoukyoukai.jp/en/model-course/toyama-manhole-card-walk/"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "2770cbf16b7f2b8c58f585597d06821d574c5c3a77cd2ea13c5bf3a096131afd",
+    "1-0": "3b2cb378f2016e9ebe65221115ed446915d0d995b023e3e5219450075356ad60",
+    "2-0": "25518d2404edf9286b59b31cad7a485f52024ee2ca0de9239ffcefec8cb3129a",
+    "3-0": "2a1f33ff3c5dbd0fa6685da11937974973f8b821e60b21d443012648d4317c32",
+    "4-0": "a63707705bf35155e6bb383765e5223780a1a3e7577031c2dcc83fb6976b192c",
+    "5-0": "de4f00803a10185c8287c99180e423e4c3285a5326b9a2c66d1b5cbdfab9ce79"
+  },
+  "replayed_exact_photo_selection": null
+}

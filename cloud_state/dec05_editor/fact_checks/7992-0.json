@@ -1,0 +1,10 @@
+{
+  "time": "2026-12-05T08:27:54+00:00",
+  "decision": {
+    "ok": false
+  },
+  "findings": {
+    "caption": "Specific source attribution declined: 1|FAIL|1.2.0,1.3.0|Passage 1.3.0 refers to Slater without the first name Matthew and does not establish that all six trophies brought along were authentic"
+  },
+  "model": "gemini-3.5-flash"
+}
