@@ -47,6 +47,8 @@ def run():
     ledger = read(ROOT / "cloud_state/review_inbox/decisions.json")
     report_path = ROOT / "cloud_state/campaigns/2026-12-05/feed-handoff.json"
     report = read(report_path)
+    veto_file = report_path.with_name("post-publication-vetoes.json")
+    vetoes = read(veto_file) if veto_file.is_file() else {}
     accounts = set(report["owned_accounts"])
     keys = {r["username"].lower():r for r in json.loads(os.environ["META_ACCOUNTS_JSON"])}
     before = dict(report["versions"])
@@ -75,8 +77,21 @@ def run():
         elif existing.get("graph_receipt"):
             raise RuntimeError("Published receipt disappeared from the delivery ledger: " + key)
         updated[key] = row
-    if updated != before:
+    for key,veto in vetoes.items():
+        if key in updated:
+            row=dict(updated[key])
+            row["editorial_status"] = veto["status"]
+            row["counts_toward_editorial_target"] = False
+            updated[key] = row
+    counts = {
+        "confirmed_publications":sum(bool(row.get("graph_receipt")) for row in updated.values()),
+        "confirmed_qualified":sum(bool(row.get("graph_receipt")) and key not in vetoes for key,row in updated.items()),
+        "published_with_material_error":sum(bool(updated.get(key,{}).get("graph_receipt")) for key in vetoes),
+    }
+    if updated != before or report.get("editorial_counts") != counts or report.get("post_publication_vetoes") != vetoes:
         report["versions"] = updated
+        report["editorial_counts"] = counts
+        report["post_publication_vetoes"] = vetoes
         report["as_of"] = dt.datetime.now(dt.timezone.utc).isoformat()
         checkpoint(ROOT,report_path,report)
     print("Verified against Meta:",sum("graph_receipt" in row for row in updated.values()),flush=True)
