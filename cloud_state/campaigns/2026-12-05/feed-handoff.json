@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-04T23:51:57.505505+00:00",
+ "as_of": "2026-12-05T00:02:35.182614+00:00",
  "operator": "Codex, current Dec 5 workspace",
  "scope": "Two strong editorial feed carousels per account on December 5. The eight advertising Reels are a separate campaign.",
  "accounts": [
@@ -48,15 +48,26 @@
    "slot": "2026-12-05 03:05",
    "cloud_version": "02bc63b00656a69de2f7f0de3581d01c1364b1bbd40c092d1f6358452f9ef6a5",
    "delivery": {
-    "status": "ready"
+    "status": "approved"
    },
    "folder": "cloud_state/posts/coverededit/cloud-stock-fbb9dfef5bf4340b17ef"
   },
   "dangerconstruction__cloud-dec05-st-francis-section-v2": {
    "slot": "2026-12-05 02:55",
    "cloud_version": "c1ac0d7d28be1893760b3d94fd3e6add5c5b3444118cff338511241e3aed9aca",
-   "delivery": {},
+   "delivery": {
+    "status": "published",
+    "media_id": "18041474630658804",
+    "permalink": "https://www.instagram.com/p/Dgi71UbDFLT/",
+    "published_at": "2026-12-04T23:56:26+0000"
+   },
    "folder": "cloud_state/posts/dangerconstruction/cloud-dec05-st-francis-section-v2"
+  },
+  "privatehoroscope__cloud-stock-d16723ad8f14f3a7bc76": {
+   "slot": "2026-12-05 03:05",
+   "cloud_version": "2d7a6df798da61198f1af7cddc8cfdfd62f61cebb07374e090cac4af8737bd88",
+   "delivery": {},
+   "folder": "cloud_state/posts/privatehoroscope/cloud-stock-d16723ad8f14f3a7bc76"
   }
  },
  "skip_current_versions": {
