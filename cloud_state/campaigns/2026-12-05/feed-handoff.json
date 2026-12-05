@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05T03:31:59.837982+00:00",
+  "as_of": "2026-12-05T04:14:08.310838+00:00",
   "operator": "Codex, current Dec 5 workspace",
   "scope": "Two strong editorial feed carousels per account on December 5. The eight advertising Reels are a separate campaign.",
   "accounts": [
@@ -283,6 +283,14 @@
         "timestamp": "2026-12-05T03:31:28+0000",
         "slides": 6
       }
+    },
+    "cookskillchief__cloud-dec05-verified-5414": {
+      "slot": "2026-12-05 07:14",
+      "cloud_version": "23945313421294583648063f4ea05a4f8626cf108b5faab78259d7dd98a154b8",
+      "delivery": {
+        "status": "ready"
+      },
+      "folder": "cloud_state/posts/cookskillchief/cloud-dec05-verified-5414"
     }
   },
   "cloud_workflows": {
