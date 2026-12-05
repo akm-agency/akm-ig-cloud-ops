@@ -1,0 +1,199 @@
+{
+  "spec": {
+    "topic": "The butterfly whose false head is at the wrong end",
+    "title": "The red-banded hairstreak uses tail-like appendages to mimic antennae on its rear, confusing predators.",
+    "cards": [
+      {
+        "text": "The red-banded hairstreak uses tail-like appendages to mimic antennae on its rear, confusing predators."
+      },
+      {
+        "text": "Owl butterflies carry large, round eyespots on their hindwings that resemble the eyes of an owl."
+      },
+      {
+        "text": "The Io moth features prominent hindwing eyespots with white centers that mimic the reflection of light."
+      },
+      {
+        "text": "The Tau Emperor moth displays highly contrasting patterns, which researchers hypothesize may intimidate predators."
+      },
+      {
+        "text": "Peacock butterflies possess false eyes that may distract predators away from vital body parts."
+      },
+      {
+        "text": "The spiny flower mantis raises its wings to display swirling eyespots, appearing larger to threaten predators."
+      }
+    ],
+    "caption": "Insects use deceptive markings to survive. Researchers hypothesize that these eyespots and false antennae may intimidate predators or distract them from vital areas. These strategies remain subjects of ongoing scientific study.",
+    "editorial_test": {
+      "recipient": "A friend who tries to spot the real head before the caption gives it away.",
+      "payoff": "Put the pictured species and the one distinctive visual clue on each slide. Lead with a butterfly that seems to have antennae on its rear. Across real museum photographs differentiate an observable structure from what researchers hypothesize about predators. Do not credit one function to every species. Spell the species common names as supplied.",
+      "primary_metric": "shares_per_1000"
+    }
+  },
+  "sources": [
+    {
+      "slide": 0,
+      "results": [
+        {
+          "url": "https://www.nhm.ac.uk/discover/why-do-butterflies-have-eyespots.html",
+          "title": "These look like antennae, but you are looking at the back of a red-banded hairstreak.",
+          "snippet": "'Other butterflies, like Lycaenidae, have got a series of little eyespots on their posterior and in some it looks like a head with antennae - so that would distract a predator to a non-vital part of the body'.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.nhm.ac.uk/discover/why-do-butterflies-have-eyespots.html",
+          "title": "These look like antennae, but you are looking at the back of a red-banded hairstreak.",
+          "snippet": "The red-banded hairstreak ( Calycopis cecrops ) in the family Lycaenidae has posterior markings, but also small tails that mimic antennae that confuse predators. Image © Umbris via Wikimedia Commons opens in a new window , licensed under CC BY-SA 3.0 opens in a new window",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 1,
+      "results": [
+        {
+          "url": "https://www.nhm.ac.uk/discover/why-do-butterflies-have-eyespots.html",
+          "title": "An owl butterfly carries the huge circles on its hindwings.",
+          "snippet": "The central and South American genus Caligo has large round eyespots on their hindwings which resemble owl eyes - giving them their common name of owl butterflies .",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "results": [
+        {
+          "url": "https://www.nhm.ac.uk/discover/why-do-butterflies-have-eyespots.html",
+          "title": "An Io moth’s white dot mimics reflected light.",
+          "snippet": "This male Io moth ( Automeris io ) features prominent eyespots on its hindwings. The white centre helps mimic the reflection of light off an eye. Image © Fyn Kynd via Flickr opens in a new window , licensed under CC BY 2.0 opens in a new window",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "results": [
+        {
+          "url": "https://www.nhm.ac.uk/discover/why-do-butterflies-have-eyespots.html",
+          "title": "The tau emperor in close-up illustrates a pattern: conspicuous contrast is another proposed explanation; the purpose remains a hypothesis.",
+          "snippet": "The intimidation hypothesis also suggests that eyespots are effective as they are a noticeable signal. This suggests that the butterflies and moths are off-putting to their predators as they are covered in patterns of bright, highly-contrasting colours.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.nhm.ac.uk/discover/why-do-butterflies-have-eyespots.html",
+          "title": "The tau emperor in close-up illustrates a pattern: conspicuous contrast is another proposed explanation; the purpose remains a hypothesis.",
+          "snippet": "A close up view of an eyespot on a Tau Emperor moth ( Aglia tau ). Image © Harald Süpfle via Wikimedia Commons opens in a new window , licensed under CC BY-SA 3.0 opens in a new window",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "results": [
+        {
+          "url": "https://www.nhm.ac.uk/discover/why-do-butterflies-have-eyespots.html",
+          "title": "Some researchers think false eyes might draw attacks away from a vulnerable head. Say it is a hypothesis, not universally proven.",
+          "snippet": "The first is that they evolved for intimidation. It's thought that eyespots simply mimic the eyes of predators. In this case they act as a deterrent to predators, making attackers think they are suddenly facing a larger and potentially dangerous animal.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.nhm.ac.uk/discover/why-do-butterflies-have-eyespots.html",
+          "title": "Some researchers think false eyes might draw attacks away from a vulnerable head. Say it is a hypothesis, not universally proven.",
+          "snippet": "'The eyespots might be used to draw attention. If a predator hits the head, it will kill the butterfly or moth instantly. So it may be that they're used to distract the predator away from vital parts of the body,' says Alessandro.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "results": [
+        {
+          "url": "https://www.nhm.ac.uk/discover/why-do-butterflies-have-eyespots.html",
+          "title": "The pattern extends to a mantis: it can raise its wings and display the marks.",
+          "snippet": "The spiny flower mantis uses its eyespots in a similar way to some butterflies and moths - to intimidate a predator. Image © Ngirilover via Wikimedia Commons opens in a new window , licensed under CC BY-SA 4.0 opens in a new window",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.nhm.ac.uk/discover/why-do-butterflies-have-eyespots.html",
+          "title": "The pattern extends to a mantis: it can raise its wings and display the marks.",
+          "snippet": "A striking example is the spiny flower mantis ( Pseudocreobotra wahlbergii ), native to southern and eastern Africa. Adults of this species have a swirling, green and yellow eyespot pattern on their forewings.",
+          "contiguous_archive_passage": true
+        },
+        {
+          "url": "https://www.nhm.ac.uk/discover/why-do-butterflies-have-eyespots.html",
+          "title": "The pattern extends to a mantis: it can raise its wings and display the marks.",
+          "snippet": "The mantis will raise its wings and prominently display the extra eyes, making it appear much larger and threatening to predators.",
+          "contiguous_archive_passage": true
+        }
+      ]
+    }
+  ],
+  "models": [
+    {
+      "stage": "revision",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "critic",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "probe",
+      "model": "gemini-3.1-flash-lite"
+    }
+  ],
+  "photos": [
+    {
+      "id": "0-0",
+      "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/butterfly-eyespots/eyespots-calycopis-cecrops-two-column.jpg",
+      "title": "The red-banded hairstreak ( Calycopis cecrops ) in the family Lycaenidae has posterior markings, but also small tails that mimic antennae that confuse predators. Image © Umbris via Wikimedia Commons opens in a new window , licensed under CC BY-SA 3.0 opens in a new window",
+      "page": "https://www.nhm.ac.uk/discover/why-do-butterflies-have-eyespots.html"
+    },
+    {
+      "id": "1-0",
+      "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/butterfly-eyespots/eyespots-owl-butterfly-two-column.jpg",
+      "title": "The central and South American genus Caligo has large round eyespots on their hindwings which resemble owl eyes - giving them their common name of owl butterflies .",
+      "page": "https://www.nhm.ac.uk/discover/why-do-butterflies-have-eyespots.html"
+    },
+    {
+      "id": "2-0",
+      "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/butterfly-eyespots/eyespots-automeris-io-two-column.jpg",
+      "title": "This male Io moth ( Automeris io ) features prominent eyespots on its hindwings. The white centre helps mimic the reflection of light off an eye. Image © Fyn Kynd via Flickr opens in a new window , licensed under CC BY 2.0 opens in a new window",
+      "page": "https://www.nhm.ac.uk/discover/why-do-butterflies-have-eyespots.html"
+    },
+    {
+      "id": "3-0",
+      "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/butterfly-eyespots/eyespots-aglia-tau-zoom-two-column.jpg",
+      "title": "A close up view of an eyespot on a Tau Emperor moth ( Aglia tau ). Image © Harald Süpfle via Wikimedia Commons opens in a new window , licensed under CC BY-SA 3.0 opens in a new window",
+      "page": "https://www.nhm.ac.uk/discover/why-do-butterflies-have-eyespots.html"
+    },
+    {
+      "id": "4-0",
+      "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/butterfly-eyespots/eyespots-peacock-butterfly-full-width.jpg",
+      "title": "Peacock butterflies are one of many species of butterflies and moths that have evolved false eyes to help defend themselves against predators",
+      "page": "https://www.nhm.ac.uk/discover/why-do-butterflies-have-eyespots.html"
+    },
+    {
+      "id": "5-0",
+      "url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/butterfly-eyespots/eyespots-spiny-flower-mantis-v2-two-column.jpg",
+      "title": "The spiny flower mantis uses its eyespots in a similar way to some butterflies and moths - to intimidate a predator. Image © Ngirilover via Wikimedia Commons opens in a new window , licensed under CC BY-SA 4.0 opens in a new window",
+      "page": "https://www.nhm.ac.uk/discover/why-do-butterflies-have-eyespots.html"
+    }
+  ],
+  "slide_sha256": [
+    "802481e23000f019b85390ea25dc4bbc160bac3fd9202eb621ade9d4aa729276",
+    "2111b4c68e0bc2250121221e4f8a45d487e33537366db1e4f6a684652dafdcfa",
+    "a6e3a117aef609a3cf42f8c3cff1bc9e9cd14ab34ffd7c062922ce995681094e",
+    "35d6f1544d9b8f3092fe1dc4be0c6cb8c427794e56af24ce505c522462020050",
+    "9a5562ef56f086359de2c760183d2c705066af740a94afa0ac6beb3a38722344",
+    "c757b4ead252bd91e39a23b4b52545a7b3a94e8668a8040b75daa1caa96db5f5",
+    "1f2ba9a60fb60a136fe7ee8503236c5b71992d776088af0672c6ec0bc3ca4c42"
+  ],
+  "primary_domains": [
+    "nhm.ac.uk"
+  ],
+  "supersedes": null
+}

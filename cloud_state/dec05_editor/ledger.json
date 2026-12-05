@@ -269,5 +269,150 @@
         }
       ]
     }
+  ],
+  "2951": [
+    {
+      "time": "2026-12-05T00:37:11+00:00",
+      "account": "americanfootballfights",
+      "state": "declined",
+      "reason": "Edited football edition lost named chronology or revived the 14-point shortcut",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
+  ],
+  "2952": [
+    {
+      "time": "2026-12-05T00:37:33+00:00",
+      "account": "americanfootballfights",
+      "state": "declined",
+      "reason": "Picture editor found fewer than five distinct, relevant real photos",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
+    }
+  ],
+  "2961": [
+    {
+      "time": "2026-12-05T00:37:55+00:00",
+      "account": "spottedhollywood",
+      "state": "admitted",
+      "reason": "",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
+  ],
+  "2962": [
+    {
+      "time": "2026-12-05T00:38:10+00:00",
+      "account": "insectpanic",
+      "state": "admitted",
+      "reason": "",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
+  ],
+  "361": [
+    {
+      "time": "2026-12-05T00:38:23+00:00",
+      "account": "womandrivings",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
+    }
+  ],
+  "1911": [
+    {
+      "time": "2026-12-05T00:38:47+00:00",
+      "account": "privatehoroscope",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
+    }
+  ],
+  "1912": [
+    {
+      "time": "2026-12-05T00:40:06+00:00",
+      "account": "foodservicecrash",
+      "state": "declined",
+      "reason": "Visual QA declined: score 2.00, spread 2, follow 2; The content fails to deliver the promised 'foodservice crash' or 'funny mishap' narrative, instead providing a dry historical summary of a library collection.; The niche fit is poor; the audience expects humor and 'wait, really?' plot twists, not archival library facts.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
+  ],
+  "1913": [
+    {
+      "time": "2026-12-05T00:40:19+00:00",
+      "account": "foodservicecrash",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
+    }
   ]
 }

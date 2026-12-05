@@ -1,0 +1,31 @@
+{
+  "account": "spottedhollywood",
+  "slug": "cloud-dec05-verified-2961",
+  "content_sha256": "603f726282836b67fdbe42924540e6d31224b34aa385f58de659ed9d85d69409",
+  "caption_sha256": "2bbb6857644d68b95a606b1d5be097c485b838eb4605543f89bd1fbf9318e750",
+  "slide_sha256": [
+    "0fa4d9d33e88ce07bf82c0b9eee047b2993f5c9c2fb4c88099145a62fd413e7c",
+    "5449bd3e561c105776633a907171b5dbc142482ef138978177104fe64ce2cda2",
+    "36f652ff3cc10f8e02ec22a702b14639084e9a69bbcb432a20cbdfa1add23c98",
+    "cf68c066bfc32f0c7d8d535de0f92689aee4405eea2afaa5ed896116d2d91e96",
+    "26cd3db703fb57175c0d767867d151042322b858d9d444acec54fef3d2c27249",
+    "96c376f803713de2b03e03ccb42da5dbedfb4f7311e246ba4511ea91256278f8",
+    "01629f80fee0f24425b5e98f162953aa873e38e713797dd98a4d69c6622ead51"
+  ],
+  "score": 8.4,
+  "parts": {
+    "stop": 9,
+    "spread": 8,
+    "follow": 8,
+    "fit": 9
+  },
+  "sources": [
+    "https://www.wetaworkshop.com/projects/bladerunner-2049"
+  ],
+  "critic_model": "gemini-3.1-flash-lite",
+  "fact_model": "gemini-3.1-flash-lite",
+  "fact_verified": true,
+  "qualified_at": "2026-12-05T00:37:55+00:00",
+  "edition": "2026-12-05",
+  "approval_status": "required"
+}

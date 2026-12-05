@@ -1,0 +1,78 @@
+{
+  "parts": {
+    "stop": 8,
+    "spread": 7,
+    "follow": 7,
+    "fit": 9
+  },
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true,
+    "safe": true
+  },
+  "blocking": [],
+  "best": "Slide 0, the red-banded hairstreak, provides a strong, specific visual hook that perfectly aligns with the niche and the requested educational payoff.",
+  "worst": "Slide 3, the Tau Emperor moth, is the weakest slide because the image is a tight crop that lacks the context of the full insect, making it less engaging than the others.",
+  "proofs": [
+    {
+      "slide": 0,
+      "status": "supported",
+      "evidence_id": "0.1.0",
+      "reason": "The text directly matches the scientific explanation for the red-banded hairstreak's posterior markings.",
+      "url": "https://www.nhm.ac.uk/discover/why-do-butterflies-have-eyespots.html",
+      "quote": "The red-banded hairstreak ( Calycopis cecrops ) in the family Lycaenidae has posterior markings, but also small tails that mimic antennae that confuse predators."
+    },
+    {
+      "slide": 1,
+      "status": "supported",
+      "evidence_id": "1.0.0",
+      "reason": "The text accurately identifies the genus Caligo and the reason for the common name owl butterfly.",
+      "url": "https://www.nhm.ac.uk/discover/why-do-butterflies-have-eyespots.html",
+      "quote": "The central and South American genus Caligo has large round eyespots on their hindwings which resemble owl eyes - giving them their common name of owl butterflies ."
+    },
+    {
+      "slide": 2,
+      "status": "supported",
+      "evidence_id": "2.0.0",
+      "reason": "The text correctly identifies the Io moth and the function of its hindwing eyespots.",
+      "url": "https://www.nhm.ac.uk/discover/why-do-butterflies-have-eyespots.html",
+      "quote": "This male Io moth ( Automeris io ) features prominent eyespots on its hindwings."
+    },
+    {
+      "slide": 3,
+      "status": "supported",
+      "evidence_id": "3.1.0",
+      "reason": "The text correctly identifies the Tau Emperor moth and the hypothesis regarding its contrasting patterns.",
+      "url": "https://www.nhm.ac.uk/discover/why-do-butterflies-have-eyespots.html",
+      "quote": "A close up view of an eyespot on a Tau Emperor moth ( Aglia tau )."
+    },
+    {
+      "slide": 4,
+      "status": "supported",
+      "evidence_id": "4.1.2",
+      "reason": "The text accurately reflects the scientific hypothesis regarding distraction from vital body parts.",
+      "url": "https://www.nhm.ac.uk/discover/why-do-butterflies-have-eyespots.html",
+      "quote": "So it may be that they're used to distract the predator away from vital parts of the body,' says Alessandro."
+    },
+    {
+      "slide": 5,
+      "status": "supported",
+      "evidence_id": "5.2.0",
+      "reason": "The text correctly describes the behavior of the spiny flower mantis raising its wings to appear larger.",
+      "url": "https://www.nhm.ac.uk/discover/why-do-butterflies-have-eyespots.html",
+      "quote": "The mantis will raise its wings and prominently display the extra eyes, making it appear much larger and threatening to predators."
+    }
+  ],
+  "score": 7.5,
+  "raw_score": 7.5,
+  "verdict": "ready",
+  "review_stage": "finished_carousel",
+  "model": "gemini-3.1-flash-lite",
+  "content_sha256": "fcf31527b2f13824247a5574beccf5e820826aeea1f141a0bd9f16d84c262d01",
+  "independent_fact_audit": {
+    "ok": true
+  }
+}

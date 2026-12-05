@@ -1,0 +1,111 @@
+{
+  "time": "2026-12-05T00:40:06+00:00",
+  "critic": {
+    "parts": {
+      "stop": 2,
+      "spread": 2,
+      "follow": 2,
+      "fit": 2
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": false,
+      "niche_fit": false,
+      "safe": true
+    },
+    "blocking": [
+      "The content fails to deliver the promised 'foodservice crash' or 'funny mishap' narrative, instead providing a dry historical summary of a library collection.",
+      "The niche fit is poor; the audience expects humor and 'wait, really?' plot twists, not archival library facts."
+    ],
+    "best": "Slide 0, as it provides a clear, historically accurate introduction to the subject of the menu collection.",
+    "worst": "Slide 4, as it is a generic summary of a digital project that lacks the 'crash' or 'mishap' hook required by the channel's brand promise.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "1.0.1",
+        "reason": "Confirms Miss Frank E. Buttolph began collecting menus on the Library's behalf in 1900.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.1.0",
+        "reason": "Confirms she added more than 25,000 menus to the collection until her death.",
+        "url": "https://digitalcollections.nypl.org/collections/e5114e30-c52f-012f-993c-58d385a7bc34",
+        "quote": "Miss Buttolph added to the collection of more than 25,000 menus until her death in 1924."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "3.1.2",
+        "reason": "Confirms that about two thirds of the menus in the collection are American.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.11",
+        "reason": "Confirms the collection contains approximately 45,000 items.",
+        "url": "https://www.nypl.org/research/support/whats-on-the-menu",
+        "quote": "The collection now contains approximately 45,000 items, about quarter of which have so far been digitized an"
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.0.2",
+        "reason": "Confirms dishes and prices were transcribed from digitized menus for a searchable index.",
+        "url": "https://www.nypl.org/research/support/whats-on-the-menu",
+        "quote": "The site was a crowdsourced project to transcribe dishes and prices from the Library's collection of digitized menus to create a searchable index and set of visualization tools that show changes in cuisine and prices over time."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "photos": [
+    {
+      "title": "The Woman Who Collected More Than 25,000 Menus - Gastro Obscura",
+      "url": "https://img.atlasobscura.com/vhunTnIl9CncrX_2YAWio6onq3auRGLPJq4vuNNr8lw/rs:fill:780:520:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy80NjRmZjMzOTMy/MDQwYWNjNThfRnJh/bmsgQnV0dG9scGgu/anBn.jpg",
+      "page": "https://www.atlasobscura.com/articles/frank-buttolph-menu-new-york-public-library-collection",
+      "id": "0-2"
+    },
+    {
+      "title": "Browse 18,000 historic menus in the New York Public Library – The History  Blog",
+      "url": "http://www.thehistoryblog.com/wp-content/uploads/2016/01/Astor-House-1843.jpg",
+      "page": "https://www.thehistoryblog.com/archives/40485",
+      "id": "1-0"
+    },
+    {
+      "title": "Toots Shor. Buttolph menus collection. — NYPL's Public Domain Archive",
+      "url": "https://cache.getarchive.net/Prod/thumb/cdn6/L3Bob3RvLzE5NTQvMDEvMDEvdG9vdHMtc2hvci0yZWJhYTItNjQwLmpwZw%3D%3D/512/704/webp",
+      "page": "https://nypl.getarchive.net/media/toots-shor-e920d8",
+      "id": "2-1"
+    },
+    {
+      "title": "A History of Menus is a Menu of History",
+      "url": "https://pudding.cool/2026/06/menu-story/assets/menus/474586.webp",
+      "page": "https://pudding.cool/2026/06/menu-story/",
+      "id": "3-3"
+    },
+    {
+      "title": "Historic Menus Go Digital, Tap into New Yorkers' Food Memories | Observer",
+      "url": "https://observer-media.go-vip.net/wp-content/uploads/sites/2/2015/02/the-oak-room-menu.jpg?w=454",
+      "page": "https://observer.com/2015/03/whats-on-the-menu-historic-menus-go-digital-tap-into-new-yorkers-food-memories/",
+      "id": "4-1"
+    }
+  ],
+  "text": [
+    "Miss Frank E. Buttolph began collecting menus on the Library's behalf in 1900.",
+    "She added more than 25,000 menus to the collection until her death.",
+    "The Library reported that about two thirds of the menus are American.",
+    "The collection grew to contain approximately 45,000 items over time.",
+    "Dishes and prices were transcribed from digitized menus for a searchable index."
+  ],
+  "caption": "Miss Frank E. Buttolph collected more than 25,000 menus for the Library's Rare Book Division. The collection has continued to grow to approximately 45,000 items."
+}

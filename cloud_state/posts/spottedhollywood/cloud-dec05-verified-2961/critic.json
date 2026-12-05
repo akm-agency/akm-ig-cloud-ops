@@ -1,0 +1,78 @@
+{
+  "parts": {
+    "stop": 9,
+    "spread": 8,
+    "follow": 8,
+    "fit": 9
+  },
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true,
+    "safe": true
+  },
+  "blocking": [],
+  "best": "Slide 2, as it provides a tangible, fascinating behind-the-scenes detail about the scale and logistics of the physical models that directly addresses the 'human hands' aspect of the narrative.",
+  "worst": "Slide 5, as it is slightly more generic compared to the specific technical insights provided in the preceding slides.",
+  "proofs": [
+    {
+      "slide": 0,
+      "status": "supported",
+      "evidence_id": "0.0.1",
+      "reason": "Confirms the film features physical miniatures built and filmed in New Zealand.",
+      "url": "https://www.wetaworkshop.com/projects/bladerunner-2049",
+      "quote": "Alongside stunning visuals and cutting-edge digital effects, the film features monumental physical miniatures, built and filmed in New Zealand by Wētā Workshop."
+    },
+    {
+      "slide": 1,
+      "status": "supported",
+      "evidence_id": "1.0.1",
+      "reason": "Confirms some structures were so large they dwarfed the artists who worked on them.",
+      "url": "https://www.wetaworkshop.com/projects/bladerunner-2049",
+      "quote": "Under the leadership of Wētā Workshop senior art director Ben Milsom and production manager Holly Beals, the Workshop crew combined precise 3D modelling and laser-cutting techniques with traditional model-making craftsmanship, to build a series of towering structures; some so large that, even shrunk to as little as 600th scale, they dwarfed the artists and technicians who worked on them."
+    },
+    {
+      "slide": 2,
+      "status": "supported",
+      "evidence_id": "2.0.1",
+      "reason": "Confirms the LAPD building had to be transported to set in three pieces.",
+      "url": "https://www.wetaworkshop.com/projects/bladerunner-2049",
+      "quote": "Built in the Workshop’s Miramar Peninsula facility, it had to be transported to set in three pieces."
+    },
+    {
+      "slide": 3,
+      "status": "supported",
+      "evidence_id": "3.0.2",
+      "reason": "Confirms Wallace Towers were constructed around steel frames and required a crane to lift.",
+      "url": "https://www.wetaworkshop.com/projects/bladerunner-2049",
+      "quote": "The pyramid-shaped Wallace Towers, constructed around steel frames, could only be lifted by crane; while the Trash Mesa, built in 87th scale, nearly filled the floor of its Avalon stage."
+    },
+    {
+      "slide": 4,
+      "status": "supported",
+      "evidence_id": "4.0.0",
+      "reason": "Confirms the miniatures were shot in Wellington while production occurred in Hungary.",
+      "url": "https://www.wetaworkshop.com/projects/bladerunner-2049",
+      "quote": "The miniatures’ build and shoot took place in Wellington in tandem with the film’s production in Hungary."
+    },
+    {
+      "slide": 5,
+      "status": "supported",
+      "evidence_id": "5.0.1",
+      "reason": "Confirms the use of physical miniatures alongside digital effects.",
+      "url": "https://www.wetaworkshop.com/projects/bladerunner-2049",
+      "quote": "Alongside stunning visuals and cutting-edge digital effects, the film features monumental physical miniatures, built and filmed in New Zealand by Wētā Workshop."
+    }
+  ],
+  "score": 8.4,
+  "raw_score": 8.4,
+  "verdict": "ready",
+  "review_stage": "finished_carousel",
+  "model": "gemini-3.1-flash-lite",
+  "content_sha256": "603f726282836b67fdbe42924540e6d31224b34aa385f58de659ed9d85d69409",
+  "independent_fact_audit": {
+    "ok": true
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "account": "spottedhollywood",
+  "id": "cloud-dec05-verified-2961",
+  "title": "The future of Los Angeles was built by hand in New Zealand.",
+  "cover": "The future of Los Angeles was built by hand in New Zealand.",
+  "topic": "The model police tower in Blade Runner 2049 had to travel in three pieces",
+  "status": "ready",
+  "requires_approval": true,
+  "created_at": "2026-12-05T00:37:55+00:00",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg"
+  ],
+  "slide_sha256": [
+    "0fa4d9d33e88ce07bf82c0b9eee047b2993f5c9c2fb4c88099145a62fd413e7c",
+    "5449bd3e561c105776633a907171b5dbc142482ef138978177104fe64ce2cda2",
+    "36f652ff3cc10f8e02ec22a702b14639084e9a69bbcb432a20cbdfa1add23c98",
+    "cf68c066bfc32f0c7d8d535de0f92689aee4405eea2afaa5ed896116d2d91e96",
+    "26cd3db703fb57175c0d767867d151042322b858d9d444acec54fef3d2c27249",
+    "96c376f803713de2b03e03ccb42da5dbedfb4f7311e246ba4511ea91256278f8",
+    "01629f80fee0f24425b5e98f162953aa873e38e713797dd98a4d69c6622ead51"
+  ],
+  "caption": "Blade Runner 2049 featured monumental physical miniatures built by Wētā Workshop. These structures were filmed in New Zealand while the main production occurred in Hungary. Only portions of the film utilized these physical models.",
+  "score": 8.4,
+  "sources": [
+    "https://www.wetaworkshop.com/projects/bladerunner-2049"
+  ]
+}
