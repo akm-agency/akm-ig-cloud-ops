@@ -164,14 +164,21 @@ def run():
     STATE.mkdir(parents=True,exist_ok=True)
     ledger=read(STATE/"ledger.json",{})
     selected=os.getenv("DEC05_ACCOUNT","all")
+    chosen_accounts={"basketballmomentsus","americanfootballfights"} if selected=="sports" else {selected}
     maximum=int(os.getenv("DEC05_LIMIT","3"))
-    for job in sorted(jobs,key=lambda j: len(ledger.get(str(j["id"]),[]))):
+    order=lambda j:(0 if selected=="sports" and str(j["id"]) in {"1951","1952","1953","1954"} else 1,len(ledger.get(str(j["id"]),[])))
+    for job in sorted(jobs,key=order):
         k=str(job["id"]); history=ledger.get(k,[])
         outcomes=[e for e in history if e["state"]!="provider_unavailable"]
-        if not maximum or (selected!="all" and selected!=job["account"]): continue
+        if not maximum or ("all" not in chosen_accounts and job["account"] not in chosen_accounts): continue
         if len(outcomes)>=2 or any(e["state"] in ("admitted","already_admitted") for e in history): continue
         # Avoid additional work once two editions from this release exist on the account.
-        if len(list((ROOT/"cloud_state/posts"/job["account"]).glob("cloud-dec05-*/publish.json")))>=2: continue
+        count=0
+        for f in (ROOT/"cloud_state/posts"/job["account"]).glob("cloud-dec05-*/publish.json"):
+            manifest=read(f,{})
+            status=read(f.parent/"delivery.json",{}).get("status") or manifest.get("status")
+            if status in {"ready","approved","scheduled","publishing","published"}:count+=1
+        if count>=2: continue
         models=provider.Models(STATE)
         try:
             with tempfile.TemporaryDirectory(dir=ROOT) as scratch:
