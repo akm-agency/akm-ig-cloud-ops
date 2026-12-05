@@ -1,0 +1,101 @@
+{
+  "274354a89c43d8322cf3dba3af637f55df87c10da0c872e1f295043f8af9a0a0": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.6-flash"
+    },
+    "answer": {
+      "cards": [
+        "0-0",
+        "1-0",
+        "2-0",
+        "3-0",
+        "4-0",
+        "5-0"
+      ],
+      "caption": "Selected all six authentic documentary photographs capturing ocularist Jost handcrafting a glass eye step by step, with no omissions required."
+    }
+  },
+  "4257dc0f4d0e2bd55d7e92f7d6f87a0250025a9805912892baf31060d737ac2a": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.6-flash"
+    },
+    "answer": {
+      "cards": [
+        "An artificial eye starts with tubing made of cryolite, the same glass Lauscha uses for Christmas baubles.",
+        "Ocularist Jost Haas heats the glass over a flame, blowing a hollow sphere shaped to match the patient.",
+        "He fuses a dark glass disc directly onto the sphere to build the iris.",
+        "Rods of colored glass are melted over the disc to paint the exact shade of the living eye.",
+        "Jost prefers working with the patient sitting right in front of him, though he can craft from a pattern if needed.",
+        "To make the final prosthesis unnoticeable, he adds intricate details like delicate fine veins."
+      ],
+      "caption": "Ocularist Jost Haas crafts custom artificial eyes by heating cryolite glass tubing over a flame. He fuses a dark disc for the iris and paints colors using glass rods to match the patient's eye, adding tiny details like veins."
+    }
+  },
+  "939069a0805393d7b25da911eb9d8e6f1f32418f672bee67731830af7e9d25e6": {
+    "provider": {
+      "stage": "critic",
+      "model": "gemini-3.6-flash"
+    },
+    "answer": {
+      "parts": {
+        "stop": 6,
+        "spread": 5,
+        "follow": 4,
+        "fit": 3
+      },
+      "checks": {
+        "factual": true,
+        "readable": true,
+        "images_match": true,
+        "story": true,
+        "niche_fit": false,
+        "safe": true
+      },
+      "blocking": [
+        "Content mismatch with account niche: making glass prosthetics does not cover anesthesia reactions or consciousness switching off."
+      ],
+      "best": "Slide 3 visually details the intricate process of painting the iris with colored glass rods.",
+      "worst": "Slide 0 fails to hook the target audience expecting anesthesia reactions.",
+      "proofs": [
+        {
+          "slide": 0,
+          "status": "supported",
+          "evidence_id": "0.0.archive",
+          "reason": "Verifies that cryolite glass tubing from Lauscha (famous for Christmas baubles) is used for artificial eyes."
+        },
+        {
+          "slide": 1,
+          "status": "supported",
+          "evidence_id": "1.0.archive",
+          "reason": "Verifies Jost Haas heats the rod and blows a sphere to match the patient's eye shape."
+        },
+        {
+          "slide": 2,
+          "status": "supported",
+          "evidence_id": "2.0.archive",
+          "reason": "Verifies fusing a dark glass disc onto the sphere to form the iris."
+        },
+        {
+          "slide": 3,
+          "status": "supported",
+          "evidence_id": "3.0.archive",
+          "reason": "Verifies painting onto the disc with colored glass rods to match eye color."
+        },
+        {
+          "slide": 4,
+          "status": "supported",
+          "evidence_id": "4.0.archive",
+          "reason": "Verifies preference for working in person (in situ) or using a pattern if the patient cannot travel."
+        },
+        {
+          "slide": 5,
+          "status": "supported",
+          "evidence_id": "5.0.archive",
+          "reason": "Verifies adding fine details such as veins to match the patient's eye and make it look natural."
+        }
+      ]
+    }
+  }
+}

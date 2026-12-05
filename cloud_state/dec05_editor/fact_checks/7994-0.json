@@ -1,0 +1,10 @@
+{
+  "time": "2026-12-05T08:17:29+00:00",
+  "decision": {
+    "ok": false
+  },
+  "findings": {
+    "caption": "Specific source attribution declined: 0|FAIL|0.1.0, 0.2.1|none counted; own-slide passages do not cite red or blue arrows or camera frames"
+  },
+  "model": "gemini-3.5-flash"
+}

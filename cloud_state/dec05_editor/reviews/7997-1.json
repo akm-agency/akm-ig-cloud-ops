@@ -1,0 +1,129 @@
+{
+  "time": "2026-12-05T08:19:28+00:00",
+  "critic": {
+    "parts": {
+      "stop": 7,
+      "spread": 6,
+      "follow": 5,
+      "fit": 8
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 3 for the specific technical detail of the 10cm water line penalty which adds authenticity to the service-industry niche.",
+    "worst": "Slide 1 as the logistical detail of volunteers is less engaging than the competition rules or results.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.1.3",
+        "reason": "The source establishes the challenge of keeping the tray intact without running (walking fast) and without spilling until the finish.",
+        "url": "https://www.eaudeparis.fr/actualit%C3%A9s/revivez-la-course-des-cafes",
+        "quote": "Le défi : établir le meilleur chronomètre et garder son plateau intact, sans courir et sans en renverser le contenu, jusqu’à l’arrivée."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.0",
+        "reason": "The source confirms that volunteers distributed the specific items mentioned: trays, water glasses, cups, and croissants.",
+        "url": "https://www.eaudeparis.fr/actualit%C3%A9s/revivez-la-course-des-cafes",
+        "quote": "Une cinquantaine de bénévoles s’affaire pour distribuer rapidement dossards, tabliers, plateaux, verres d’eau, tasses et croissants."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.1.0",
+        "reason": "The source explicitly lists carrying the tray with two hands as a cause for disqualification.",
+        "url": "https://www.eaudeparis.fr/sites/default/files/2024-03/R%C3%A8glement%20course%20des%20caf%C3%A9s%2024%20mars%202024.pdf#page=3",
+        "quote": "À l’arrivée des concurrents, un contrôle des participants par un jury sera effectué et des pénalités pourront être attribuées (minutes retirées du chrono d’arrivée ou disqualification) : Rappel de ce que contiendra le plateau : un verre d’eau, une tasse à café, un croissant - Niveau d’eau du verre en dessous de la jauge située à 10 cm de hauteur du verre : + 30 s - Verre vide : + 1 min - Élément manquant ou cassé : + 2 min - Plateau perdu : disqualification - Mauvais comportement pendant l’épreuve : disqualification - Plateau porté à deux mains : disqualification - Non-respect du parcours : disqualification - Non-respect du code vestimentaire"
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.0",
+        "reason": "The source confirms a 30-second penalty for water levels below the 10cm gauge mark.",
+        "url": "https://www.eaudeparis.fr/sites/default/files/2024-03/R%C3%A8glement%20course%20des%20caf%C3%A9s%2024%20mars%202024.pdf#page=3",
+        "quote": "À l’arrivée des concurrents, un contrôle des participants par un jury sera effectué et des pénalités pourront être attribuées (minutes retirées du chrono d’arrivée ou disqualification) : Rappel de ce que contiendra le plateau : un verre d’eau, une tasse à café, un croissant - Niveau d’eau du verre en dessous de la jauge située à 10 cm de hauteur du verre : + 30 s - Verre vide : + 1 min - Élément manquant ou cassé : + 2 min - Plateau perdu : disqualification - Mauvais comportement pendant l’épreuve : disqualification - Plateau porté à deux mains : disqualification - Non-respect du parcours : disqualification - Non-respect du code vestimentaire"
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.0.0",
+        "reason": "The source confirms Samy Lamrous arrived first with a time of 13 minutes and 30 seconds.",
+        "url": "https://www.eaudeparis.fr/actualit%C3%A9s/revivez-la-course-des-cafes",
+        "quote": "En seulement 13 minutes et 30 secondes plus tard, Samy Lamrous arrive le premier sur la ligne d’arrivée."
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "5.1.2",
+        "reason": "The source confirms that winners received a place (ticket) for the Olympic opening ceremony.",
+        "url": "https://www.eaudeparis.fr/actualit%C3%A9s/revivez-la-course-des-cafes",
+        "quote": "En plus des très beaux lots offerts par GHR Paris-Île de France et l’UMIH Paris-Île de France , ils et elles reçoivent une place pour la cérémonie d’ouverture des Jeux Olympiques, le 26 juillet prochain."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "photos": [
+    {
+      "url": "https://www.eaudeparis.fr/sites/default/files/styles/thumbnail_carrousel_medium/public/2024-03/15_Course%20Des%20Cafe%CC%81s-%2024.03.24%20-%20Benoit%20Diacre%20-%20215.jpg?itok=sEnwFMts",
+      "page": "https://www.eaudeparis.fr/actualit%C3%A9s/revivez-la-course-des-cafes",
+      "title": "Actual pictured competitor 43 walks with a service tray balanced on one hand. The Paris café workers were competing to finish fastest without running or spilling. Do not claim this competitor spilled or set a record.",
+      "photo_sha256": "de4b2979d3964cfbe3f1808cb644ca965f13834ef89ede9aa79a60f1ff454980",
+      "id": "0-0"
+    },
+    {
+      "url": "https://www.eaudeparis.fr/sites/default/files/styles/thumbnail_carrousel_medium/public/2024-03/5_240324_Course%20des%20caf%C3%A9s_%20J%20Brueder%20VdP_appren%20%2817%29.jpg?itok=ojCkB8ZB",
+      "page": "https://www.eaudeparis.fr/actualit%C3%A9s/revivez-la-course-des-cafes",
+      "title": "At the apprentice start a young server carries the actual croissant, glass and cup. Volunteers supplied trays and place settings. The contest sent the servers on a two-kilometer loop through the Marais.",
+      "photo_sha256": "7af798492ae0f00b92e906f76829a9543db8299436a98e9b2910ce46edbbbe24",
+      "id": "1-0"
+    },
+    {
+      "url": "https://www.eaudeparis.fr/sites/default/files/styles/thumbnail_carrousel_medium/public/2024-03/10_240324_La%20Course%20des%20Caf%C3%A9s_%20J%20Brueder_VdP_depart%20pr%20%2815%29.jpg?itok=HrUGmkOO",
+      "page": "https://www.eaudeparis.fr/actualit%C3%A9s/revivez-la-course-des-cafes",
+      "title": "A formally dressed participant in the professional field carries a tray one-handed. Participants arriving with their tray carried in two hands were disqualified under the published rules. Do not claim this photographed participant was penalized.",
+      "photo_sha256": "ca60aab2784eb8ec8e97a055cf9e62108405fe6e6eb853112e1781d511048327",
+      "id": "2-0"
+    },
+    {
+      "url": "https://www.eaudeparis.fr/sites/default/files/2024-03/R%C3%A8glement%20course%20des%20caf%C3%A9s%2024%20mars%202024.pdf#page=3",
+      "page": "https://www.eaudeparis.fr/sites/default/files/2024-03/R%C3%A8glement%20course%20des%20caf%C3%A9s%2024%20mars%202024.pdf#page=3",
+      "title": "Facsimile of actual March 24 scoring rules, designed to show the marked water-level penalty. The line below the 10-centimeter mark incurred 30 seconds, an empty glass one minute, a missing or broken item two minutes. Serve only the single sharpest detail here. No invented judges, tools or penalized contestants.",
+      "photo_sha256": "4ef6764e0aaae2d8ba97cc89bb8754897e7e1a1ce8cf537e6b243d1e41bc2047",
+      "id": "3-0"
+    },
+    {
+      "url": "https://www.eaudeparis.fr/sites/default/files/styles/thumbnail_carrousel_medium/public/2024-03/19_La%20Course%20Des%20Garc%CC%A7ons%20De%20Cafe%CC%81s%20-%2024.03.24%20-%20Benoit%20Diacre%20-%20196_0.jpg?itok=GuZrIZzx",
+      "page": "https://www.eaudeparis.fr/actualit%C3%A9s/revivez-la-course-des-cafes",
+      "title": "Closing photograph of Samy Lamrous coming through the event finish arch. He reached the line in 13 minutes 30 seconds. He won the men’s professional competition. Do not assign his time to the other winner or combine their times.",
+      "photo_sha256": "ba2d0f7b0c6c12972371fa388080758d166cc41ab7360c595c82f4600f0ef389",
+      "id": "4-0"
+    },
+    {
+      "url": "https://www.eaudeparis.fr/sites/default/files/styles/thumbnail_carrousel_medium/public/2024-03/Course%20des%20caf%C3%A9s_%202%20gagnants%20h%20f_c%20Benoit%20Diacre_actu_0.jpg?itok=pftYaINY",
+      "page": "https://www.eaudeparis.fr/actualit%C3%A9s/revivez-la-course-des-cafes",
+      "title": "Both professional winners with their medals, Samy Lamrous and Pauline Van Wymeersch. She finished in 14 minutes 12 seconds. The awards included a place at the Olympics opening ceremony for the winners, not a spot in the Olympic competition.",
+      "photo_sha256": "6e06c57fa581f05b64dcc42951a46f7d3d8f2d31b5519fdaa6aeeb15fc8ec3de",
+      "id": "5-0"
+    }
+  ],
+  "text": [
+    "Walk fast, keep the tray intact, and do not spill a drop on service duty.",
+    "Volunteers handed out trays, water glasses, coffee cups, and croissants for the route.",
+    "Rules explicitly banned carrying the service tray using two hands.",
+    "Water levels dropping below the ten-centimeter mark incurred a thirty-second penalty.",
+    "Samy Lamrous finished the men's professional course in thirteen minutes and thirty seconds.",
+    "Winners Samy Lamrous and Pauline van Wymeersch received opening ceremony tickets."
+  ],
+  "caption": "Servers tackled a two-kilometer route keeping trays intact without running. Rules imposed time penalties for low water levels or missing items. Winners received opening ceremony tickets.\n\nPhotos: Benoît Diacre / The French Studio and Joséphine Brueder / Ville de Paris, via Eau de Paris. Rules: Eau de Paris."
+}

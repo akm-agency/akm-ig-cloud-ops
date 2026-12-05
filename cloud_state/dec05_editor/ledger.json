@@ -2527,6 +2527,36 @@
         }
       ],
       "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T08:15:26+00:00",
+      "account": "cookskillchief",
+      "state": "declined",
+      "reason": "Independent post-critic fact check declined: Julia Child donated her Cambridge kitchen in 2001, while 30 French copper pans and their pegboard were lent to Napa. After COPIA closed in 2008, her family offered the cookware to the Smithsonian, where they rejoined the exhibition in July 2009.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3-flash-preview",
+          "replayed_exact_input": "ea987479a5feb9ba8285c394845fc4424f492c22dee2a5c47fc3f4a998abd47f"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.6-flash"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "5416": [
@@ -3054,6 +3084,31 @@
         }
       ],
       "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T08:19:28+00:00",
+      "account": "foodservicecrash",
+      "state": "declined",
+      "reason": "Visual QA declined: score 6.20, spread 6, follow 5; Slide 1 as the logistical detail of volunteers is less engaging than the competition rules or results.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3-flash-preview"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "5421": [
@@ -3069,11 +3124,40 @@
         }
       ],
       "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T08:18:29+00:00",
+      "account": "foodservicecrash",
+      "state": "declined",
+      "reason": "Visual QA declined: score 4.50, spread 4, follow 4; Slide 0 features a tightly cropped, low-contrast historical image that is visually underwhelming as a cover hook.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.6-flash"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "5415": [
     {
       "time": "2026-12-05T03:30:52+00:00",
+      "account": "foodservicecrash",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": [],
+      "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T08:18:29+00:00",
       "account": "foodservicecrash",
       "state": "declined",
       "reason": "Fewer than five independently documented photo rows",
@@ -3115,6 +3199,14 @@
   "5423": [
     {
       "time": "2026-12-05T04:16:52+00:00",
+      "account": "djtransitionsworlds",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": [],
+      "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T08:19:30+00:00",
       "account": "djtransitionsworlds",
       "state": "declined",
       "reason": "Fewer than five independently documented photo rows",
@@ -3276,6 +3368,19 @@
         }
       ],
       "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T08:19:33+00:00",
+      "account": "monstrousmovies",
+      "state": "declined",
+      "reason": "Picture editor found fewer than five distinct, relevant real photos",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
     }
   ],
   "7994": [
@@ -3301,6 +3406,35 @@
       "state": "provider_unavailable",
       "reason": "Gemini unavailable, reserve gate closed: gemini-3.6-flash HTTP 429, gemini-3.5-flash HTTP 429, gemini-3.5-flash-lite HTTP 429, gemini-3-flash-preview HTTP 429, gemini-3.1-flash-lite HTTP 429",
       "models": [],
+      "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T08:17:29+00:00",
+      "account": "rocksfalls",
+      "state": "declined",
+      "reason": "Specific source attribution declined: 0|FAIL|0.1.0, 0.2.1|none counted; own-slide passages do not cite red or blue arrows or camera frames",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash"
+        }
+      ],
       "picture_selection": "by_image_id"
     }
   ],
@@ -3533,6 +3667,27 @@
       "state": "provider_unavailable",
       "reason": "Gemini unavailable, reserve gate closed: gemini-3.6-flash HTTP 429, gemini-3.5-flash HTTP 429, gemini-3.5-flash-lite HTTP 429, gemini-3-flash-preview HTTP 429, gemini-3.1-flash-lite HTTP 429",
       "models": [],
+      "picture_selection": "by_image_id"
+    },
+    {
+      "time": "2026-12-05T08:17:55+00:00",
+      "account": "anesthesiareactiontopeople",
+      "state": "declined",
+      "reason": "Visual QA declined: score 4.80, spread 5, follow 4; Content mismatch with account niche: making glass prosthetics does not cover anesthesia reactions or consciousness switching off.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.6-flash"
+        }
+      ],
       "picture_selection": "by_image_id"
     }
   ]

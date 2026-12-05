@@ -1,0 +1,13 @@
+{
+  "time": "2026-12-05T08:15:26+00:00",
+  "decision": {
+    "ok": false
+  },
+  "findings": {
+    "cards": [
+      "Text 4 claims museum staff mounted the pans back onto the pegboard in July 2009, whereas source passages state the museum unveiled the original blue-painted pegboard hung with the 30 copper pots and pans that month."
+    ],
+    "caption": "Julia Child donated her Cambridge kitchen in 2001, while 30 French copper pans and their pegboard were lent to Napa. After COPIA closed in 2008, her family offered the cookware to the Smithsonian, where they rejoined the exhibition in July 2009."
+  },
+  "model": "gemini-3.6-flash"
+}

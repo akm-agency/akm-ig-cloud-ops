@@ -1,0 +1,68 @@
+{
+  "time": "2026-12-05T08:16:27+00:00",
+  "model": "gemini-3.5-flash",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "3-0",
+      "4-0",
+      "5-0"
+    ],
+    "caption": "We selected six direct photographic records from the Racetrack Playa study in chronological sequence. In these recorded events, light winds drove floating ice panels across a shallow pond, pushing stones through soft mud without lifting them. The 2012 image shows an unidentified visitor on the dry playa, not the research team observing movement. The December 20, 2013 event in which over 60 rocks moved was distinct from the January 9, 2014 close-up of a single moving stone."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "An unidentified person photographing a real boulder and its trail at Racetrack Playa in 2012. It is resting on the dry surface. This is not a photograph of the 2013 researchers observing motion.",
+        "page": "https://npgallery.nps.gov/AssetDetail/110b291c-4a86-4157-ab94-92e7fe19c19e"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "The researchers inserted a GPS logger and battery into a research rock. A magnet and a switch helped the logger detect movement. This image shows an instrumented stone and its trail; no claim all rocks had instruments.",
+        "page": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "At the eastern shore on December 20, 2013, thin broken ice piled up with mud and stone. The shallow pond froze at night and the morning sun broke the surface into floating panels.",
+        "page": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "The upper photograph from the research team overlooks exposed new trails on December 20. The study recorded more than 60 rocks moving in the largest observed event that day. The photograph shows trails, not 60 distinguishable rocks.",
+        "page": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "On January 9, 2014, a thin ice sheet rode over a recently moved rock. Sliding panels pushed rocks through mud. The sheet did not need to lift them. This close-up documents the ice, not the instant the rock began moving.",
+        "page": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "Two original close-up frames paired from the research paper’s January 9 camera sequence. Fixed blue arrows identify stationary rocks. The red arrow follows a rock moving from left to right. Use the blue arrows to let viewers check that it really moved.",
+        "page": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "cbb409e390822e3e1565405be2a1f2009eebed26bcef6f130e7ecefd4f99fca0",
+    "1-0": "dc0b99acfc4d120907ca6452456fa5093143721cdd84eeb58534548f80267d76",
+    "2-0": "946e83b45e0baacd4983fdbf0f55b942df629506eaf62c32acc653bd4ce1ce78",
+    "3-0": "c03bebd3e92c4fd5d9526b548d1ec8231e1de4a4ece8df244dcad1692d946a0f",
+    "4-0": "9608150abcaae084a5181cad57e11157965d9c9bf477a4ed4a910cf9bb6f7018",
+    "5-0": "369f4d1151cdfc81d057be02b8135951cc457fd1216348666e22410aaae1772d"
+  },
+  "replayed_exact_photo_selection": null
+}

@@ -1,0 +1,129 @@
+{
+  "time": "2026-12-05T08:15:10+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 7,
+      "follow": 7,
+      "fit": 8
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 5 clearly showcases the triumphant payoff with all 30 French copper pots reunited on the blue pegboard in the museum display.",
+    "worst": "Slide 2 uses a static seated portrait of Julia Child that doesn't visually illustrate the separate loan to Napa.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.0",
+        "reason": "Verifies that Julia donated her kitchen in 2001 while her wall of pots went on exhibition to a California institution first.",
+        "url": "https://www.americanhistory.si.edu/press/fact-sheets/julia-childs-kitchen",
+        "quote": "Just prior to her gift of the kitchen to the Smithsonian in 2001, Julia lent the wall of pots to a California cultural institution where it was on exhibition until 2008."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.1.0",
+        "reason": "Confirms Paul outlined each pot in marker on the pegboard to ensure tools were returned to their exact spots.",
+        "url": "https://www.americanhistory.si.edu/press/fact-sheets/julia-childs-kitchen",
+        "quote": "Paul outlined each pot in black marker on the pegboard, making it simple for anyone using the kitchen to put things away properly."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.0",
+        "reason": "Establishes Julia donated her Cambridge home kitchen to the museum in 2001.",
+        "url": "https://www.americanhistory.si.edu/explore/exhibitions/bon-appetit",
+        "quote": "When Julia Child moved back to her home state of California in 2001, she donated the kitchen from her Cambridge, Massachusetts, home to the museum."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.0",
+        "reason": "Confirms COPIA in Napa closed in 2008 and the Child family estate offered the pots and pans to the Smithsonian.",
+        "url": "https://www.smithsonianmag.com/smithsonian-institution/julia-childs-pots-and-pans-are-back-in-her-kitchen-13171001/",
+        "quote": "In 2008, COPIA closed and the Child family estate sent word to the Smithsonian that the pots and pans were available and the rest, as they say, is history."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.2.0",
+        "reason": "Documents the museum unveiling and mounting of the copper pots back onto the original blue pegboard.",
+        "url": "https://www.smithsonianmag.com/smithsonian-institution/julia-childs-pots-and-pans-are-back-in-her-kitchen-13171001/",
+        "quote": "Today, the National Museum of American History unveiled Julia Child's original blue-painted pegboard hung with 30 gleaming French copper pots and pans that once resided in the famous chef's Cambridge, Massachusetts, home."
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "5.0.0",
+        "reason": "Verifies that all 30 French copper pots and pans were reunited on the blue pegboard display.",
+        "url": "https://www.smithsonianmag.com/smithsonian-institution/julia-childs-pots-and-pans-are-back-in-her-kitchen-13171001/",
+        "quote": "Today, the National Museum of American History unveiled Julia Child's original blue-painted pegboard hung with 30 gleaming French copper pots and pans that once resided in the famous chef's Cambridge, Massachusetts, home."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.6-flash"
+  },
+  "photos": [
+    {
+      "page": "https://www.bonappetit.com/entertaining-style/slideshow/julia-child-kitchen-photos",
+      "url": "http://assets.bonappetit.com/photos/57f14c7bfb0a0ef673e564c6/master/pass/julia-child-kitchen-6.jpg",
+      "title": "The original kitchen interior photographed for the home-kitchen feature. One copper wall went to a cultural center in Napa while the kitchen went to Washington, not because a crate was lost.",
+      "photo_sha256": "206aa5d341c111d4c7a14eafa4cccd87562d4d8e6a61798c253fe06d0c1865bb",
+      "id": "3-0"
+    },
+    {
+      "page": "https://americanhistory.si.edu/explore/exhibitions/food/online/julia-childs-kitchen/julias-kitchen-design",
+      "url": "https://americanhistory.si.edu/sites/default/files/pegboard_1.jpg",
+      "title": "A tightly framed view of Child’s wall of utensils and visible outlines. Paul traced shapes so used pans would go back in the right place.",
+      "photo_sha256": "8f0d13ab6e478e79b9c615a1495b136f8f3aab1db957a3bbccc5df89d86878f8",
+      "id": "2-0"
+    },
+    {
+      "page": "https://www.smithsonianmag.com/smithsonian-institution/remembering-julia-child-180972830/",
+      "url": "https://th-thumbnailer.cdn-si-edu.com/SM992O7pCI20mYie5I2BwcE12x0=/fit-in/1072x0/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer/3b/79/3b799b90-4e82-4e17-9c4e-8587914ef4cb/gettyimages-51681055.jpg",
+      "title": "Julia Child seated at the kitchen table. Use the photograph for who she was. The Smithsonian received the room in 2001; do not claim the image was taken on the gift date.",
+      "photo_sha256": "27772eae779045c98c57776f90495f5954a3b0a9cda55b3c2538c5ab86bb653f",
+      "id": "1-0"
+    },
+    {
+      "page": "https://americanhistory.si.edu/explore/exhibitions/bon-appetit",
+      "url": "https://americanhistory.si.edu/sites/default/files/styles/page_hero/public/exhibitions/juliachild_b.jpg?itok=oXJeN3ra",
+      "title": "Smithsonian view into the kitchen exhibition. In 2008 COPIA closed and the family offered the copper pieces to the Smithsonian. This is the kitchen exhibit, not the California building.",
+      "photo_sha256": "765cd334f2bb6d18e024754b13720525e413e60a12916bd98310be3da08f9c02",
+      "id": "4-0"
+    },
+    {
+      "page": "https://www.smithsonianmag.com/smithsonian-institution/julia-childs-pots-and-pans-are-back-in-her-kitchen-13171001/",
+      "url": "https://th-thumbnailer.cdn-si-edu.com/_32Hd16hAoqjtym_-39Mth7NCUc=/1280x960/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer/2009-24040.jpg",
+      "title": "A museum worker in white gloves hangs a copper pan on Julia Child’s blue board. Image published with the museum’s July 2009 unveiling.",
+      "photo_sha256": "9705c563bb9cd98a0fe0caf317d2f8a99d53ff2ac8e7ca098dc9f08a37dea700",
+      "id": "0-0"
+    },
+    {
+      "page": "https://americanhistory.si.edu/explore/exhibitions/food/online/julia-childs-kitchen/real-thing",
+      "url": "https://americanhistory.si.edu/sites/default/files/styles/wysiwyg_images/public/copper_cookware.jpg?itok=FTYlGDJw",
+      "title": "The complete blue pegboard of French copper cookware in the museum display. The July 2009 unveiling showed 30 pots and pans on their original board.",
+      "photo_sha256": "8482c29a7537c8e12331f4f89db79c11ed3c85ea71cc3a7e1bc74b8cc0aadd50",
+      "id": "5-0"
+    }
+  ],
+  "text": [
+    "When Julia Child donated her kitchen, her wall of French copper pans went to a California center first.",
+    "Her husband Paul traced each pan in marker on the pegboard so tools would be returned to their exact spots.",
+    "Julia donated her Cambridge kitchen in 2001, but the copper wall had been lent separately to Napa.",
+    "After the Napa venue closed in 2008, the Child family offered the copper pots to the Smithsonian.",
+    "In July 2009, museum staff mounted the pans back onto the original blue pegboard.",
+    "All 30 French copper pots and pans rejoined Julia Child's kitchen display."
+  ],
+  "caption": "Julia Child donated her Cambridge kitchen in 2001, while 30 French copper pans were lent to Napa. After that venue closed in 2008, her family offered the cookware to the Smithsonian. In July 2009, the blue pegboard and copper pans rejoined the exhibit."
+}

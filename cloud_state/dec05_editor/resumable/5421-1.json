@@ -1,0 +1,91 @@
+{
+  "bab76aa6ede9f0480706f1b020f4ec8c05f40afa6311aca7c9415e03552a6731": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.6-flash"
+    },
+    "answer": {
+      "cards": [
+        "0-0",
+        "1-0",
+        "2-0",
+        "3-0",
+        "4-0"
+      ],
+      "caption": "This five-card documentary sequence illustrates the mechanical and human choreography at Horn & Hardart Automats. Card 0-0 shows cashier hands sliding change across the counter. Card 1-0 establishes the dining room setting housing the glass change booths and wall units. Card 2-0 depicts a surviving bank of nickel-operated food windows. Card 3-0 captures a customer operating the dolphin-head coffee spout. Card 4-0 documents the stainless-steel carafes and service corridor behind the dispenser wall. No uncredited staff members are identified, and no assertions are made regarding fixed coin quantities or uniform machine iterations."
+    }
+  },
+  "d5691998a3ae4670ff20bfb32b9175a1704fb9f1ca615ae2aeafc77f0f84f5f0": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.6-flash"
+    },
+    "answer": {
+      "cards": [
+        "At the Automat, cashiers called nickel throwers wore rubber on their fingertips to rapidly count out change.",
+        "Diners put nickels into food windows lining the room, turned a knob, and opened brass doors to retrieve their meals.",
+        "Behind the windows, staff loaded food onto rotating metal drums that swung meals into place for the next customer.",
+        "Coffee dispensers featured brass dolphin spouts inspired by fountains in Florence, Italy.",
+        "Behind the wall, workers maintained stainless steel carafes, where co-founder Joseph Horn made unannounced taste tests."
+      ],
+      "caption": "Horn & Hardart cashiers used rubber-tipped fingers to quickly dispense nickels for food windows backed by rotating drums. Coffee poured from dolphin spouts modeled after Italian fountains, fed by stainless steel carafes monitored by co-founder Joseph Horn."
+    }
+  },
+  "2691c379054b21221e2be3aa532f7e635f31834a167739f415bf0bd123c0495e": {
+    "provider": {
+      "stage": "critic",
+      "model": "gemini-3.6-flash"
+    },
+    "answer": {
+      "parts": {
+        "stop": 6,
+        "spread": 4,
+        "follow": 4,
+        "fit": 3
+      },
+      "checks": {
+        "factual": true,
+        "readable": true,
+        "images_match": true,
+        "story": true,
+        "niche_fit": false,
+        "safe": true
+      },
+      "blocking": [],
+      "best": "Slide 3 clearly illustrates the iconic brass dolphin spout dispensing coffee alongside verified historical detail.",
+      "worst": "Slide 0 features a tightly cropped, low-contrast historical image that is visually underwhelming as a cover hook.",
+      "proofs": [
+        {
+          "slide": 0,
+          "status": "supported",
+          "evidence_id": "0.1.1",
+          "reason": "Verifies that nickel throwers wore rubber on their fingertips for better grip to rapidly count out change."
+        },
+        {
+          "slide": 1,
+          "status": "supported",
+          "evidence_id": "1.2.0",
+          "reason": "Confirms diners put nickels in, turned the knob, and opened brass doors to retrieve food."
+        },
+        {
+          "slide": 2,
+          "status": "supported",
+          "evidence_id": "2.0.archive",
+          "reason": "Establishes that staff loaded food from the rear onto rotating metal drums that swung meals into place."
+        },
+        {
+          "slide": 3,
+          "status": "supported",
+          "evidence_id": "3.0.0",
+          "reason": "Confirms the dolphin spout coffee dispenser face was inspired by fountains in Florence, Italy."
+        },
+        {
+          "slide": 4,
+          "status": "supported",
+          "evidence_id": "4.0.archive",
+          "reason": "Verifies stainless steel carafes behind the wall were maintained by workers and unannounced taste tests were conducted by Joseph Horn."
+        }
+      ]
+    }
+  }
+}

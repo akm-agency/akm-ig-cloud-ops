@@ -1,0 +1,113 @@
+{
+  "time": "2026-12-05T08:18:29+00:00",
+  "critic": {
+    "parts": {
+      "stop": 6,
+      "spread": 4,
+      "follow": 4,
+      "fit": 3
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": false,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 3 clearly illustrates the iconic brass dolphin spout dispensing coffee alongside verified historical detail.",
+    "worst": "Slide 0 features a tightly cropped, low-contrast historical image that is visually underwhelming as a cover hook.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.1.1",
+        "reason": "Verifies that nickel throwers wore rubber on their fingertips for better grip to rapidly count out change.",
+        "url": "https://hornandhardart.com/blogs/blog/nickel-throwers-hornandhardart",
+        "quote": "With fingers tipped in rubber for better grip, they could count out change faster than the eye could follow."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.2.0",
+        "reason": "Confirms diners put nickels in, turned the knob, and opened brass doors to retrieve food.",
+        "url": "https://hornandhardart.com/blogs/blog/how-an-automat-works",
+        "quote": "As the customer, all you had to do was make your choice, put in your nickels, turn the knob, and the brass door would open with your food."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.archive",
+        "reason": "Establishes that staff loaded food from the rear onto rotating metal drums that swung meals into place.",
+        "url": "https://hornandhardart.com/blogs/blog/818-chestnut-street-where-the-automat-began",
+        "quote": "What most customers didn’t see was the human choreography behind the scenes. While the experience felt seamless up front, a hardworking team kept things moving behind the glass. Each vertical row of windows was backed by a metal drum that rotated on a pivot. Staff loaded food from the rear, swinging the drum into place so meals appeared instantly available."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.0",
+        "reason": "Confirms the dolphin spout coffee dispenser face was inspired by fountains in Florence, Italy.",
+        "url": "https://hornandhardart.com/blogs/blog/how-coffee-was-served-at-the-automat",
+        "quote": "The face of the dispenser, known as the dolphin spout, was inspired by the fountains of Florence, Italy."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.0.archive",
+        "reason": "Verifies stainless steel carafes behind the wall were maintained by workers and unannounced taste tests were conducted by Joseph Horn.",
+        "url": "https://hornandhardart.com/blogs/blog/how-coffee-was-served-at-the-automat",
+        "quote": "What felt effortless to the customer took real attention behind the scenes. Behind the wall, large stainless steel carafes held the coffee, carefully maintained to ensure quality and temperature. Joseph Horn, co-founder of Horn & Hardart, was known to stop by restaurants unannounced and test the coffee himself."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.6-flash"
+  },
+  "photos": [
+    {
+      "url": "http://hornandhardart.com/cdn/shop/articles/Nickel_Thrower.png?v=1790706217",
+      "page": "https://hornandhardart.com/blogs/blog/nickel-throwers-hornandhardart",
+      "title": "Photograph of change sliding across the cashier’s counter on the company’s nickel throwers archive page.",
+      "photo_sha256": "758bd29e9380df00684a09181d36f679cea0f005c76675d8dad666bdace114e9",
+      "id": "0-0"
+    },
+    {
+      "url": "https://hornandhardart.com/cdn/shop/files/Interior_Automat_Dolphin_Spout.png?v=1776195410&width=3840",
+      "page": "https://hornandhardart.com/pages/our-story",
+      "title": "Inside a Horn & Hardart dining room with tables and walls lined with service units; part of the company’s historical photo collection.",
+      "photo_sha256": "1508c292897ca1bf0e9855967a0dc837823f4eeb59669f138841161822b0ad96",
+      "id": "1-0"
+    },
+    {
+      "url": "http://hornandhardart.com/cdn/shop/articles/Screen_Shot_2023-06-07_at_5.30.28_PM.png?v=1790706487",
+      "page": "https://hornandhardart.com/blogs/blog/how-an-automat-works",
+      "title": "A surviving bank of food windows used in the company’s original mechanical demonstration.",
+      "photo_sha256": "b1cffe7c325c0ba7d599fa1bd8327c94dbebe0b894881a76482f61c6c5f93abd",
+      "id": "2-0"
+    },
+    {
+      "url": "https://hornandhardart.com/cdn/shop/files/Dolphin_Spout_Automat.png?v=1769112954&width=1500",
+      "page": "https://hornandhardart.com/pages/our-story",
+      "title": "An archival photograph of a customer using one of the Automat’s dolphin-head coffee spouts.",
+      "photo_sha256": "88a9361d7425a77043b876521122501699807b97e5a6cf0c37471efcdd62c7c3",
+      "id": "3-0"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0711/3477/3564/files/2_7813f546-d757-40ed-bcc3-9e2176b99fde.png?v=1776107928",
+      "page": "https://hornandhardart.com/blogs/blog/how-coffee-was-served-at-the-automat",
+      "title": "Company archive photograph of the stainless-steel carafes behind the wall of the coffee dispensers.",
+      "photo_sha256": "346e4bc66b8f177dc8adb2bcaa84e95e2cfaeb733821d33f3838529ee5136bf6",
+      "id": "4-0"
+    }
+  ],
+  "text": [
+    "At the Automat, cashiers called nickel throwers wore rubber on their fingertips to rapidly count out change.",
+    "Diners put nickels into food windows lining the room, turned a knob, and opened brass doors to retrieve their meals.",
+    "Behind the windows, staff loaded food onto rotating metal drums that swung meals into place for the next customer.",
+    "Coffee dispensers featured brass dolphin spouts inspired by fountains in Florence, Italy.",
+    "Behind the wall, workers maintained stainless steel carafes, where co-founder Joseph Horn made unannounced taste tests."
+  ],
+  "caption": "Horn & Hardart cashiers used rubber-tipped fingers to quickly dispense nickels for food windows backed by rotating drums. Coffee poured from dolphin spouts modeled after Italian fountains, fed by stainless steel carafes monitored by co-founder Joseph Horn."
+}

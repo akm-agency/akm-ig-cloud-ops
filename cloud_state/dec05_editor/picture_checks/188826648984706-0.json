@@ -1,0 +1,68 @@
+{
+  "time": "2026-12-05T08:17:36+00:00",
+  "model": "gemini-3.6-flash",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "3-0",
+      "4-0",
+      "5-0"
+    ],
+    "caption": "Selected all six authentic documentary photographs capturing ocularist Jost handcrafting a glass eye step by step, with no omissions required."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "1 of 6 The eye-making process starts with a length of glass tubing. Jost uses a type of glass called cryolite, which he sources from Lauscha, a town in Germany that’s famous for blown glass, especially Christmas baubles.",
+        "page": "https://wellcomecollection.org/stories/the-last-glass-eye-maker-in-britain"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "2 of 6 Jost heats the end of the glass rod in the Bunsen burner. He then blows a ball that’s the right shape and size to match the patient's eye.",
+        "page": "https://wellcomecollection.org/stories/the-last-glass-eye-maker-in-britain"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "3 of 6 He fuses a dark glass disc onto this ball to create the iris.",
+        "page": "https://wellcomecollection.org/stories/the-last-glass-eye-maker-in-britain"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "4 of 6 Jost then ‘paints’ onto this disc with rods of coloured glass, working to match the patient's eye colour.",
+        "page": "https://wellcomecollection.org/stories/the-last-glass-eye-maker-in-britain"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "5 of 6 He far prefers to work with the patient in situ to get the best match, but if they can't travel to him he will work from a pattern.",
+        "page": "https://wellcomecollection.org/stories/the-last-glass-eye-maker-in-britain"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "6 of 6 Jost will go to great lengths to match the eye to the patient, adding tiny details, including veins.",
+        "page": "https://wellcomecollection.org/stories/the-last-glass-eye-maker-in-britain"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "14780f4c12bca90d1befc10668b31563bf72ef2d12409b2a26c523167501b275",
+    "1-0": "7bad4be1a282baa722955da3334d43ad8b961c24df903261992a84eea6a8c9bf",
+    "2-0": "f9018bcee02ede44d3351016eb72c90338bcd1d039fd88f36dcb320a4516e7f6",
+    "3-0": "db62ab6a976a60ac973d043b47eddb98d14b61a263968296c1a47ddfbb4466b4",
+    "4-0": "05af1f8c96712d8e4761109ece10bb87664a4ef9291c8289a13534fad9bf7e98",
+    "5-0": "525d5519c2789bff9a901fd3d38f7b3eef1ebdc9252f43372c0fbebb629e780a"
+  },
+  "replayed_exact_photo_selection": null
+}

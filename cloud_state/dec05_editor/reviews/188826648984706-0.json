@@ -1,0 +1,125 @@
+{
+  "time": "2026-12-05T08:17:55+00:00",
+  "critic": {
+    "parts": {
+      "stop": 6,
+      "spread": 5,
+      "follow": 4,
+      "fit": 3
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": false,
+      "safe": true
+    },
+    "blocking": [
+      "Content mismatch with account niche: making glass prosthetics does not cover anesthesia reactions or consciousness switching off."
+    ],
+    "best": "Slide 3 visually details the intricate process of painting the iris with colored glass rods.",
+    "worst": "Slide 0 fails to hook the target audience expecting anesthesia reactions.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.archive",
+        "reason": "Verifies that cryolite glass tubing from Lauscha (famous for Christmas baubles) is used for artificial eyes.",
+        "url": "https://wellcomecollection.org/stories/the-last-glass-eye-maker-in-britain",
+        "quote": "1 of 6 The eye-making process starts with a length of glass tubing. Jost uses a type of glass called cryolite, which he sources from Lauscha, a town in Germany that’s famous for blown glass, especially Christmas baubles."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.archive",
+        "reason": "Verifies Jost Haas heats the rod and blows a sphere to match the patient's eye shape.",
+        "url": "https://wellcomecollection.org/stories/the-last-glass-eye-maker-in-britain",
+        "quote": "2 of 6 Jost heats the end of the glass rod in the Bunsen burner. He then blows a ball that’s the right shape and size to match the patient's eye."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.archive",
+        "reason": "Verifies fusing a dark glass disc onto the sphere to form the iris.",
+        "url": "https://wellcomecollection.org/stories/the-last-glass-eye-maker-in-britain",
+        "quote": "3 of 6 He fuses a dark glass disc onto this ball to create the iris."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.archive",
+        "reason": "Verifies painting onto the disc with colored glass rods to match eye color.",
+        "url": "https://wellcomecollection.org/stories/the-last-glass-eye-maker-in-britain",
+        "quote": "4 of 6 Jost then ‘paints’ onto this disc with rods of coloured glass, working to match the patient's eye colour."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.0.archive",
+        "reason": "Verifies preference for working in person (in situ) or using a pattern if the patient cannot travel.",
+        "url": "https://wellcomecollection.org/stories/the-last-glass-eye-maker-in-britain",
+        "quote": "5 of 6 He far prefers to work with the patient in situ to get the best match, but if they can't travel to him he will work from a pattern."
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "5.0.archive",
+        "reason": "Verifies adding fine details such as veins to match the patient's eye and make it look natural.",
+        "url": "https://wellcomecollection.org/stories/the-last-glass-eye-maker-in-britain",
+        "quote": "6 of 6 Jost will go to great lengths to match the eye to the patient, adding tiny details, including veins."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.6-flash"
+  },
+  "photos": [
+    {
+      "id": "0-0",
+      "url": "https://images.prismic.io/wellcomecollection/36a92371-c086-4ebe-bf7a-875cc4f4cc23_20190924_Jost+Haas__006.jpg?w=1338&auto=compress%2Cformat&rect=&q=100",
+      "title": "1 of 6 The eye-making process starts with a length of glass tubing. Jost uses a type of glass called cryolite, which he sources from Lauscha, a town in Germany that’s famous for blown glass, especially Christmas baubles.",
+      "page": "https://wellcomecollection.org/stories/the-last-glass-eye-maker-in-britain"
+    },
+    {
+      "id": "1-0",
+      "url": "https://images.prismic.io/wellcomecollection/1192df58-fb2e-4562-aecf-b1203f6c5c53_20190924_Jost+Haas__045.jpg?w=1338&auto=compress%2Cformat&rect=&q=100",
+      "title": "2 of 6 Jost heats the end of the glass rod in the Bunsen burner. He then blows a ball that’s the right shape and size to match the patient's eye.",
+      "page": "https://wellcomecollection.org/stories/the-last-glass-eye-maker-in-britain"
+    },
+    {
+      "id": "2-0",
+      "url": "https://images.prismic.io/wellcomecollection/ebbc4b1d-5518-4ef1-8bff-cfda299de9de_20190924_Jost+Haas__061.jpg?w=1338&auto=compress%2Cformat&rect=&q=100",
+      "title": "3 of 6 He fuses a dark glass disc onto this ball to create the iris.",
+      "page": "https://wellcomecollection.org/stories/the-last-glass-eye-maker-in-britain"
+    },
+    {
+      "id": "3-0",
+      "url": "https://images.prismic.io/wellcomecollection/f8312bb4-219f-4bdd-8d74-ac31b33f4290_20190924_Jost+Haas__168.jpg?w=1338&auto=compress%2Cformat&rect=&q=100",
+      "title": "4 of 6 Jost then ‘paints’ onto this disc with rods of coloured glass, working to match the patient's eye colour.",
+      "page": "https://wellcomecollection.org/stories/the-last-glass-eye-maker-in-britain"
+    },
+    {
+      "id": "4-0",
+      "url": "https://images.prismic.io/wellcomecollection/111edacd-bbdd-4289-8746-9dbfb006a722_20190924_Jost+Haas__558.jpg?w=1338&auto=compress%2Cformat&rect=&q=100",
+      "title": "5 of 6 He far prefers to work with the patient in situ to get the best match, but if they can't travel to him he will work from a pattern.",
+      "page": "https://wellcomecollection.org/stories/the-last-glass-eye-maker-in-britain"
+    },
+    {
+      "id": "5-0",
+      "url": "https://images.prismic.io/wellcomecollection/e983f5b3-c4ae-4dc5-a48f-21cf9595f527_20190924_Jost+Haas__604.jpg?w=1338&auto=compress%2Cformat&rect=&q=100",
+      "title": "6 of 6 Jost will go to great lengths to match the eye to the patient, adding tiny details, including veins.",
+      "page": "https://wellcomecollection.org/stories/the-last-glass-eye-maker-in-britain"
+    }
+  ],
+  "text": [
+    "An artificial eye starts with tubing made of cryolite, the same glass Lauscha uses for Christmas baubles.",
+    "Ocularist Jost Haas heats the glass over a flame, blowing a hollow sphere shaped to match the patient.",
+    "He fuses a dark glass disc directly onto the sphere to build the iris.",
+    "Rods of colored glass are melted over the disc to paint the exact shade of the living eye.",
+    "Jost prefers working with the patient sitting right in front of him, though he can craft from a pattern if needed.",
+    "To make the final prosthesis unnoticeable, he adds intricate details like delicate fine veins."
+  ],
+  "caption": "Ocularist Jost Haas crafts custom artificial eyes by heating cryolite glass tubing over a flame. He fuses a dark disc for the iris and paints colors using glass rods to match the patient's eye, adding tiny details like veins."
+}

@@ -1,0 +1,68 @@
+{
+  "time": "2026-12-05T08:18:53+00:00",
+  "model": "gemini-3.6-flash",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "3-0",
+      "4-0",
+      "5-0"
+    ],
+    "caption": "Imagine instinctively reaching out with your free hand during a busy rush to save a tipping tray, only to get disqualified on the spot. In March 2024, the historic Course des Cafés returned to Paris, challenging servers to complete a two-kilometer loop through the Marais. The event required competitors to race only by walking while balancing a tray on one hand; carrying the tray with two hands meant instant disqualification, though nobody depicted here is known to have done so. Each tray held a cup, a croissant, and a glass filled to a 10-centimeter line—a glass could finish with water still in it and incur a 30-second penalty if it dipped below that marked line. In the professional division, Samy Lamrous won the men’s race in 13 minutes 30 seconds, while Pauline Van Wymeersch won the women’s race in 14 minutes 12 seconds. Their prize included tickets to the Paris 2024 Olympic opening ceremony after surviving the ultimate shift. No omissions were made, as all six rows contained clear, accurate images for the narrative."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Actual pictured competitor 43 walks with a service tray balanced on one hand. The Paris café workers were competing to finish fastest without running or spilling. Do not claim this competitor spilled or set a record.",
+        "page": "https://www.eaudeparis.fr/actualit%C3%A9s/revivez-la-course-des-cafes"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "At the apprentice start a young server carries the actual croissant, glass and cup. Volunteers supplied trays and place settings. The contest sent the servers on a two-kilometer loop through the Marais.",
+        "page": "https://www.eaudeparis.fr/actualit%C3%A9s/revivez-la-course-des-cafes"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "A formally dressed participant in the professional field carries a tray one-handed. Participants arriving with their tray carried in two hands were disqualified under the published rules. Do not claim this photographed participant was penalized.",
+        "page": "https://www.eaudeparis.fr/actualit%C3%A9s/revivez-la-course-des-cafes"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Facsimile of actual March 24 scoring rules, designed to show the marked water-level penalty. The line below the 10-centimeter mark incurred 30 seconds, an empty glass one minute, a missing or broken item two minutes. Serve only the single sharpest detail here. No invented judges, tools or penalized contestants.",
+        "page": "https://www.eaudeparis.fr/sites/default/files/2024-03/R%C3%A8glement%20course%20des%20caf%C3%A9s%2024%20mars%202024.pdf#page=3"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Closing photograph of Samy Lamrous coming through the event finish arch. He reached the line in 13 minutes 30 seconds. He won the men’s professional competition. Do not assign his time to the other winner or combine their times.",
+        "page": "https://www.eaudeparis.fr/actualit%C3%A9s/revivez-la-course-des-cafes"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "Both professional winners with their medals, Samy Lamrous and Pauline Van Wymeersch. She finished in 14 minutes 12 seconds. The awards included a place at the Olympics opening ceremony for the winners, not a spot in the Olympic competition.",
+        "page": "https://www.eaudeparis.fr/actualit%C3%A9s/revivez-la-course-des-cafes"
+      }
+    ]
+  ],
+  "photo_sha256": {
+    "0-0": "de4b2979d3964cfbe3f1808cb644ca965f13834ef89ede9aa79a60f1ff454980",
+    "1-0": "7af798492ae0f00b92e906f76829a9543db8299436a98e9b2910ce46edbbbe24",
+    "2-0": "ca60aab2784eb8ec8e97a055cf9e62108405fe6e6eb853112e1781d511048327",
+    "3-0": "4ef6764e0aaae2d8ba97cc89bb8754897e7e1a1ce8cf537e6b243d1e41bc2047",
+    "4-0": "ba2d0f7b0c6c12972371fa388080758d166cc41ab7360c595c82f4600f0ef389",
+    "5-0": "6e06c57fa581f05b64dcc42951a46f7d3d8f2d31b5519fdaa6aeeb15fc8ec3de"
+  },
+  "replayed_exact_photo_selection": null
+}

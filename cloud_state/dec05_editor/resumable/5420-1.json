@@ -1,0 +1,18 @@
+{
+  "27c0580ffcc15d1fb4339400de0d2274027041f01898b03c85b3b9d6b5419fa9": {
+    "provider": {
+      "stage": "revision",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "0-0",
+        "SKIP",
+        "2-0",
+        "SKIP",
+        "4-0"
+      ],
+      "caption": "In 1931, Universal produced two versions of Dracula on the same sets: the English-language film starring Bela Lugosi and a Spanish-language production directed by George Melford, featuring Carlos Villarías as the Count. The Spanish version, which runs about half an hour longer than its counterpart, was long considered lost before its restoration and 2015 induction into the National Film Registry. Rows 1 and 3 were skipped because they contained generic advertisements and lobby cards rather than precise primary-source production stills or direct historical publications matching the strict chronological sequence."
+    }
+  }
+}
