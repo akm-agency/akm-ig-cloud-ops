@@ -1,0 +1,139 @@
+{
+  "time": "2026-12-05T01:57:58+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "0-1",
+      "1-1",
+      "2-0",
+      "3-2",
+      "4-0",
+      "5-3"
+    ],
+    "caption": "The 1831 London Bridge was dismantled in London, with its granite blocks numbered for transport to Lake Havasu City, Arizona. Construction involved excavating a channel to accommodate the bridge in the desert, culminating in its 1971 dedication. Omissions were made to exclude low-resolution collages, duplicates, and non-archival imagery."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Why was London Bridge dismantled and rebuilt in Arizona? — Charlie Gilbert",
+        "page": "https://www.charliegilbert.co.uk/posts/london-bridge-arizona"
+      },
+      {
+        "id": "0-1",
+        "title": "Incredible pictures show London bridge being dismantled brick by brick  before being moved thousands of miles away to America - My London",
+        "page": "https://www.mylondon.news/news/nostalgia/gallery/incredible-pictures-show-london-bridge-25999193"
+      },
+      {
+        "id": "0-2",
+        "title": "How the real London Bridge ended up in the Arizona desert - YouTube",
+        "page": "https://www.youtube.com/watch?v=YQ7WRXZibTY"
+      },
+      {
+        "id": "0-3",
+        "title": "Why was London Bridge dismantled and rebuilt in Arizona? — Charlie Gilbert",
+        "page": "https://www.charliegilbert.co.uk/posts/london-bridge-arizona"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "London Bridge (Lake Havasu City) - Wikipedia",
+        "page": "https://en.wikipedia.org/wiki/London_Bridge_(Lake_Havasu_City)"
+      },
+      {
+        "id": "1-1",
+        "title": "London Bridge Lake Havasu History | How It Moved to Arizona",
+        "page": "https://www.lakehavasulondonbridge.com/london-bridge-history"
+      },
+      {
+        "id": "1-2",
+        "title": "London Bridge Lake Havasu History | How It Moved to Arizona",
+        "page": "https://www.lakehavasulondonbridge.com/london-bridge-history"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Arizona's London Bridge | Arizona Highways",
+        "page": "https://www.arizonahighways.com/classroom/arizonas-london-bridge"
+      },
+      {
+        "id": "2-1",
+        "title": "London Bridge, Lake Havasu City, Arizona | Layers of London",
+        "page": "https://www.layersoflondon.org/map/records/london-bridge-lake-havasu-city-arizona"
+      },
+      {
+        "id": "2-2",
+        "title": "1968 - London Bridge getting dismantled brick by brick after it was sold,  then moving to Lake Havasu City, Arizona, USA : r/london",
+        "page": "https://www.reddit.com/r/london/comments/10cmvtg/1968_london_bridge_getting_dismantled_brick_by/"
+      },
+      {
+        "id": "2-3",
+        "title": "London Bridge Reimagined: An Iconic Landmark's Journey to Lake Havasu City",
+        "page": "https://www.homesearchlakehavasu.com/blog/what-story-behind-london-bridge-arizona/"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Arizona: London Bridge isn't falling down! Tabloid retracts story - Los  Angeles Times",
+        "page": "https://www.latimes.com/travel/la-trb-california-london-bridge-lake-havasu-20140721-story.html"
+      },
+      {
+        "id": "3-1",
+        "title": "Arizona's London Bridge | Arizona Highways",
+        "page": "https://www.arizonahighways.com/classroom/arizonas-london-bridge"
+      },
+      {
+        "id": "3-2",
+        "title": "London Bridge Dedication Celebration Uncovered – RiverScene Magazine",
+        "page": "https://riverscenemagazine.com/london-bridge-dedication-celebration-uncovered/"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "London Bridge Lake Havasu History | How It Moved to Arizona",
+        "page": "https://www.lakehavasulondonbridge.com/london-bridge-history"
+      },
+      {
+        "id": "4-1",
+        "title": "How the real London Bridge ended up in the Arizona desert - YouTube",
+        "page": "https://www.youtube.com/watch?v=YQ7WRXZibTY"
+      },
+      {
+        "id": "4-2",
+        "title": "London Bridge Lake Havasu History | How It Moved to Arizona",
+        "page": "https://www.lakehavasulondonbridge.com/london-bridge-history"
+      },
+      {
+        "id": "4-3",
+        "title": "How the real London Bridge ended up in the Arizona desert",
+        "page": "https://www.abc15.com/entertainment/absolutely-arizona/how-the-real-london-bridge-ended-up-in-the-arizona-desert"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "TIL that the original London bridge is now located in Lake Havasu City,  Arizona : r/todayilearned",
+        "page": "https://www.reddit.com/r/todayilearned/comments/583hpr/til_that_the_original_london_bridge_is_now/"
+      },
+      {
+        "id": "5-1",
+        "title": "London Bridge Lake Havasu History | How It Moved to Arizona",
+        "page": "https://www.lakehavasulondonbridge.com/london-bridge-history"
+      },
+      {
+        "id": "5-2",
+        "title": "Arizona: London Bridge isn't falling down! Tabloid retracts story - Los  Angeles Times",
+        "page": "https://www.latimes.com/travel/la-trb-california-london-bridge-lake-havasu-20140721-story.html"
+      },
+      {
+        "id": "5-3",
+        "title": "London Bridge, Lake Havasu City, Arizona | Layers of London",
+        "page": "https://www.layersoflondon.org/map/records/london-bridge-lake-havasu-city-arizona"
+      }
+    ]
+  ]
+}

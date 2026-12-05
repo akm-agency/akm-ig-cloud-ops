@@ -1,0 +1,16 @@
+{
+  "time": "2026-12-05T01:59:09+00:00",
+  "decision": {
+    "ok": false
+  },
+  "findings": {
+    "cards": [
+      "The claim that Paris held a design contest for subway entrances is unsupported; the Compagnie du Métropolitain commissioned Guimard directly.",
+      "The claim that Chicago features a historic Parisian entrance is unverified by the provided institutional sources.",
+      "The claim that these structures are made of cast iron is partially incomplete; the Montreal installation specifically uses cast iron and Comblanchien stone.",
+      "The claim that these gates were gifted to cities like Montreal and Chicago as a general practice is unsupported; only a specific gift to Montreal is documented."
+    ],
+    "caption": "Hector Guimard’s Art Nouveau metro entrances became iconic symbols of Paris. While many remain in France, select authentic examples, such as the entrance at Montreal’s Square-Victoria–OACI, were gifted by the RATP to international cities as cultural landmarks."
+  },
+  "model": "gemini-3.1-flash-lite"
+}

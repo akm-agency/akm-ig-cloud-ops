@@ -1,0 +1,59 @@
+{
+  "time": "2026-12-05T01:56:11+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "3-0",
+      "4-0",
+      "5-0"
+    ],
+    "caption": "The TR-808 Rhythm Composer began as an experimental project by engineer Tadao Kikumoto, whose vision for a programmable drum machine was initially met with skepticism. Its unique, synthetic sound palette was championed by pioneers like Yellow Magic Orchestra and Egyptian Lover, eventually becoming a cornerstone of hip-hop production with the Beastie Boys. Decades later, the machine's enduring influence was cemented by its central role in the sonic landscapes of Kanye West's heartbreak-infused records and the precise, rhythmic craftsmanship of Daft Punk."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "The Roland TR-808 Story | Tadao Kikumoto Interview",
+        "page": "https://www.roland.com/global/promos/roland_tr-808/"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Roland 808 Story | How Yellow Magic Orchestra Launched the 808 Revolution",
+        "page": "https://www.roland.com/global/promos/roland_tr-808/"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Roland 808 Story | Egyptian Lover and the Art of Staying Gold",
+        "page": "https://www.roland.com/global/promos/roland_tr-808/"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Roland 808 Story | Beastie Boys / Paul Revere",
+        "page": "https://www.roland.com/global/promos/roland_tr-808/"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Roland 808 Story | Kanye / Love Lockdown",
+        "page": "https://www.roland.com/global/promos/roland_tr-808/"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "Roland 808 Story | Daft Punk / Doin’ it Right",
+        "page": "https://www.roland.com/global/promos/roland_tr-808/"
+      }
+    ]
+  ]
+}

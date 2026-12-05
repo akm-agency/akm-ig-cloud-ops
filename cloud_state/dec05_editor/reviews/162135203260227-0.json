@@ -1,0 +1,123 @@
+{
+  "time": "2026-12-05T01:56:21+00:00",
+  "critic": {
+    "parts": {
+      "stop": 6,
+      "spread": 5,
+      "follow": 5,
+      "fit": 8
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 0, as it establishes the core narrative hook regarding the budget-driven origin of the TR-808.",
+    "worst": "Slide 4, as it uses a generic image of Kanye West that does not specifically document the TR-808's technical history or a specific event.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.2.1",
+        "reason": "The source confirms that memory chips were too expensive, necessitating the use of analog synthesis.",
+        "url": "https://www.roland.com/global/promos/roland_tr-808/",
+        "quote": "Memory chips (needed to play back sampled recordings of “real” drum sounds) were too expensive at the time, so the engineers used analog synthesis to recreate the sounds—initially on Roland’s System 700 modular synthesizer before recreating the parameters with the TR-808’s analog circuitry."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.1.1",
+        "reason": "The source confirms the unit was not considered a commercial success at launch.",
+        "url": "https://www.roland.com/global/promos/roland_tr-808/",
+        "quote": "Around 12,000 units were manufactured, and although it received support from early adopters like Japan’s Yellow Magic Orchestra, it wasn’t considered a commercial success."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.3.0",
+        "reason": "The source confirms the front panel is labeled 'Rhythm Composer' as intended by the designers.",
+        "url": "https://www.roland.com/global/promos/roland_tr-808/",
+        "quote": "Look at the front panel of a Roland TR-808, and you’ll see the words “Rhythm Composer”—a reminder of the designers’ original intention."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.2",
+        "reason": "The source lists legendary producers and artists who have engaged with the TR-808's legacy.",
+        "url": "https://www.roland.com/global/promos/roland_tr-808/",
+        "quote": "Past segments have showcased musical lore from Egyptian Lover, Fatboy Slim, Prince Paul, Jazzy B, Orbital, and Kink."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.2.0",
+        "reason": "The source confirms the 'Rhythm Composer' designation and its role for producers.",
+        "url": "https://www.roland.com/global/promos/roland_tr-808/",
+        "quote": "Look at the front panel of a Roland TR-808, and you’ll see the words “Rhythm Composer”—a reminder of the designers’ original intention."
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "5.1.2",
+        "reason": "The source confirms the analog circuitry had a profound impact on music.",
+        "url": "https://www.roland.com/global/promos/roland_tr-808/",
+        "quote": "Although a simple choice born of necessity, choosing analog over digital technology would have a profound impact on music in the years to come."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "id": "0-0",
+      "url": "https://static.roland.com/promos/global_events/808day_2020/images/kikumoto_hero.jpg",
+      "title": "The Roland TR-808 Story | Tadao Kikumoto Interview",
+      "page": "https://www.roland.com/global/promos/roland_tr-808/"
+    },
+    {
+      "id": "1-0",
+      "url": "https://articles.roland.com/wp-content/uploads/2020/08/RyuichiSakamotoJI4-1536x1033.jpg",
+      "title": "Roland 808 Story | How Yellow Magic Orchestra Launched the 808 Revolution",
+      "page": "https://www.roland.com/global/promos/roland_tr-808/"
+    },
+    {
+      "id": "2-0",
+      "url": "https://articles.roland.com/wp-content/uploads/2021/09/MicrosoftTeams-image-4-scaled.jpg",
+      "title": "Roland 808 Story | Egyptian Lover and the Art of Staying Gold",
+      "page": "https://www.roland.com/global/promos/roland_tr-808/"
+    },
+    {
+      "id": "3-0",
+      "url": "https://static.roland.com/promos/global_events/808day_2020/images/avp-tile-2.jpg",
+      "title": "Roland 808 Story | Beastie Boys / Paul Revere",
+      "page": "https://www.roland.com/global/promos/roland_tr-808/"
+    },
+    {
+      "id": "4-0",
+      "url": "https://static.roland.com/promos/global_events/808day_2020/images/avp-tile-3.jpg",
+      "title": "Roland 808 Story | Kanye / Love Lockdown",
+      "page": "https://www.roland.com/global/promos/roland_tr-808/"
+    },
+    {
+      "id": "5-0",
+      "url": "https://static.roland.com/promos/global_events/808day_2020/images/avp-tile-5.jpg",
+      "title": "Roland 808 Story | Daft Punk / Doin’ it Right",
+      "page": "https://www.roland.com/global/promos/roland_tr-808/"
+    }
+  ],
+  "text": [
+    "A drum machine born from a budget constraint.",
+    "Engineers used analog synthesis because memory chips were too costly.",
+    "The TR-808 was initially considered a commercial failure.",
+    "Its unique analog sound eventually defined global dance music.",
+    "The Rhythm Composer became a staple for legendary producers.",
+    "A legacy of sound that continues to shape the dancefloor."
+  ],
+  "caption": "The TR-808 was created using analog synthesis because memory chips were too expensive. Although it was not a commercial success at launch, the Rhythm Composer became a foundational tool for producers. Its analog circuitry left a lasting impact on music."
+}

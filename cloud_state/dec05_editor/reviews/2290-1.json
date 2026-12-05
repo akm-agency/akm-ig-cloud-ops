@@ -1,0 +1,123 @@
+{
+  "time": "2026-12-05T01:58:59+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 7,
+      "follow": 7,
+      "fit": 9
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 4, which effectively highlights the international migration of these iconic architectural pieces.",
+    "worst": "Slide 5, as the caption is slightly redundant given the previous slides and lacks a strong narrative hook.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.2.0",
+        "reason": "Confirms Hector Guimard designed the iconic metro entrances.",
+        "url": "https://www.ratp.fr/en/discover/heritage/hector-guimard",
+        "quote": "The architect Hector Guimard, a master of Art Nouveau, designed the iconic metro entrances that bear his name, true symbols of the Paris metro."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.1.0",
+        "reason": "Confirms Hector Guimard designed the iconic metro entrances.",
+        "url": "https://www.ratp.fr/en/discover/heritage/hector-guimard",
+        "quote": "The architect Hector Guimard, a master of Art Nouveau, designed the iconic metro entrances that bear his name, true symbols of the Paris metro."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.1.0",
+        "reason": "Confirms the competition for the entrance gates.",
+        "url": "https://www.moma.org/momaorg/shared/flattened_pages/moma_learning/hector-guimard-entrance-gate-to-paris-subway-metropolitain-station-paris-france-c-1900/",
+        "quote": "To help make the newly constructed Paris Métro subway system and the mode of transportation it introduced appealing to Parisians, the Compagnie du Métropolitain (which managed the Métro) launched a design competition for the system’s entrance gates."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.1.0",
+        "reason": "Confirms the installation of the Guimard entrance at Square Victoria in 1967.",
+        "url": "https://www.stm.info/fr/a-propos/decouvrez-la-STM-et-son-histoire/art-dans-le-reseau/liste-des-oeuvres/square-victoria-oaci",
+        "quote": "Cet élément architectural de style Art Nouveau datant des débuts du métro de Paris en 1900 a été installé au square Victoria en 1967."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.1.0",
+        "reason": "Confirms the existence and historical status of the Guimard entrances.",
+        "url": "https://www.ratp.fr/en/discover/heritage/hector-guimard",
+        "quote": "A total of 167 Guimard metro entrances were created, of which 88 still exist today."
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "5.1.0",
+        "reason": "Confirms the iconic status of the Guimard metro entrances.",
+        "url": "https://www.ratp.fr/en/discover/heritage/hector-guimard",
+        "quote": "The architect Hector Guimard, a master of Art Nouveau, designed the iconic metro entrances that bear his name, true symbols of the Paris metro."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "title": "Art Nouveau entrance of the Entourage type to the Parisian subway,  Montmartre. Designed by architect Hector Guimard at the turn of the 20th  century, these avant-garde entryways symbolize the city's Golden Age",
+      "url": "https://i.redd.it/2e2scy959c2d1.jpeg",
+      "page": "https://www.reddit.com/r/ArchitecturePorn/comments/1czg9ts/art_nouveau_entrance_of_the_entourage_type_to_the/",
+      "id": "0-2"
+    },
+    {
+      "title": "Art Nouveau Paris: 12 Sights Not To Miss",
+      "url": "https://delveintoeurope.com/wp-content/uploads/2026/04/art-nouveau-paris-metro-sign.jpg",
+      "page": "https://delveintoeurope.com/art-nouveau-paris/",
+      "id": "1-3"
+    },
+    {
+      "title": "The decorative secrets of Paris metro entrances | Un jour de plus à Paris",
+      "url": "https://www.unjourdeplusaparis.com/wp-content/uploads/2021/04/balustrade-edicule-guimard.jpg",
+      "page": "https://www.unjourdeplusaparis.com/en/paris-insolite/decor-bouches-de-metro-guimard-paris",
+      "id": "2-1"
+    },
+    {
+      "title": "Paris Métro Sign at Victoria Square in Montreal - Atlas Obscura",
+      "url": "https://img.atlasobscura.com/548GYc88VfOHcYv-HApzJASuFtrNeBH1zlUVTPFknk4/rt:fit/h:400/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9mZjI1/OGQ0My01YmNkLTQ4/NzItODVmYy0wZTc5/MDljYWNlMzg3YThl/M2FhM2VmZTY3OWMz/OThfYTk4MmIwMDIt/NDY0Ny00Y2Y3LTk5/MWItYzZmNWM2YzZh/ZDdjNmE5MWQ5MWY0/OGVjNWViZTBkX0RT/Q181Njk5ICgyKS5q/cGc.jpg",
+      "page": "https://www.atlasobscura.com/places/paris-metro-sign",
+      "id": "3-2"
+    },
+    {
+      "title": "Paris Metro Entryway in Chicago, IL",
+      "url": "https://d32q37k5f6yh2c.cloudfront.net/media/70/70c025032ac551de1ad1fd4c0370f05a_thumb",
+      "page": "https://publicartarchive.org/art/Paris-Metro-Entryway/83fcedc7",
+      "id": "4-2"
+    },
+    {
+      "title": "Hector Guimard. Entrance Gate to Paris Subway (Métropolitain) Station, Paris,  France. c. 1900 | MoMA",
+      "url": "https://www.moma.org/media/W1siZiIsIjI0MDYzNCJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=986f2b4366ad5a31",
+      "page": "https://www.moma.org/collection/works/2393",
+      "id": "5-2"
+    }
+  ],
+  "text": [
+    "Paris once held a design contest for subway entrances.",
+    "Architect Hector Guimard created these iconic iron gates.",
+    "His Art Nouveau style turned transit into public art.",
+    "Some of these original gates migrated far from France.",
+    "Montreal received one as a gift for its public square.",
+    "Chicago also features a historic Parisian entrance."
+  ],
+  "caption": "Hector Guimard’s Art Nouveau metro entrances were designed to make Paris transit iconic. These cast iron structures have since traveled, with authentic examples gifted to cities like Montreal and Chicago to serve as public landmarks."
+}

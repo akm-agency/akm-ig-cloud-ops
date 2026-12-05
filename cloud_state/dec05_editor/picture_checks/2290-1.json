@@ -1,0 +1,144 @@
+{
+  "time": "2026-12-05T01:58:49+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "0-2",
+      "1-3",
+      "2-1",
+      "3-2",
+      "4-2",
+      "5-2"
+    ],
+    "caption": "How did Hector Guimard’s Art Nouveau ironwork migrate from Paris to North American cities? This sequence examines the original Parisian Entourage and Edicule designs, their distinct cast-iron lettering, and their subsequent installation as cultural gifts in Montreal’s Square-Victoria and Chicago’s Van Buren Street. We omitted duplicates of the Abbesses and Porte Dauphine stations and residential doorways to maintain a focus on the specific international transit of these iconic structures."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Art Nouveau entrance of the Edicule type to the Parisian subway,  Montmartre. Designed by architect Hector Guimard at the turn of the 20th  century, these avant-garde entryways symbolize the city's Golden Age",
+        "page": "https://www.reddit.com/r/ArchitecturePorn/comments/wdewhb/art_nouveau_entrance_of_the_edicule_type_to_the/"
+      },
+      {
+        "id": "0-1",
+        "title": "Did you know? This is the last of Hector Guimard's original Type B metro  station aediculae. - Sortiraparis.com",
+        "page": "https://www.sortiraparis.com/en/what-to-visit-in-paris/history-heritage/articles/290538-did-you-know-this-is-hector-guimard-s-last-original-type-b-metro-station-aedicule"
+      },
+      {
+        "id": "0-2",
+        "title": "Art Nouveau entrance of the Entourage type to the Parisian subway,  Montmartre. Designed by architect Hector Guimard at the turn of the 20th  century, these avant-garde entryways symbolize the city's Golden Age",
+        "page": "https://www.reddit.com/r/ArchitecturePorn/comments/1czg9ts/art_nouveau_entrance_of_the_entourage_type_to_the/"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Art Nouveau entrance of the Edicule type to the Parisian subway,  Montmartre. Designed by architect Hector Guimard at the turn of the 20th  century, these avant-garde entryways symbolize the city's Golden Age",
+        "page": "https://www.reddit.com/r/ArchitecturePorn/comments/wdewhb/art_nouveau_entrance_of_the_edicule_type_to_the/"
+      },
+      {
+        "id": "1-1",
+        "title": "Paris Metropolitan Art Nouveau Subway Sign Photography, Parisian  Underground, Vintage Wall Art, Home Decor, Pale Yellow : Guimard Goes Metro  - Etsy",
+        "page": "https://www.etsy.com/listing/220702603/paris-metropolitan-art-nouveau-subway"
+      },
+      {
+        "id": "1-2",
+        "title": "Art Nouveau entrance of the Entourage type to the Parisian subway,  Montmartre. Designed by architect Hector Guimard at the turn of the 20th  century, these avant-garde entryways symbolize the city's Golden Age",
+        "page": "https://www.reddit.com/r/ArchitecturePorn/comments/1czg9ts/art_nouveau_entrance_of_the_entourage_type_to_the/"
+      },
+      {
+        "id": "1-3",
+        "title": "Art Nouveau Paris: 12 Sights Not To Miss",
+        "page": "https://delveintoeurope.com/art-nouveau-paris/"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Iron Flowers (Guimard's Métro Entrances, Paris, France) – The Beauty of  Transport",
+        "page": "https://thebeautyoftransport.com/2013/08/07/iron-flowers-guimards-metro-entrances-paris-france/"
+      },
+      {
+        "id": "2-1",
+        "title": "The decorative secrets of Paris metro entrances | Un jour de plus à Paris",
+        "page": "https://www.unjourdeplusaparis.com/en/paris-insolite/decor-bouches-de-metro-guimard-paris"
+      },
+      {
+        "id": "2-2",
+        "title": "Iron Flowers (Guimard's Métro Entrances, Paris, France) – The Beauty of  Transport",
+        "page": "https://thebeautyoftransport.com/2013/08/07/iron-flowers-guimards-metro-entrances-paris-france/"
+      },
+      {
+        "id": "2-3",
+        "title": "Art Nouveau entrance of the Edicule type to the Parisian subway,  Montmartre. Designed by architect Hector Guimard at the turn of the 20th  century, these avant-garde entryways symbolize the city's Golden Age",
+        "page": "https://www.reddit.com/r/ArchitecturePorn/comments/wdewhb/art_nouveau_entrance_of_the_edicule_type_to_the/"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Art Nouveau entrance of the Edicule type to the Parisian subway,  Montmartre. Designed by architect Hector Guimard at the turn of the 20th  century, these avant-garde entryways symbolize the city's Golden Age",
+        "page": "https://www.reddit.com/r/ArchitecturePorn/comments/wdewhb/art_nouveau_entrance_of_the_edicule_type_to_the/"
+      },
+      {
+        "id": "3-1",
+        "title": "Parisian metro entrance in Montreal: see and visit this place",
+        "page": "https://ryo.co/en/destinations/canada/places/parisian-metro-entrance/"
+      },
+      {
+        "id": "3-2",
+        "title": "Paris Métro Sign at Victoria Square in Montreal - Atlas Obscura",
+        "page": "https://www.atlasobscura.com/places/paris-metro-sign"
+      },
+      {
+        "id": "3-3",
+        "title": "Paris Métro Sign at Victoria Square in Montreal - Atlas Obscura",
+        "page": "https://www.atlasobscura.com/places/paris-metro-sign"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Did you know? This is the last of Hector Guimard's original Type B metro  station aediculae. - Sortiraparis.com",
+        "page": "https://www.sortiraparis.com/en/what-to-visit-in-paris/history-heritage/articles/290538-did-you-know-this-is-hector-guimard-s-last-original-type-b-metro-station-aedicule"
+      },
+      {
+        "id": "4-1",
+        "title": "Art Nouveau entrance of the Edicule type to the Parisian subway,  Montmartre. Designed by architect Hector Guimard at the turn of the 20th  century, these avant-garde entryways symbolize the city's Golden Age",
+        "page": "https://www.reddit.com/r/ArchitecturePorn/comments/wdewhb/art_nouveau_entrance_of_the_edicule_type_to_the/"
+      },
+      {
+        "id": "4-2",
+        "title": "Paris Metro Entryway in Chicago, IL",
+        "page": "https://publicartarchive.org/art/Paris-Metro-Entryway/83fcedc7"
+      },
+      {
+        "id": "4-3",
+        "title": "Forgotten' designer of art nouveau Métro entrances to get Paris museum |  France | The Guardian",
+        "page": "https://www.theguardian.com/world/2025/jul/04/hector-guimard-forgotten-designer-art-nouveau-metro-entrances-paris-museum"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "Art Nouveau entrance of the Edicule type to the Parisian subway,  Montmartre. Designed by architect Hector Guimard at the turn of the 20th  century, these avant-garde entryways symbolize the city's Golden Age",
+        "page": "https://www.reddit.com/r/ArchitecturePorn/comments/wdewhb/art_nouveau_entrance_of_the_edicule_type_to_the/"
+      },
+      {
+        "id": "5-1",
+        "title": "Art Nouveau entrance of the Entourage type to the Parisian subway,  Montmartre. Designed by architect Hector Guimard at the turn of the 20th  century, these avant-garde entryways symbolize the city's Golden Age",
+        "page": "https://www.reddit.com/r/ArchitecturePorn/comments/1czg9ts/art_nouveau_entrance_of_the_entourage_type_to_the/"
+      },
+      {
+        "id": "5-2",
+        "title": "Hector Guimard. Entrance Gate to Paris Subway (Métropolitain) Station, Paris,  France. c. 1900 | MoMA",
+        "page": "https://www.moma.org/collection/works/2393"
+      },
+      {
+        "id": "5-3",
+        "title": "Paris Metropolitan Art Nouveau Subway Sign Photography, Parisian  Underground, Vintage Wall Art, Home Decor, Pale Yellow : Guimard Goes Metro  - Etsy",
+        "page": "https://www.etsy.com/listing/220702603/paris-metropolitan-art-nouveau-subway"
+      }
+    ]
+  ]
+}

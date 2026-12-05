@@ -1,0 +1,114 @@
+{
+  "time": "2026-12-05T01:57:04+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "3-0",
+      "2-0",
+      "4-0",
+      "5-1",
+      "0-0",
+      "1-1"
+    ],
+    "caption": "What did early hand radiographs actually record? These images trace the transition from Wilhelm Röntgen’s 1895 demonstration of skeletal structure to the standardized clinical atlases of the mid-20th century. Omissions include modern growth plate diagrams and stock imagery, which fail to document the historical development of radiographic interpretation."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Bone age (radiograph) | Radiology Reference Article | Radiopaedia.org",
+        "page": "https://radiopaedia.org/articles/bone-age-radiograph"
+      },
+      {
+        "id": "0-1",
+        "title": "Why the First X-ray in Space is a Hand with a Ring—and Why It Matters",
+        "page": "https://kaimaging.com/why-the-first-x-ray-in-space-is-a-hand-with-a-ring-and-why-it-matters/"
+      },
+      {
+        "id": "0-2",
+        "title": "How to Read a Hand X-ray | Wrist Anatomy Guide",
+        "page": "https://theradiologist.co.uk/hand-and-wrist-x-ray-guide/"
+      },
+      {
+        "id": "0-3",
+        "title": "The twists and turns of hand and wrist x-ray positioning | AuntMinnie",
+        "page": "https://www.auntminnie.com/practice-management/radiologic-technologist/article/15563217/the-twists-and-turns-of-hand-and-wrist-xray-positioning"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Bone Age X-Ray: What Growth Plate Exam Results Mean",
+        "page": "https://igrowclinic.com/blog/growth-plate-x-ray-interpretation/"
+      },
+      {
+        "id": "1-1",
+        "title": "Hand radiograph (an approach) | Radiology Reference Article |  Radiopaedia.org",
+        "page": "https://radiopaedia.org/articles/hand-radiograph-an-approach"
+      },
+      {
+        "id": "1-2",
+        "title": "X-ray Has Come a Long Way in 100 Years | Imaging Technology News",
+        "page": "https://www.itnonline.com/content/blogs/dave-fornell-itn-editor/x-ray-has-come-long-way-100-years"
+      },
+      {
+        "id": "1-3",
+        "title": "Understanding Growth: The Role of Hand X-rays in Scoliosis Care | Pediatric  Spinal Deformity Blog | Washington University in St. Louis",
+        "page": "https://sites.wustl.edu/pediatricspinaldeformity/understanding-growth-the-role-of-hand-x-rays-in-scoliosis-care/"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Radiograph Wilhelm Roentgen Hand",
+        "page": "https://caferoentgen.com/2023/10/07/a-tale-of-two-hands-the-story-behind-the-two-famous-radiographs-captured-by-wilhelm-roentgen/"
+      },
+      {
+        "id": "2-1",
+        "title": "X-ray Has Come a Long Way in 100 Years | Imaging Technology News",
+        "page": "https://www.itnonline.com/content/blogs/dave-fornell-itn-editor/x-ray-has-come-long-way-100-years"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Radiographic Atlas of Skeletal Development of the Hand and Wrist | Stanford  University Press",
+        "page": "https://www.sup.org/books/science/radiographic-atlas-skeletal-development-hand-and-wrist"
+      },
+      {
+        "id": "3-1",
+        "title": "The Existential Horror Created by the First X-Ray Images - Atlas Obscura",
+        "page": "https://www.atlasobscura.com/articles/roentgen-xrays-discovery-radiographs"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Why the First X-ray in Space is a Hand with a Ring—and Why It Matters",
+        "page": "https://kaimaging.com/why-the-first-x-ray-in-space-is-a-hand-with-a-ring-and-why-it-matters/"
+      },
+      {
+        "id": "4-1",
+        "title": "Radiograph Wilhelm Roentgen Hand",
+        "page": "https://caferoentgen.com/2023/10/07/a-tale-of-two-hands-the-story-behind-the-two-famous-radiographs-captured-by-wilhelm-roentgen/"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "What were old X-ray machines like? - 4D MEDICA",
+        "page": "https://4dmedica.ai/en/what-the-old-x-ray-machines-looked-like/"
+      },
+      {
+        "id": "5-1",
+        "title": "The hand of an early X-ray machine operator : r/creepy",
+        "page": "https://www.reddit.com/r/creepy/comments/3uma2t/the_hand_of_an_early_xray_machine_operator/"
+      },
+      {
+        "id": "5-2",
+        "title": "X-ray Has Come a Long Way in 100 Years | Imaging Technology News",
+        "page": "https://www.itnonline.com/content/blogs/dave-fornell-itn-editor/x-ray-has-come-long-way-100-years"
+      }
+    ]
+  ]
+}

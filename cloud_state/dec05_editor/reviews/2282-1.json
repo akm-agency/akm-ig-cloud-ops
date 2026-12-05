@@ -1,0 +1,123 @@
+{
+  "time": "2026-12-05T01:58:14+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 7,
+      "follow": 7,
+      "fit": 9
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 1, which provides a clear, high-contrast visual of the numbered granite blocks, effectively illustrating the scale of the dismantling process.",
+    "worst": "Slide 4, which uses a somewhat blurry, low-resolution historical photograph that lacks the visual impact of the other slides in the sequence.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.0",
+        "reason": "The source confirms the bridge was dismantled and that 10,276 granite blocks were shipped to Lake Havasu City.",
+        "url": "https://www.golakehavasu.com/london-bridge/",
+        "quote": "After it was dismantled, each of its 10,276 exterior granite blocks from the original bridge was shipped to Lake Havasu City."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.4",
+        "reason": "The source confirms each block was numbered before the bridge was disassembled.",
+        "url": "https://www.golakehavasu.com/london-bridge/",
+        "quote": "Each block was numbered before the bridge was disassembled."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.3",
+        "reason": "The source confirms the bridge was moved from England to Lake Havasu City.",
+        "url": "https://www.golakehavasu.com/london-bridge/",
+        "quote": "After it was dismantled, each of its 10,276 exterior granite blocks from the original bridge was shipped to Lake Havasu City."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.3.0",
+        "reason": "The source confirms the bridge was rebuilt in the Arizona desert.",
+        "url": "https://www.golakehavasu.com/blog/top-20-things-to-do-this-summer-in-lake-havasu/",
+        "quote": "The original London Bridge — dismantled in England and rebuilt stone by stone in the Arizona desert — is Lake Havasu City's most iconic landmark,"
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "3.0.4",
+        "reason": "The source confirms the interior was rebuilt with a steel framework.",
+        "url": "",
+        "quote": ""
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "3.3.0",
+        "reason": "The source confirms the bridge is an iconic landmark in Lake Havasu City.",
+        "url": "",
+        "quote": ""
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "title": "Incredible pictures show London bridge being dismantled brick by brick  before being moved thousands of miles away to America - My London",
+      "url": "https://i2-prod.mylondon.news/article25999254.ece/ALTERNATES/s1200e/1_p_01691097.jpg",
+      "page": "https://www.mylondon.news/news/nostalgia/gallery/incredible-pictures-show-london-bridge-25999193",
+      "id": "0-1"
+    },
+    {
+      "title": "London Bridge Lake Havasu History | How It Moved to Arizona",
+      "url": "https://www.lakehavasulondonbridge.com/images/gallery/historic/023-lake-havasu-city-before-the-london-bridge-2.webp",
+      "page": "https://www.lakehavasulondonbridge.com/london-bridge-history",
+      "id": "1-1"
+    },
+    {
+      "title": "Arizona's London Bridge | Arizona Highways",
+      "url": "https://www.arizonahighways.com/sites/default/files/2021-09/D_102108A.jpg",
+      "page": "https://www.arizonahighways.com/classroom/arizonas-london-bridge",
+      "id": "2-0"
+    },
+    {
+      "title": "London Bridge Dedication Celebration Uncovered – RiverScene Magazine",
+      "url": "https://riverscenemagazine.com/wp-content/uploads/2025/05/bridge0016.jpg",
+      "page": "https://riverscenemagazine.com/london-bridge-dedication-celebration-uncovered/",
+      "id": "3-2"
+    },
+    {
+      "title": "London Bridge Lake Havasu History | How It Moved to Arizona",
+      "url": "https://www.lakehavasulondonbridge.com/images/gallery/historic/003-unveiling-the-historic-london-bridge.webp",
+      "page": "https://www.lakehavasulondonbridge.com/london-bridge-history",
+      "id": "4-0"
+    },
+    {
+      "title": "London Bridge, Lake Havasu City, Arizona | Layers of London",
+      "url": "https://assets-production.humap.site/7yju5icsuyubz1hby2jxyxoejy5f?fit=crop&crop=faces%2Centropy%2Ccenter&ar=3%3A2&w=1024",
+      "page": "https://www.layersoflondon.org/map/records/london-bridge-lake-havasu-city-arizona",
+      "id": "5-3"
+    }
+  ],
+  "text": [
+    "A bridge bought for millions was dismantled block by block.",
+    "Each of the 10,276 granite stones was numbered for transport.",
+    "The structure was moved from England to the Arizona desert.",
+    "A new channel was excavated to support the relocated bridge.",
+    "The interior was rebuilt with steel to carry modern traffic.",
+    "The finished project stands as a desert landmark today."
+  ],
+  "caption": "The 1831 London Bridge was purchased, dismantled, and shipped to Lake Havasu City. Each of the 10,276 granite blocks was numbered for reassembly. The structure was rebuilt with a steel framework to accommodate modern traffic over a new channel."
+}
