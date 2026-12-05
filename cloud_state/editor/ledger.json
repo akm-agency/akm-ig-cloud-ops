@@ -421,10 +421,58 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-05T13:41:14+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "When Riverfront Stadium Boiled Over",
+      "topic": "1995 Cincinnati Bengals vs Pittsburgh Steelers brawl",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 3.80, spread 3, follow 3; Slide 0 features modern quarterback Joe Burrow, violating the rule against mismatching modern players for a 1995 historical game.; The claim that the game permanently changed NFL sideline security and bench-clearing rules is unsupported by the provided source extracts, which discuss unrelated memo u",
+        "parts": {
+          "stop": 4,
+          "spread": 3,
+          "follow": 3,
+          "fit": 8
+        },
+        "worst": "Slide 0 uses a modern Joe Burrow photo to represent a 1995 game.",
+        "blocking": [
+          "Slide 0 features modern quarterback Joe Burrow, violating the rule against mismatching modern players for a 1995 historical game.",
+          "The claim that the game permanently changed NFL sideline security and bench-clearing rules is unsupported by the provided source extracts, which discuss unrelated memo updates or NBA rules."
+        ],
+        "cover": "When the Pittsburgh Steelers traveled to Riverfront Stadium in November 1995, nobody expected a full-scale turf war.",
+        "payoff": "The chaotic afternoon permanently changed how the NFL secured sidelines and penalized bench-clearing altercations."
+      },
+      "reason": "Visual QA declined: score 3.80, spread 3, follow 3; Slide 0 features modern quarterback Joe Burrow, violating the rule against mismatching modern players for a 1995 historical game.; The claim that the game permanently changed NFL sideline security and bench-clearing rules is unsupported by the provided source extracts, which discuss unrelated memo u",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1796421294.248951,
+    "americanfootballfights": 1796478074.8312533,
     "anesthesiareactiontopeople": 1796422060.5295026,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1796422291.389761,
