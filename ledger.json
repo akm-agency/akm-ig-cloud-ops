@@ -667,14 +667,15 @@
       "verified_cairo": "2026-12-05T02:20:33+02:00"
     },
     "rockclimbermoments/590740": {
-      "status": "processing",
+      "status": "publishing",
       "account": "rockclimbermoments",
       "message": 590740,
       "quota": 1,
       "container_id": "17972109396236381",
       "created_cairo": "2026-12-05T02:45:54+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-05T02:48:27+02:00"
     },
     "rockclimbermoments/590741": {
       "status": "pending",
@@ -899,7 +900,7 @@
       "message": 590758
     }
   },
-  "updated_cairo": "2026-12-05T02:47:37+02:00",
+  "updated_cairo": "2026-12-05T02:48:27+02:00",
   "identities": {
     "monstrousmovies": {
       "at": "2026-12-05T02:22:02+02:00",
