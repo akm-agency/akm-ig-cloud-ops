@@ -176,20 +176,6 @@
 
     nightcreepyvideo__cloud-stock-aa68b40cd7a0840c03c4@97781a020640500161ef147d04d63ca9d00437b4cceb7c1c6df6f3e547286e79.fbd18da162c0b97623ca962a
 
-### @rockclimbermoments · One climber is missing from this 1953 Everest summit photo. Edmund Hillary took it.
-
-Исходный балл критика **7.4** · балл очереди **7.4** · API
-
-[Обложка](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-4965/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-4965/slides/01.jpg) · [2](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-4965/slides/02.jpg) · [3](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-4965/slides/03.jpg) · [4](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-4965/slides/04.jpg) · [5](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-4965/slides/05.jpg) · [6](../cloud_state/posts/rockclimbermoments/cloud-dec05-verified-4965/slides/06.jpg)
-
-**Подпись**
-
-    Edmund Hillary photographed Tenzing Norgay at the summit of Everest on May 29, 1953. Alfred Gregory photographed the pair on the South-East Ridge the day before and together after their return.
-
-**Код версии для формы решения**
-
-    rockclimbermoments__cloud-dec05-verified-4965@cead72009355bd6bbf47c1087e15cf61a0d59361c7bb6d4e059998be603d541a.70191e54b5b008579f2f0e94
-
 ### @scaryridesus · THE WOODEN COASTER THAT HAD ITS LOOP CUT OFF
 
 Исходный балл критика **7.9** · балл очереди **7.9** · ручная публикация
@@ -278,4 +264,4 @@
 
 Пока пусто.
 
-<!-- posts-tree b429ab79bbba36c17403c74b31b7e98c9ace7cde -->
+<!-- posts-tree 8687e2440c2c794bfeafd5fbcb54a66fe8a5dec4 -->
