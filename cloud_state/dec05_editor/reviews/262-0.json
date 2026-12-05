@@ -1,0 +1,123 @@
+{
+  "time": "2026-12-05T01:35:38+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 7,
+      "follow": 8,
+      "fit": 9
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 1, which effectively sets up the narrative hook of the Montreal Screwjob with a clear, historically accurate premise.",
+    "worst": "Slide 2, which uses an irrelevant image of Pat Patterson that does not contribute to the specific narrative of the 1997 Survivor Series match.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.1.0",
+        "reason": "Confirms the controversial nature of the match at Survivor Series 1997.",
+        "url": "https://www.wwe.com/videos/the-infamous-incident-from-montreal-survivor-series-1997",
+        "quote": "Shawn Michaels defeats Bret Hart at Survivor Series 1997 in controversial fashion."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.6",
+        "reason": "Explains the motivation behind the bell ringing due to Bret Hart's move to WCW.",
+        "url": "https://www.wwe.com/shows/survivorseries/history/1997/mainevent",
+        "quote": "McMahon called for the bell because Bret was heading to WCW and he feared the Hit Man would take the WWE Championship belt with him if he still had i"
+      },
+      {
+        "slide": 2,
+        "status": "unclear",
+        "evidence_id": "2.0.4",
+        "reason": "The image and text discuss Pat Patterson, which is not relevant to the Survivor Series 1997 match narrative.",
+        "url": "https://www.wwe.com/shows/raw/2015-05-04/wwe-hosted-pat-patterson-appreciation-night-in-montreal",
+        "quote": "Montreal — WWE honored the first Intercontinental Champion, Montreal native Pat Patterson after Raw concluded at the Bell Centre."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.8",
+        "reason": "Confirms the referee called for the bell without a submission.",
+        "url": "https://www.wwe.com/shows/survivorseries/history/1997/mainevent",
+        "quote": "Despite Hart never officially giving up, the referee called for the bell, thus concluding the infamous Montreal Incident."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.1.4",
+        "reason": "Identifies the Montreal Screwjob as a pivotal event in the rivalry between Michaels and Hart.",
+        "url": "https://www.wwe.com/superstars/shawn-michaels",
+        "quote": "And the notorious “Montreal Screwjob” of the 1997 Survivor Series involving his greatest rival, Bret “Hit Man” Hart, could have killed a lesser Superstar’s career."
+      },
+      {
+        "slide": 5,
+        "status": "unclear",
+        "evidence_id": "5.1.5",
+        "reason": "The slide discusses general backstage beefs, which is not specific to the Bret Hart incident.",
+        "url": "https://www.wwe.com/article/11-backstage-beefs",
+        "quote": "Behind the curtains and far away from the public eye, fiery words — and, occasionally, even strikes — have been exchanged among some of the ring’s biggest names, reaching an almost mythical status among members of the WWE Universe over the years."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "title": "033. Shawn Michaels vs. Bret Hart (Survivor Series 1997 WWF Championship)",
+      "url": "https://s1.dmcdn.net/v/2Axcm1goFg0Y5ol_c/x1080",
+      "page": "https://www.dailymotion.com/video/xlolv4",
+      "id": "0-0"
+    },
+    {
+      "title": "Survivor Series 1997 – RICH ON WRESTLING",
+      "url": "https://richonwrestling.wordpress.com/wp-content/uploads/2019/10/survivor97.png",
+      "page": "https://richonwrestling.wordpress.com/2019/10/12/survivor-series-1997/",
+      "id": "1-0"
+    },
+    {
+      "title": "WWF Survivor Series. November 9th, 1997. In the main event, Shawn Michaels  locks Bret Hart in the sharpshooter. Vince McMahon then orders the bell to be  rung and thereby screws Bret out",
+      "url": "https://i.redd.it/vtlk7cz1y1z91.jpg",
+      "page": "https://www.reddit.com/r/nostalgia/comments/yqz5bm/wwf_survivor_series_november_9th_1997_in_the_main/",
+      "id": "2-0"
+    },
+    {
+      "title": "Montreal Screwjob: The Bret Hart Vs. Shawn Michaels Rivalry, Explained",
+      "url": "https://static0.thesportsterimages.com/wordpress/wp-content/uploads/2020/05/Bret-vs-Shawn.jpg",
+      "page": "https://www.thesportster.com/wrestling/montreal-screwjob-the-bret-hart-vs-shawn-michaels-rivalry-explained/",
+      "id": "3-0"
+    },
+    {
+      "title": "Shawn Michaels' World Championship victories | WWE",
+      "url": "https://www.wwe.com/f/styles/og_image/public/all/2016/07/hbkwm12--ab61b38eacf73222e31db9679f414517.jpg",
+      "page": "https://www.wwe.com/playlist/shawn-michaels-world-championship-victories",
+      "id": "4-1"
+    },
+    {
+      "title": "Hitman Hart: Wrestling with Shadows",
+      "url": "https://assets.nfbcdn.ca/medias/norman/jackets/hitmanhart_en_keyart_2x3.jpg",
+      "page": "https://www.nfb.ca/film/hitman_hart_wrestling_with_shadows/",
+      "id": "5-0"
+    }
+  ],
+  "text": [
+    "The match that changed everything.",
+    "A championship held hostage.",
+    "The sharpshooter turned into a trap.",
+    "The bell rang without a submission.",
+    "A title lost in the shadows.",
+    "The fallout of a broken trust."
+  ],
+  "caption": "At Survivor Series 1997, Vince McMahon ordered the bell to ring during a match between Shawn Michaels and Bret Hart. It is reported that McMahon feared Hart would take the WWE Championship to WCW. Michaels was declared the winner despite Hart never submitting."
+}

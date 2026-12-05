@@ -1,0 +1,127 @@
+{
+  "time": "2026-12-05T01:34:56+00:00",
+  "critic": {
+    "parts": {
+      "stop": 4,
+      "spread": 3,
+      "follow": 3,
+      "fit": 8
+    },
+    "checks": {
+      "factual": false,
+      "readable": true,
+      "images_match": false,
+      "story": false,
+      "niche_fit": true,
+      "safe": false
+    },
+    "blocking": [
+      "Slide 4 uses a Charmin toilet paper advertisement to illustrate a story about green stool, which is inappropriate and violates safety/professionalism standards.",
+      "Slide 5 uses a generic image of Wilton food coloring bottles, which does not document the specific incident or the gastroenterologist's hypothesis.",
+      "The narrative fails to provide a cohesive 'myth-busting' payoff, instead presenting a disjointed sequence of facts."
+    ],
+    "best": "Slide 1, as it clearly establishes the core subject of the A.1. flavoring and the bun's composition using a relevant source.",
+    "worst": "Slide 4, as it uses an irrelevant and unprofessional image of toilet paper to represent a medical report.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.1",
+        "reason": "The passage confirms the 2015 Halloween Whopper had a dark bun.",
+        "url": "https://abcnews.com/Business/burger-kings-black-burger/story?id=34103123",
+        "quote": "The dark color in the U.S. sandwich comes from the \"smoky black pepper flavor of A.1. baked into the bun,\" a Burger King spokesman told ABC News, adding that the bun also contains less than one percent of food dye."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.1",
+        "reason": "The passage confirms the A.1. flavor was baked into the bun.",
+        "url": "https://abcnews.com/Business/burger-kings-black-burger/story?id=34103123",
+        "quote": "The dark color in the U.S. sandwich comes from the \"smoky black pepper flavor of A.1. baked into the bun,\" a Burger King spokesman told ABC News, adding that the bun also contains less than one percent of food dye."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.1",
+        "reason": "The passage confirms the bun contained less than one percent food dye.",
+        "url": "https://abcnews.com/Business/burger-kings-black-burger/story?id=34103123",
+        "quote": "The dark color in the U.S. sandwich comes from the \"smoky black pepper flavor of A.1. baked into the bun,\" a Burger King spokesman told ABC News, adding that the bun also contains less than one percent of food dye."
+      },
+      {
+        "slide": 3,
+        "status": "unclear",
+        "evidence_id": "3.0.1",
+        "reason": "The provided source does not mention the Japan black-bun burger.",
+        "url": "https://abcnews.com/Business/burger-kings-black-burger/story?id=34103123",
+        "quote": "The dark color in the U.S. sandwich comes from the \"smoky black pepper flavor of A.1. baked into the bun,\" a Burger King spokesman told ABC News, adding that the bun also contains less than one percent of food dye."
+      },
+      {
+        "slide": 4,
+        "status": "unclear",
+        "evidence_id": "4.0.1",
+        "reason": "The provided source does not mention reports of green-colored stool.",
+        "url": "https://abcnews.com/Business/burger-kings-black-burger/story?id=34103123",
+        "quote": "The dark color in the U.S. sandwich comes from the \"smoky black pepper flavor of A.1. baked into the bun,\" a Burger King spokesman told ABC News, adding that the bun also contains less than one percent of food dye."
+      },
+      {
+        "slide": 5,
+        "status": "unclear",
+        "evidence_id": "5.0.1",
+        "reason": "The provided source does not mention a gastroenterologist or the hypothesis regarding bile.",
+        "url": "https://abcnews.com/Business/burger-kings-black-burger/story?id=34103123",
+        "quote": "The dark color in the U.S. sandwich comes from the \"smoky black pepper flavor of A.1. baked into the bun,\" a Burger King spokesman told ABC News, adding that the bun also contains less than one percent of food dye."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "title": "Burger King introduces Halloween Whopper with black bun",
+      "url": "https://s.hdnux.com/photos/41/15/35/8705888/5/1920x0.jpg",
+      "page": "https://www.sfgate.com/news/article/Burger-King-introduces-Halloween-Whopper-with-6534594.php",
+      "id": "0-0"
+    },
+    {
+      "title": "Burger King Japan Unveils Black Burger",
+      "url": "https://static.time.com/v3/assets/bltea6093859af6183b/blt66a252f6ea0d07d9/6986a2c53617601a1490dcb4/kuro-burger-king.jpg?branch=production&width=3840&quality=75&auto=webp&crop=3:2",
+      "page": "https://time.com/3327567/burger-king-black-burger/",
+      "id": "1-0"
+    },
+    {
+      "title": "Burger King rolls out black burger for Halloween | Fox News",
+      "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2018/09/1024/512/bkhalloween32432.jpg?ve=1&tl=1",
+      "page": "https://www.foxnews.com/food-drink/burger-king-rolls-out-black-burger-for-halloween",
+      "id": "2-1"
+    },
+    {
+      "title": "Trying to conquer Burger King's Halloween Whopper - The Diamondback",
+      "url": "https://dbknews.com/wp-content/uploads/2019/05/2015-10-75ea4213c9a7590fe411783b81505ccb.jpg",
+      "page": "https://dbknews.com/2016/08/12/article_8d6dbd5a-6c7b-11e5-8d1f-771d00f7e2ef-html/",
+      "id": "3-0"
+    },
+    {
+      "title": "Charmin Ultra Strong Toilet Paper 16 Mega XL Rolls, 330 Sheets Per Roll",
+      "url": "https://i5.walmartimages.com/seo/Charmin-Ultra-Strong-Toilet-Paper-16-Mega-XL-Rolls-330-Sheets-Per-Roll_00c8e7e5-c3c1-429c-b71c-13ee15257239.8994184aa17347bad6bd3e06206f959b.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF",
+      "page": "https://www.walmart.com/ip/Charmin-Ultra-Strong-Toilet-Paper-16-Mega-XL-Rolls-330-Sheets-Per-Roll/13951563631",
+      "id": "4-0"
+    },
+    {
+      "title": "3-Piece Color Right Concentrated Food Coloring Set, 1.9 fl. oz. (Blue,  Yellow, Orange) - Wilton",
+      "url": "https://cdn11.bigcommerce.com/s-vm6doh2w4n/images/stencil/1280x1280/products/10380/42873/46d01bb2-31ff-4984-b642-d9eb669cccc7__06297.1793801588.jpg?c=1",
+      "page": "https://wilton.com/3-piece-color-right-concentrated-food-coloring-set-1-9-fl-oz-blue-yellow-orange/191007579/",
+      "id": "5-0"
+    }
+  ],
+  "text": [
+    "The 2015 Halloween Whopper arrived with a dark bun.",
+    "A spokesperson noted A.1. flavor was baked into the bread.",
+    "The bun also contained less than one percent food dye.",
+    "Japan had previously launched a separate black-bun burger.",
+    "Reports of green-colored stool followed the release.",
+    "A gastroenterologist suggested blue dye and yellowish bile might account for the green."
+  ],
+  "caption": "The 2015 Halloween Whopper featured a dark bun, which a spokesperson stated contained A.1. flavoring and less than one percent food dye. Following the release, reports of green-colored stool emerged. A gastroenterologist suggested blue dye and yellowish bile might account for the green."
+}

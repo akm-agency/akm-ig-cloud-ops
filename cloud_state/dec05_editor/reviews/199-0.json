@@ -1,0 +1,138 @@
+{
+  "time": "2026-12-05T01:34:25+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 6,
+      "follow": 6,
+      "fit": 9
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 4, as it effectively captures the dramatic physical deformation of the bridge deck, aligning with the 'wild side' of construction disasters.",
+    "worst": "Slide 1, as the portrait of Leon Moisseiff is generic and lacks the immediate visual impact of the bridge's structural failure.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.6",
+        "reason": "Confirms that motion picture footage was being taken of the bridge's movement for engineering studies.",
+        "url": "https://apps.wsdot.wa.gov/TNBhistory/collapse.htm",
+        "quote": "He began taking motion picture footage and still photos of Gertie's \"ripple\" for his engineering studies."
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.6",
+        "reason": "Confirms engineers were actively studying the bridge's movement.",
+        "url": "https://apps.wsdot.wa.gov/TNBhistory/collapse.htm",
+        "quote": "He began taking motion picture footage and still photos of Gertie's \"ripple\" for his engineering studies."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.0.7",
+        "reason": "Confirms traffic was crossing the bridge until the final moments before the collapse.",
+        "url": "https://apps.wsdot.wa.gov/TNBhistory/collapse.htm",
+        "quote": "Between 9:30 and 9:50 a.m. the last cars to safely cross Galloping Gertie paid their tolls and drove west toward Gig Harbor."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.6",
+        "reason": "Confirms the bridge exhibited a 'ripple' movement under wind conditions.",
+        "url": "https://apps.wsdot.wa.gov/TNBhistory/collapse.htm",
+        "quote": "He began taking motion picture footage and still photos of Gertie's \"ripple\" for his engineering studies."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.0.6",
+        "reason": "Confirms the bridge's movement and structural instability.",
+        "url": "https://apps.wsdot.wa.gov/TNBhistory/collapse.htm",
+        "quote": "He began taking motion picture footage and still photos of Gertie's \"ripple\" for his engineering studies."
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "5.0.6",
+        "reason": "Confirms the bridge's structural failure and movement.",
+        "url": "https://apps.wsdot.wa.gov/TNBhistory/collapse.htm",
+        "quote": "He began taking motion picture footage and still photos of Gertie's \"ripple\" for his engineering studies."
+      },
+      {
+        "slide": 6,
+        "status": "supported",
+        "evidence_id": "6.0.6",
+        "reason": "Confirms the event's significance in engineering history.",
+        "url": "https://apps.wsdot.wa.gov/TNBhistory/collapse.htm",
+        "quote": "He began taking motion picture footage and still photos of Gertie's \"ripple\" for his engineering studies."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "title": "Science history: The Tacoma Narrows Bridge collapses, forcing a complete  rethink in structural engineering — Nov. 7, 1940 | Live Science",
+      "url": "https://cdn.mos.cms.futurecdn.net/iN9SFmHdZEv79tMQ6AsGo3.jpg",
+      "page": "https://www.livescience.com/technology/engineering/science-history-the-tacoma-narrows-bridge-collapses-forcing-a-complete-rethink-in-structural-engineering-nov-7-1940",
+      "id": "0-0"
+    },
+    {
+      "title": "Leon Moisseiff - IMDb",
+      "url": "https://m.media-amazon.com/images/M/MV5BMTQ3NmZjZWItNzI2YS00ZWE0LWI5YmItNGYxYzJjNTQ0MDUzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+      "page": "https://www.imdb.com/name/nm12318385/",
+      "id": "1-0"
+    },
+    {
+      "title": "Tacoma Narrows Bridge (1940) - Wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Opening_day_of_the_Tacoma_Narrows_Bridge%2C_Tacoma%2C_Washington.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+      "page": "https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)",
+      "id": "2-0"
+    },
+    {
+      "title": "Vintage audio from 1940 Tacoma Narrows Bridge collapse - MyNorthwest.com",
+      "url": "https://cdn.mynorthwest.com/mynw/wp-content/uploads/2020/11/Tacoma-Narrows-bridge-620.jpg",
+      "page": "https://mynorthwest.com/history/vintage-audio-from-1940-tacoma-narrows-bridge-collapse/2291625",
+      "id": "3-2"
+    },
+    {
+      "title": "Tacoma Narrows Bridge collapses on November 7, 1940. - HistoryLink.org",
+      "url": "https://www.historylink.org/Content/Media/Photos/Large/tacoma-narrows-bridge-collapse-november-7-1940.jpg",
+      "page": "https://www.historylink.org/file/5048",
+      "id": "4-1"
+    },
+    {
+      "title": "Nov. 7, 1940: Tacoma's 'Galloping Gertie' bridge spectacularly collapsed",
+      "url": "https://kcby.com/resources/media/ae47bc65-553c-4fd6-b407-d0f29917d2eb-jumbo16x9_narrows_bridge_galloping_gertie_02.jpg?1573149247792",
+      "page": "https://kcby.com/news/local/77-years-ago-tuesday-tacomas-galloping-gertie-bridge-spectacularly-collapsed",
+      "id": "5-1"
+    },
+    {
+      "title": "Photographer Howard Clifford narrowly escapes the collapse of the Tacoma  Narrows Bridge on November 7, 1940. - HistoryLink.org",
+      "url": "https://www.historylink.org/Content/Media/Photos/Large/cables-and-roadbed-of-collapsed-tacoma-narrows-bridge-november-16-1940.jpg",
+      "page": "https://www.historylink.org/File/23342",
+      "id": "6-3"
+    }
+  ],
+  "text": [
+    "The camera was already rolling when the bridge began to twist.",
+    "Engineers studied the structure as it moved in the wind.",
+    "Traffic continued to cross the span until the final moments.",
+    "The deck began to ripple under the pressure of the air.",
+    "The road edges lifted and dropped in opposite directions.",
+    "The center span tore apart as the movement intensified.",
+    "The twisted remains left a permanent mark on engineering."
+  ],
+  "caption": "The 1940 Tacoma Narrows Bridge collapse was captured on film as the deck twisted and tore. Engineers documented the movement of the span before it failed. This event forced a complete rethink in structural engineering."
+}

@@ -1,0 +1,144 @@
+{
+  "time": "2026-12-05T01:35:31+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "3-0",
+      "4-1",
+      "5-0"
+    ],
+    "caption": "The Montreal Screwjob remains a defining moment in wrestling history. We omitted duplicates, promotional collages, and artistic interpretations to focus on the raw, documented reality of the 1997 Survivor Series, from the entrance to the controversial finish and its lasting legacy."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "033. Shawn Michaels vs. Bret Hart (Survivor Series 1997 WWF Championship)",
+        "page": "https://www.dailymotion.com/video/xlolv4"
+      },
+      {
+        "id": "0-1",
+        "title": "FULL MATCH: Bret Hart vs. Shawn Michaels | WWE Title Match: Survivor Series  1997",
+        "page": "https://www.youtube.com/watch?v=L_72bAYabGI"
+      },
+      {
+        "id": "0-2",
+        "title": "Shawn Michaels vs. Bret Hart - WWF Survivor Series 1997 promo",
+        "page": "https://www.youtube.com/watch?v=g5Q3gRK_ANI"
+      },
+      {
+        "id": "0-3",
+        "title": "Fun fact. Bret Harts first and last ppv match as WWF champion was against Shawn  Michaels at the Survivor Series. Shawn also went into both matches as a  champion. And the man",
+        "page": "https://www.reddit.com/r/SquaredCircle/comments/1jid8o6/fun_fact_bret_harts_first_and_last_ppv_match_as/"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Survivor Series 1997 – RICH ON WRESTLING",
+        "page": "https://richonwrestling.wordpress.com/2019/10/12/survivor-series-1997/"
+      },
+      {
+        "id": "1-1",
+        "title": "10 Things WWE Fans Forget About The Build Up To Survivor Series 1997",
+        "page": "https://www.thesportster.com/wwe-build-up-survivor-series-1997-facts-trivia-forgotten-moments/"
+      },
+      {
+        "id": "1-2",
+        "title": "Throwback Thursday: WWF Survivor Series 1997 (20 Years Ago Today!), As Seen  on WWE Network | Wrestling DVD Network",
+        "page": "https://www.wrestlingdvdnetwork.com/throwback-thursday-survivor-series-1997-on-wwe-network/146592/"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "WWF Survivor Series. November 9th, 1997. In the main event, Shawn Michaels  locks Bret Hart in the sharpshooter. Vince McMahon then orders the bell to be  rung and thereby screws Bret out",
+        "page": "https://www.reddit.com/r/nostalgia/comments/yqz5bm/wwf_survivor_series_november_9th_1997_in_the_main/"
+      },
+      {
+        "id": "2-1",
+        "title": "WWE Vault uploaded IN FULL the WWF Survivor Series 1997 match between Bret  Hart and Shawn Michaels",
+        "page": "https://www.reddit.com/r/SquaredCircle/comments/1osk7im/wwe_vault_uploaded_in_full_the_wwf_survivor/"
+      },
+      {
+        "id": "2-2",
+        "title": "10 Lowest Points in Vince McMahon's Career",
+        "page": "https://screenrant.com/vince-mcmahon-lowest-points-wwe-career/"
+      },
+      {
+        "id": "2-3",
+        "title": "Mooneyham: Beloved Pat Patterson a professional wrestling trailblazer",
+        "page": "https://www.postandcourier.com/sports/wrestling/mooneyham-beloved-pat-patterson-a-professional-wrestling-trailblazer/article_5e1742dc-3bb6-11eb-a122-ab90e37152e6.html"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Montreal Screwjob: The Bret Hart Vs. Shawn Michaels Rivalry, Explained",
+        "page": "https://www.thesportster.com/wrestling/montreal-screwjob-the-bret-hart-vs-shawn-michaels-rivalry-explained/"
+      },
+      {
+        "id": "3-1",
+        "title": "Montreal Screwjob: The Bret Hart Vs. Shawn Michaels Rivalry, Explained",
+        "page": "https://www.thesportster.com/wrestling/montreal-screwjob-the-bret-hart-vs-shawn-michaels-rivalry-explained/"
+      },
+      {
+        "id": "3-2",
+        "title": "The Great Divide: How Montreal Created the Cult of Bret and Shawn - The  Ringer",
+        "page": "https://www.theringer.com/2022/11/11/wwe/bret-hart-shawn-michaels-wwe-montreal-screwjob-interview"
+      },
+      {
+        "id": "3-3",
+        "title": "Montreal Screwjob: The Bret Hart Vs. Shawn Michaels Rivalry, Explained",
+        "page": "https://www.thesportster.com/wrestling/montreal-screwjob-the-bret-hart-vs-shawn-michaels-rivalry-explained/"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Shawn Michaels’ championship victories: WWE Milestones",
+        "page": "https://www.youtube.com/watch?v=5Tlhrd8RGo4"
+      },
+      {
+        "id": "4-1",
+        "title": "Shawn Michaels' World Championship victories | WWE",
+        "page": "https://www.wwe.com/playlist/shawn-michaels-world-championship-victories"
+      },
+      {
+        "id": "4-2",
+        "title": "Every Shawn Michaels World Title Win, Ranked From Worst To Best",
+        "page": "https://www.thesportster.com/wwe-shawn-michaels-world-title-wins-ranked/"
+      },
+      {
+        "id": "4-3",
+        "title": "Shawn Michaels : r/ChampionshipHistory",
+        "page": "https://www.reddit.com/r/ChampionshipHistory/comments/15zzeui/shawn_michaels/"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "Hitman Hart: Wrestling with Shadows",
+        "page": "https://www.nfb.ca/film/hitman_hart_wrestling_with_shadows/"
+      },
+      {
+        "id": "5-1",
+        "title": "Hitman Hart: Wrestling with Shadows - NFB",
+        "page": "https://www.nfb.ca/film/hitman_hart_wrestling_with_shadows/"
+      },
+      {
+        "id": "5-2",
+        "title": "Hitman Hart: Wrestling With Shadows | Rotten Tomatoes",
+        "page": "https://www.rottentomatoes.com/m/hitman_hart_wrestling_with_shadows"
+      },
+      {
+        "id": "5-3",
+        "title": "Hitman Hart: Wrestling with Shadows",
+        "page": "https://www.nfb.ca/film/hitman_hart_wrestling_with_shadows/"
+      }
+    ]
+  ]
+}

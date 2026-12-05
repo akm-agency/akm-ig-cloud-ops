@@ -1,0 +1,162 @@
+{
+  "time": "2026-12-05T01:34:11+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "3-2",
+      "4-1",
+      "5-1",
+      "6-3"
+    ],
+    "caption": "This sequence documents the Tacoma Narrows Bridge from its design and construction to its final collapse. Omissions were made to avoid duplicate imagery of the collapse, irrelevant portraits, modern stock photography, and low-quality or redundant archival scans."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Science history: The Tacoma Narrows Bridge collapses, forcing a complete  rethink in structural engineering — Nov. 7, 1940 | Live Science",
+        "page": "https://www.livescience.com/technology/engineering/science-history-the-tacoma-narrows-bridge-collapses-forcing-a-complete-rethink-in-structural-engineering-nov-7-1940"
+      },
+      {
+        "id": "0-1",
+        "title": "Tacoma Narrows Bridge | Collapse, Disaster, Length, History, & Facts |  Britannica",
+        "page": "https://www.britannica.com/topic/Tacoma-Narrows-Bridge"
+      },
+      {
+        "id": "0-2",
+        "title": "Tacoma Narrows Bridge collapses | November 7, 1940 | HISTORY",
+        "page": "https://www.history.com/this-day-in-history/november-7/tacoma-narrows-bridge-collapses"
+      },
+      {
+        "id": "0-3",
+        "title": "How a doomed bridge became the Pacific Northwest's most unlikely reef |  National Geographic",
+        "page": "https://www.nationalgeographic.com/history/article/tacoma-narrows-bridge-collapse-artificial-reef"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Leon Moisseiff - IMDb",
+        "page": "https://www.imdb.com/name/nm12318385/"
+      },
+      {
+        "id": "1-1",
+        "title": "The Engineering That Built the World (TV Mini Series 2021) - Full cast &  crew - IMDb",
+        "page": "https://www.imdb.com/title/tt14357624/fullcredits/"
+      },
+      {
+        "id": "1-2",
+        "title": "The Engineering That Built the World (TV Mini Series 2021) - Full cast &  crew - IMDb",
+        "page": "https://www.imdb.com/title/tt14357624/fullcredits/"
+      },
+      {
+        "id": "1-3",
+        "title": "Disasters Engineered\" Tacoma Narrows and Hurricane Katrina (TV Episode  2019) - IMDb",
+        "page": "https://www.imdb.com/title/tt11105792/"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Tacoma Narrows Bridge (1940) - Wikipedia",
+        "page": "https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)"
+      },
+      {
+        "id": "2-1",
+        "title": "Tacoma Narrows Bridge | Collapse, Disaster, Length, History, & Facts |  Britannica",
+        "page": "https://www.britannica.com/topic/Tacoma-Narrows-Bridge"
+      },
+      {
+        "id": "2-2",
+        "title": "Tacoma Narrows Bridge history",
+        "page": "https://www.wsdot.wa.gov/tnbhistory/"
+      },
+      {
+        "id": "2-3",
+        "title": "Tacoma Narrows Bridge history",
+        "page": "https://www.wsdot.wa.gov/tnbhistory/"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "All Over The Map: 'Galloping Gertie' name is shrouded in mystery -  MyNorthwest.com",
+        "page": "https://mynorthwest.com/local/galloping-gertie-tacoma-narrows-bridge/1386688"
+      },
+      {
+        "id": "3-1",
+        "title": "From the archives: Photos reveal the destruction of the Tacoma Narrows  Bridge",
+        "page": "https://www.yahoo.com/news/science/articles/archival-photos-reveal-destruction-tacoma-181608045.html"
+      },
+      {
+        "id": "3-2",
+        "title": "Vintage audio from 1940 Tacoma Narrows Bridge collapse - MyNorthwest.com",
+        "page": "https://mynorthwest.com/history/vintage-audio-from-1940-tacoma-narrows-bridge-collapse/2291625"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Tacoma Narrows Bridge (1940) - Wikipedia",
+        "page": "https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)"
+      },
+      {
+        "id": "4-1",
+        "title": "Tacoma Narrows Bridge collapses on November 7, 1940. - HistoryLink.org",
+        "page": "https://www.historylink.org/file/5048"
+      },
+      {
+        "id": "4-2",
+        "title": "Tacoma Narrows Bridge - Wikipedia",
+        "page": "https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "Nov. 7, 1940: Tacoma's 'Galloping Gertie' bridge spectacularly collapsed",
+        "page": "https://kcby.com/news/local/77-years-ago-tuesday-tacomas-galloping-gertie-bridge-spectacularly-collapsed"
+      },
+      {
+        "id": "5-1",
+        "title": "Nov. 7, 1940: Tacoma's 'Galloping Gertie' bridge spectacularly collapsed",
+        "page": "https://kcby.com/news/local/77-years-ago-tuesday-tacomas-galloping-gertie-bridge-spectacularly-collapsed"
+      },
+      {
+        "id": "5-2",
+        "title": "Tacoma Narrows Bridge collapses on November 7, 1940. - HistoryLink.org",
+        "page": "https://www.historylink.org/file/5048"
+      },
+      {
+        "id": "5-3",
+        "title": "Nov. 7, 1940: Tacoma's 'Galloping Gertie' bridge spectacularly collapsed",
+        "page": "https://kcby.com/news/local/77-years-ago-tuesday-tacomas-galloping-gertie-bridge-spectacularly-collapsed"
+      }
+    ],
+    [
+      {
+        "id": "6-0",
+        "title": "Tacoma Narrows Bridge collapses on November 7, 1940. - HistoryLink.org",
+        "page": "https://www.historylink.org/file/5048"
+      },
+      {
+        "id": "6-1",
+        "title": "Tacoma Narrows Bridge collapses on November 7, 1940. - HistoryLink.org",
+        "page": "https://www.historylink.org/file/5048"
+      },
+      {
+        "id": "6-2",
+        "title": "WSHS video",
+        "page": "https://www.historylink.org/file/5048"
+      },
+      {
+        "id": "6-3",
+        "title": "Photographer Howard Clifford narrowly escapes the collapse of the Tacoma  Narrows Bridge on November 7, 1940. - HistoryLink.org",
+        "page": "https://www.historylink.org/File/23342"
+      }
+    ]
+  ]
+}

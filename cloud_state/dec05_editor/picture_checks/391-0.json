@@ -1,0 +1,172 @@
+{
+  "time": "2026-12-05T01:34:44+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-1",
+      "3-0",
+      "4-0",
+      "5-0",
+      "SKIP"
+    ],
+    "caption": "The carousel documents the 2015 Halloween Whopper launch, its Japanese predecessor, the viral social media reaction, and a gastroenterologist's hypothesis regarding blue dye and bile. Row 6 was skipped as the provided images were irrelevant to the specific sandwich or the brand's official statement."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "Burger King introduces Halloween Whopper with black bun",
+        "page": "https://www.sfgate.com/news/article/Burger-King-introduces-Halloween-Whopper-with-6534594.php"
+      },
+      {
+        "id": "0-1",
+        "title": "Burger King unleashes black Halloween Whopper—and it's frighteningly good",
+        "page": "https://www.today.com/food/burger-king-unleashes-black-halloween-whopper-it-s-frighteningly-good-t46656"
+      },
+      {
+        "id": "0-2",
+        "title": "Burger King Rolls Out Black Buns for Halloween Whopper",
+        "page": "https://www.sacurrent.com/food-drink/burger-king-rolls-out-black-buns-for-halloween-whopper-2473659/"
+      },
+      {
+        "id": "0-3",
+        "title": "Burger King unleashes black Halloween Whopper—and it's frighteningly good",
+        "page": "https://www.today.com/food/burger-king-unleashes-black-halloween-whopper-it-s-frighteningly-good-t46656"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "Burger King Japan Unveils Black Burger",
+        "page": "https://time.com/3327567/burger-king-black-burger/"
+      },
+      {
+        "id": "1-1",
+        "title": "Char-grilled? Burger King releases 'black burger' in Japan",
+        "page": "https://www.cnbc.com/2014/09/11/char-grilled-burger-king-releases-black-burger-in-japan.html"
+      },
+      {
+        "id": "1-2",
+        "title": "Red is the new black (burger) as Burger King rolls out sandwiches with  crimson buns and cheese | SoraNews24 —Japan News—",
+        "page": "https://soranews24.com/2015/06/18/red-is-the-new-black-burger-as-burger-king-rolls-out-sandwiches-with-crimson-buns-and-cheese/"
+      },
+      {
+        "id": "1-3",
+        "title": "Burger King's black burger",
+        "page": "https://www.cnbc.com/2014/09/11/char-grilled-burger-king-releases-black-burger-in-japan.html"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "Burger King's Halloween Whopper Has An Unexpected Ingredient",
+        "page": "https://www.mashed.com/1035335/burger-kings-halloween-whopper-has-an-unexpected-ingredient/"
+      },
+      {
+        "id": "2-1",
+        "title": "Burger King rolls out black burger for Halloween | Fox News",
+        "page": "https://www.foxnews.com/food-drink/burger-king-rolls-out-black-burger-for-halloween"
+      },
+      {
+        "id": "2-2",
+        "title": "Burger King Halloween Whopper 2022: Spicy Ghost Pepper Whopper now on menu",
+        "page": "https://www.axios.com/2022/10/11/burger-king-ghost-pepper-whopper-halloween"
+      },
+      {
+        "id": "2-3",
+        "title": "Trick or… Heat? Burger King Welcomes “Spooky Season” With Two  Ghost-Inspired Menu Additions",
+        "page": "https://news.bk.com/blog-posts/trick-or-heat-burger-king-welcomes-spooky-season-with-two-ghost-inspired-menu-additions"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "Trying to conquer Burger King's Halloween Whopper - The Diamondback",
+        "page": "https://dbknews.com/2016/08/12/article_8d6dbd5a-6c7b-11e5-8d1f-771d00f7e2ef-html/"
+      },
+      {
+        "id": "3-1",
+        "title": "Here's What Burger King's New Black Whopper for Halloween Tastes Like -  TheStreet",
+        "page": "https://www.thestreet.com/investing/burger-king-bringing-its-infamous-all-black-whopper-to-the-u-s-13301873"
+      },
+      {
+        "id": "3-2",
+        "title": "Burger King teams with A1 to unleash a spooky black Halloween Whopper |  Food and Drink Digital",
+        "page": "https://fooddigital.com/franchising/burger-king-teams-a1-unleash-spooky-black-halloween-whopper"
+      },
+      {
+        "id": "3-3",
+        "title": "Burger King heats up Halloween with Ghost Pepper Whopper on a colorful bun  - pennlive.com",
+        "page": "https://www.pennlive.com/life/2022/10/burger-king-heats-up-halloween-with-ghost-pepper-whopper-on-a-colorful-bun.html"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "Charmin Ultra Strong Toilet Paper 16 Mega XL Rolls, 330 Sheets Per Roll",
+        "page": "https://www.walmart.com/ip/Charmin-Ultra-Strong-Toilet-Paper-16-Mega-XL-Rolls-330-Sheets-Per-Roll/13951563631"
+      },
+      {
+        "id": "4-1",
+        "title": "Charmin Ultra Strong Toilet Paper 16 Mega XL Rolls, 330 Sheets Per Roll",
+        "page": "https://www.walmart.com/ip/Charmin-Ultra-Strong-Toilet-Paper-16-Mega-XL-Rolls-330-Sheets-Per-Roll/13951563631"
+      },
+      {
+        "id": "4-2",
+        "title": "Charmin Ultra Strong Toilet Paper 16 Mega XL Rolls, 330 Sheets Per Roll",
+        "page": "https://www.walmart.com/ip/Charmin-Ultra-Strong-Toilet-Paper-16-Mega-XL-Rolls-330-Sheets-Per-Roll/13951563631"
+      },
+      {
+        "id": "4-3",
+        "title": "Charmin Ultra Strong Toilet Paper 16 Mega XL Rolls, 330 Sheets Per Roll",
+        "page": "https://www.walmart.com/ip/Charmin-Ultra-Strong-Toilet-Paper-16-Mega-XL-Rolls-330-Sheets-Per-Roll/13951563631"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "3-Piece Color Right Concentrated Food Coloring Set, 1.9 fl. oz. (Blue,  Yellow, Orange) - Wilton",
+        "page": "https://wilton.com/3-piece-color-right-concentrated-food-coloring-set-1-9-fl-oz-blue-yellow-orange/191007579/"
+      },
+      {
+        "id": "5-1",
+        "title": "Wilton COLOR RIGHT 3-pc CONCENTRATED FOOD COLORING Blue Yellow Orange  DECORATION",
+        "page": "https://www.ebay.com/itm/265719727158"
+      },
+      {
+        "id": "5-2",
+        "title": "Wilton 3-Piece Color Right Concentrated Food Coloring Set, 1.92 oz. (Red, Blue, Pink)",
+        "page": "https://business.walmart.com/ip/Wilton-3-Piece-Color-Right-Concentrated-Food-Coloring-Set-1-92-oz-Red-Blue-Pink/52668778"
+      },
+      {
+        "id": "5-3",
+        "title": "Wilton 3-Piece Color Right Concentrated Food Coloring Set, 1.92 oz. (Blue, Yellow, Orange)",
+        "page": "https://www.walmart.com/ip/Wilton-3-Piece-Color-Right-Concentrated-Food-Coloring-Set-1-92-oz-Blue-Yellow-Orange/52668777"
+      }
+    ],
+    [
+      {
+        "id": "6-0",
+        "title": "Idk if im late but, I love this packaging. They use to just wrap it in a bk  paper. Now it comes in its own box with a burger cut paper :",
+        "page": "https://www.reddit.com/r/BurgerKing/comments/1rc5h1k/idk_if_im_late_but_i_love_this_packaging_they_use/"
+      },
+      {
+        "id": "6-1",
+        "title": "Idk if im late but, I love this packaging. They use to just wrap it in a bk  paper. Now it comes in its own box with a burger cut paper : r/BurgerKing",
+        "page": "https://www.reddit.com/r/BurgerKing/comments/1rc5h1k/idk_if_im_late_but_i_love_this_packaging_they_use/"
+      },
+      {
+        "id": "6-2",
+        "title": "Holy crap, it's true !! : r/BurgerKing",
+        "page": "https://www.reddit.com/r/BurgerKing/comments/1te4dss/holy_crap_its_true/"
+      },
+      {
+        "id": "6-3",
+        "title": "They need to change the packaging! : r/BurgerKing",
+        "page": "https://www.reddit.com/r/BurgerKing/comments/1quo8cy/they_need_to_change_the_packaging/"
+      }
+    ]
+  ]
+}

@@ -1211,5 +1211,129 @@
         }
       ]
     }
+  ],
+  "5406": [
+    {
+      "time": "2026-12-05T01:32:13+00:00",
+      "account": "womandrivings",
+      "state": "declined",
+      "reason": "Picture editor found fewer than five distinct, relevant real photos",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
+  ],
+  "2310": [
+    {
+      "time": "2026-12-05T01:32:55+00:00",
+      "account": "rocksfalls",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
+    }
+  ],
+  "2311": [
+    {
+      "time": "2026-12-05T01:33:13+00:00",
+      "account": "rocksfalls",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
+    }
+  ],
+  "2312": [
+    {
+      "time": "2026-12-05T01:33:38+00:00",
+      "account": "rocksfalls",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
+    }
+  ],
+  "334": [
+    {
+      "time": "2026-12-05T01:33:48+00:00",
+      "account": "monstrousmovies",
+      "state": "declined",
+      "reason": "Fewer than five independently documented photo rows",
+      "models": []
+    }
+  ],
+  "199": [
+    {
+      "time": "2026-12-05T01:34:25+00:00",
+      "account": "dangerconstruction",
+      "state": "declined",
+      "reason": "Visual QA declined: score 6.90, spread 6, follow 6; Slide 1, as the portrait of Leon Moisseiff is generic and lacks the immediate visual impact of the bridge's structural failure.",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
+  ],
+  "391": [
+    {
+      "time": "2026-12-05T01:34:56+00:00",
+      "account": "cookskillchief",
+      "state": "declined",
+      "reason": "Visual QA declined: score 3.80, spread 3, follow 3; Slide 4 uses a Charmin toilet paper advertisement to illustrate a story about green stool, which is inappropriate and violates safety/professionalism standards.; Slide 5 uses a generic image of Wilton food coloring bottles, which does not document the specific incident or the gastroenterologist's hy",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
+  ],
+  "262": [
+    {
+      "time": "2026-12-05T01:35:38+00:00",
+      "account": "wrestlingmomentsus",
+      "state": "declined",
+      "reason": "Unverified exact quotation for slide 2",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
   ]
 }
