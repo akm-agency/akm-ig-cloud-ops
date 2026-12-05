@@ -96,6 +96,20 @@ def publish_due():
     with urllib.request.urlopen(req,timeout=30) as res:print("Existing publisher started",res.status,flush=True)
 
 
+def account_slot(account,now,count,rows,hours):
+    earliest=(now+dt.timedelta(minutes=1)).replace(second=0,microsecond=0)
+    for r in rows:
+        if r.get("media_type")=="CAROUSEL_ALBUM":
+            previous=instant(r["timestamp"]).astimezone(MSK)
+            earliest=max(earliest,(previous+dt.timedelta(hours=3,minutes=2)).replace(second=0,microsecond=0))
+    if count:
+        for hour in hours.get(account,[]):
+            start=now.replace(hour=hour,minute=5,second=0,microsecond=0)
+            if earliest<start.replace(minute=59):
+                return max(start,earliest)
+    return earliest
+
+
 def rescue_expired(jobs,keys,public,radar,maps):
     """Move only this campaign's own already-approved, unsent versions to a fresh slot."""
     handoff=ROOT/"cloud_state/campaigns/2026-12-05/feed-handoff.json"
@@ -153,6 +167,7 @@ def run():
             seed=max(health_states,key=lambda h:max(h.get("last_probe",0),h.get("recovered_at",0)))
             if seed:provider.save(models.path,seed)
             today=dt.datetime.now(MSK)
+            hours=provider.read(ROOT/"cloud_state/campaigns/2026-12-05/saturday-windows.json",{})
             due=any((maps["decisions"].get(j.key) or {}).get("decision")=="approved" and
                     str((maps["decisions"].get(j.key) or {}).get("slot","")).startswith(DATE)
                     and (j.state.get("attempt") or dt.timedelta(0)<=today-instant(maps["decisions"][j.key]["slot"]).replace(tzinfo=MSK)<dt.timedelta(minutes=59))
@@ -180,7 +195,10 @@ def run():
                     if reserved:raise ValueError("Wait for this account's existing editorial slot")
                     if any(j.doc["account"]==account and j.state.get("attempt") and not j.state.get("media_id") and j.state.get("status")!="published" for j in jobs):raise ValueError("Unresolved earlier attempt")
                     now=dt.datetime.now(MSK)
-                    if any(r.get("media_type")=="CAROUSEL_ALBUM" and now-instant(r["timestamp"])<dt.timedelta(hours=3,minutes=1) for r in rows):raise ValueError("Three-hour editorial spacing")
+                    planned=account_slot(account,now,count,rows,hours)
+                    if planned.date().isoformat()!=DATE:raise ValueError("No available editorial slot on December 5")
+                    if planned-now>dt.timedelta(minutes=10):
+                        raise ValueError("Next available Saturday editorial slot: "+planned.strftime("%Y-%m-%d %H:%M MSK"))
                     pending+=1
                     if not primary_claims(models,job):raise ValueError("Primary source audit declined a literal claim, qualification, or numerical role")
                     if not semantic(models,job,rows,jobs,maps,flags):raise ValueError("Independent duplication or factual check declined")
@@ -190,7 +208,7 @@ def run():
                     local=read(ledger) if ledger.exists() else {}
                     if local!=radar.ledger:raise ValueError("Concurrent private decisions; repeat from a fresh checkout")
                     now=dt.datetime.now(MSK)
-                    scheduled=(now+dt.timedelta(minutes=1)).replace(second=0,microsecond=0)
+                    scheduled=account_slot(account,now,count,rows,hours)
                     if scheduled.date().isoformat()!=DATE:raise ValueError("Outside December 5")
                     action={"action":"approve","post_version":code,"slot_msk":scheduled.strftime("%Y-%m-%d %H:%M"),"comment":"Owner authorized the Dec 5 campaign in Codex. Exact rendered version passed the independent editorial and fact checks, live history comparison and two-per-account limit."}
                     event={"by":APPROVER,"at":now.isoformat(),"campaign":"feed-2026-12-05","campaign_run":os.environ["GITHUB_RUN_ID"],"admission_digest":receipt["content_sha256"]}
