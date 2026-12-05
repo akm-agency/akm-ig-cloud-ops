@@ -1,9 +1,17 @@
 {
   "status": "approved",
   "caption": "LeBron James and Kyrie Irving each scored 41 points to keep the Cavaliers alive after trailing 3-1 in the 2016 Finals. Following a Game 6 victory, the team secured the title in Game 7, becoming the first to erase a 3-1 deficit in Finals history.",
-  "updated": "2026-12-05T03:30:43.936217+00:00",
+  "updated": "2026-12-05T03:31:25.284788+00:00",
   "decision_at": "2026-12-05T06:29:22.574470+03:00",
   "comment": "Owner authorized the Dec 5 campaign in Codex. Exact rendered version passed the independent editorial and fact checks, live history comparison and two-per-account limit.",
   "by": "AKM Dec 5 editorial campaign (owner instruction in Codex)",
-  "slot": "2026-12-05 06:30"
+  "slot": "2026-12-05 06:30",
+  "attempt": {
+    "container": "17971498422207460",
+    "at": "2026-12-05T03:31:25.284775+00:00",
+    "caption": "LeBron James and Kyrie Irving each scored 41 points to keep the Cavaliers alive after trailing 3-1 in the 2016 Finals. Following a Game 6 victory, the team secured the title in Game 7, becoming the first to erase a 3-1 deficit in Finals history.",
+    "decision_at": "2026-12-05T06:29:22.574470+03:00",
+    "version": "a21f98acd1e32ccfa443a0f484352fc650a75096b74ad4e2afd59f31d445303b"
+  },
+  "notice": "Meta проверяет отправку. Повторная публикация заблокирована"
 }
