@@ -1,0 +1,16 @@
+{
+  "time": "2026-12-05T02:06:28+00:00",
+  "decision": {
+    "ok": false
+  },
+  "findings": {
+    "cards": [
+      "The claim that Sagittarius was drawn to teach the stars is unsupported; the cards were designed as a visual aid for learning constellations, not to teach the stars themselves.",
+      "The claim that Capricorn’s holes show varying brightness is not supported; the holes were sized to reflect the relative magnitude of stars, not to indicate varying brightness levels.",
+      "The claim that Orion’s pinpricked light revealed the sky is an overstatement; the cards were educational tools to compare star patterns with constellation figures.",
+      "The claim that the Reverend was revealed as the true hand is incomplete; the Royal Astronomical Society identified Reverend Richard Rouse Bloxam as the designer in 1994."
+    ],
+    "caption": "Urania’s Mirror, published in 1824, was advertised as the invention of a lady, but in 1994, the Royal Astronomical Society identified the designer as Reverend Richard Rouse Bloxam. The set of 32 cards features pinpricked holes sized to represent the relative magnitude of stars, which, when held against a light source, allow users to visualize constellation patterns as described in the companion book by Jehoshaphat Aspin."
+  },
+  "model": "gemini-3.1-flash-lite"
+}

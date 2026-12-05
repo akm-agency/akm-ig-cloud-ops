@@ -2106,5 +2106,40 @@
       ],
       "picture_selection": "by_image_id"
     }
+  ],
+  "7990": [
+    {
+      "time": "2026-12-05T02:06:28+00:00",
+      "account": "privatehoroscope",
+      "state": "declined",
+      "reason": "Independent post-critic fact check declined: Urania’s Mirror, published in 1824, was advertised as the invention of a lady, but in 1994, the Royal Astronomical Society identified the designer as Reverend Richard Rouse Bloxam. The set of 32 cards features pinpricked holes sized to represent the relative magnitude of stars, w",
+      "models": [
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "probe",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ],
+      "picture_selection": "by_image_id"
+    }
   ]
 }

@@ -1,0 +1,59 @@
+{
+  "time": "2026-12-05T02:06:16+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "decision": {
+    "cards": [
+      "0-0",
+      "1-0",
+      "2-0",
+      "3-0",
+      "4-0",
+      "5-0"
+    ],
+    "caption": "Urania's Mirror, a 19th-century educational set, featured 32 cards with pinpricked stars that revealed constellations when held to light. The engravings, such as Sagittarius, Orion, and Capricorn, used varying hole sizes to represent stellar magnitude. While Jehoshaphat Aspin authored the companion book, the Royal Astronomical Society’s 1994 research identified Reverend Richard Rouse Bloxam as the designer."
+  },
+  "labels": [
+    [
+      {
+        "id": "0-0",
+        "title": "The original Urania’s Mirror box from the University of Oklahoma, with its period lettering and illustrated allegory.",
+        "page": "https://galileo.ou.edu/exhibits/uranias-mirror-familiar-treatise-astronomy.html"
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "title": "The Sagittarius and Corona Australis engraving from the university: the set used illustrated figures to teach the positions of constellations.",
+        "page": "https://galileo.ou.edu/exhibits/uranias-mirror-familiar-treatise-astronomy.html"
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "title": "The Orion card from the university. The star positions in the deck were actually pinpricked into the cards.",
+        "page": "https://galileo.ou.edu/exhibits/uranias-mirror-familiar-treatise-astronomy.html"
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "title": "The university’s Capricorn engraving. In the catalogued second edition, the sizes of the holes represented relative stellar magnitude. Do not assert which edition OU holds.",
+        "page": "https://galileo.ou.edu/exhibits/uranias-mirror-familiar-treatise-astronomy.html"
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "title": "A circular celestial chart reproduced by the university beside the box and its companion volume. The pierced cards showed the stars when held up to light. The large chart need not itself be pierced.",
+        "page": "https://galileo.ou.edu/exhibits/uranias-mirror-familiar-treatise-astronomy.html"
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "title": "The companion book reproduced by the university. Its author Jehoshaphat Aspin and the Reverend named for the card design were different people. The Royal Astronomical Society says its librarian identified Richard Rouse Bloxam in 1994.",
+        "page": "https://galileo.ou.edu/exhibits/uranias-mirror-familiar-treatise-astronomy.html"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "time": "2026-12-05T02:06:24+00:00",
+  "critic": {
+    "parts": {
+      "stop": 8,
+      "spread": 7,
+      "follow": 7,
+      "fit": 9
+    },
+    "checks": {
+      "factual": true,
+      "readable": true,
+      "images_match": true,
+      "story": true,
+      "niche_fit": true,
+      "safe": true
+    },
+    "blocking": [],
+    "best": "Slide 2, as it effectively demonstrates the unique pinpricked mechanism of the cards which is the core hook of the story.",
+    "worst": "Slide 4, as the chart shown is a general celestial map and does not clearly illustrate the specific pinpricked card mechanism described in the text.",
+    "proofs": [
+      {
+        "slide": 0,
+        "status": "supported",
+        "evidence_id": "0.0.0",
+        "reason": "Confirms the early advertisement attributed the invention to a lady.",
+        "url": "https://americanhistory.si.edu/collections/object/nmah_1460911",
+        "quote": "An early advertisement noted that Urania’s Mirror was the invention of a Lady, and each constellation was represented “in a picturesque and striking manner.”"
+      },
+      {
+        "slide": 1,
+        "status": "supported",
+        "evidence_id": "1.0.1",
+        "reason": "Confirms the set includes 32 cards.",
+        "url": "https://galileo.ou.edu/exhibits/uranias-mirror-familiar-treatise-astronomy.html",
+        "quote": "The set includes 32 cards, each focused upon one or a few constellations."
+      },
+      {
+        "slide": 2,
+        "status": "supported",
+        "evidence_id": "2.2.0",
+        "reason": "Confirms the stars were pierced to create a striking effect when held to light.",
+        "url": "https://americanhistory.si.edu/collections/object/nmah_1460911",
+        "quote": "The center of each star is pierced and the back of each card is covered with tissue paper, thus producing a striking effect when the card is held up to the light."
+      },
+      {
+        "slide": 3,
+        "status": "supported",
+        "evidence_id": "3.0.0",
+        "reason": "Confirms holes were sized to reflect the relative magnitude of the stars.",
+        "url": "https://www.loc.gov/pictures/item/2013645050/",
+        "quote": "The 32 cards in the second edition include stars from the surrounding constellations, and perforated with holes for each star, sized to reflect the relative magnitude of the stars."
+      },
+      {
+        "slide": 4,
+        "status": "supported",
+        "evidence_id": "4.0.0",
+        "reason": "Confirms the companion book provided a simple introduction to the night sky.",
+        "url": "https://galileo.ou.edu/exhibits/uranias-mirror-familiar-treatise-astronomy.html",
+        "quote": "Constellation figures remained popular in education, as in these constellation cards which make learning the constellations easy."
+      },
+      {
+        "slide": 5,
+        "status": "supported",
+        "evidence_id": "5.1.1",
+        "reason": "Confirms the librarian identified Reverend Richard Rouse Bloxam as the author in 1994.",
+        "url": "https://www.ras.ac.uk/library/treasures-of-the-ras/2428-treasures-of-the-ras-urania-s-mirror",
+        "quote": "In 1994 Peter Hingley, then Librarian at the RAS, identified the author as Reverend Richard Rouse Bloxam."
+      }
+    ]
+  },
+  "writer": {
+    "stage": "copy_editor",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "photos": [
+    {
+      "url": "https://galileo.ou.edu/sites/default/files/Aspin-1825-0box.jpg",
+      "page": "https://galileo.ou.edu/exhibits/uranias-mirror-familiar-treatise-astronomy.html",
+      "title": "The original Urania’s Mirror box from the University of Oklahoma, with its period lettering and illustrated allegory.",
+      "photo_sha256": "22faffcce88143114914d64fc330b9d5f471a00063f05a5392c83ec749d94596",
+      "id": "0-0"
+    },
+    {
+      "url": "https://galileo.ou.edu/sites/default/files/Aspin-1825-Sagittarius.jpg",
+      "page": "https://galileo.ou.edu/exhibits/uranias-mirror-familiar-treatise-astronomy.html",
+      "title": "The Sagittarius and Corona Australis engraving from the university: the set used illustrated figures to teach the positions of constellations.",
+      "photo_sha256": "5dc57526aae34cd67bd4e8946a92bd411c313b76abf6a819bd878f4d98394100",
+      "id": "1-0"
+    },
+    {
+      "url": "https://galileo.ou.edu/sites/default/files/Aspin-1825-Orion.jpg",
+      "page": "https://galileo.ou.edu/exhibits/uranias-mirror-familiar-treatise-astronomy.html",
+      "title": "The Orion card from the university. The star positions in the deck were actually pinpricked into the cards.",
+      "photo_sha256": "d9311b15f7e55e1c8a9dee3eac54d503788c84a53116a561a391bd7fc1206401",
+      "id": "2-0"
+    },
+    {
+      "url": "https://galileo.ou.edu/sites/default/files/Aspin-1825-Capricorn.jpg",
+      "page": "https://galileo.ou.edu/exhibits/uranias-mirror-familiar-treatise-astronomy.html",
+      "title": "The university’s Capricorn engraving. In the catalogued second edition, the sizes of the holes represented relative stellar magnitude. Do not assert which edition OU holds.",
+      "photo_sha256": "b5fffa58bc453be118d85c91c25b1f15806846f3c7513b092f90ed88a4616877",
+      "id": "3-0"
+    },
+    {
+      "url": "https://galileo.ou.edu/sites/default/files/Aspin-1825-10.jpg",
+      "page": "https://galileo.ou.edu/exhibits/uranias-mirror-familiar-treatise-astronomy.html",
+      "title": "A circular celestial chart reproduced by the university beside the box and its companion volume. The pierced cards showed the stars when held up to light. The large chart need not itself be pierced.",
+      "photo_sha256": "dd7afcd50102d905e3b28ef1aebf04ce964478742c139a9fe85e442ff4319d0b",
+      "id": "4-0"
+    },
+    {
+      "url": "https://galileo.ou.edu/sites/default/files/Aspin-1825-2.jpg",
+      "page": "https://galileo.ou.edu/exhibits/uranias-mirror-familiar-treatise-astronomy.html",
+      "title": "The companion book reproduced by the university. Its author Jehoshaphat Aspin and the Reverend named for the card design were different people. The Royal Astronomical Society says its librarian identified Richard Rouse Bloxam in 1994.",
+      "photo_sha256": "d1604be9f1f8127060007725acb0483f6d0b6ca24e93a1b68285adc519d10a7e",
+      "id": "5-0"
+    }
+  ],
+  "text": [
+    "A lady’s secret invention lit up the night.",
+    "Sagittarius was drawn to teach the stars.",
+    "Orion’s pinpricked light revealed the sky.",
+    "Capricorn’s holes show varying brightness.",
+    "The companion book guided the celestial view.",
+    "The Reverend was revealed as the true hand."
+  ],
+  "caption": "Urania’s Mirror was once credited to a lady, but the Royal Astronomical Society later identified Reverend Richard Rouse Bloxam as the designer. These 32 cards used pinpricked holes to map constellations when held against a light source."
+}
