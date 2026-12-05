@@ -15,5 +15,21 @@
       ],
       "caption": "Toyama turns infrastructure into art. We begin at the moat with a Pokémon lid, then explore the City Hall display and the Mizuhashi festival card. We visit the station information center for a character card, verify the tram lid via its coordinates, and conclude with the real tram matching the street-level design."
     }
+  },
+  "a615789d01dedec610ae36014bd4bc2c1826e7b57d6c9cd93473d83fcabc665c": {
+    "provider": {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": {
+      "cards": [
+        "Japan turns its sewer covers into free, collectible art.",
+        "Toyama City Hall displays these designs like museum pieces.",
+        "Each card maps the exact coordinates of the street lid.",
+        "Pick up your own souvenir at local transit centers.",
+        "Find the real tram right where the card says it is."
+      ],
+      "caption": "Toyama City distributes free manhole cards that document local designs found on the street. Each card provides the specific coordinates to locate the actual cover in the city. You may find the real-life inspiration right beneath your feet."
+    }
   }
 }
