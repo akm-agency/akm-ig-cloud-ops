@@ -53,22 +53,24 @@
     "cookskillchief/594601": {
       "account": "cookskillchief",
       "message": 594601,
-      "status": "processing",
+      "status": "publishing",
       "quota": 8,
       "container_id": "17920224204514493",
       "created_cairo": "2026-12-06T21:35:36+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-06T21:38:05+02:00"
     },
     "coverededit/594601": {
       "account": "coverededit",
       "message": 594601,
-      "status": "processing",
+      "status": "publishing",
       "quota": 9,
       "container_id": "18398398258227487",
       "created_cairo": "2026-12-06T21:35:36+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-06T21:38:05+02:00"
     },
     "dangerconstruction/594601": {
       "account": "dangerconstruction",
@@ -118,22 +120,24 @@
     "monstrousmovies/594601": {
       "account": "monstrousmovies",
       "message": 594601,
-      "status": "processing",
+      "status": "publishing",
       "quota": 9,
       "container_id": "17975083632193079",
       "created_cairo": "2026-12-06T21:35:38+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-06T21:38:05+02:00"
     },
     "privatehoroscope/594601": {
       "account": "privatehoroscope",
       "message": 594601,
-      "status": "processing",
+      "status": "publishing",
       "quota": 8,
       "container_id": "18490362346114130",
       "created_cairo": "2026-12-06T21:35:38+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-06T21:38:05+02:00"
     },
     "rockclimbermoments/594601": {
       "account": "rockclimbermoments",
@@ -199,7 +203,7 @@
   "wave_attempts": {
     "594601": "2026-12-06T21:35:23+02:00"
   },
-  "updated_cairo": "2026-12-06T21:37:13+02:00",
+  "updated_cairo": "2026-12-06T21:38:05+02:00",
   "identities": {
     "americanfootballfights": {
       "at": "2026-12-06T21:35:26+02:00",
