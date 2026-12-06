@@ -1268,13 +1268,17 @@
     "americanfootballfights/593860": {
       "account": "americanfootballfights",
       "message": 593860,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 6,
       "container_id": "17929884705446525",
       "created_cairo": "2026-12-06T14:06:06+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-06T14:08:42+02:00"
+      "intent_cairo": "2026-12-06T14:08:42+02:00",
+      "media_id": "18142910605635692",
+      "permalink": "https://www.instagram.com/reel/Dgm0Q7zBFK2/",
+      "published_at": "2026-12-06T12:08:46+0000",
+      "verified_cairo": "2026-12-06T14:08:52+02:00"
     },
     "anesthesiareactiontopeople/593860": {
       "account": "anesthesiareactiontopeople",
@@ -1354,13 +1358,17 @@
     "djtransitionsworlds/593860": {
       "account": "djtransitionsworlds",
       "message": 593860,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 6,
       "container_id": "17941828446407743",
       "created_cairo": "2026-12-06T14:06:08+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-06T14:08:42+02:00"
+      "intent_cairo": "2026-12-06T14:08:42+02:00",
+      "media_id": "18037096625676589",
+      "permalink": "https://www.instagram.com/reel/Dgm0RB7h2DQ/",
+      "published_at": "2026-12-06T12:08:46+0000",
+      "verified_cairo": "2026-12-06T14:08:51+02:00"
     },
     "foodservicecrash/593860": {
       "account": "foodservicecrash",
@@ -1477,7 +1485,7 @@
     "593857": "2026-12-06T13:10:29+02:00",
     "593860": "2026-12-06T14:05:53+02:00"
   },
-  "updated_cairo": "2026-12-06T14:08:42+02:00",
+  "updated_cairo": "2026-12-06T14:08:52+02:00",
   "identities": {
     "anesthesiareactiontopeople": {
       "at": "2026-12-06T14:05:56+02:00",
