@@ -677,10 +677,32 @@
           "model": "gemini-3.6-flash"
         }
       ]
+    },
+    {
+      "at": "2026-12-06T20:52:10+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "The Bottlegate Riot",
+      "topic": "Cleveland Browns vs. Jacksonville Jaguars, December 16, 2001",
+      "reason": "Fact edit changed the card count",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3-flash-preview"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1796478074.8312533,
+    "americanfootballfights": 1796590330.7317867,
     "anesthesiareactiontopeople": 1796479873.3146577,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1796508002.0581422,
