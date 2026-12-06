@@ -1,8 +1,11 @@
 name: Рекламные Reels 5 декабря, вторая партия
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/ad-release-20261205b.yml']
   schedule:
-    - cron: '7,22,37,52 7-12 6 12 *'
+    - cron: '7,22,37,52 8-12 6 12 *'
 permissions:
   contents: write
 concurrency:
@@ -10,20 +13,27 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
-    runs-on: ubuntu-slim
-    timeout-minutes: 14
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: abe90041d2f18f181ee800e1b697995048cd20a4
+          ref: da386041b30298fb727ad11fd609514b8124cdd9
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Выпустить только наступивший слот и подтвердить ссылки Meta
+      - name: Выпускать наступившие слоты до 15:00 по Каиру и подтверждать ссылки Meta
         env:
           GITHUB_TOKEN: ${{ github.token }}
           META_ACCOUNTS_JSON: ${{ secrets.META_ACCOUNTS_JSON }}
         run: |
           python -m pip -q install requests
-          python release.py
+          end=$(date -d '2026-12-06 13:00 UTC' +%s)
+          while [ "$(date +%s)" -lt "$end" ]; do
+            python release.py || echo "Запуск волны завершился ошибкой, повтор через 4 минуты"
+            status=$(python release.py --status || true); echo "$status"
+            set -- $status
+            if [ "${1:-}" = confirmed ] && [ "${2:-0}" = "${4:-x}" ]; then echo "Все ролики подтверждены"; break; fi
+            sleep 240
+          done
