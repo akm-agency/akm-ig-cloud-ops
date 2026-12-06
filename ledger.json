@@ -53,24 +53,32 @@
     "cookskillchief/594601": {
       "account": "cookskillchief",
       "message": 594601,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 8,
       "container_id": "17920224204514493",
       "created_cairo": "2026-12-06T21:35:36+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-06T21:38:05+02:00"
+      "intent_cairo": "2026-12-06T21:38:05+02:00",
+      "media_id": "18150363487598340",
+      "permalink": "https://www.instagram.com/reel/Dgnnr_Yhznd/",
+      "published_at": "2026-12-06T19:38:09+0000",
+      "verified_cairo": "2026-12-06T21:38:16+02:00"
     },
     "coverededit/594601": {
       "account": "coverededit",
       "message": 594601,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 9,
       "container_id": "18398398258227487",
       "created_cairo": "2026-12-06T21:35:36+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-06T21:38:05+02:00"
+      "intent_cairo": "2026-12-06T21:38:05+02:00",
+      "media_id": "17918794152510605",
+      "permalink": "https://www.instagram.com/reel/Dgnns1ZTph0/",
+      "published_at": "2026-12-06T19:38:09+0000",
+      "verified_cairo": "2026-12-06T21:38:15+02:00"
     },
     "dangerconstruction/594601": {
       "account": "dangerconstruction",
@@ -120,24 +128,32 @@
     "monstrousmovies/594601": {
       "account": "monstrousmovies",
       "message": 594601,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 9,
       "container_id": "17975083632193079",
       "created_cairo": "2026-12-06T21:35:38+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-06T21:38:05+02:00"
+      "intent_cairo": "2026-12-06T21:38:05+02:00",
+      "media_id": "18040173389912828",
+      "permalink": "https://www.instagram.com/reel/DgnntTShlki/",
+      "published_at": "2026-12-06T19:38:10+0000",
+      "verified_cairo": "2026-12-06T21:38:17+02:00"
     },
     "privatehoroscope/594601": {
       "account": "privatehoroscope",
       "message": 594601,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 8,
       "container_id": "18490362346114130",
       "created_cairo": "2026-12-06T21:35:38+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-06T21:38:05+02:00"
+      "intent_cairo": "2026-12-06T21:38:05+02:00",
+      "media_id": "18124688480023385",
+      "permalink": "https://www.instagram.com/reel/Dgnnr5FztxV/",
+      "published_at": "2026-12-06T19:38:19+0000",
+      "verified_cairo": "2026-12-06T21:38:25+02:00"
     },
     "rockclimbermoments/594601": {
       "account": "rockclimbermoments",
@@ -203,7 +219,7 @@
   "wave_attempts": {
     "594601": "2026-12-06T21:35:23+02:00"
   },
-  "updated_cairo": "2026-12-06T21:38:05+02:00",
+  "updated_cairo": "2026-12-06T21:38:25+02:00",
   "identities": {
     "americanfootballfights": {
       "at": "2026-12-06T21:35:26+02:00",
