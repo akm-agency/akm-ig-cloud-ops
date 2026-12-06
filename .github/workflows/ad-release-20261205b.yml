@@ -2,8 +2,7 @@ name: Рекламные Reels 5 декабря, вторая партия
 on:
   workflow_dispatch:
   schedule:
-    - cron: '3,18,33,48 21-23 5 12 *'
-    - cron: '3,18,33,48 0-9 6 12 *'
+    - cron: '7,22,37,52 7-12 6 12 *'
 permissions:
   contents: write
 concurrency:
@@ -16,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 90668c671f9de5839f41979c1a40846509cc10bf
+          ref: 8ddc15606ac4825d0faf5747e63411294b781ec2
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
