@@ -21,7 +21,7 @@ GH = f"https://api.github.com/repos/{REPO}"
 STATE_BRANCH = "ad-state-20261205b"
 REF = f"{GH}/contents/ledger.json"
 IDS = [593846,593848,593851,593853,593855,593857,593860]
-MANUAL_ONLY = {"spottedhollywood","boysmomentsus","insectpanic"}
+MANUAL_ONLY = {"boysmomentsus","insectpanic"}
 CAIRO = timezone(timedelta(hours=2))
 META = "https://graph.facebook.com/v21.0/"
 FIELDS = "id,username,caption,timestamp,permalink,media_product_type"
