@@ -908,24 +908,32 @@
     "coverededit/593855": {
       "account": "coverededit",
       "message": 593855,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 5,
       "container_id": "18398337064227487",
       "created_cairo": "2026-12-06T12:15:30+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-06T12:18:04+02:00"
+      "intent_cairo": "2026-12-06T12:18:04+02:00",
+      "media_id": "18192836302365631",
+      "permalink": "https://www.instagram.com/reel/DgmnjXoCFPi/",
+      "published_at": "2026-12-06T10:18:08+0000",
+      "verified_cairo": "2026-12-06T12:18:15+02:00"
     },
     "dangerconstruction/593855": {
       "account": "dangerconstruction",
       "message": 593855,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 6,
       "container_id": "17970583950235838",
       "created_cairo": "2026-12-06T12:15:30+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-06T12:18:04+02:00"
+      "intent_cairo": "2026-12-06T12:18:04+02:00",
+      "media_id": "18124753919056581",
+      "permalink": "https://www.instagram.com/reel/Dgmnk4_KEpY/",
+      "published_at": "2026-12-06T10:18:08+0000",
+      "verified_cairo": "2026-12-06T12:18:14+02:00"
     },
     "djtransitionsworlds/593855": {
       "account": "djtransitionsworlds",
@@ -945,13 +953,17 @@
     "foodservicecrash/593855": {
       "account": "foodservicecrash",
       "message": 593855,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 5,
       "container_id": "17948808450364228",
       "created_cairo": "2026-12-06T12:15:31+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-06T12:18:04+02:00"
+      "intent_cairo": "2026-12-06T12:18:04+02:00",
+      "media_id": "18113136362217331",
+      "permalink": "https://www.instagram.com/reel/DgmnkXqJnsR/",
+      "published_at": "2026-12-06T10:18:08+0000",
+      "verified_cairo": "2026-12-06T12:18:15+02:00"
     },
     "monstrousmovies/593855": {
       "account": "monstrousmovies",
@@ -1051,7 +1063,7 @@
     "593853": "2026-12-06T11:20:47+02:00",
     "593855": "2026-12-06T12:15:14+02:00"
   },
-  "updated_cairo": "2026-12-06T12:18:04+02:00",
+  "updated_cairo": "2026-12-06T12:18:15+02:00",
   "identities": {
     "anesthesiareactiontopeople": {
       "at": "2026-12-06T12:15:18+02:00",
