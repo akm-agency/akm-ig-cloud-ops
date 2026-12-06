@@ -503,24 +503,32 @@
     "dangerconstruction/593851": {
       "account": "dangerconstruction",
       "message": 593851,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 5,
       "container_id": "17970576102235838",
       "created_cairo": "2026-12-06T10:25:43+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-06T10:28:20+02:00"
+      "intent_cairo": "2026-12-06T10:28:20+02:00",
+      "media_id": "18204329170388000",
+      "permalink": "https://www.instagram.com/reel/DgmbBScBgqg/",
+      "published_at": "2026-12-06T08:28:27+0000",
+      "verified_cairo": "2026-12-06T10:28:34+02:00"
     },
     "djtransitionsworlds/593851": {
       "account": "djtransitionsworlds",
       "message": 593851,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 4,
       "container_id": "17941807563407743",
       "created_cairo": "2026-12-06T10:25:44+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-06T10:28:20+02:00"
+      "intent_cairo": "2026-12-06T10:28:20+02:00",
+      "media_id": "18346291630259566",
+      "permalink": "https://www.instagram.com/reel/DgmbBS1gbF9/",
+      "published_at": "2026-12-06T08:28:26+0000",
+      "verified_cairo": "2026-12-06T10:28:33+02:00"
     },
     "foodservicecrash/593851": {
       "account": "foodservicecrash",
@@ -633,7 +641,7 @@
     "593848": "2026-12-06T09:10:01+02:00",
     "593851": "2026-12-06T10:25:25+02:00"
   },
-  "updated_cairo": "2026-12-06T10:28:20+02:00",
+  "updated_cairo": "2026-12-06T10:28:34+02:00",
   "identities": {
     "anesthesiareactiontopeople": {
       "at": "2026-12-06T10:25:28+02:00",
