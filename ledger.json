@@ -1272,52 +1272,63 @@
       "quota": 6,
       "container_id": "17929884705446525",
       "created_cairo": "2026-12-06T14:06:06+02:00",
-      "transport": "url"
+      "transport": "url",
+      "container_status": "IN_PROGRESS"
     },
     "anesthesiareactiontopeople/593860": {
       "account": "anesthesiareactiontopeople",
       "message": 593860,
-      "status": "processing",
+      "status": "publishing",
       "quota": 6,
       "container_id": "17919777039498870",
       "created_cairo": "2026-12-06T14:06:07+02:00",
-      "transport": "url"
+      "transport": "url",
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-06T14:07:06+02:00"
     },
     "basketballmomentsus/593860": {
       "account": "basketballmomentsus",
       "message": 593860,
-      "status": "processing",
+      "status": "publishing",
       "quota": 7,
       "container_id": "17971644057207460",
       "created_cairo": "2026-12-06T14:06:06+02:00",
-      "transport": "url"
+      "transport": "url",
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-06T14:07:06+02:00"
     },
     "cookskillchief/593860": {
       "account": "cookskillchief",
       "message": 593860,
-      "status": "processing",
+      "status": "publishing",
       "quota": 6,
       "container_id": "17920180329514493",
       "created_cairo": "2026-12-06T14:06:07+02:00",
-      "transport": "url"
+      "transport": "url",
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-06T14:07:06+02:00"
     },
     "coverededit/593860": {
       "account": "coverededit",
       "message": 593860,
-      "status": "processing",
+      "status": "publishing",
       "quota": 6,
       "container_id": "18398346481227487",
       "created_cairo": "2026-12-06T14:06:08+02:00",
-      "transport": "url"
+      "transport": "url",
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-06T14:07:06+02:00"
     },
     "dangerconstruction/593860": {
       "account": "dangerconstruction",
       "message": 593860,
-      "status": "processing",
+      "status": "publishing",
       "quota": 7,
       "container_id": "17970592038235838",
       "created_cairo": "2026-12-06T14:06:08+02:00",
-      "transport": "url"
+      "transport": "url",
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-06T14:07:06+02:00"
     },
     "djtransitionsworlds/593860": {
       "account": "djtransitionsworlds",
@@ -1326,70 +1337,85 @@
       "quota": 6,
       "container_id": "17941828446407743",
       "created_cairo": "2026-12-06T14:06:08+02:00",
-      "transport": "url"
+      "transport": "url",
+      "container_status": "IN_PROGRESS"
     },
     "foodservicecrash/593860": {
       "account": "foodservicecrash",
       "message": 593860,
-      "status": "processing",
+      "status": "publishing",
       "quota": 6,
       "container_id": "17948819703364228",
       "created_cairo": "2026-12-06T14:06:09+02:00",
-      "transport": "url"
+      "transport": "url",
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-06T14:07:06+02:00"
     },
     "monstrousmovies/593860": {
       "account": "monstrousmovies",
       "message": 593860,
-      "status": "processing",
+      "status": "publishing",
       "quota": 7,
       "container_id": "17975040876193079",
       "created_cairo": "2026-12-06T14:06:09+02:00",
-      "transport": "url"
+      "transport": "url",
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-06T14:07:06+02:00"
     },
     "privatehoroscope/593860": {
       "account": "privatehoroscope",
       "message": 593860,
-      "status": "processing",
+      "status": "publishing",
       "quota": 6,
       "container_id": "18490303654114130",
       "created_cairo": "2026-12-06T14:06:09+02:00",
-      "transport": "url"
+      "transport": "url",
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-06T14:07:06+02:00"
     },
     "rockclimbermoments/593860": {
       "account": "rockclimbermoments",
       "message": 593860,
-      "status": "processing",
+      "status": "publishing",
       "quota": 6,
       "container_id": "17972293197236381",
       "created_cairo": "2026-12-06T14:06:10+02:00",
-      "transport": "url"
+      "transport": "url",
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-06T14:07:06+02:00"
     },
     "rocksfalls/593860": {
       "account": "rocksfalls",
       "message": 593860,
-      "status": "processing",
+      "status": "publishing",
       "quota": 7,
       "container_id": "17955224571344963",
       "created_cairo": "2026-12-06T14:06:11+02:00",
-      "transport": "url"
+      "transport": "url",
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-06T14:07:06+02:00"
     },
     "womandrivings/593860": {
       "account": "womandrivings",
       "message": 593860,
-      "status": "processing",
+      "status": "publishing",
       "quota": 6,
       "container_id": "17957225721341771",
       "created_cairo": "2026-12-06T14:06:10+02:00",
-      "transport": "url"
+      "transport": "url",
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-06T14:07:06+02:00"
     },
     "wrestlingmomentsus/593860": {
       "account": "wrestlingmomentsus",
       "message": 593860,
-      "status": "processing",
+      "status": "publishing",
       "quota": 7,
       "container_id": "17973978255194454",
       "created_cairo": "2026-12-06T14:06:11+02:00",
-      "transport": "url"
+      "transport": "url",
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-06T14:07:06+02:00"
     }
   },
   "wave_attempts": {
@@ -1401,7 +1427,7 @@
     "593857": "2026-12-06T13:10:29+02:00",
     "593860": "2026-12-06T14:05:53+02:00"
   },
-  "updated_cairo": "2026-12-06T14:06:11+02:00",
+  "updated_cairo": "2026-12-06T14:07:06+02:00",
   "identities": {
     "anesthesiareactiontopeople": {
       "at": "2026-12-06T14:05:56+02:00",
