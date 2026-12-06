@@ -578,6 +578,67 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-06T12:28:21+00:00",
+      "account": "privatehoroscope",
+      "result": "quality_rejected",
+      "title": "William Lilly's 1647 Gemini Blueprint",
+      "topic": "William Lilly Christian Astrology 1647 Gemini manuscript",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 6.20, spread 6, follow 5; Slide 1 uses an unrelated chart image instead of text from the referenced treaty.",
+        "parts": {
+          "stop": 7,
+          "spread": 6,
+          "follow": 5,
+          "fit": 8
+        },
+        "worst": "Slide 1 uses an unrelated chart image instead of text from the referenced treaty.",
+        "blocking": [],
+        "cover": "Gemini: Why you have twenty competing thoughts at once",
+        "payoff": "Follow for the 17th-century receipts on your exact zodiac chaos"
+      },
+      "reason": "Copy revision repeated every previously rejected card",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "photo_search",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -589,7 +650,7 @@
     "dangerconstruction": 1796425015.68752,
     "djtransitionsworlds": 1796527609.7727182,
     "monstrousmovies": 1796422964.461147,
-    "privatehoroscope": 1796423089.6656327,
+    "privatehoroscope": 1796560101.4728484,
     "rockclimbermoments": 1796423263.1948805,
     "rocksfalls": 1796442454.2862446,
     "womandrivings": 1796443992.075872
