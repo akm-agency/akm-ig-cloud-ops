@@ -83,13 +83,17 @@
     "dangerconstruction/593846": {
       "account": "dangerconstruction",
       "message": 593846,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 6,
       "container_id": "17970552492235838",
       "created_cairo": "2026-12-06T05:10:13+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-06T05:12:51+02:00"
+      "intent_cairo": "2026-12-06T05:12:51+02:00",
+      "media_id": "18084159623382756",
+      "permalink": "https://www.instagram.com/reel/Dgl28NnSL1Q/",
+      "published_at": "2026-12-06T03:12:57+0000",
+      "verified_cairo": "2026-12-06T05:13:04+02:00"
     },
     "djtransitionsworlds/593846": {
       "account": "djtransitionsworlds",
@@ -109,13 +113,17 @@
     "foodservicecrash/593846": {
       "account": "foodservicecrash",
       "message": 593846,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 5,
       "container_id": "17948771652364228",
       "created_cairo": "2026-12-06T05:10:14+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-06T05:12:51+02:00"
+      "intent_cairo": "2026-12-06T05:12:51+02:00",
+      "media_id": "17980734327178786",
+      "permalink": "https://www.instagram.com/reel/Dgl25Jzhidm/",
+      "published_at": "2026-12-06T03:12:57+0000",
+      "verified_cairo": "2026-12-06T05:13:04+02:00"
     },
     "monstrousmovies/593846": {
       "account": "monstrousmovies",
@@ -150,13 +158,17 @@
     "rockclimbermoments/593846": {
       "account": "rockclimbermoments",
       "message": 593846,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 5,
       "container_id": "17972250195236381",
       "created_cairo": "2026-12-06T05:10:15+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-06T05:12:51+02:00"
+      "intent_cairo": "2026-12-06T05:12:51+02:00",
+      "media_id": "18085300841546027",
+      "permalink": "https://www.instagram.com/reel/Dgl28PlhyaF/",
+      "published_at": "2026-12-06T03:12:57+0000",
+      "verified_cairo": "2026-12-06T05:13:07+02:00"
     },
     "rocksfalls/593846": {
       "account": "rocksfalls",
@@ -207,7 +219,7 @@
   "wave_attempts": {
     "593846": "2026-12-06T05:09:54+02:00"
   },
-  "updated_cairo": "2026-12-06T05:12:51+02:00",
+  "updated_cairo": "2026-12-06T05:13:07+02:00",
   "identities": {
     "anesthesiareactiontopeople": {
       "at": "2026-12-06T05:09:58+02:00",
