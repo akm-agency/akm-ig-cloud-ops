@@ -1193,13 +1193,17 @@
     "privatehoroscope/593857": {
       "account": "privatehoroscope",
       "message": 593857,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 6,
       "container_id": "18490296943114130",
       "created_cairo": "2026-12-06T13:10:49+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-06T13:13:26+02:00"
+      "intent_cairo": "2026-12-06T13:13:26+02:00",
+      "media_id": "18426947788156397",
+      "permalink": "https://www.instagram.com/reel/Dgmt6LJB2it/",
+      "published_at": "2026-12-06T11:13:31+0000",
+      "verified_cairo": "2026-12-06T13:13:39+02:00"
     },
     "rockclimbermoments/593857": {
       "account": "rockclimbermoments",
@@ -1270,7 +1274,7 @@
     "593855": "2026-12-06T12:15:14+02:00",
     "593857": "2026-12-06T13:10:29+02:00"
   },
-  "updated_cairo": "2026-12-06T13:13:26+02:00",
+  "updated_cairo": "2026-12-06T13:13:39+02:00",
   "identities": {
     "anesthesiareactiontopeople": {
       "at": "2026-12-06T13:10:33+02:00",
