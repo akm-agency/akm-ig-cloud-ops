@@ -1,0 +1,40 @@
+name: Рекламные Reels 6 декабря
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/ad-release-20261206.yml']
+  schedule:
+    - cron: '7,22,37,52 19-23 6 12 *'
+    - cron: '7,22,37,52 0-1 7 12 *'
+permissions:
+  contents: write
+concurrency:
+  group: ad-reels-20261206
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 358
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: db4549667b21b0230d84888696ab989ce522e0d7
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Выпускать наступившие слоты до 03:15 по Каиру и подтверждать ссылки Meta
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          META_ACCOUNTS_JSON: ${{ secrets.META_ACCOUNTS_JSON }}
+        run: |
+          python -m pip -q install requests
+          end=$(date -d '2026-12-07 01:15 UTC' +%s)
+          while [ "$(date +%s)" -lt "$end" ]; do
+            python release.py || echo "Запуск волны завершился ошибкой, повтор через 4 минуты"
+            status=$(python release.py --status || true); echo "$status"
+            set -- $status
+            if [ "${1:-}" = confirmed ] && [ "${2:-0}" = "${4:-x}" ]; then echo "Все ролики подтверждены"; break; fi
+            sleep 240
+          done
