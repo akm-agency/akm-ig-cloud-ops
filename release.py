@@ -20,7 +20,7 @@ REPO = "akm-agency/akm-ig-cloud-ops"
 GH = f"https://api.github.com/repos/{REPO}"
 STATE_BRANCH = "ad-state-20261206"
 REF = f"{GH}/contents/ledger.json"
-IDS = [594601,594603,594605,594607,594609,594612]
+IDS = [594601,594603,594605,594607,594609,594612,594611]
 MANUAL_ONLY = {"boysmomentsus","insectpanic"}
 CAIRO = timezone(timedelta(hours=2))
 META = "https://graph.facebook.com/v21.0/"
