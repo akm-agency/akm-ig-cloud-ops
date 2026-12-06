@@ -1,9 +1,6 @@
 {
   "campaign": "ad-reels-20261206",
-  "lease": {
-    "worker": "57fd7da3e9804516b61400fe808163b6",
-    "until": "2026-12-06T23:29:45.007459+02:00"
-  },
+  "lease": null,
   "jobs": {
     "americanfootballfights/594601": {
       "account": "americanfootballfights",
@@ -432,7 +429,8 @@
       "quota": 12,
       "container_id": "17929932270446525",
       "created_cairo": "2026-12-06T23:18:05+02:00",
-      "transport": "url"
+      "transport": "url",
+      "container_status": "FINISHED"
     },
     "anesthesiareactiontopeople/594605": {
       "account": "anesthesiareactiontopeople",
@@ -441,7 +439,8 @@
       "quota": 12,
       "container_id": "17919829221498870",
       "created_cairo": "2026-12-06T23:18:06+02:00",
-      "transport": "url"
+      "transport": "url",
+      "container_status": "FINISHED"
     },
     "basketballmomentsus/594605": {
       "account": "basketballmomentsus",
@@ -450,7 +449,8 @@
       "quota": 12,
       "container_id": "17971691574207460",
       "created_cairo": "2026-12-06T23:18:05+02:00",
-      "transport": "url"
+      "transport": "url",
+      "container_status": "IN_PROGRESS"
     },
     "cookskillchief/594605": {
       "account": "cookskillchief",
@@ -459,7 +459,8 @@
       "quota": 11,
       "container_id": "17920231836514493",
       "created_cairo": "2026-12-06T23:18:07+02:00",
-      "transport": "url"
+      "transport": "url",
+      "container_status": "FINISHED"
     },
     "coverededit/594605": {
       "account": "coverededit",
@@ -468,7 +469,8 @@
       "quota": 12,
       "container_id": "18398406601227487",
       "created_cairo": "2026-12-06T23:18:07+02:00",
-      "transport": "url"
+      "transport": "url",
+      "container_status": "IN_PROGRESS"
     },
     "dangerconstruction/594605": {
       "account": "dangerconstruction",
@@ -477,7 +479,8 @@
       "quota": 12,
       "container_id": "17970643515235838",
       "created_cairo": "2026-12-06T23:18:08+02:00",
-      "transport": "url"
+      "transport": "url",
+      "container_status": "FINISHED"
     },
     "djtransitionsworlds/594605": {
       "account": "djtransitionsworlds",
@@ -486,7 +489,8 @@
       "quota": 11,
       "container_id": "17941887789407743",
       "created_cairo": "2026-12-06T23:18:08+02:00",
-      "transport": "url"
+      "transport": "url",
+      "container_status": "IN_PROGRESS"
     },
     "foodservicecrash/594605": {
       "account": "foodservicecrash",
@@ -495,7 +499,8 @@
       "quota": 12,
       "container_id": "17948880447364228",
       "created_cairo": "2026-12-06T23:18:09+02:00",
-      "transport": "url"
+      "transport": "url",
+      "error": "Meta 4/None"
     },
     "monstrousmovies/594605": {
       "account": "monstrousmovies",
@@ -504,7 +509,8 @@
       "quota": 12,
       "container_id": "17975089800193079",
       "created_cairo": "2026-12-06T23:18:10+02:00",
-      "transport": "url"
+      "transport": "url",
+      "error": "Meta 4/None"
     },
     "privatehoroscope/594605": {
       "account": "privatehoroscope",
@@ -557,7 +563,7 @@
     "594603": "2026-12-06T22:26:35+02:00",
     "594605": "2026-12-06T23:17:45+02:00"
   },
-  "updated_cairo": "2026-12-06T23:18:13+02:00",
+  "updated_cairo": "2026-12-06T23:19:06+02:00",
   "identities": {
     "americanfootballfights": {
       "at": "2026-12-06T23:17:49+02:00",
@@ -629,5 +635,6 @@
       "id": "17841465833617199",
       "quota_left": 89
     }
-  }
+  },
+  "pause_until": "2026-12-06T23:34:06+02:00"
 }
