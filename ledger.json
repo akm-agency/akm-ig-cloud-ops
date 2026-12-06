@@ -1,6 +1,9 @@
 {
   "campaign": "ad-reels-20261206",
-  "lease": null,
+  "lease": {
+    "worker": "9872b1e35ecb4b56b63ceb31a9a63e0f",
+    "until": "2026-12-06T22:38:35.290072+02:00"
+  },
   "jobs": {
     "americanfootballfights/594601": {
       "account": "americanfootballfights",
@@ -214,9 +217,10 @@
     }
   },
   "wave_attempts": {
-    "594601": "2026-12-06T21:35:23+02:00"
+    "594601": "2026-12-06T21:35:23+02:00",
+    "594603": "2026-12-06T22:26:35+02:00"
   },
-  "updated_cairo": "2026-12-06T21:38:27+02:00",
+  "updated_cairo": "2026-12-06T22:26:35+02:00",
   "identities": {
     "americanfootballfights": {
       "at": "2026-12-06T21:35:26+02:00",
