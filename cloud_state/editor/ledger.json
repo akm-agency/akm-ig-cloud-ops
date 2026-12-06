@@ -529,6 +529,55 @@
           "model": "gemini-3-flash-preview"
         }
       ]
+    },
+    {
+      "at": "2026-12-06T03:26:49+00:00",
+      "account": "djtransitionsworlds",
+      "result": "quality_rejected",
+      "title": "The Brighton Beach Rave of 2002",
+      "topic": "Fatboy Slim's Big Beach Boutique II",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 7.20, spread 7, follow 6; Slide 5, as it uses a generic, unrelated image of a crowd that does not specifically document the Brighton event described in the text.",
+        "parts": {
+          "stop": 8,
+          "spread": 7,
+          "follow": 6,
+          "fit": 9
+        },
+        "worst": "Slide 5, as it uses a generic, unrelated image of a crowd that does not specifically document the Brighton event described in the text.",
+        "blocking": [],
+        "cover": "The party that accidentally broke the UK's licensing laws.",
+        "payoff": "This night forced the government to rewrite every festival safety rule."
+      },
+      "reason": "Copy revision repeated every previously rejected card",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -538,7 +587,7 @@
     "cookskillchief": 1796508002.0581422,
     "coverededit": 1796422444.14185,
     "dangerconstruction": 1796425015.68752,
-    "djtransitionsworlds": 1796422760.667756,
+    "djtransitionsworlds": 1796527609.7727182,
     "monstrousmovies": 1796422964.461147,
     "privatehoroscope": 1796423089.6656327,
     "rockclimbermoments": 1796423263.1948805,
