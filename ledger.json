@@ -1193,12 +1193,13 @@
     "privatehoroscope/593857": {
       "account": "privatehoroscope",
       "message": 593857,
-      "status": "processing",
+      "status": "publishing",
       "quota": 6,
       "container_id": "18490296943114130",
       "created_cairo": "2026-12-06T13:10:49+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-06T13:13:26+02:00"
     },
     "rockclimbermoments/593857": {
       "account": "rockclimbermoments",
@@ -1269,7 +1270,7 @@
     "593855": "2026-12-06T12:15:14+02:00",
     "593857": "2026-12-06T13:10:29+02:00"
   },
-  "updated_cairo": "2026-12-06T13:12:35+02:00",
+  "updated_cairo": "2026-12-06T13:13:26+02:00",
   "identities": {
     "anesthesiareactiontopeople": {
       "at": "2026-12-06T13:10:33+02:00",
