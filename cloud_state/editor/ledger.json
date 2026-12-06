@@ -699,11 +699,33 @@
           "model": "gemini-3-flash-preview"
         }
       ]
+    },
+    {
+      "at": "2026-12-06T21:46:29+00:00",
+      "account": "anesthesiareactiontopeople",
+      "result": "quality_rejected",
+      "title": "The Man Who Forgot His Wife",
+      "topic": "Jason Mortensen anesthesia amnesia 2013",
+      "reason": "Invalid text",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3-flash-preview"
+        }
+      ]
     }
   ],
   "last_attempt": {
     "americanfootballfights": 1796590330.7317867,
-    "anesthesiareactiontopeople": 1796479873.3146577,
+    "anesthesiareactiontopeople": 1796593589.5524333,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1796508002.0581422,
     "coverededit": 1796422444.14185,
