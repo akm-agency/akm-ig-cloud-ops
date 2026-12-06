@@ -683,12 +683,13 @@
     "cookskillchief/594607": {
       "account": "cookskillchief",
       "message": 594607,
-      "status": "processing",
+      "status": "publishing",
       "quota": 12,
       "container_id": "17920235865514493",
       "created_cairo": "2026-12-07T00:25:17+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-07T00:27:57+02:00"
     },
     "coverededit/594607": {
       "account": "coverededit",
@@ -828,12 +829,13 @@
     "wrestlingmomentsus/594607": {
       "account": "wrestlingmomentsus",
       "message": 594607,
-      "status": "processing",
+      "status": "publishing",
       "quota": 12,
       "container_id": "17974036137194454",
       "created_cairo": "2026-12-07T00:25:21+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-07T00:27:57+02:00"
     }
   },
   "wave_attempts": {
@@ -842,7 +844,7 @@
     "594605": "2026-12-06T23:35:10+02:00",
     "594607": "2026-12-07T00:25:04+02:00"
   },
-  "updated_cairo": "2026-12-07T00:27:06+02:00",
+  "updated_cairo": "2026-12-07T00:27:57+02:00",
   "identities": {
     "americanfootballfights": {
       "at": "2026-12-07T00:25:08+02:00",
