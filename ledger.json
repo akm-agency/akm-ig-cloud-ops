@@ -278,12 +278,13 @@
     "coverededit/593848": {
       "account": "coverededit",
       "message": 593848,
-      "status": "processing",
+      "status": "publishing",
       "quota": 4,
       "container_id": "18398326681227487",
       "created_cairo": "2026-12-06T09:10:16+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-06T09:12:59+02:00"
     },
     "dangerconstruction/593848": {
       "account": "dangerconstruction",
@@ -303,32 +304,35 @@
     "djtransitionsworlds/593848": {
       "account": "djtransitionsworlds",
       "message": 593848,
-      "status": "processing",
+      "status": "publishing",
       "quota": 4,
       "container_id": "17941802205407743",
       "created_cairo": "2026-12-06T09:10:18+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-06T09:12:59+02:00"
     },
     "foodservicecrash/593848": {
       "account": "foodservicecrash",
       "message": 593848,
-      "status": "processing",
+      "status": "publishing",
       "quota": 4,
       "container_id": "17948793642364228",
       "created_cairo": "2026-12-06T09:10:17+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-06T09:12:59+02:00"
     },
     "monstrousmovies/593848": {
       "account": "monstrousmovies",
       "message": 593848,
-      "status": "processing",
+      "status": "publishing",
       "quota": 5,
       "container_id": "17975011845193079",
       "created_cairo": "2026-12-06T09:10:18+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-06T09:12:59+02:00"
     },
     "privatehoroscope/593848": {
       "account": "privatehoroscope",
@@ -410,7 +414,7 @@
     "593846": "2026-12-06T05:09:54+02:00",
     "593848": "2026-12-06T09:10:01+02:00"
   },
-  "updated_cairo": "2026-12-06T09:12:07+02:00",
+  "updated_cairo": "2026-12-06T09:12:59+02:00",
   "identities": {
     "anesthesiareactiontopeople": {
       "at": "2026-12-06T09:10:04+02:00",
