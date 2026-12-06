@@ -953,13 +953,17 @@
     "foodservicecrash/594609": {
       "account": "foodservicecrash",
       "message": 594609,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 15,
       "container_id": "17948897640364228",
       "created_cairo": "2026-12-07T01:16:34+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-07T01:19:06+02:00"
+      "intent_cairo": "2026-12-07T01:19:06+02:00",
+      "media_id": "18115949561203821",
+      "permalink": "https://www.instagram.com/reel/DgoA-rEC4NQ/",
+      "published_at": "2026-12-06T23:19:10+0000",
+      "verified_cairo": "2026-12-07T01:19:16+02:00"
     },
     "monstrousmovies/594609": {
       "account": "monstrousmovies",
@@ -1059,7 +1063,7 @@
     "594607": "2026-12-07T00:25:04+02:00",
     "594609": "2026-12-07T01:16:20+02:00"
   },
-  "updated_cairo": "2026-12-07T01:19:06+02:00",
+  "updated_cairo": "2026-12-07T01:19:16+02:00",
   "identities": {
     "americanfootballfights": {
       "at": "2026-12-07T01:16:23+02:00",
