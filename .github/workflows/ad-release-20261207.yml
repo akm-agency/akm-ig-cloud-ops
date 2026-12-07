@@ -1,0 +1,66 @@
+name: Рекламные Reels 7 декабря
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/ad-release-20261207.yml']
+  schedule:
+    - cron: '7,22,37,52 14-20 7 12 *'
+permissions:
+  contents: write
+concurrency:
+  group: ad-reels-20261207
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: f4c4225dae4bccf53463629c8992be3cef0c3ce8
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Выпускать наступившие слоты до 23:00 по Каиру и подтверждать ссылки Meta
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          META_ACCOUNTS_JSON: ${{ secrets.META_ACCOUNTS_JSON }}
+        run: |
+          python -m pip -q install requests
+          end=$(date -d '2026-12-07 21:00 UTC' +%s)
+          while [ "$(date +%s)" -lt "$end" ]; do
+            python release.py || echo "Запуск волны завершился ошибкой, повтор через 4 минуты"
+            status=$(python release.py --status || true); echo "$status"
+            set -- $status
+            if [ "${1:-}" = confirmed ] && [ "${2:-0}" = "${4:-x}" ]; then echo "Все ролики подтверждены"; break; fi
+            sleep 240
+          done
+  continue:
+    needs: publish
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: f4c4225dae4bccf53463629c8992be3cef0c3ce8
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Выпускать наступившие слоты до 23:00 по Каиру и подтверждать ссылки Meta
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          META_ACCOUNTS_JSON: ${{ secrets.META_ACCOUNTS_JSON }}
+        run: |
+          python -m pip -q install requests
+          end=$(date -d '2026-12-07 21:00 UTC' +%s)
+          while [ "$(date +%s)" -lt "$end" ]; do
+            python release.py || echo "Запуск волны завершился ошибкой, повтор через 4 минуты"
+            status=$(python release.py --status || true); echo "$status"
+            set -- $status
+            if [ "${1:-}" = confirmed ] && [ "${2:-0}" = "${4:-x}" ]; then echo "Все ролики подтверждены"; break; fi
+            sleep 240
+          done
