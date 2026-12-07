@@ -9,24 +9,32 @@
     "americanfootballfights/595080": {
       "account": "americanfootballfights",
       "message": 595080,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 12,
       "container_id": "17930027013446525",
       "created_cairo": "2026-12-07T20:55:56+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-07T20:58:34+02:00"
+      "intent_cairo": "2026-12-07T20:58:34+02:00",
+      "media_id": "18133252276865471",
+      "permalink": "https://www.instagram.com/reel/DgqH747hnNY/",
+      "published_at": "2026-12-07T18:58:39+0000",
+      "verified_cairo": "2026-12-07T20:58:46+02:00"
     },
     "anesthesiareactiontopeople/595080": {
       "account": "anesthesiareactiontopeople",
       "message": 595080,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 11,
       "container_id": "17919952092498870",
       "created_cairo": "2026-12-07T20:55:56+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-07T20:58:34+02:00"
+      "intent_cairo": "2026-12-07T20:58:34+02:00",
+      "media_id": "18110965085576210",
+      "permalink": "https://www.instagram.com/reel/DgqH7JgqbKb/",
+      "published_at": "2026-12-07T18:58:40+0000",
+      "verified_cairo": "2026-12-07T20:58:51+02:00"
     },
     "basketballmomentsus/595080": {
       "account": "basketballmomentsus",
@@ -46,13 +54,17 @@
     "cookskillchief/595080": {
       "account": "cookskillchief",
       "message": 595080,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 11,
       "container_id": "17920324419514493",
       "created_cairo": "2026-12-07T20:55:57+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-07T20:58:34+02:00"
+      "intent_cairo": "2026-12-07T20:58:34+02:00",
+      "media_id": "18140566417779030",
+      "permalink": "https://www.instagram.com/reel/DgqH68IhPsw/",
+      "published_at": "2026-12-07T18:58:39+0000",
+      "verified_cairo": "2026-12-07T20:58:47+02:00"
     },
     "coverededit/595080": {
       "account": "coverededit",
@@ -1010,7 +1022,7 @@
     "595086": "2026-12-07T20:27:27+02:00",
     "595088": "2026-12-07T20:48:41+02:00"
   },
-  "updated_cairo": "2026-12-07T20:58:34+02:00",
+  "updated_cairo": "2026-12-07T20:58:51+02:00",
   "identities": {
     "basketballmomentsus": {
       "at": "2026-12-07T20:42:00+02:00",
