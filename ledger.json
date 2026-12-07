@@ -723,22 +723,30 @@
     "basketballmomentsus/595088": {
       "account": "basketballmomentsus",
       "message": 595088,
-      "status": "publishing",
+      "status": "confirmed",
       "container_id": "17971789788207460",
       "created_cairo": "2026-12-07T20:48:52+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-07T20:51:32+02:00"
+      "intent_cairo": "2026-12-07T20:51:32+02:00",
+      "media_id": "17921046231261124",
+      "permalink": "https://www.instagram.com/reel/DgqHIzmNsC8/",
+      "published_at": "2026-12-07T18:51:37+0000",
+      "verified_cairo": "2026-12-07T20:51:44+02:00"
     },
     "cookskillchief/595088": {
       "account": "cookskillchief",
       "message": 595088,
-      "status": "publishing",
+      "status": "confirmed",
       "container_id": "17920323876514493",
       "created_cairo": "2026-12-07T20:48:52+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-07T20:51:32+02:00"
+      "intent_cairo": "2026-12-07T20:51:32+02:00",
+      "media_id": "18435575356146348",
+      "permalink": "https://www.instagram.com/reel/DgqHIllPu-n/",
+      "published_at": "2026-12-07T18:51:37+0000",
+      "verified_cairo": "2026-12-07T20:51:44+02:00"
     },
     "coverededit/595088": {
       "account": "coverededit",
@@ -869,12 +877,16 @@
     "wrestlingmomentsus/595088": {
       "account": "wrestlingmomentsus",
       "message": 595088,
-      "status": "publishing",
+      "status": "confirmed",
       "container_id": "17974139439194454",
       "created_cairo": "2026-12-07T20:48:59+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-07T20:51:32+02:00"
+      "intent_cairo": "2026-12-07T20:51:32+02:00",
+      "media_id": "18118720418149105",
+      "permalink": "https://www.instagram.com/reel/DgqHJwZJsE8/",
+      "published_at": "2026-12-07T18:51:37+0000",
+      "verified_cairo": "2026-12-07T20:51:44+02:00"
     }
   },
   "wave_attempts": {
@@ -884,7 +896,7 @@
     "595086": "2026-12-07T20:27:27+02:00",
     "595088": "2026-12-07T20:48:41+02:00"
   },
-  "updated_cairo": "2026-12-07T20:51:32+02:00",
+  "updated_cairo": "2026-12-07T20:51:44+02:00",
   "identities": {
     "basketballmomentsus": {
       "at": "2026-12-07T20:42:00+02:00",
