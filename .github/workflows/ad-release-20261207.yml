@@ -1,5 +1,5 @@
 name: Рекламные Reels 7 декабря
-# перезапуск 7 декабря, 20:1x по Каиру: репозиторий открыт, Actions снова доступен
+# перезапуск 7 декабря, 20:3x по Каиру: исправлена проверка исходника для публичного репозитория
 on:
   workflow_dispatch:
   push:
@@ -10,7 +10,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: ad-reels-20261207
+  group: ad-reels-20261207-public
   cancel-in-progress: false
 jobs:
   publish:
@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: f4c4225dae4bccf53463629c8992be3cef0c3ce8
+          ref: 4d1ecbea3aac2f375990c6501b808d45d577217f
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
@@ -46,7 +46,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: f4c4225dae4bccf53463629c8992be3cef0c3ce8
+          ref: 4d1ecbea3aac2f375990c6501b808d45d577217f
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
