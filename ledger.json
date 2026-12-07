@@ -191,12 +191,16 @@
     "foodservicecrash/595082": {
       "account": "foodservicecrash",
       "message": 595082,
-      "status": "publishing",
+      "status": "confirmed",
       "container_id": "17948995131364228",
       "created_cairo": "2026-12-07T20:34:56+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-07T20:37:36+02:00"
+      "intent_cairo": "2026-12-07T20:37:36+02:00",
+      "media_id": "18119579234113523",
+      "permalink": "https://www.instagram.com/reel/DgqFeX2BoT6/",
+      "published_at": "2026-12-07T18:37:42+0000",
+      "verified_cairo": "2026-12-07T20:37:52+02:00"
     },
     "monstrousmovies/595082": {
       "account": "monstrousmovies",
@@ -215,12 +219,16 @@
     "privatehoroscope/595082": {
       "account": "privatehoroscope",
       "message": 595082,
-      "status": "publishing",
+      "status": "confirmed",
       "container_id": "18490513936114130",
       "created_cairo": "2026-12-07T20:34:57+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-07T20:37:36+02:00"
+      "intent_cairo": "2026-12-07T20:37:36+02:00",
+      "media_id": "18109493090671830",
+      "permalink": "https://www.instagram.com/reel/DgqFg0Jh_Xc/",
+      "published_at": "2026-12-07T18:37:42+0000",
+      "verified_cairo": "2026-12-07T20:37:48+02:00"
     },
     "rockclimbermoments/595082": {
       "account": "rockclimbermoments",
@@ -253,12 +261,16 @@
     "womandrivings/595082": {
       "account": "womandrivings",
       "message": 595082,
-      "status": "publishing",
+      "status": "confirmed",
       "container_id": "17957378493341771",
       "created_cairo": "2026-12-07T20:35:00+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-07T20:37:36+02:00"
+      "intent_cairo": "2026-12-07T20:37:36+02:00",
+      "media_id": "18650887591037934",
+      "permalink": "https://www.instagram.com/reel/DgqFhloujvG/",
+      "published_at": "2026-12-07T18:37:42+0000",
+      "verified_cairo": "2026-12-07T20:37:49+02:00"
     },
     "wrestlingmomentsus/595082": {
       "account": "wrestlingmomentsus",
@@ -547,7 +559,7 @@
     "595084": "2026-12-07T20:25:06+02:00",
     "595086": "2026-12-07T20:27:27+02:00"
   },
-  "updated_cairo": "2026-12-07T20:37:36+02:00",
+  "updated_cairo": "2026-12-07T20:37:52+02:00",
   "identities": {
     "basketballmomentsus": {
       "at": "2026-12-07T20:16:51+02:00",
