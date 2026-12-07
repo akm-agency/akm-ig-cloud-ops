@@ -275,20 +275,22 @@
     "cookskillchief/595086": {
       "account": "cookskillchief",
       "message": 595086,
-      "status": "processing",
+      "status": "publishing",
       "container_id": "17920322106514493",
       "created_cairo": "2026-12-07T20:27:39+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-07T20:30:20+02:00"
     },
     "coverededit/595086": {
       "account": "coverededit",
       "message": 595086,
-      "status": "processing",
+      "status": "publishing",
       "container_id": "18398503708227487",
       "created_cairo": "2026-12-07T20:27:38+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-07T20:30:20+02:00"
     },
     "dangerconstruction/595086": {
       "account": "dangerconstruction",
@@ -307,11 +309,12 @@
     "djtransitionsworlds/595086": {
       "account": "djtransitionsworlds",
       "message": 595086,
-      "status": "processing",
+      "status": "publishing",
       "container_id": "17941999725407743",
       "created_cairo": "2026-12-07T20:27:40+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-07T20:30:20+02:00"
     },
     "foodservicecrash/595086": {
       "account": "foodservicecrash",
@@ -330,11 +333,12 @@
     "monstrousmovies/595086": {
       "account": "monstrousmovies",
       "message": 595086,
-      "status": "processing",
+      "status": "publishing",
       "container_id": "17975180520193079",
       "created_cairo": "2026-12-07T20:27:41+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-07T20:30:20+02:00"
     },
     "privatehoroscope/595086": {
       "account": "privatehoroscope",
@@ -413,7 +417,7 @@
     "595084": "2026-12-07T20:25:06+02:00",
     "595086": "2026-12-07T20:27:27+02:00"
   },
-  "updated_cairo": "2026-12-07T20:29:28+02:00",
+  "updated_cairo": "2026-12-07T20:30:20+02:00",
   "identities": {
     "basketballmomentsus": {
       "at": "2026-12-07T20:16:51+02:00",
