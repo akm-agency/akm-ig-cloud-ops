@@ -1332,13 +1332,17 @@
     "foodservicecrash/595091": {
       "account": "foodservicecrash",
       "message": 595091,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 16,
       "container_id": "17949008649364228",
       "created_cairo": "2026-12-07T22:38:36+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-07T22:41:09+02:00"
+      "intent_cairo": "2026-12-07T22:41:09+02:00",
+      "media_id": "18000137463107917",
+      "permalink": "https://www.instagram.com/reel/DgqTsssJ_mV/",
+      "published_at": "2026-12-07T20:41:13+0000",
+      "verified_cairo": "2026-12-07T22:41:20+02:00"
     },
     "monstrousmovies/595091": {
       "account": "monstrousmovies",
@@ -1373,13 +1377,17 @@
     "rockclimbermoments/595091": {
       "account": "rockclimbermoments",
       "message": 595091,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 16,
       "container_id": "17972459466236381",
       "created_cairo": "2026-12-07T22:38:37+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-07T22:41:09+02:00"
+      "intent_cairo": "2026-12-07T22:41:09+02:00",
+      "media_id": "18133496173907954",
+      "permalink": "https://www.instagram.com/reel/DgqTofEAEVL/",
+      "published_at": "2026-12-07T20:41:14+0000",
+      "verified_cairo": "2026-12-07T22:41:21+02:00"
     },
     "rocksfalls/595091": {
       "account": "rocksfalls",
@@ -1414,13 +1422,17 @@
     "wrestlingmomentsus/595091": {
       "account": "wrestlingmomentsus",
       "message": 595091,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 16,
       "container_id": "17974145802194454",
       "created_cairo": "2026-12-07T22:38:39+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-07T22:41:09+02:00"
+      "intent_cairo": "2026-12-07T22:41:09+02:00",
+      "media_id": "18102446891426729",
+      "permalink": "https://www.instagram.com/reel/DgqTsNtIHC0/",
+      "published_at": "2026-12-07T20:41:14+0000",
+      "verified_cairo": "2026-12-07T22:41:21+02:00"
     }
   },
   "wave_attempts": {
@@ -1432,7 +1444,7 @@
     "595090": "2026-12-07T21:35:00+02:00",
     "595091": "2026-12-07T22:38:28+02:00"
   },
-  "updated_cairo": "2026-12-07T22:41:09+02:00",
+  "updated_cairo": "2026-12-07T22:41:21+02:00",
   "identities": {
     "basketballmomentsus": {
       "at": "2026-12-07T22:38:00+02:00",
