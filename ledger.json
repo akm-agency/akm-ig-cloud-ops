@@ -1,9 +1,6 @@
 {
   "campaign": "ad-reels-20261207",
-  "lease": {
-    "worker": "6d3feda5c72341b4aeb79c076ef804f8",
-    "until": "2026-12-07T22:50:28.021288+02:00"
-  },
+  "lease": null,
   "pause_until": "2026-12-07T19:27:00+02:00",
   "jobs": {
     "americanfootballfights/595080": {
@@ -1444,7 +1441,7 @@
     "595090": "2026-12-07T21:35:00+02:00",
     "595091": "2026-12-07T22:38:28+02:00"
   },
-  "updated_cairo": "2026-12-07T22:41:21+02:00",
+  "updated_cairo": "2026-12-07T22:41:23+02:00",
   "identities": {
     "basketballmomentsus": {
       "at": "2026-12-07T22:38:00+02:00",
