@@ -109,7 +109,7 @@ def asset(token,r):
     ready_ref="ad-verified-20261207-"+str(r["message"])
     doc=github("GET",f"{GH}/contents/{r['file']}",token,params={"ref":ready_ref})
     url=doc["download_url"]
-    if (not url.startswith(f"https://raw.githubusercontent.com/{REPO}/") or "?" not in url or
+    if (not url.startswith(f"https://raw.githubusercontent.com/{REPO}/") or
         not doc["size"] or doc["name"]!=r["file"] or doc["sha"]!=r["compact_blob"]):
         raise RuntimeError("Missing signed source")
     return url
