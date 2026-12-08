@@ -830,6 +830,13 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-08T16:32:04+00:00",
+      "account": "womandrivings",
+      "result": "provider_unavailable",
+      "reason": "Gemini unavailable, reserve gate closed: gemini-3.6-flash HTTP 503, gemini-3.5-flash HTTP 503, gemini-3.5-flash-lite HTTP 503, gemini-3-flash-preview ReadTimeout, gemini-3.1-flash-lite HTTP 503",
+      "models": []
     }
   ],
   "last_attempt": {
@@ -844,7 +851,7 @@
     "privatehoroscope": 1796745231.3851817,
     "rockclimbermoments": 1796423263.1948805,
     "rocksfalls": 1796442454.2862446,
-    "womandrivings": 1796562848.1661565
+    "womandrivings": 1796747524.5013745
   },
   "directed_attempts": {
     "hatteras-lighthouse-choice-20261205": "2026-12-04T22:50:16+00:00"
