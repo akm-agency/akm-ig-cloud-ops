@@ -1,9 +1,10 @@
 {
-  "status": "approved",
+  "status": "ready",
   "caption": "Heads up: ignoring geology on a massive build always ends in a body count.\n\nIn March 1928, the St. Francis Dam collapsed just hours after inspection, obliterating towns in Santa Clara River Valley and killing over 400 people.\n\nWould you trust an engineer who built without steel?\n\nFollow → @dangerconstruction",
-  "updated": "2026-12-05T13:40:20.326638+00:00",
+  "updated": "2026-12-08T03:43:11.124449+00:00",
   "decision_at": "2026-12-05T11:41:28.521Z",
   "comment": "",
   "by": "pvz-R1Y3Rpb24iLCJhbGciOiJIUzI1NiJ",
-  "slot": "2026-12-07 01:05"
+  "slot": null,
+  "notice": "Слот пропущен. Выберите новый"
 }
