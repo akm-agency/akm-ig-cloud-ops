@@ -773,6 +773,63 @@
           "model": "gemini-3-flash-preview"
         }
       ]
+    },
+    {
+      "at": "2026-12-08T15:53:51+00:00",
+      "account": "privatehoroscope",
+      "result": "quality_rejected",
+      "title": "The 2,000-Year-Old Zodiac Computer",
+      "topic": "2006 Antikythera Mechanism Research Project CT Scans",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 7.20, spread 7, follow 6; Slide 6, as it is a generic museum display shot that lacks the visual impact and narrative tension of the preceding technical slides.",
+        "parts": {
+          "stop": 8,
+          "spread": 7,
+          "follow": 6,
+          "fit": 9
+        },
+        "worst": "Slide 6, as it is a generic museum display shot that lacks the visual impact and narrative tension of the preceding technical slides.",
+        "blocking": [],
+        "cover": "Leo and Scorpio: ancient Greeks built bronze gears to explain your stubborn standoffs.",
+        "payoff": "Tag the Leo or Scorpio who needs to know ancient Greeks engineered their zodiac rivalry."
+      },
+      "reason": "Copy revision repeated every previously rejected card",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "photo_search",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -784,7 +841,7 @@
     "dangerconstruction": 1796425015.68752,
     "djtransitionsworlds": 1796703303.8494163,
     "monstrousmovies": 1796422964.461147,
-    "privatehoroscope": 1796560101.4728484,
+    "privatehoroscope": 1796745231.3851817,
     "rockclimbermoments": 1796423263.1948805,
     "rocksfalls": 1796442454.2862446,
     "womandrivings": 1796562848.1661565
