@@ -739,6 +739,40 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-08T04:15:03+00:00",
+      "account": "djtransitionsworlds",
+      "result": "quality_rejected",
+      "title": "The Floating Dancefloor of Ministry of Sound",
+      "topic": "Ministry of Sound The Box dancefloor engineering 1991",
+      "reason": "Duplicate photo or missing documentary frame",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "photo_search",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3-flash-preview"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -748,7 +782,7 @@
     "cookskillchief": 1796701505.7969494,
     "coverededit": 1796422444.14185,
     "dangerconstruction": 1796425015.68752,
-    "djtransitionsworlds": 1796527609.7727182,
+    "djtransitionsworlds": 1796703303.8494163,
     "monstrousmovies": 1796422964.461147,
     "privatehoroscope": 1796560101.4728484,
     "rockclimbermoments": 1796423263.1948805,
