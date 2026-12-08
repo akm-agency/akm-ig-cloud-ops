@@ -721,13 +721,31 @@
           "model": "gemini-3-flash-preview"
         }
       ]
+    },
+    {
+      "at": "2026-12-08T03:45:05+00:00",
+      "account": "cookskillchief",
+      "result": "provider_unavailable",
+      "title": "Hocus-Pocus, and a Beaker of Truffles",
+      "topic": "The chemical synthesis of commercial truffle oil via 2,4-dithiapentane",
+      "reason": "Gemini unavailable, reserve gate closed: gemini-3.5-flash-lite HTTP 503, gemini-3.6-flash HTTP 503, gemini-3.5-flash HTTP 429, gemini-3-flash-preview HTTP 503, gemini-3.1-flash-lite HTTP 503",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
     "americanfootballfights": 1796590330.7317867,
     "anesthesiareactiontopeople": 1796593589.5524333,
     "basketballmomentsus": 1796422157.3847315,
-    "cookskillchief": 1796508002.0581422,
+    "cookskillchief": 1796701505.7969494,
     "coverededit": 1796422444.14185,
     "dangerconstruction": 1796425015.68752,
     "djtransitionsworlds": 1796527609.7727182,
