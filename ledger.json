@@ -158,15 +158,16 @@
     "rockclimbermoments/596963": {
       "account": "rockclimbermoments",
       "message": 596963,
-      "status": "processing",
+      "status": "publishing",
       "quota": 8,
       "created_cairo": "2026-12-10T00:45:14+02:00",
       "transport": "file",
-      "container_status": "ERROR",
+      "container_status": "FINISHED",
       "failed_containers": [
         "17972693022236381"
       ],
-      "container_id": "17972693589236381"
+      "container_id": "17972693589236381",
+      "intent_cairo": "2026-12-10T00:46:27+02:00"
     },
     "rocksfalls/596963": {
       "account": "rocksfalls",
@@ -217,7 +218,7 @@
   "wave_attempts": {
     "596963": "2026-12-10T00:45:11+02:00"
   },
-  "updated_cairo": "2026-12-10T00:45:37+02:00",
+  "updated_cairo": "2026-12-10T00:46:27+02:00",
   "identities": {
     "americanfootballfights": {
       "at": "2026-12-10T00:38:29+02:00",
