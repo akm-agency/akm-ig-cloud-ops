@@ -1268,12 +1268,13 @@
     "basketballmomentsus/595755": {
       "account": "basketballmomentsus",
       "message": 595755,
-      "status": "processing",
+      "status": "publishing",
       "quota": 8,
       "container_id": "17971934535207460",
       "created_cairo": "2026-12-09T06:36:27+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-09T06:39:13+02:00"
     },
     "cookskillchief/595755": {
       "account": "cookskillchief",
@@ -1450,7 +1451,7 @@
     "595753": "2026-12-09T05:36:53+02:00",
     "595755": "2026-12-09T06:36:13+02:00"
   },
-  "updated_cairo": "2026-12-09T06:38:22+02:00",
+  "updated_cairo": "2026-12-09T06:39:13+02:00",
   "identities": {
     "basketballmomentsus": {
       "at": "2026-12-09T06:36:17+02:00",
