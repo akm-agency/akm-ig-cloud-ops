@@ -8,6 +8,20 @@
 
 ## Ожидают решения
 
+### @anesthesiareactiontopeople · To save her ability to play the violin, surgeons woke Dagmar Turner mid-surgery to perform while they operated on her brain.
+
+Исходный балл критика **7.5** · балл очереди **7.5** · API
+
+[Обложка](../cloud_state/posts/anesthesiareactiontopeople/cloud-20261209-b4c45b73880b/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/anesthesiareactiontopeople/cloud-20261209-b4c45b73880b/slides/01.jpg) · [2](../cloud_state/posts/anesthesiareactiontopeople/cloud-20261209-b4c45b73880b/slides/02.jpg) · [3](../cloud_state/posts/anesthesiareactiontopeople/cloud-20261209-b4c45b73880b/slides/03.jpg) · [4](../cloud_state/posts/anesthesiareactiontopeople/cloud-20261209-b4c45b73880b/slides/04.jpg) · [5](../cloud_state/posts/anesthesiareactiontopeople/cloud-20261209-b4c45b73880b/slides/05.jpg) · [6](../cloud_state/posts/anesthesiareactiontopeople/cloud-20261209-b4c45b73880b/slides/06.jpg) · [7](../cloud_state/posts/anesthesiareactiontopeople/cloud-20261209-b4c45b73880b/slides/07.jpg) · [8](../cloud_state/posts/anesthesiareactiontopeople/cloud-20261209-b4c45b73880b/slides/08.jpg)
+
+**Подпись**
+
+    When surgeons at King's College Hospital needed to remove a tumor near the brain region controlling left-hand precision, they woke violinist Dagmar Turner mid-procedure. By having her play scales while operating, neurosurgeons tracked her neural pathways in real time, successfully removing the tumor while saving her musical dexterity.
+
+**Код версии для формы решения**
+
+    anesthesiareactiontopeople__cloud-20261209-b4c45b73880b@f58c4f6bdd27fdb3be6973dccbc4f70876598fc23500e53348706e7ca9d62df6.a93ade447417034c8994f774
+
 ### @basketballmomentsus · 6 NBA SNEAKERS BANNED BY THE LEAGUE
 
 Исходный балл критика **8.4** · балл очереди **8.4** · API
@@ -514,4 +528,4 @@
 
     wrestlingmomentsus__cloud-stock-08d1ff32331b35649e6a@9544daef1e98172735a41fd04c87fe58e27c1bc4baf7d030631a5c245f95fcda.8dad25476b3775e60c0e41f5
 
-<!-- posts-tree 45c7d0caacff4b84261068eedbf614968d2ec003 -->
+<!-- posts-tree 234a3dfad736645bd9ca55aa5d1e588c8fe2d9bf -->
