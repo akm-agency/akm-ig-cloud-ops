@@ -1,0 +1,40 @@
+{
+  "id": "cloud-20261209-b4c45b73880b",
+  "account": "anesthesiareactiontopeople",
+  "title": "To save her ability to play the violin, surgeons woke Dagmar Turner mid-surgery to perform while they operated on her brain.",
+  "cover": "To save her ability to play the violin, surgeons woke Dagmar Turner mid-surgery to perform while they operated on her brain.",
+  "topic": "Dagmar Turner awake brain surgery at King's College Hospital in 2020",
+  "created_at": "2026-12-09T15:27:14+00:00",
+  "caption": "When surgeons at King's College Hospital needed to remove a tumor near the brain region controlling left-hand precision, they woke violinist Dagmar Turner mid-procedure. By having her play scales while operating, neurosurgeons tracked her neural pathways in real time, successfully removing the tumor while saving her musical dexterity.",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg",
+    "slides/08.jpg"
+  ],
+  "slide_sha256": [
+    "284a1067a7d051773944e76b63f1b28fd58a73241cbae7b58b74dcb2575fa107",
+    "14ce090908f204a2093f21af553dd3aa737edcb406d61b8902e9f5235233c147",
+    "22af024c010ec015030d453822bb0f3c570c821e76efbb689cc454c96ab85975",
+    "80292f7d2df4158ed95c2212f0e2ba6c895d2e091b110a1464261e40fdb0b8fc",
+    "40eefc00a9d3cb950cf7b870ba846c73185e1eb9e9535200a7714d9535585391",
+    "4d6468e2aa312fcd9d5ab88184a0be3b4bea6dcdea46dbe3a66a2b6e654296bb",
+    "481bd47d6f27e321f4c5dc1df469995df7d0260bdc5993f622fbd59ba1f00c35",
+    "4cd2210d6e950e3ac5982a822d0336415b12e953bba74266b0fe20b8c5d0df3e"
+  ],
+  "score": 7.5,
+  "status": "ready",
+  "requires_approval": true,
+  "sources": [
+    "https://www.bbc.com/audio/play/p08j44bb",
+    "https://www.kch.nhs.uk/news/patient-plays-violin-while-surgeons-remove-brain-tumour/",
+    "https://davidchangspine.com/patient-plays-violin-during-brain-surgery/",
+    "https://www.tpr.org/2020-02-19/musician-plays-her-violin-during-brain-surgery",
+    "https://wholesale.cliftoncoffee.co.uk/guides/brain-surgery-violin-navigating-the-intersection-of-neurosurgery-and-music-1t779b2",
+    "https://neuroscientificallychallenged.com/posts/as-surgeons-in-london-removed-a-tumor-from-her-brain-in-2020-dagmar-turner-played-her-violin-it-told-them-which-parts-of-her-brain-not-to-touch"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "parts": {
+    "stop": 8,
+    "spread": 7,
+    "follow": 7,
+    "fit": 9
+  },
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true,
+    "safe": true
+  },
+  "blocking": [],
+  "best": "Slide 0, as it provides a compelling, high-stakes visual hook that perfectly aligns with the channel's 'wild medical reality' niche.",
+  "worst": "Slide 2, as it features a generic portrait of a surgeon that lacks the narrative tension and 'wait, what?' factor of the other slides.",
+  "proofs": [
+    {
+      "slide": 0,
+      "status": "supported",
+      "evidence_id": "0.4.0",
+      "reason": "Confirms Dagmar Turner was woken mid-surgery to play the violin.",
+      "url": "https://www.bbc.com/audio/play/p08j44bb",
+      "quote": "In January 2020, Dagmar Turner was woken up in the middle of her brain surgery and handed a violin."
+    },
+    {
+      "slide": 1,
+      "status": "supported",
+      "evidence_id": "1.1.0",
+      "reason": "Confirms the tumor location in the right frontal lobe near motor control areas.",
+      "url": "https://www.kch.nhs.uk/news/patient-plays-violin-while-surgeons-remove-brain-tumour/",
+      "quote": "Dagmar's tumour was located in the right frontal lobe of her brain, close to an area that controls the fine movement of her left hand."
+    },
+    {
+      "slide": 2,
+      "status": "supported",
+      "evidence_id": "2.1.6",
+      "reason": "Confirms this was a unique procedure where the patient played an instrument during surgery.",
+      "url": "https://davidchangspine.com/patient-plays-violin-during-brain-surgery/",
+      "quote": "“We perform around 400 resections (tumor removals) each year, which often involves rousing patients to carry out language tests, but this was the first time I’ve had a patient play an instrument,” said Dr."
+    },
+    {
+      "slide": 3,
+      "status": "supported",
+      "evidence_id": "3.1.2",
+      "reason": "Confirms the purpose of waking her was to monitor coordination and hand movements.",
+      "url": "https://www.tpr.org/2020-02-19/musician-plays-her-violin-during-brain-surgery",
+      "quote": "The King's College Hospital surgeons woke her up in the middle of the operation in order to ensure they did not compromise parts of the brain necessary for playing the violin, such as parts that control precise hand movements and coordination."
+    },
+    {
+      "slide": 4,
+      "status": "supported",
+      "evidence_id": "4.2.0",
+      "reason": "Confirms the two-hour brain mapping process performed prior to the surgery.",
+      "url": "https://www.kch.nhs.uk/news/patient-plays-violin-while-surgeons-remove-brain-tumour/",
+      "quote": "Prior to Dagmar's operation they spent two hours carefully mapping her brain to identify areas that were active when she played the violin and ..."
+    },
+    {
+      "slide": 5,
+      "status": "supported",
+      "evidence_id": "5.3.1",
+      "reason": "Confirms the necessity of mapping the motor cortex to avoid damaging fine-motor regions.",
+      "url": "https://wholesale.cliftoncoffee.co.uk/guides/brain-surgery-violin-navigating-the-intersection-of-neurosurgery-and-music-1t779b2",
+      "quote": "Neurosurgeons map the motor cortex to avoid damaging the fine-motor regions that guide the left hand and right ..."
+    },
+    {
+      "slide": 6,
+      "status": "supported",
+      "evidence_id": "6.0.0",
+      "reason": "Confirms over 90 percent of the tumor was removed with full function retained.",
+      "url": "https://neuroscientificallychallenged.com/posts/as-surgeons-in-london-removed-a-tumor-from-her-brain-in-2020-dagmar-turner-played-her-violin-it-told-them-which-parts-of-her-brain-not-to-touch",
+      "quote": "They removed more than 90 per cent of the tumour, including all the areas that looked aggressive, and she kept full function in her left hand."
+    }
+  ],
+  "score": 7.5,
+  "raw_score": 7.5,
+  "review_stage": "finished_carousel",
+  "verdict": "ready",
+  "model": "gemini-3.1-flash-lite",
+  "content_sha256": "83df3dd8b141ca868b7c78e88d331d8ffa545a4e986e745d0283976ca16de662"
+}

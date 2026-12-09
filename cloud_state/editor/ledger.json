@@ -905,11 +905,43 @@
           "model": "gemini-3-flash-preview"
         }
       ]
+    },
+    {
+      "at": "2026-12-09T15:23:22+00:00",
+      "account": "anesthesiareactiontopeople",
+      "result": "ready",
+      "title": "The Musician Woken Mid-Surgery to Play Violin",
+      "topic": "Dagmar Turner awake brain surgery at King's College Hospital in 2020",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "slug": "cloud-20261209-b4c45b73880b",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
     "americanfootballfights": 1796781865.1013436,
-    "anesthesiareactiontopeople": 1796593589.5524333,
+    "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1796701505.7969494,
     "coverededit": 1796422444.14185,

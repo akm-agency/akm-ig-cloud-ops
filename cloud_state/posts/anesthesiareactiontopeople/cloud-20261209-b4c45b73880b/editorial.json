@@ -1,0 +1,596 @@
+{
+  "spec": {
+    "research_id": 1,
+    "title": "The Musician Woken Mid-Surgery to Play Violin",
+    "topic": "Dagmar Turner awake brain surgery at King's College Hospital in 2020",
+    "caption": "When surgeons at King's College Hospital needed to remove a tumor near the brain region controlling left-hand precision, they woke violinist Dagmar Turner mid-procedure. By having her play scales while operating, neurosurgeons tracked her neural pathways in real time, successfully removing the tumor while saving her musical dexterity.",
+    "editorial_test": {
+      "reference_id": 1,
+      "primary_metric": "shares_per_1000",
+      "recipient": "a musician or medical enthusiast friend",
+      "payoff": "seeing how awake brain mapping lets surgeons preserve complex physical skills during delicate procedures",
+      "reference_url": "https://www.instagram.com/p/DgbskbapQiC/"
+    },
+    "cards": [
+      {
+        "text": "To save her ability to play the violin, surgeons woke Dagmar Turner mid-surgery to perform while they operated on her brain.",
+        "fact_query": "Dagmar Turner awake brain surgery violin 2020",
+        "image_queries": [
+          "Dagmar Turner playing violin awake brain surgery 2020",
+          "Dagmar Turner Kings College Hospital brain operation photo"
+        ],
+        "seed_photos": [
+          {
+            "title": "Musician Plays Her Violin During Brain Surgery | WAMC",
+            "imageUrl": "https://media.npr.org/assets/img/2020/02/19/violinist_wide-f0170d7eb6514069fabce76ed58ddb98ea5f89c1.jpg",
+            "link": "https://www.wamc.org/2020-02-19/musician-plays-her-violin-during-brain-surgery"
+          },
+          {
+            "title": "Woman plays the violin while undergoing brain surgery",
+            "imageUrl": "https://www.usatoday.com/gcdn/presto/2020/02/18/USAT/bfa39121-f3ec-47e1-a8da-e7ae72ab6131-Screen_Shot_2020-02-18_at_1.55.21_PM.jpg?crop=800,800,x326,y0",
+            "link": "https://www.usatoday.com/story/news/world/2020/02/19/woman-plays-violin-while-undergoing-brain-surgery/4813325002/"
+          },
+          {
+            "title": "Woman plays violin while surgeons remove tumour from her brain | UK News |  Sky News",
+            "imageUrl": "https://e3.365dm.com/20/02/2048x1152/skynews-health-surgery_4924322.jpg",
+            "link": "https://news.sky.com/story/musician-plays-violin-during-brain-surgery-to-remove-tumour-11937673"
+          },
+          {
+            "title": "Patient plays violin while undergoing brain surgery",
+            "imageUrl": "https://static.independent.co.uk/s3fs-public/thumbnails/image/2020/02/18/13/violin.jpg?width=1200&height=1200&fit=crop",
+            "link": "https://www.independent.co.uk/news/health/violin-brain-surgery-kings-hospital-nhs-a9342006.html"
+          },
+          {
+            "title": "Woman plays violin as she undergoes brain surgery",
+            "imageUrl": "https://media14.s-nbcnews.com/i/MSNBC/Components/Video/202002/200219-dagmar-turner-plays-violin-during-brain-op-mpx.jpg",
+            "link": "https://www.nbcnews.com/video/woman-plays-violin-as-she-undergoes-brain-surgery-78996037707"
+          },
+          {
+            "title": "Patient plays violin during brain tumor removal – Queen City News",
+            "imageUrl": "https://www.qcnews.com/wp-content/uploads/sites/109/2020/02/Violinist-1.gif?w=1280",
+            "link": "https://www.qcnews.com/uncategorized/patient-plays-violin-during-brain-tumor-removal/"
+          },
+          {
+            "title": "Woman who played violin through brain surgery gives touching tribute to  her... - Classic FM",
+            "imageUrl": "https://imgs.classicfm.com/images/594983?width=1600&crop=4_3&signature=95izpqriQzwqGitRnpkmSvv9DCI=",
+            "link": "https://www.classicfm.com/discover-music/instruments/violin/musician-plays-during-brain-tumour-surgery/"
+          },
+          {
+            "title": "Why This Woman Dagmar Turner Played Violin As Surgeons Removed Her Brain  Tumour",
+            "imageUrl": "https://c.ndtvimg.com/2020-02/d4u79a4o_woman-plays-violin-during-surgery-_625x300_19_February_20.jpg",
+            "link": "https://www.ndtv.com/world-news/why-this-woman-dagmar-turner-played-violin-as-surgeons-removed-her-brain-tumour-2182608"
+          }
+        ]
+      },
+      {
+        "text": "Her tumor was located in the right frontal lobe, dangerously close to the tissue that controls the fine motor skills of her left hand.",
+        "fact_query": "Dagmar Turner brain tumor location frontal lobe",
+        "image_queries": [
+          "Dagmar Turner violinist portrait",
+          "frontal lobe brain tumor MRI scan visualization"
+        ]
+      },
+      {
+        "text": "Standard surgery under full anesthesia would have made it impossible for doctors to monitor her musical coordination in real time.",
+        "fact_query": "Keyoumars Ashkan awake craniotomy violin decision",
+        "image_queries": [
+          "Professor Keyoumars Ashkan neurosurgeon Kings College Hospital",
+          "awake craniotomy motor cortex brain mapping diagram"
+        ]
+      },
+      {
+        "text": "After opening her skull while she was unconscious, the medical team brought her to partial awareness to begin the mapping process.",
+        "fact_query": "Dagmar Turner woke up mid surgery Kings College",
+        "image_queries": [
+          "awake brain surgery operating room setup Kings College London",
+          "neurosurgeon operating room brain tumor removal procedure"
+        ]
+      },
+      {
+        "text": "While surgeons worked behind a plastic sheet, Turner held her violin and played scales to guide their movements away from vital tissue.",
+        "fact_query": "Dagmar Turner played violin during brain tumor removal",
+        "image_queries": [
+          "Dagmar Turner holding violin in operating room surgical drapes",
+          "woman playing violin during brain surgery news photo"
+        ]
+      },
+      {
+        "text": "By listening to her play, the surgical team could immediately identify and avoid the neural pathways essential for her musical dexterity.",
+        "fact_query": "how surgeons mapped brain motor control during violin playing",
+        "image_queries": [
+          "neurosurgeons monitoring brain activity awake surgery 2020",
+          "Kings College Hospital neurosurgery team operating room"
+        ]
+      },
+      {
+        "text": "The team successfully removed over 90 percent of the tumor, and Turner returned to her symphony orchestra with her musical skills fully intact.",
+        "fact_query": "Dagmar Turner surgery outcome brain tumor 90 percent removed",
+        "image_queries": [
+          "Dagmar Turner violinist playing violin after brain tumor recovery",
+          "Dagmar Turner reunites with surgeon Keyoumars Ashkan violin"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "slide": 0,
+      "results": [
+        {
+          "url": "https://neuroscientificallychallenged.com/posts/as-surgeons-in-london-removed-a-tumor-from-her-brain-in-2020-dagmar-turner-played-her-violin-it-told-them-which-parts-of-her-brain-not-to-touch",
+          "title": "As surgeons in London removed a tumor from her brain in 2020, Dagmar Turner played her violin. It told them which parts of her brain not to touch",
+          "snippet": "Once the bone of her skull was open, the anaesthetists brought Dagmar Turner round. She lifted her violin and began to play."
+        },
+        {
+          "url": "https://www.npr.org/2020/02/19/807414527/musician-plays-her-violin-during-brain-surgery",
+          "title": "Musician Plays Her Violin During Brain Surgery",
+          "snippet": "Dagmar Turner recently played her violin during brain surgery in London. \"The violin is my passion,\" she said in a statement. \"I've been ..."
+        },
+        {
+          "url": "https://www.reddit.com/r/nextfuckinglevel/comments/1gqx0gy/during_a_medical_procedure_in_2020_dagmar_turner/",
+          "title": "During a medical procedure in 2020, Dagmar Turner performed her violin while surgeons operated to remove a tumor from her brain's right frontal lobe.",
+          "snippet": "This unique act aimed to help surgeons avoid harming the brain region responsible for coordination and delicate hand movements, which are ..."
+        },
+        {
+          "url": "https://www.facebook.com/diorviola/videos/why-play-violin-during-brain-surgery-in-2020-dagmar-turner-and-her-team-at-kings/1679862273647988/",
+          "title": "Why play violin during brain surgery? 🎻 In 2020, Dagmar Turner and her team at King's College Hospital planned her playing to help monitor delicate hand movements. Later that year,",
+          "snippet": "Illustrated in a warm, comic-book style, it shows Turner lying awake on the operating table playing her violin while surgeons remove a tumor."
+        },
+        {
+          "url": "https://www.bbc.com/audio/play/p08j44bb",
+          "title": "The Outlook Podcast Archive | I played violin during my brain surgery",
+          "snippet": "In January 2020, Dagmar Turner was woken up in the middle of her brain surgery and handed a violin. It was her idea. She was an amateur but committed violinist"
+        },
+        {
+          "url": "https://www.topdoctors.co.uk/medical-articles/life-saving-brain-surgery-on-an-awake-violinist/",
+          "title": "Life-saving brain surgery on an awake violinist | Top Doctors",
+          "snippet": "Ms Turner has made a full recovery from the operation and has retained her hand movements and coordination, meaning she can continue to play the ..."
+        }
+      ]
+    },
+    {
+      "slide": 1,
+      "results": [
+        {
+          "url": "https://neuroscientificallychallenged.com/posts/as-surgeons-in-london-removed-a-tumor-from-her-brain-in-2020-dagmar-turner-played-her-violin-it-told-them-which-parts-of-her-brain-not-to-touch",
+          "title": "As surgeons in London removed a tumor from her brain in 2020, Dagmar Turner played her violin. It told them which parts of her brain not to touch",
+          "snippet": "Surgeons were about to remove a tumour from the right frontal lobe of her brain, close to the tissue that controls the fine movement of her left ..."
+        },
+        {
+          "url": "https://www.kch.nhs.uk/news/patient-plays-violin-while-surgeons-remove-brain-tumour/",
+          "title": "Patient plays violin while surgeons remove brain tumour",
+          "snippet": "Dagmar's tumour was located in the right frontal lobe of her brain, close to an area that controls the fine movement of her left hand.\nProfessor Keyoumars Ashkan, Consultant Neurosurgeon at King’s College Hospital, came highly recommended so a consultation was arranged to discuss her options. Dagmar’s tumour was located in the right frontal lobe of her brain, close to an area that controls the fine movement of her left hand. Precise and skilled use of this hand is essential for playing the violin as the fingers regulate the length of the strings by holding them against the fingerboard, producing different pitches. Dagmar explained her love of the violin and was aware of Prof Ashkan’s mutual passion for music. The brain tumour\nDagmar Turner, 53, a former management consultant from the Isle of Wight, was diagnosed in 2013 with a large grade 2 (slow growing) glioma after suffering a seizure during a symphony. The committed violinist, who plays in Isle of Wight Symphony Orchestra and various choral societies, underwent biopsy and then radiotherapy at her local specialist hospital to keep the tumour at bay. When it became apparent in autumn 2019 that the tumour had grown and become more aggressive Dagmar, who has a 13-year-old son, was keen for surgery to remove it."
+        },
+        {
+          "url": "https://www.smithsonianmag.com/smart-news/watch-musician-play-violin-during-brain-surgery-180974246/",
+          "title": "Watch a Musician Play Violin During Brain Surgery",
+          "snippet": "The mass sat on her right frontal lobe, close to an area ... A love for music is something that Turner and Ashkan share; the brain tumor ..."
+        },
+        {
+          "url": "https://www.wtsp.com/article/news/violinistplayed-instrument-surgeons-removed-brain-tumor/527-c5e19755-6168-46c5-92c5-1d6c936a14bb",
+          "title": "This violinist played her instrument as surgeons removed a brain tumor",
+          "snippet": "The tumor, in her right frontal lobe, was dangerously close to areas of her brain that were responsible for coordinating delicate movements in ..."
+        },
+        {
+          "url": "https://www.bbc.com/audio/play/p08j44bb",
+          "title": "The Outlook Podcast Archive | I played violin during my brain surgery",
+          "snippet": "Dagmar had been diagnosed with a brain tumour in her right frontal lobe. It was dangerously close to areas of her brain that were responsible for ..."
+        },
+        {
+          "url": "https://www.reddit.com/r/nextfuckinglevel/comments/iw089h/in_london_england_dagmar_was_going_in_for_brain/",
+          "title": "In London, England, Dagmar was going in for brain surgery at King's College Hospital to ...",
+          "snippet": "In London, England, Dagmar was going in for brain surgery at King's College Hospital to remove a brain tumour in her frontal lobe."
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "results": [
+        {
+          "url": "https://www.npr.org/2020/02/19/807414527/musician-plays-her-violin-during-brain-surgery",
+          "title": "Musician Plays Her Violin During Brain Surgery",
+          "snippet": "In a video from the surgery, the violinist moves her bow up and down as surgeons behind a plastic sheet work to remove her brain tumor. The ..."
+        },
+        {
+          "url": "https://davidchangspine.com/patient-plays-violin-during-brain-surgery/",
+          "title": "Patient Plays Violin During Brain Surgery - Dr. David Chang, MD-PhD, DABNS",
+          "snippet": "Keyoumars Ashkan and colleagues began the craniotomy procedure and then woke Turner up from anesthetic sleep. She then began to play the violin ...\nDr. Keyoumars Ashkan and colleagues began the craniotomy procedure and then woke Turner up from anesthetic sleep. She then began to play the violin while being closely monitored by a team of anesthetics and therapists. Surgeons successfully removed the tumor, all while avoiding any damage to Turner’s ability to the violin.\n“We perform around 400 resections (tumor removals) each year, which often involves rousing patients to carry out language tests, but this was the first time I’ve had a patient play an instrument,” said Dr. Ashkan.“We knew how important the violin is to Dagmar so it was vital that we preserved function in the delicate areas of her brain that allowed her to play. We managed to remove over 90 percent of the tumor, including all the areas suspicious of aggressive activity, while retaining full function in her left hand.”"
+        },
+        {
+          "url": "https://www.topdoctors.co.uk/medical-articles/life-saving-brain-surgery-on-an-awake-violinist/",
+          "title": "Life-saving brain surgery on an awake violinist | Top Doctors",
+          "snippet": "Professor Ashkan was able to remove 90% of the tumour, which makes for a very successful surgery. Ms Turner has made a full recovery from the ..."
+        },
+        {
+          "url": "https://www.facebook.com/performancetoday/posts/the-kings-college-hospital-surgeons-woke-her-up-in-the-middle-of-the-operation-i/10157233827693845/",
+          "title": "Surgeons spare violinist's brain during operation",
+          "snippet": "To protect her ability to perform, doctors came up with an extraordinary plan: they would wake her during the operation and have her play the ..."
+        },
+        {
+          "url": "https://www.kch.nhs.uk/news/patient-plays-violin-while-surgeons-remove-brain-tumour/",
+          "title": "Patient plays violin while surgeons remove brain tumour",
+          "snippet": "After explaining concerns she had over losing the ability to play the violin, Prof Ashkan and the neurosurgical team at King's devised a plan."
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "results": [
+        {
+          "url": "https://www.facebook.com/NBC4Columbus/posts/wow-doctors-woke-her-in-mid-procedure-so-she-could-play-to-ensure-the-surgeons-d/10156802407797751/",
+          "title": "WOW! Doctors woke her in mid-procedure so she could play to “ensure the surgeons did not damage any crucial areas of the brain that controlled Dagmar's delicate hand movements.”",
+          "snippet": "The surgeons of King's College Hospital woke Dagmar Turner in the middle of a brain surgery and had her play the violin as they continued ..."
+        },
+        {
+          "url": "https://www.tpr.org/2020-02-19/musician-plays-her-violin-during-brain-surgery",
+          "title": "Musician Plays Her Violin During Brain Surgery",
+          "snippet": "The King's College Hospital surgeons woke her up in the middle of the operation in order to ensure they did not compromise parts of the brain ...\nAs doctors in London performed surgery on Dagmar Turner's brain, the sound of a violin filled the operating room.\nThe King's College Hospital surgeons woke her up in the middle of the operation in order to ensure they did not compromise parts of the brain necessary for playing the violin, such as parts that control precise hand movements and coordination."
+        },
+        {
+          "url": "https://www.npr.org/2020/02/19/807414527/musician-plays-her-violin-during-brain-surgery",
+          "title": "Musician Plays Her Violin During Brain Surgery",
+          "snippet": "The King's College Hospital surgeons woke her up in the middle of the operation in order to ensure they did not compromise parts of the brain ..."
+        },
+        {
+          "url": "https://www.instagram.com/p/B8wtIikF0qd/?hl=en",
+          "title": "Dagmar Turner plays violin as doctors perform brain surgery on her at King's College ...",
+          "snippet": "Doctors woke her in mid-procedure so she could play to “ensure the surgeons did not damage any crucial areas of the brain that controlled ..."
+        },
+        {
+          "url": "https://www.cbsnews.com/philadelphia/news/kings-college-hospital-doctors-perform-brain-surgery-remove-tumor-while-patient-dagmar-turner-plays-violin/",
+          "title": "Doctors Perform Brain Surgery To Remove Tumor While Patient Plays Violin",
+          "snippet": "Turner had a brain tumor. Neurosurgeons at King's College Hospital woke her up at a critical part of the operation to play violin. That guided ..."
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "results": [
+        {
+          "url": "https://www.npr.org/2020/02/19/807414527/musician-plays-her-violin-during-brain-surgery",
+          "title": "Musician Plays Her Violin During Brain Surgery",
+          "snippet": "Dagmar Turner recently played her violin during brain surgery in London. \"The violin is my passion,\" she said in a statement. \"I've been ..."
+        },
+        {
+          "url": "https://www.bbc.com/news/uk-england-london-66378288",
+          "title": "Violinist who played during brain surgery reunites with doctor",
+          "snippet": "Ms Turner returned to the Isle Of Wight Symphony Orchestra soon after the surgery. She played the violin as her tumour was removed to help ...\nA woman who played the violin during her brain surgery has been reunited with the surgeon who removed her tumour.\nShe played the violin as her tumour was removed to help ensure parts of the brain that control delicate hand movement and coordination were not harmed during the operation."
+        },
+        {
+          "url": "https://www.kch.nhs.uk/news/patient-plays-violin-while-surgeons-remove-brain-tumour/",
+          "title": "Patient plays violin while surgeons remove brain tumour",
+          "snippet": "Prior to Dagmar's operation they spent two hours carefully mapping her brain to identify areas that were active when she played the violin and ..."
+        },
+        {
+          "url": "https://www.aarp.org/health/conditions-treatments/violin-brain-surgery/",
+          "title": "53-Year-Old Patient Plays Violin During Brain Surgery",
+          "snippet": "Doctors for violinist Dagmar Turner, 53, mapped her brain before the surgery to identify areas that were active when she played the instrument, ..."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=oPm8DiBaPZs",
+          "title": "Violinist who played during brain surgery reunites with doctor - BBC News",
+          "snippet": "A woman who played the violin during her brain surgery has been reunited with the surgeon who removed her tumour. Dagmar Turner's operation ..."
+        },
+        {
+          "url": "https://davidchangspine.com/patient-plays-violin-during-brain-surgery/",
+          "title": "Patient Plays Violin During Brain Surgery - Dr. David Chang, MD-PhD, DABNS",
+          "snippet": "The 53-year-old Turner is a professional violinist who was worried that a surgical procedure to remove a brain tumor would render her incapable ..."
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "results": [
+        {
+          "url": "https://www.npr.org/2020/02/19/807414527/musician-plays-her-violin-during-brain-surgery",
+          "title": "Musician Plays Her Violin During Brain Surgery",
+          "snippet": "\"Prior to Dagmar's operation they spent two hours carefully mapping her brain to identify areas that were active when she played the violin and ..."
+        },
+        {
+          "url": "https://www.aarp.org/health/conditions-treatments/violin-brain-surgery/",
+          "title": "53-Year-Old Patient Plays Violin During Brain Surgery",
+          "snippet": "Doctors for violinist Dagmar Turner, 53, mapped her brain before the surgery. Then they woke Turner in mid-procedure so she could play, in ...\nSurgeons at King's College Hospital in London removed a brain tumor from a woman who played the violin during the procedure.\nDoctors for violinist Dagmar Turner, 53, mapped her brain before the surgery to identify areas that were active when she played the instrument, as well as those responsible for controlling language and movement."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=T3QQOQAILZw",
+          "title": "Violinist Still Making Music After DBS Surgery - Mayo Clinic",
+          "snippet": "A surgical team implanted electrodes into his brain to stop a tremor that could have ended his career. be one of the music's"
+        },
+        {
+          "url": "https://wholesale.cliftoncoffee.co.uk/guides/brain-surgery-violin-navigating-the-intersection-of-neurosurgery-and-music-1t779b2",
+          "title": "A Look At Brain Surgery Violin: Navigating the Intersection of ...",
+          "snippet": "Neurological pathways at risk. Neurosurgeons map the motor cortex to avoid damaging the fine-motor regions that guide the left hand and right ..."
+        },
+        {
+          "url": "https://abcnews.com/WN/WorldNews/cutting-edge-treating-tremors-deep-brain-stimulation/story?id=10138705",
+          "title": "Musician Plays Violin as Surgeons Operate on His Brain",
+          "snippet": "Frisch also underwent the surgery while playing his violin to let the surgeons pinpoint the exact spot to target in his brain with the pulses."
+        }
+      ]
+    },
+    {
+      "slide": 6,
+      "results": [
+        {
+          "url": "https://neuroscientificallychallenged.com/posts/as-surgeons-in-london-removed-a-tumor-from-her-brain-in-2020-dagmar-turner-played-her-violin-it-told-them-which-parts-of-her-brain-not-to-touch",
+          "title": "As surgeons in London removed a tumor from her brain in 2020, Dagmar ...",
+          "snippet": "They removed more than 90 per cent of the tumour, including all the areas that looked aggressive, and she kept full function in her left hand."
+        },
+        {
+          "url": "https://www.facebook.com/time/posts/violinist-dagmar-turner-played-the-instrument-while-surgeons-removed-a-brain-tum/10157289054446491/",
+          "title": "Violinist Dagmar Turner played the instrument while surgeons removed ...",
+          "snippet": "Public Dagmar Turner played the violin while a tumor was removed from her brain so that surgeons could preserve her ability to play music."
+        },
+        {
+          "url": "https://www.nbcnews.com/news/world/violinist-plays-surgeons-operate-remove-brain-tumour-n1138436",
+          "title": "Violinist plays as surgeons operate to remove brain tumour",
+          "snippet": "\"We managed to remove over 90 percent of the tumour, including all the areas suspicious of aggressive activity, while retaining full function ..."
+        },
+        {
+          "url": "https://www.facebook.com/WeathermanWazi/posts/a-medical-miracle-all-caught-on-camera-incrediblems-turner-had-to-get-a-tumor-re/1255869561288877/",
+          "title": "INCREDIBLE! Ms. Turner had to get a tumor removed from her brain, but it ...",
+          "snippet": "They removed over 90% of the tumour and preserved her ability to play. Dagmar walked away not just with her life, but with her music intact."
+        },
+        {
+          "url": "https://www.reddit.com/r/nextfuckinglevel/comments/iw089h/in_london_england_dagmar_was_going_in_for_brain/",
+          "title": "In London, England, Dagmar was going in for brain surgery at King's ...",
+          "snippet": "We managed to remove over 90 percent of the tumour, including all the areas suspicious of aggressive activity,"
+        },
+        {
+          "url": "https://www.wthr.com/article/news/health/watch-violinist-play-while-undergoing-brain-surgery/531-2b25a264-7b7e-4195-bd94-735299d9c74a",
+          "title": "Watch this violinist play while undergoing brain surgery",
+          "snippet": "We managed to remove over 90 percent of the tumour, including all the areas suspicious of aggressive activity, while retaining full function in ..."
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "slide": 0,
+      "results": [
+        {
+          "url": "https://smhs.gwu.edu/news/gw-researchers-disrupt-consciousness-electrical-stimulation",
+          "title": "GW Researchers Disrupt Consciousness With Electrical Stimulation",
+          "snippet": "Mohamad Koubeissi and team may have discovered the “on-off switch” for consciousness in the human brain. July 20, 2014\nA George Washington University researcher has begun to unlock the mystery of human consciousness.\nThe topic has always intrigued Mohamad Koubeissi, an associate professor of neurology and director of the Epilepsy Center at the School of Medicine and Health Sciences. While Dr. Koubeissi has been able to make patients’ limbs jerk and alter speech by electrically stimulating regions of the brain, consciousness—the state of being able to respond to stimuli and recall events—is much more complex."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24967698/",
+          "title": "Electrical stimulation of a small brain area reversibly disrupts consciousness",
+          "snippet": "by MZ Koubeissi · 2014 · Cited by 285 — Our findings suggest that the left claustrum/anterior insula is an important part of a network that subserves consciousness and that disruption of consciousness ..."
+        },
+        {
+          "url": "https://www.washingtonpost.com/news/innovations/wp/2014/07/10/why-it-matters-that-human-consciousness-may-be-just-a-simple-on-off-switch-in-the-brain/",
+          "title": "Why it matters that human consciousness may be just a simple on-off switch in the brain",
+          "snippet": "The claustrum (highlighted in yellow) may be the on/off switch for human consciousness. (Mohamad Koubeissi/George Washington University). By ..."
+        },
+        {
+          "url": "https://hsrc.himmelfarb.gwu.edu/smhs_neuro_facpubs/161/",
+          "title": "Electrical stimulation of a small brain area reversibly disrupts consciousness - Health Sciences Research Commons",
+          "snippet": "by MZ Koubeissi · 2014 · Cited by 285 — Electrical stimulation of a small brain area reversibly disrupts consciousness. Authors. Mohamad Z. Koubeissi, George Washington UniversityFollow · Fabrice ..."
+        },
+        {
+          "url": "https://www.washingtoninformer.com/brain-switch-that-turns-off-consciousness-discovered/",
+          "title": "Brain Switch that Turns off Consciousness Discovered",
+          "snippet": "Mohamad Koubeissi at the George University in Washington DC and his colleagues said they managed to switch a woman's consciousness off and on ..."
+        },
+        {
+          "url": "https://www.newscientist.com/article/2004860-consciousness-on-off-switch-discovered-deep-in-brain/",
+          "title": "Consciousness on-off switch discovered deep in brain",
+          "snippet": "Koubeissi thinks that the results do indeed suggest that the claustrum plays a vital role in triggering conscious experience. “I would liken it ..."
+        }
+      ],
+      "pitch": {
+        "query": "Mohamad Koubeissi 2014 claustrum consciousness switch study George Washington University",
+        "image_query": "Mohamad Koubeissi claustrum brain stimulation electrode brain scan 2014",
+        "tension": "Why do specific electrical pulses inside the brain instantly switch off active human awareness without causing sleep?",
+        "payoff": "Targeted stimulation of the thin claustrum sheet paused conscious awareness like a light switch, leaving the patient unblinking and non-responsive until electrical current ceased.",
+        "cover_photo": "A high-contrast MRI brain scan showing electrode paths targeted directly at the central claustrum structure."
+      },
+      "available_photo_subjects": [
+        {
+          "title": "GW Researchers Disrupt Consciousness With Electrical Stimulation | School  of Medicine and Health Sciences",
+          "imageUrl": "https://smhs.gwu.edu/sites/g/files/zaskib1151/files/styles/1140x600/public/2022-12/koubeissiclaustrumfi.jpg?itok=KLsP-YXR",
+          "link": "https://smhs.gwu.edu/news/gw-researchers-disrupt-consciousness-electrical-stimulation"
+        },
+        {
+          "title": "Electrode turns consciousness on and off",
+          "imageUrl": "https://www.sciencenews.org/wp-content/uploads/sites/2/2014/07/ls_Pages-from-Koubeissi-brain-stim-consciousness-Epilepsy-and-Behavior.jpg?w=330",
+          "link": "https://www.sciencenews.org/article/electrode-turns-consciousness-and"
+        },
+        {
+          "title": "Frontiers | Is there room in epilepsy for the claustrum?",
+          "imageUrl": "https://www.frontiersin.org/files/Articles/1385112/xml-images/fsysb-04-1385112-g001.webp",
+          "link": "https://www.frontiersin.org/journals/systems-biology/articles/10.3389/fsysb.2024.1385112/full"
+        },
+        {
+          "title": "Electrical stimulation of a small brain area reversibly disrupts  consciousness",
+          "imageUrl": "x-raw-image:///e7a3961697c034d23ccd7ab4e5ed6aa3c5d7c0a77787041e084e5452039e76de",
+          "link": "https://www.nycu.edu.tw/userfiles/ipuch/files/20260427155607724.pdf"
+        },
+        {
+          "title": "Frontiers | The Claustrum in Relation to Seizures and Electrical Stimulation",
+          "imageUrl": "https://www.frontiersin.org/files/Articles/428229/xml-images/fnana-13-00008-g0002.webp",
+          "link": "https://www.frontiersin.org/journals/neuroanatomy/articles/10.3389/fnana.2019.00008/full"
+        },
+        {
+          "title": "Mohamad Koubeissi, MD, MA, FAAN, FANA, FAES | Capital Medical Group",
+          "imageUrl": "https://capitalmedicalgroup.com/sites/g/files/zaskib551/files/2024-02/mohamad-koubeissi-headshot.jpg",
+          "link": "https://capitalmedicalgroup.com/profile/mohamad-koubeissi"
+        },
+        {
+          "title": "The human claustrum tracks slow waves during sleep | Nature Communications",
+          "imageUrl": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-024-53477-x/MediaObjects/41467_2024_53477_Fig1_HTML.png",
+          "link": "https://www.nature.com/articles/s41467-024-53477-x"
+        },
+        {
+          "title": "Consciousness on-off switch discovered deep in brain | New Scientist",
+          "imageUrl": "https://www.newscientist.com/wp-content/uploads/2014/07/29762701.jpg?w=840",
+          "link": "https://www.newscientist.com/article/2004860-consciousness-on-off-switch-discovered-deep-in-brain/"
+        }
+      ]
+    },
+    {
+      "slide": 1,
+      "results": [
+        {
+          "url": "https://www.kch.nhs.uk/news/patient-plays-violin-while-surgeons-remove-brain-tumour/",
+          "title": "Patient plays violin while surgeons remove brain tumour",
+          "snippet": "Dagmar Turner, 53, They also discussed with Dagmar the idea of waking her mid-procedure so she could play. This would ensure the surgeons did ...\nProfessor Keyoumars Ashkan, Consultant Neurosurgeon at King’s College Hospital, came highly recommended so a consultation was arranged to discuss her options. Dagmar’s tumour was located in the right frontal lobe of her brain, close to an area that controls the fine movement of her left hand. Precise and skilled use of this hand is essential for playing the violin as the fingers regulate the length of the strings by holding them against the fingerboard, producing different pitches. Dagmar explained her love of the violin and was aware of Prof Ashkan’s mutual passion for music. The brain tumour\nA patient at King’s College Hospital in London has played the violin while surgeons removed a tumour from her brain. The unusual approach was taken to ensure areas of the patient’s brain responsible for delicate hand movement and coordination – crucial components when playing violin – were not inadvertently damaged during the millimetre-precise procedure."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=dAmLQfwhjq0",
+          "title": "Woman plays violin while undergoing brain surgery",
+          "snippet": "A musician at King's College Hospital in London played the violin while surgeons operated on her brain to remove a tumour.\n"
+        },
+        {
+          "url": "https://www.npr.org/2020/02/19/807414527/musician-plays-her-violin-during-brain-surgery",
+          "title": "Musician Plays Her Violin During Brain Surgery",
+          "snippet": "In a video from the surgery, the violinist moves her bow up and down as surgeons behind a plastic sheet work to remove her brain tumor."
+        },
+        {
+          "url": "https://www.aarp.org/health/conditions-treatments/violin-brain-surgery/",
+          "title": "53-Year-Old Patient Plays Violin During Brain Surgery",
+          "snippet": "Then they woke Turner in mid-procedure so she could play, in order to “ensure the surgeons did not damage any crucial areas of the brain that ..."
+        },
+        {
+          "url": "https://www.bbc.com/news/uk-england-london-66378288",
+          "title": "Violinist who played during brain surgery reunites with doctor",
+          "snippet": "Dagmar Turner played the violin while surgeons were removing a brain tumour in January 2020."
+        },
+        {
+          "url": "https://www.instagram.com/reel/Dfpn4V0vnGS/",
+          "title": "Imagine being awake during brain surgery, playing the violin while surgeons operate ...",
+          "snippet": "In January 2020, 53-year-old violinist Dagmar Turner underwent surgery at King's College Hospital in London to remove a brain tumour. they woke ..."
+        }
+      ],
+      "pitch": {
+        "query": "Dagmar Turner 2020 awake brain surgery violin King's College Hospital",
+        "image_query": "Dagmar Turner playing violin inside operating room during brain surgery 2020",
+        "tension": "How can neurosurgeons excise a brain tumor without destroying a musician's fine motor controls?",
+        "payoff": "Waking the patient mid-procedure to play violin allowed surgeons to actively map language and hand coordination networks, preserving her complete musical dexterity.",
+        "cover_photo": "A patient holding and playing a violin in surgical draping while neurosurgeons monitor her exposed brain."
+      },
+      "available_photo_subjects": [
+        {
+          "title": "Musician Plays Her Violin During Brain Surgery | WAMC",
+          "imageUrl": "https://media.npr.org/assets/img/2020/02/19/violinist_wide-f0170d7eb6514069fabce76ed58ddb98ea5f89c1.jpg",
+          "link": "https://www.wamc.org/2020-02-19/musician-plays-her-violin-during-brain-surgery"
+        },
+        {
+          "title": "Woman plays the violin while undergoing brain surgery",
+          "imageUrl": "https://www.usatoday.com/gcdn/presto/2020/02/18/USAT/bfa39121-f3ec-47e1-a8da-e7ae72ab6131-Screen_Shot_2020-02-18_at_1.55.21_PM.jpg?crop=800,800,x326,y0",
+          "link": "https://www.usatoday.com/story/news/world/2020/02/19/woman-plays-violin-while-undergoing-brain-surgery/4813325002/"
+        },
+        {
+          "title": "Woman plays violin while surgeons remove tumour from her brain | UK News |  Sky News",
+          "imageUrl": "https://e3.365dm.com/20/02/2048x1152/skynews-health-surgery_4924322.jpg",
+          "link": "https://news.sky.com/story/musician-plays-violin-during-brain-surgery-to-remove-tumour-11937673"
+        },
+        {
+          "title": "Patient plays violin while undergoing brain surgery",
+          "imageUrl": "https://static.independent.co.uk/s3fs-public/thumbnails/image/2020/02/18/13/violin.jpg?width=1200&height=1200&fit=crop",
+          "link": "https://www.independent.co.uk/news/health/violin-brain-surgery-kings-hospital-nhs-a9342006.html"
+        },
+        {
+          "title": "Woman plays violin as she undergoes brain surgery",
+          "imageUrl": "https://media14.s-nbcnews.com/i/MSNBC/Components/Video/202002/200219-dagmar-turner-plays-violin-during-brain-op-mpx.jpg",
+          "link": "https://www.nbcnews.com/video/woman-plays-violin-as-she-undergoes-brain-surgery-78996037707"
+        },
+        {
+          "title": "Patient plays violin during brain tumor removal – Queen City News",
+          "imageUrl": "https://www.qcnews.com/wp-content/uploads/sites/109/2020/02/Violinist-1.gif?w=1280",
+          "link": "https://www.qcnews.com/uncategorized/patient-plays-violin-during-brain-tumor-removal/"
+        },
+        {
+          "title": "Woman who played violin through brain surgery gives touching tribute to  her... - Classic FM",
+          "imageUrl": "https://imgs.classicfm.com/images/594983?width=1600&crop=4_3&signature=95izpqriQzwqGitRnpkmSvv9DCI=",
+          "link": "https://www.classicfm.com/discover-music/instruments/violin/musician-plays-during-brain-tumour-surgery/"
+        },
+        {
+          "title": "Why This Woman Dagmar Turner Played Violin As Surgeons Removed Her Brain  Tumour",
+          "imageUrl": "https://c.ndtvimg.com/2020-02/d4u79a4o_woman-plays-violin-during-surgery-_625x300_19_February_20.jpg",
+          "link": "https://www.ndtv.com/world-news/why-this-woman-dagmar-turner-played-violin-as-surgeons-removed-her-brain-tumour-2182608"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "00-42",
+      "title": "Woman plays violin while surgeons remove tumour from her brain | UK News |  Sky News",
+      "url": "https://e3.365dm.com/20/02/2048x1152/skynews-health-surgery_4924322.jpg",
+      "page": "https://news.sky.com/story/musician-plays-violin-during-brain-surgery-to-remove-tumour-11937673"
+    },
+    {
+      "id": "01-03",
+      "title": "Woman who played violin through brain surgery gives touching tribute to  her... - Classic FM",
+      "url": "https://imgs.classicfm.com/images/594978?crop=16_9&width=660&relax=1&format=webp&signature=KbeK61jrVOT5u-m9PpESkJheM2I=",
+      "page": "https://www.classicfm.com/discover-music/instruments/violin/musician-plays-during-brain-tumour-surgery/"
+    },
+    {
+      "id": "02-01",
+      "title": "Music, poetry and Latin dancing are my interests when I'm not in theatre.”  | King's College Hospital NHS Foundation Trust",
+      "url": "https://www.kch.nhs.uk/wp-content/uploads/2025/02/Ash-portrait-2.jpg",
+      "page": "https://www.kch.nhs.uk/news/music-poetry-and-latin-dancing-are-my-interests-when-im-not-in-theatre/"
+    },
+    {
+      "id": "03-02",
+      "title": "Woman plays violin during brain tumour surgery at King's College Hospital,  London | KidsNews",
+      "url": "https://content.api.news/v3/images/bin/b91166bef5af8c8410418d949aa75290",
+      "page": "https://www.kidsnews.com.au/health/awake-violinist-plays-during-surgery-on-her-own-brain-to-remove-tumour/news-story/9a68a22c611137030c946ffb7a87bd41"
+    },
+    {
+      "id": "04-03",
+      "title": "Professional violinist Dagmar Turner plays her instrument as surgeons in  London remove a tumor from her brain. : r/Weird",
+      "url": "https://preview.redd.it/professional-violinist-dagmar-turner-plays-her-instrument-v0-c67n4lbw2gka1.jpg?width=640&crop=smart&auto=webp&s=fe83163f07af89e8f038bdfc3add30e98080ee95",
+      "page": "https://www.reddit.com/r/Weird/comments/11bwegq/professional_violinist_dagmar_turner_plays_her/"
+    },
+    {
+      "id": "05-02",
+      "title": "Awake surgery with direct electrical stimulation mapping and real‑time  cognitive monitoring for functionally guided tumor resection – Neurosurgery  Blog",
+      "url": "https://i0.wp.com/www.neurosurgery-blog.com/wp-content/uploads/2025/09/Imagen-de-Awake-surgery-with-direct-electrical-stimulation-mapping-e1759140563385.png?quality=80&ssl=1",
+      "page": "https://www.neurosurgery-blog.com/archives/19871"
+    },
+    {
+      "id": "06-04",
+      "title": "Woman plays violin while undergoing brain surgery",
+      "url": "https://cdn.abcotvs.com/dip/images/5947814_021920-wpvi-healthcheck-violin-playng-brain-surgery-noon-vid.jpg",
+      "page": "https://abc7news.com/post/woman-plays-violin-while-undergoing-brain-surgery/5947601/"
+    }
+  ],
+  "models": [
+    {
+      "stage": "research_editor",
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "stage": "writer",
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "stage": "copy_editor",
+      "model": "gemini-3-flash-preview"
+    },
+    {
+      "stage": "picture_editor",
+      "model": "gemini-3-flash-preview"
+    },
+    {
+      "stage": "critic",
+      "model": "gemini-3.1-flash-lite"
+    }
+  ],
+  "pilot_id": null,
+  "pilot_reference": null,
+  "slide_sha256": [
+    "284a1067a7d051773944e76b63f1b28fd58a73241cbae7b58b74dcb2575fa107",
+    "14ce090908f204a2093f21af553dd3aa737edcb406d61b8902e9f5235233c147",
+    "22af024c010ec015030d453822bb0f3c570c821e76efbb689cc454c96ab85975",
+    "80292f7d2df4158ed95c2212f0e2ba6c895d2e091b110a1464261e40fdb0b8fc",
+    "40eefc00a9d3cb950cf7b870ba846c73185e1eb9e9535200a7714d9535585391",
+    "4d6468e2aa312fcd9d5ab88184a0be3b4bea6dcdea46dbe3a66a2b6e654296bb",
+    "481bd47d6f27e321f4c5dc1df469995df7d0260bdc5993f622fbd59ba1f00c35",
+    "4cd2210d6e950e3ac5982a822d0336415b12e953bba74266b0fe20b8c5d0df3e"
+  ],
+  "prepared_at": "2026-12-09T15:27:00.509091+00:00"
+}
