@@ -23,12 +23,13 @@
     "anesthesiareactiontopeople/596963": {
       "account": "anesthesiareactiontopeople",
       "message": 596963,
-      "status": "processing",
+      "status": "publishing",
       "quota": 9,
       "container_id": "17920234017498870",
       "created_cairo": "2026-12-10T00:38:35+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-10T00:40:48+02:00"
     },
     "basketballmomentsus/596963": {
       "account": "basketballmomentsus",
@@ -108,12 +109,13 @@
     "foodservicecrash/596963": {
       "account": "foodservicecrash",
       "message": 596963,
-      "status": "processing",
+      "status": "publishing",
       "quota": 9,
       "container_id": "17949259584364228",
       "created_cairo": "2026-12-10T00:38:36+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-10T00:40:48+02:00"
     },
     "monstrousmovies/596963": {
       "account": "monstrousmovies",
@@ -133,12 +135,13 @@
     "privatehoroscope/596963": {
       "account": "privatehoroscope",
       "message": 596963,
-      "status": "processing",
+      "status": "publishing",
       "quota": 9,
       "container_id": "18490953127114130",
       "created_cairo": "2026-12-10T00:38:37+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-10T00:40:48+02:00"
     },
     "rockclimbermoments/596963": {
       "account": "rockclimbermoments",
@@ -171,12 +174,13 @@
     "womandrivings/596963": {
       "account": "womandrivings",
       "message": 596963,
-      "status": "processing",
+      "status": "publishing",
       "quota": 8,
       "container_id": "17957623380341771",
       "created_cairo": "2026-12-10T00:38:37+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-10T00:40:48+02:00"
     },
     "wrestlingmomentsus/596963": {
       "account": "wrestlingmomentsus",
@@ -197,7 +201,7 @@
   "wave_attempts": {
     "596963": "2026-12-10T00:38:27+02:00"
   },
-  "updated_cairo": "2026-12-10T00:39:58+02:00",
+  "updated_cairo": "2026-12-10T00:40:48+02:00",
   "identities": {
     "americanfootballfights": {
       "at": "2026-12-10T00:38:29+02:00",
