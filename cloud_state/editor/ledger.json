@@ -937,13 +937,47 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-09T16:23:29+00:00",
+      "account": "cookskillchief",
+      "result": "quality_rejected",
+      "title": "The 1985 Austrian wine scandal",
+      "topic": "The 1985 Austrian diethylene glycol wine adulteration scandal",
+      "reason": "Duplicate photo or missing documentary frame",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "photo_search",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
     "americanfootballfights": 1796781865.1013436,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
-    "cookskillchief": 1796701505.7969494,
+    "cookskillchief": 1796833409.977509,
     "coverededit": 1796422444.14185,
     "dangerconstruction": 1796425015.68752,
     "djtransitionsworlds": 1796703303.8494163,
