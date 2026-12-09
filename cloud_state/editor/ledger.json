@@ -837,10 +837,78 @@
       "result": "provider_unavailable",
       "reason": "Gemini unavailable, reserve gate closed: gemini-3.6-flash HTTP 503, gemini-3.5-flash HTTP 503, gemini-3.5-flash-lite HTTP 503, gemini-3-flash-preview ReadTimeout, gemini-3.1-flash-lite HTTP 503",
       "models": []
+    },
+    {
+      "at": "2026-12-09T02:04:25+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "When A Gold Chain Started A Bench-Clearing NFL Brawl",
+      "topic": "Aqib Talib and Michael Crabtree chain-snatching brawl on November 26, 2017",
+      "resumed_qa": false,
+      "copy_revised": true,
+      "first_review": {
+        "reason": "Visual QA declined: score 7.30, spread 7, follow 6; Slide 2 contains a specific quote ('business decision') and a claim about Crabtree's reasoning for staying in the game that is not established by any of the provided source snippets.",
+        "parts": {
+          "stop": 8,
+          "spread": 7,
+          "follow": 6,
+          "fit": 10
+        },
+        "worst": "Slide 2: The core claim and quote are unverified by the provided evidence, and the visual is less dynamic than the action shots.",
+        "blocking": [
+          "Slide 2 contains a specific quote ('business decision') and a claim about Crabtree's reasoning for staying in the game that is not established by any of the provided source snippets."
+        ],
+        "cover": "Michael Crabtree taped his gold chain to his chest to stop Aqib Talib from stealing it, but the precaution only made their next fight worse.",
+        "payoff": "Appeals officers later reduced the bans to one game each, concluding one of the most personal and bizarre equipment feuds in league history."
+      },
+      "revised_review": {
+        "reason": "Visual QA declined: score 7.30, spread 7, follow 6; Slide 2: Slightly more text-heavy than the others, though necessary to establish the 'disrespect' angle.",
+        "parts": {
+          "stop": 8,
+          "spread": 7,
+          "follow": 6,
+          "fit": 10
+        },
+        "worst": "Slide 2: Slightly more text-heavy than the others, though necessary to establish the 'disrespect' angle.",
+        "blocking": [],
+        "cover": "Michael Crabtree reportedly taped his gold chain to his chest to stop Aqib Talib from snatching it, but the precaution failed.",
+        "payoff": "The league eventually reduced the bans to one game each, ending a rivalry defined by a piece of jewelry rather than the final score."
+      },
+      "reason": "Visual QA declined: score 7.30, spread 7, follow 6; Slide 2: Slightly more text-heavy than the others, though necessary to establish the 'disrespect' angle.",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "revision",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3-flash-preview"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1796590330.7317867,
+    "americanfootballfights": 1796781865.1013436,
     "anesthesiareactiontopeople": 1796593589.5524333,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1796701505.7969494,
