@@ -1268,13 +1268,17 @@
     "basketballmomentsus/595755": {
       "account": "basketballmomentsus",
       "message": 595755,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 8,
       "container_id": "17971934535207460",
       "created_cairo": "2026-12-09T06:36:27+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-09T06:39:13+02:00"
+      "intent_cairo": "2026-12-09T06:39:13+02:00",
+      "media_id": "18118117496136654",
+      "permalink": "https://www.instagram.com/reel/DgtvKOrM0gl/",
+      "published_at": "2026-12-09T04:39:18+0000",
+      "verified_cairo": "2026-12-09T06:39:25+02:00"
     },
     "cookskillchief/595755": {
       "account": "cookskillchief",
@@ -1451,7 +1455,7 @@
     "595753": "2026-12-09T05:36:53+02:00",
     "595755": "2026-12-09T06:36:13+02:00"
   },
-  "updated_cairo": "2026-12-09T06:39:13+02:00",
+  "updated_cairo": "2026-12-09T06:39:25+02:00",
   "identities": {
     "basketballmomentsus": {
       "at": "2026-12-09T06:36:17+02:00",
