@@ -1,1 +1,12 @@
-{"campaign":"ad-reels-20261210","lease":null,"jobs":{}}
+{
+  "campaign": "ad-reels-20261210",
+  "lease": {
+    "worker": "e746045f155f40da975676bf726e4416",
+    "until": "2026-12-11T00:50:40.027958+02:00"
+  },
+  "jobs": {},
+  "wave_attempts": {
+    "597460": "2026-12-11T00:38:40+02:00"
+  },
+  "updated_cairo": "2026-12-11T00:38:40+02:00"
+}
