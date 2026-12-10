@@ -1229,22 +1229,30 @@
     "dangerconstruction/596971": {
       "account": "dangerconstruction",
       "message": 596971,
-      "status": "publishing",
+      "status": "confirmed",
       "container_id": "17971041255235838",
       "created_cairo": "2026-12-10T12:40:08+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-10T12:42:36+02:00"
+      "intent_cairo": "2026-12-10T12:42:36+02:00",
+      "media_id": "17879870610583962",
+      "permalink": "https://www.instagram.com/reel/Dgw9jrPJsh_/",
+      "published_at": "2026-12-10T10:42:40+0000",
+      "verified_cairo": "2026-12-10T12:42:47+02:00"
     },
     "djtransitionsworlds/596971": {
       "account": "djtransitionsworlds",
       "message": 596971,
-      "status": "publishing",
+      "status": "confirmed",
       "container_id": "17942391630407743",
       "created_cairo": "2026-12-10T12:40:09+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-10T12:42:36+02:00"
+      "intent_cairo": "2026-12-10T12:42:36+02:00",
+      "media_id": "18171879322522226",
+      "permalink": "https://www.instagram.com/reel/Dgw9jL9inCA/",
+      "published_at": "2026-12-10T10:42:41+0000",
+      "verified_cairo": "2026-12-10T12:42:46+02:00"
     },
     "foodservicecrash/596971": {
       "account": "foodservicecrash",
@@ -1354,7 +1362,7 @@
     "596969": "2026-12-10T12:33:02+02:00",
     "596971": "2026-12-10T12:40:01+02:00"
   },
-  "updated_cairo": "2026-12-10T12:42:36+02:00",
+  "updated_cairo": "2026-12-10T12:42:47+02:00",
   "identities": {
     "americanfootballfights": {
       "at": "2026-12-10T12:18:55+02:00",
