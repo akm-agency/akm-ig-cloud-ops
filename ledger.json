@@ -113,22 +113,24 @@
     "foodservicecrash/597460": {
       "account": "foodservicecrash",
       "message": 597460,
-      "status": "processing",
+      "status": "publishing",
       "quota": 8,
       "container_id": "17949395961364228",
       "created_cairo": "2026-12-11T00:38:51+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-11T00:41:14+02:00"
     },
     "monstrousmovies/597460": {
       "account": "monstrousmovies",
       "message": 597460,
-      "status": "processing",
+      "status": "publishing",
       "quota": 9,
       "container_id": "17975534409193079",
       "created_cairo": "2026-12-11T00:38:52+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-11T00:41:14+02:00"
     },
     "privatehoroscope/597460": {
       "account": "privatehoroscope",
@@ -178,12 +180,13 @@
     "womandrivings/597460": {
       "account": "womandrivings",
       "message": 597460,
-      "status": "processing",
+      "status": "publishing",
       "quota": 8,
       "container_id": "17957762328341771",
       "created_cairo": "2026-12-11T00:38:53+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-11T00:41:14+02:00"
     },
     "wrestlingmomentsus/597460": {
       "account": "wrestlingmomentsus",
@@ -204,7 +207,7 @@
   "wave_attempts": {
     "597460": "2026-12-11T00:38:40+02:00"
   },
-  "updated_cairo": "2026-12-11T00:40:24+02:00",
+  "updated_cairo": "2026-12-11T00:41:14+02:00",
   "identities": {
     "anesthesiareactiontopeople": {
       "at": "2026-12-11T00:38:42+02:00",
