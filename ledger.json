@@ -763,6 +763,118 @@
       "permalink": "https://www.instagram.com/reel/Dgw7GZchbF1/",
       "published_at": "2026-12-10T10:20:54+0000",
       "verified_cairo": "2026-12-10T12:21:01+02:00"
+    },
+    "americanfootballfights/596968": {
+      "account": "americanfootballfights",
+      "message": 596968,
+      "status": "processing",
+      "container_id": "17930311776446525",
+      "created_cairo": "2026-12-10T12:26:11+02:00",
+      "transport": "url"
+    },
+    "anesthesiareactiontopeople/596968": {
+      "account": "anesthesiareactiontopeople",
+      "message": 596968,
+      "status": "processing",
+      "container_id": "17920283913498870",
+      "created_cairo": "2026-12-10T12:26:11+02:00",
+      "transport": "url"
+    },
+    "basketballmomentsus/596968": {
+      "account": "basketballmomentsus",
+      "message": 596968,
+      "status": "processing",
+      "container_id": "17972073573207460",
+      "created_cairo": "2026-12-10T12:26:12+02:00",
+      "transport": "url"
+    },
+    "cookskillchief/596968": {
+      "account": "cookskillchief",
+      "message": 596968,
+      "status": "processing",
+      "container_id": "17920612929514493",
+      "created_cairo": "2026-12-10T12:26:13+02:00",
+      "transport": "url"
+    },
+    "coverededit/596968": {
+      "account": "coverededit",
+      "message": 596968,
+      "status": "processing",
+      "container_id": "18398854294227487",
+      "created_cairo": "2026-12-10T12:26:12+02:00",
+      "transport": "url"
+    },
+    "dangerconstruction/596968": {
+      "account": "dangerconstruction",
+      "message": 596968,
+      "status": "processing",
+      "container_id": "17971040124235838",
+      "created_cairo": "2026-12-10T12:26:13+02:00",
+      "transport": "url"
+    },
+    "djtransitionsworlds/596968": {
+      "account": "djtransitionsworlds",
+      "message": 596968,
+      "status": "processing",
+      "container_id": "17942389944407743",
+      "created_cairo": "2026-12-10T12:26:13+02:00",
+      "transport": "url"
+    },
+    "foodservicecrash/596968": {
+      "account": "foodservicecrash",
+      "message": 596968,
+      "status": "processing",
+      "container_id": "17949317544364228",
+      "created_cairo": "2026-12-10T12:26:14+02:00",
+      "transport": "url"
+    },
+    "monstrousmovies/596968": {
+      "account": "monstrousmovies",
+      "message": 596968,
+      "status": "processing",
+      "container_id": "17975468691193079",
+      "created_cairo": "2026-12-10T12:26:14+02:00",
+      "transport": "url"
+    },
+    "privatehoroscope/596968": {
+      "account": "privatehoroscope",
+      "message": 596968,
+      "status": "processing",
+      "container_id": "18491082664114130",
+      "created_cairo": "2026-12-10T12:26:15+02:00",
+      "transport": "url"
+    },
+    "rockclimbermoments/596968": {
+      "account": "rockclimbermoments",
+      "message": 596968,
+      "status": "processing",
+      "container_id": "17972752233236381",
+      "created_cairo": "2026-12-10T12:26:15+02:00",
+      "transport": "url"
+    },
+    "rocksfalls/596968": {
+      "account": "rocksfalls",
+      "message": 596968,
+      "status": "processing",
+      "container_id": "17955708714344963",
+      "created_cairo": "2026-12-10T12:26:15+02:00",
+      "transport": "url"
+    },
+    "womandrivings/596968": {
+      "account": "womandrivings",
+      "message": 596968,
+      "status": "processing",
+      "container_id": "17957681544341771",
+      "created_cairo": "2026-12-10T12:26:16+02:00",
+      "transport": "url"
+    },
+    "wrestlingmomentsus/596968": {
+      "account": "wrestlingmomentsus",
+      "message": 596968,
+      "status": "processing",
+      "container_id": "17974448949194454",
+      "created_cairo": "2026-12-10T12:26:16+02:00",
+      "transport": "url"
     }
   },
   "wave_attempts": {
@@ -772,7 +884,7 @@
     "596967": "2026-12-10T12:18:50+02:00",
     "596968": "2026-12-10T12:26:05+02:00"
   },
-  "updated_cairo": "2026-12-10T12:26:05+02:00",
+  "updated_cairo": "2026-12-10T12:26:16+02:00",
   "identities": {
     "americanfootballfights": {
       "at": "2026-12-10T12:18:55+02:00",
