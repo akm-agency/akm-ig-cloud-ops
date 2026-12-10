@@ -1,0 +1,121 @@
+name: Рекламные Reels 10 декабря
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/ad-release-20261210.yml']
+  schedule:
+    - cron: '7,22,37,52 22-23 10 12 *'
+    - cron: '7,22,37,52 0-12 11 12 *'
+permissions:
+  contents: write
+concurrency:
+  group: ad-reels-20261210
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 76c749dfe690b4ea474316a43ef3955edbd68e35
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Выпускать наступившие слоты до 15:00 по Каиру 11 декабря и подтверждать ссылки Meta
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          META_ACCOUNTS_JSON: ${{ secrets.META_ACCOUNTS_JSON }}
+        run: |
+          python -m pip -q install requests
+          end=$(date -d '2026-12-11 13:00 UTC' +%s)
+          while [ "$(date +%s)" -lt "$end" ]; do
+            python release.py || echo "Запуск волны завершился ошибкой, повтор через 4 минуты"
+            status=$(python release.py --status || true); echo "$status"
+            set -- $status
+            if [ "${1:-}" = confirmed ] && [ "${2:-0}" = "${4:-x}" ]; then echo "Все ролики подтверждены"; break; fi
+            sleep 240
+          done
+  continue:
+    needs: publish
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 76c749dfe690b4ea474316a43ef3955edbd68e35
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Выпускать наступившие слоты до 15:00 по Каиру 11 декабря и подтверждать ссылки Meta
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          META_ACCOUNTS_JSON: ${{ secrets.META_ACCOUNTS_JSON }}
+        run: |
+          python -m pip -q install requests
+          end=$(date -d '2026-12-11 13:00 UTC' +%s)
+          while [ "$(date +%s)" -lt "$end" ]; do
+            python release.py || echo "Запуск волны завершился ошибкой, повтор через 4 минуты"
+            status=$(python release.py --status || true); echo "$status"
+            set -- $status
+            if [ "${1:-}" = confirmed ] && [ "${2:-0}" = "${4:-x}" ]; then echo "Все ролики подтверждены"; break; fi
+            sleep 240
+          done
+  continue2:
+    needs: continue
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 76c749dfe690b4ea474316a43ef3955edbd68e35
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Выпускать наступившие слоты до 15:00 по Каиру 11 декабря и подтверждать ссылки Meta
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          META_ACCOUNTS_JSON: ${{ secrets.META_ACCOUNTS_JSON }}
+        run: |
+          python -m pip -q install requests
+          end=$(date -d '2026-12-11 13:00 UTC' +%s)
+          while [ "$(date +%s)" -lt "$end" ]; do
+            python release.py || echo "Запуск волны завершился ошибкой, повтор через 4 минуты"
+            status=$(python release.py --status || true); echo "$status"
+            set -- $status
+            if [ "${1:-}" = confirmed ] && [ "${2:-0}" = "${4:-x}" ]; then echo "Все ролики подтверждены"; break; fi
+            sleep 240
+          done
+  continue3:
+    needs: continue2
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 76c749dfe690b4ea474316a43ef3955edbd68e35
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Выпускать наступившие слоты до 15:00 по Каиру 11 декабря и подтверждать ссылки Meta
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          META_ACCOUNTS_JSON: ${{ secrets.META_ACCOUNTS_JSON }}
+        run: |
+          python -m pip -q install requests
+          end=$(date -d '2026-12-11 13:00 UTC' +%s)
+          while [ "$(date +%s)" -lt "$end" ]; do
+            python release.py || echo "Запуск волны завершился ошибкой, повтор через 4 минуты"
+            status=$(python release.py --status || true); echo "$status"
+            set -- $status
+            if [ "${1:-}" = confirmed ] && [ "${2:-0}" = "${4:-x}" ]; then echo "Все ролики подтверждены"; break; fi
+            sleep 240
+          done
