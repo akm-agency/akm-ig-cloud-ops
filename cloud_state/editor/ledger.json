@@ -1045,6 +1045,63 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-10T06:46:37+00:00",
+      "account": "privatehoroscope",
+      "result": "quality_rejected",
+      "title": "Scorpio Zodiac Ceiling Uncovered at Esna Temple",
+      "topic": "Esna Temple Zodiac Ceiling Restoration 2022",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 6.60, spread 6, follow 5; slide 6 for ending on a generic follow prompt instead of a custom payoff question",
+        "parts": {
+          "stop": 8,
+          "spread": 6,
+          "follow": 5,
+          "fit": 9
+        },
+        "worst": "slide 6 for ending on a generic follow prompt instead of a custom payoff question",
+        "blocking": [],
+        "cover": "Scorpio, your misunderstood cosmic reputation was hidden under two thousand years of soot.",
+        "payoff": "The fully cleaned hypostyle hall now displays the ancient Egyptian night sky in its original glory."
+      },
+      "reason": "Copy revision repeated every previously rejected card",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "photo_search",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -1056,7 +1113,7 @@
     "dangerconstruction": 1796425015.68752,
     "djtransitionsworlds": 1796882175.754648,
     "monstrousmovies": 1796422964.461147,
-    "privatehoroscope": 1796745231.3851817,
+    "privatehoroscope": 1796885197.3366826,
     "rockclimbermoments": 1796423263.1948805,
     "rocksfalls": 1796442454.2862446,
     "womandrivings": 1796747524.5013745
