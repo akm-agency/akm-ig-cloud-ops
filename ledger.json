@@ -767,12 +767,16 @@
     "americanfootballfights/596968": {
       "account": "americanfootballfights",
       "message": 596968,
-      "status": "publishing",
+      "status": "confirmed",
       "container_id": "17930311776446525",
       "created_cairo": "2026-12-10T12:26:11+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-10T12:28:43+02:00"
+      "intent_cairo": "2026-12-10T12:28:43+02:00",
+      "media_id": "18142616596640379",
+      "permalink": "https://www.instagram.com/reel/Dgw79dBBtAF/",
+      "published_at": "2026-12-10T10:28:49+0000",
+      "verified_cairo": "2026-12-10T12:28:55+02:00"
     },
     "anesthesiareactiontopeople/596968": {
       "account": "anesthesiareactiontopeople",
@@ -791,12 +795,16 @@
     "basketballmomentsus/596968": {
       "account": "basketballmomentsus",
       "message": 596968,
-      "status": "publishing",
+      "status": "confirmed",
       "container_id": "17972073573207460",
       "created_cairo": "2026-12-10T12:26:12+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-10T12:28:43+02:00"
+      "intent_cairo": "2026-12-10T12:28:43+02:00",
+      "media_id": "18051338966819086",
+      "permalink": "https://www.instagram.com/reel/Dgw7_YHNfDG/",
+      "published_at": "2026-12-10T10:28:48+0000",
+      "verified_cairo": "2026-12-10T12:28:58+02:00"
     },
     "cookskillchief/596968": {
       "account": "cookskillchief",
@@ -960,7 +968,7 @@
     "596967": "2026-12-10T12:18:50+02:00",
     "596968": "2026-12-10T12:26:05+02:00"
   },
-  "updated_cairo": "2026-12-10T12:28:43+02:00",
+  "updated_cairo": "2026-12-10T12:28:58+02:00",
   "identities": {
     "americanfootballfights": {
       "at": "2026-12-10T12:18:55+02:00",
