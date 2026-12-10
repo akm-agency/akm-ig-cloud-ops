@@ -1102,6 +1102,40 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-10T23:24:51+00:00",
+      "account": "womandrivings",
+      "result": "quality_rejected",
+      "title": "Woman Follows GPS Into Lake Huron",
+      "topic": "Tobermory harbour GPS boat launch incident 2016",
+      "reason": "Duplicate photo or missing documentary frame",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "photo_search",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3-flash-preview"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -1116,7 +1150,7 @@
     "privatehoroscope": 1796885197.3366826,
     "rockclimbermoments": 1796423263.1948805,
     "rocksfalls": 1796442454.2862446,
-    "womandrivings": 1796747524.5013745
+    "womandrivings": 1796945091.4536335
   },
   "directed_attempts": {
     "hatteras-lighthouse-choice-20261205": "2026-12-04T22:50:16+00:00"
