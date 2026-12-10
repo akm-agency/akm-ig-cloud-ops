@@ -362,12 +362,13 @@
     "anesthesiareactiontopeople/596966": {
       "account": "anesthesiareactiontopeople",
       "message": 596966,
-      "status": "processing",
+      "status": "publishing",
       "quota": 5,
       "container_id": "17920251828498870",
       "created_cairo": "2026-12-10T04:35:29+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-10T04:38:03+02:00"
     },
     "basketballmomentsus/596966": {
       "account": "basketballmomentsus",
@@ -447,12 +448,13 @@
     "foodservicecrash/596966": {
       "account": "foodservicecrash",
       "message": 596966,
-      "status": "processing",
+      "status": "publishing",
       "quota": 6,
       "container_id": "17949276141364228",
       "created_cairo": "2026-12-10T04:35:31+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-10T04:38:03+02:00"
     },
     "monstrousmovies/596966": {
       "account": "monstrousmovies",
@@ -550,7 +552,7 @@
     "596964": "2026-12-10T02:38:55+02:00",
     "596966": "2026-12-10T04:35:17+02:00"
   },
-  "updated_cairo": "2026-12-10T04:37:13+02:00",
+  "updated_cairo": "2026-12-10T04:38:03+02:00",
   "identities": {
     "americanfootballfights": {
       "at": "2026-12-10T04:35:20+02:00",
