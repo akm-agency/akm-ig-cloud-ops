@@ -971,6 +971,80 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-10T05:56:15+00:00",
+      "account": "djtransitionsworlds",
+      "result": "quality_rejected",
+      "title": "The Night DJ Shadow Was Too Future",
+      "topic": "DJ Shadow at Mansion Miami, December 2012",
+      "resumed_qa": false,
+      "copy_revised": true,
+      "first_review": {
+        "reason": "Visual QA declined: score 7.20, spread 7, follow 6; Slide 6: The black and white press photo is a bit generic compared to the specific event-related imagery on previous cards.",
+        "parts": {
+          "stop": 8,
+          "spread": 7,
+          "follow": 6,
+          "fit": 9
+        },
+        "worst": "Slide 6: The black and white press photo is a bit generic compared to the specific event-related imagery on previous cards.",
+        "blocking": [],
+        "cover": "The night a pioneer of electronic music was kicked off the decks for being too future.",
+        "payoff": "He later released the full recording online, turning the club's rejection into a viral moment for his fans."
+      },
+      "revised_review": {
+        "reason": "Visual QA declined: score 7.20, spread 7, follow 6; Slide 3, as it uses a generic club interior image that does not specifically document the Mansion incident, though it remains contextually relevant.",
+        "parts": {
+          "stop": 8,
+          "spread": 7,
+          "follow": 6,
+          "fit": 9
+        },
+        "worst": "Slide 3, as it uses a generic club interior image that does not specifically document the Mansion incident, though it remains contextually relevant.",
+        "blocking": [],
+        "cover": "The friend who avoids bottle-service clubs will appreciate the night a pioneer was kicked off for being \"too future.\"",
+        "payoff": "He later released the full recording as the Too Future mix, turning a club's rejection into a widely shared moment for fans of underground music."
+      },
+      "reason": "Visual QA declined: score 7.20, spread 7, follow 6; Slide 3, as it uses a generic club interior image that does not specifically document the Mansion incident, though it remains contextually relevant.",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "photo_search",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "revision",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -980,7 +1054,7 @@
     "cookskillchief": 1796833409.977509,
     "coverededit": 1796422444.14185,
     "dangerconstruction": 1796425015.68752,
-    "djtransitionsworlds": 1796703303.8494163,
+    "djtransitionsworlds": 1796882175.754648,
     "monstrousmovies": 1796422964.461147,
     "privatehoroscope": 1796745231.3851817,
     "rockclimbermoments": 1796423263.1948805,
