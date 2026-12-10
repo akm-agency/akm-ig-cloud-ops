@@ -1117,11 +1117,12 @@
     "rocksfalls/596969": {
       "account": "rocksfalls",
       "message": 596969,
-      "status": "processing",
+      "status": "publishing",
       "container_id": "17955709515344963",
       "created_cairo": "2026-12-10T12:33:12+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-10T12:35:46+02:00"
     },
     "womandrivings/596969": {
       "account": "womandrivings",
@@ -1160,7 +1161,7 @@
     "596968": "2026-12-10T12:26:05+02:00",
     "596969": "2026-12-10T12:33:02+02:00"
   },
-  "updated_cairo": "2026-12-10T12:34:55+02:00",
+  "updated_cairo": "2026-12-10T12:35:46+02:00",
   "identities": {
     "americanfootballfights": {
       "at": "2026-12-10T12:18:55+02:00",
