@@ -1229,20 +1229,22 @@
     "dangerconstruction/596971": {
       "account": "dangerconstruction",
       "message": 596971,
-      "status": "processing",
+      "status": "publishing",
       "container_id": "17971041255235838",
       "created_cairo": "2026-12-10T12:40:08+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-10T12:42:36+02:00"
     },
     "djtransitionsworlds/596971": {
       "account": "djtransitionsworlds",
       "message": 596971,
-      "status": "processing",
+      "status": "publishing",
       "container_id": "17942391630407743",
       "created_cairo": "2026-12-10T12:40:09+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-10T12:42:36+02:00"
     },
     "foodservicecrash/596971": {
       "account": "foodservicecrash",
@@ -1352,7 +1354,7 @@
     "596969": "2026-12-10T12:33:02+02:00",
     "596971": "2026-12-10T12:40:01+02:00"
   },
-  "updated_cairo": "2026-12-10T12:41:45+02:00",
+  "updated_cairo": "2026-12-10T12:42:36+02:00",
   "identities": {
     "americanfootballfights": {
       "at": "2026-12-10T12:18:55+02:00",
