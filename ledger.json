@@ -683,12 +683,13 @@
     "cookskillchief/597466": {
       "account": "cookskillchief",
       "message": 597466,
-      "status": "processing",
+      "status": "publishing",
       "quota": 10,
       "container_id": "17920710438514493",
       "created_cairo": "2026-12-11T06:37:04+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-11T06:39:34+02:00"
     },
     "coverededit/597466": {
       "account": "coverededit",
@@ -768,12 +769,13 @@
     "privatehoroscope/597466": {
       "account": "privatehoroscope",
       "message": 597466,
-      "status": "processing",
+      "status": "publishing",
       "quota": 9,
       "container_id": "18491314702114130",
       "created_cairo": "2026-12-11T06:37:06+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-11T06:39:34+02:00"
     },
     "rockclimbermoments/597466": {
       "account": "rockclimbermoments",
@@ -808,12 +810,13 @@
     "womandrivings/597466": {
       "account": "womandrivings",
       "message": 597466,
-      "status": "processing",
+      "status": "publishing",
       "quota": 9,
       "container_id": "17957794878341771",
       "created_cairo": "2026-12-11T06:37:07+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-11T06:39:34+02:00"
     },
     "wrestlingmomentsus/597466": {
       "account": "wrestlingmomentsus",
@@ -837,7 +840,7 @@
     "597464": "2026-12-11T04:37:34+02:00",
     "597466": "2026-12-11T06:36:50+02:00"
   },
-  "updated_cairo": "2026-12-11T06:38:44+02:00",
+  "updated_cairo": "2026-12-11T06:39:34+02:00",
   "identities": {
     "anesthesiareactiontopeople": {
       "at": "2026-12-11T06:36:54+02:00",
