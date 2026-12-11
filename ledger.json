@@ -1328,12 +1328,13 @@
     "coverededit/597474": {
       "account": "coverededit",
       "message": 597474,
-      "status": "processing",
+      "status": "publishing",
       "quota": 8,
       "container_id": "18399012919227487",
       "created_cairo": "2026-12-11T12:36:41+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-11T12:39:34+02:00"
     },
     "dangerconstruction/597474": {
       "account": "dangerconstruction",
@@ -1480,7 +1481,7 @@
     "597470": "2026-12-11T10:36:59+02:00",
     "597474": "2026-12-11T12:36:23+02:00"
   },
-  "updated_cairo": "2026-12-11T12:38:44+02:00",
+  "updated_cairo": "2026-12-11T12:39:34+02:00",
   "identities": {
     "anesthesiareactiontopeople": {
       "at": "2026-12-11T12:36:28+02:00",
