@@ -473,13 +473,17 @@
     "cookskillchief/597464": {
       "account": "cookskillchief",
       "message": 597464,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 9,
       "container_id": "17920700490514493",
       "created_cairo": "2026-12-11T04:37:46+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-11T04:40:13+02:00"
+      "intent_cairo": "2026-12-11T04:40:13+02:00",
+      "media_id": "18368961322247268",
+      "permalink": "https://www.instagram.com/reel/DgyrM2UAP5s/",
+      "published_at": "2026-12-11T02:40:18+0000",
+      "verified_cairo": "2026-12-11T04:40:24+02:00"
     },
     "coverededit/597464": {
       "account": "coverededit",
@@ -514,13 +518,17 @@
     "djtransitionsworlds/597464": {
       "account": "djtransitionsworlds",
       "message": 597464,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 7,
       "container_id": "17942487744407743",
       "created_cairo": "2026-12-11T04:37:47+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-11T04:40:13+02:00"
+      "intent_cairo": "2026-12-11T04:40:13+02:00",
+      "media_id": "18112993802208885",
+      "permalink": "https://www.instagram.com/reel/DgyrLD-q7pF/",
+      "published_at": "2026-12-11T02:40:18+0000",
+      "verified_cairo": "2026-12-11T04:40:24+02:00"
     },
     "foodservicecrash/597464": {
       "account": "foodservicecrash",
@@ -600,13 +608,17 @@
     "womandrivings/597464": {
       "account": "womandrivings",
       "message": 597464,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 8,
       "container_id": "17957783724341771",
       "created_cairo": "2026-12-11T04:37:49+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-11T04:40:13+02:00"
+      "intent_cairo": "2026-12-11T04:40:13+02:00",
+      "media_id": "18400657753160851",
+      "permalink": "https://www.instagram.com/reel/DgyrLFng8Gh/",
+      "published_at": "2026-12-11T02:40:19+0000",
+      "verified_cairo": "2026-12-11T04:40:29+02:00"
     },
     "wrestlingmomentsus/597464": {
       "account": "wrestlingmomentsus",
@@ -629,7 +641,7 @@
     "597462": "2026-12-11T02:44:48+02:00",
     "597464": "2026-12-11T04:37:34+02:00"
   },
-  "updated_cairo": "2026-12-11T04:40:13+02:00",
+  "updated_cairo": "2026-12-11T04:40:29+02:00",
   "identities": {
     "anesthesiareactiontopeople": {
       "at": "2026-12-11T04:37:38+02:00",
