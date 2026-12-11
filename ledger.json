@@ -383,11 +383,13 @@
     "rocksfalls/597462": {
       "account": "rocksfalls",
       "message": 597462,
-      "status": "processing",
+      "status": "publishing",
       "quota": 10,
       "container_id": "17955795582344963",
       "created_cairo": "2026-12-11T02:44:52+02:00",
-      "transport": "url"
+      "transport": "url",
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-11T02:46:30+02:00"
     },
     "womandrivings/597462": {
       "account": "womandrivings",
@@ -424,7 +426,7 @@
     "597460": "2026-12-11T00:38:40+02:00",
     "597462": "2026-12-11T02:44:48+02:00"
   },
-  "updated_cairo": "2026-12-11T02:44:52+02:00",
+  "updated_cairo": "2026-12-11T02:46:30+02:00",
   "identities": {
     "anesthesiareactiontopeople": {
       "at": "2026-12-11T02:37:51+02:00",
