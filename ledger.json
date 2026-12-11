@@ -383,13 +383,17 @@
     "rocksfalls/597462": {
       "account": "rocksfalls",
       "message": 597462,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 10,
       "container_id": "17955795582344963",
       "created_cairo": "2026-12-11T02:44:52+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-11T02:46:30+02:00"
+      "intent_cairo": "2026-12-11T02:46:30+02:00",
+      "media_id": "18388659817236866",
+      "permalink": "https://www.instagram.com/reel/DgyeQbOoA0-/",
+      "published_at": "2026-12-11T00:46:35+0000",
+      "verified_cairo": "2026-12-11T02:46:40+02:00"
     },
     "womandrivings/597462": {
       "account": "womandrivings",
@@ -426,7 +430,7 @@
     "597460": "2026-12-11T00:38:40+02:00",
     "597462": "2026-12-11T02:44:48+02:00"
   },
-  "updated_cairo": "2026-12-11T02:46:30+02:00",
+  "updated_cairo": "2026-12-11T02:46:40+02:00",
   "identities": {
     "anesthesiareactiontopeople": {
       "at": "2026-12-11T02:37:51+02:00",
