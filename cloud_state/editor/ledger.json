@@ -1193,13 +1193,34 @@
           "model": "gemini-3-flash-preview"
         }
       ]
+    },
+    {
+      "at": "2026-12-11T14:53:11+00:00",
+      "account": "cookskillchief",
+      "result": "started",
+      "title": "The Great Olive Oil Counterfeit Seizure",
+      "topic": "150,000 liters of fake extra virgin olive oil seized by Europol and Carabinieri",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash"
+        }
+      ]
     }
   ],
   "last_attempt": {
     "americanfootballfights": 1796991621.5925927,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
-    "cookskillchief": 1796833409.977509,
+    "cookskillchief": 1797000791.8190186,
     "coverededit": 1796422444.14185,
     "dangerconstruction": 1796425015.68752,
     "djtransitionsworlds": 1796882175.754648,
