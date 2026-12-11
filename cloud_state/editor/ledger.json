@@ -1136,10 +1136,67 @@
           "model": "gemini-3-flash-preview"
         }
       ]
+    },
+    {
+      "at": "2026-12-11T12:20:21+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "When Bottlegate Forced the NFL to Overhaul Instant Replay",
+      "topic": "December 16, 2001 Cleveland Browns versus Jacksonville Jaguars referee review riot",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 6.90, spread 7, follow 5; Slide 1 image mismatch: shows Tim Couch playing the Bengals (Source 01-05) instead of the Jaguars as stated in the text; Slide 3 image mismatch: shows referee Shawn Smith (Source 03-01) instead of Terry McAulay or the 2001 crew; Slide 5 image mismatch: shows modern officials from 2022 (Source 05-03)",
+        "parts": {
+          "stop": 8,
+          "spread": 7,
+          "follow": 5,
+          "fit": 9
+        },
+        "worst": "Slide 1 for using a photo from a different game (Browns vs. Bengals) to illustrate the specific Jaguars incident described in the text.",
+        "blocking": [
+          "Slide 1 image mismatch: shows Tim Couch playing the Bengals (Source 01-05) instead of the Jaguars as stated in the text",
+          "Slide 3 image mismatch: shows referee Shawn Smith (Source 03-01) instead of Terry McAulay or the 2001 crew",
+          "Slide 5 image mismatch: shows modern officials from 2022 (Source 05-03) instead of the 2001 incident"
+        ],
+        "cover": "On December 16, 2001, Cleveland fans pelted the field with plastic bottles after NFL officials made an illegal replay review.",
+        "payoff": "NFL Commissioner Paul Tagliabue called the locker rooms and ordered both teams back onto the empty field to run out the final 48 seconds."
+      },
+      "reason": "Visual QA declined: score 6.90, spread 7, follow 5; Slide 1 image mismatch: shows Tim Couch playing the Bengals (Source 01-05) instead of the Jaguars as stated in the text; Slide 3 image mismatch: shows referee Shawn Smith (Source 03-01) instead of Terry McAulay or the 2001 crew; Slide 5 image mismatch: shows modern officials from 2022 (Source 05-03)",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "photo_search",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3-flash-preview"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1796781865.1013436,
+    "americanfootballfights": 1796991621.5925927,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1796833409.977509,
