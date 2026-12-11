@@ -23,13 +23,17 @@
     "anesthesiareactiontopeople/598419": {
       "account": "anesthesiareactiontopeople",
       "message": 598419,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 10,
       "container_id": "17920493052498870",
       "created_cairo": "2026-12-12T00:37:49+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-12T00:40:18+02:00"
+      "intent_cairo": "2026-12-12T00:40:18+02:00",
+      "media_id": "18173277466476583",
+      "permalink": "https://www.instagram.com/reel/Dg00g-5vv9p/",
+      "published_at": "2026-12-11T22:40:22+0000",
+      "verified_cairo": "2026-12-12T00:40:28+02:00"
     },
     "basketballmomentsus/598419": {
       "account": "basketballmomentsus",
@@ -215,7 +219,7 @@
   "wave_attempts": {
     "598419": "2026-12-12T00:37:40+02:00"
   },
-  "updated_cairo": "2026-12-12T00:40:18+02:00",
+  "updated_cairo": "2026-12-12T00:40:28+02:00",
   "identities": {
     "americanfootballfights": {
       "at": "2026-12-12T00:37:43+02:00",
