@@ -293,12 +293,13 @@
     "dangerconstruction/597462": {
       "account": "dangerconstruction",
       "message": 597462,
-      "status": "processing",
+      "status": "publishing",
       "quota": 8,
       "container_id": "17971115634235838",
       "created_cairo": "2026-12-11T02:37:58+02:00",
       "transport": "url",
-      "container_status": "IN_PROGRESS"
+      "container_status": "FINISHED",
+      "intent_cairo": "2026-12-11T02:40:34+02:00"
     },
     "djtransitionsworlds/597462": {
       "account": "djtransitionsworlds",
@@ -416,7 +417,7 @@
     "597460": "2026-12-11T00:38:40+02:00",
     "597462": "2026-12-11T02:37:46+02:00"
   },
-  "updated_cairo": "2026-12-11T02:39:44+02:00",
+  "updated_cairo": "2026-12-11T02:40:34+02:00",
   "identities": {
     "anesthesiareactiontopeople": {
       "at": "2026-12-11T02:37:51+02:00",
