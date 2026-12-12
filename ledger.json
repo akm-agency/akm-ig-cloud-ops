@@ -323,24 +323,32 @@
     "foodservicecrash/598421": {
       "account": "foodservicecrash",
       "message": 598421,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 10,
       "container_id": "17949576174364228",
       "created_cairo": "2026-12-12T02:36:57+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-12T02:39:16+02:00"
+      "intent_cairo": "2026-12-12T02:39:16+02:00",
+      "media_id": "18131198014930658",
+      "permalink": "https://www.instagram.com/reel/Dg1CHeXv-fn/",
+      "published_at": "2026-12-12T00:39:21+0000",
+      "verified_cairo": "2026-12-12T02:39:26+02:00"
     },
     "monstrousmovies/598421": {
       "account": "monstrousmovies",
       "message": 598421,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 10,
       "container_id": "17975665590193079",
       "created_cairo": "2026-12-12T02:36:57+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-12T02:39:16+02:00"
+      "intent_cairo": "2026-12-12T02:39:16+02:00",
+      "media_id": "18110544608202295",
+      "permalink": "https://www.instagram.com/reel/Dg1CKPXByKH/",
+      "published_at": "2026-12-12T00:39:20+0000",
+      "verified_cairo": "2026-12-12T02:39:26+02:00"
     },
     "privatehoroscope/598421": {
       "account": "privatehoroscope",
@@ -405,20 +413,24 @@
     "wrestlingmomentsus/598421": {
       "account": "wrestlingmomentsus",
       "message": 598421,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 11,
       "container_id": "17974655979194454",
       "created_cairo": "2026-12-12T02:36:59+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-12T02:39:16+02:00"
+      "intent_cairo": "2026-12-12T02:39:16+02:00",
+      "media_id": "18099967646692825",
+      "permalink": "https://www.instagram.com/reel/Dg1CHmUgFMw/",
+      "published_at": "2026-12-12T00:39:20+0000",
+      "verified_cairo": "2026-12-12T02:39:25+02:00"
     }
   },
   "wave_attempts": {
     "598419": "2026-12-12T00:37:40+02:00",
     "598421": "2026-12-12T02:36:46+02:00"
   },
-  "updated_cairo": "2026-12-12T02:39:16+02:00",
+  "updated_cairo": "2026-12-12T02:39:26+02:00",
   "identities": {
     "americanfootballfights": {
       "at": "2026-12-12T02:36:48+02:00",
