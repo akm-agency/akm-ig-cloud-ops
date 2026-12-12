@@ -1214,6 +1214,28 @@
           "model": "gemini-3.5-flash"
         }
       ]
+    },
+    {
+      "at": "2026-12-12T06:06:46+00:00",
+      "account": "djtransitionsworlds",
+      "result": "quality_rejected",
+      "title": "The Four Minute Silence",
+      "topic": "Sasha & John Digweed's Global Underground 019 Los Angeles set, 2001",
+      "reason": "Fact edit changed the card count",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3-flash-preview"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -1223,7 +1245,7 @@
     "cookskillchief": 1797000791.8190186,
     "coverededit": 1796422444.14185,
     "dangerconstruction": 1796425015.68752,
-    "djtransitionsworlds": 1796882175.754648,
+    "djtransitionsworlds": 1797055606.3843718,
     "monstrousmovies": 1796422964.461147,
     "privatehoroscope": 1796885197.3366826,
     "rockclimbermoments": 1796423263.1948805,
