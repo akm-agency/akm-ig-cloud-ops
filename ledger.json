@@ -424,6 +424,132 @@
       "permalink": "https://www.instagram.com/reel/Dg1CHmUgFMw/",
       "published_at": "2026-12-12T00:39:20+0000",
       "verified_cairo": "2026-12-12T02:39:25+02:00"
+    },
+    "americanfootballfights/598423": {
+      "account": "americanfootballfights",
+      "message": 598423,
+      "status": "processing",
+      "quota": 9,
+      "container_id": "17930522205446525",
+      "created_cairo": "2026-12-12T04:35:52+02:00",
+      "transport": "url"
+    },
+    "anesthesiareactiontopeople/598423": {
+      "account": "anesthesiareactiontopeople",
+      "message": 598423,
+      "status": "processing",
+      "quota": 10,
+      "container_id": "17920511922498870",
+      "created_cairo": "2026-12-12T04:35:52+02:00",
+      "transport": "url"
+    },
+    "basketballmomentsus/598423": {
+      "account": "basketballmomentsus",
+      "message": 598423,
+      "status": "processing",
+      "quota": 9,
+      "container_id": "17972292417207460",
+      "created_cairo": "2026-12-12T04:35:52+02:00",
+      "transport": "url"
+    },
+    "cookskillchief/598423": {
+      "account": "cookskillchief",
+      "message": 598423,
+      "status": "processing",
+      "quota": 9,
+      "container_id": "17920822650514493",
+      "created_cairo": "2026-12-12T04:35:53+02:00",
+      "transport": "url"
+    },
+    "coverededit/598423": {
+      "account": "coverededit",
+      "message": 598423,
+      "status": "processing",
+      "quota": 11,
+      "container_id": "18399126508227487",
+      "created_cairo": "2026-12-12T04:35:53+02:00",
+      "transport": "url"
+    },
+    "dangerconstruction/598423": {
+      "account": "dangerconstruction",
+      "message": 598423,
+      "status": "processing",
+      "quota": 10,
+      "container_id": "17971258155235838",
+      "created_cairo": "2026-12-12T04:35:53+02:00",
+      "transport": "url"
+    },
+    "djtransitionsworlds/598423": {
+      "account": "djtransitionsworlds",
+      "message": 598423,
+      "status": "processing",
+      "quota": 11,
+      "container_id": "17942639589407743",
+      "created_cairo": "2026-12-12T04:35:54+02:00",
+      "transport": "url"
+    },
+    "foodservicecrash/598423": {
+      "account": "foodservicecrash",
+      "message": 598423,
+      "status": "processing",
+      "quota": 10,
+      "container_id": "17949590142364228",
+      "created_cairo": "2026-12-12T04:35:54+02:00",
+      "transport": "url"
+    },
+    "monstrousmovies/598423": {
+      "account": "monstrousmovies",
+      "message": 598423,
+      "status": "processing",
+      "quota": 10,
+      "container_id": "17975674908193079",
+      "created_cairo": "2026-12-12T04:35:54+02:00",
+      "transport": "url"
+    },
+    "privatehoroscope/598423": {
+      "account": "privatehoroscope",
+      "message": 598423,
+      "status": "processing",
+      "quota": 8,
+      "container_id": "18491553637114130",
+      "created_cairo": "2026-12-12T04:35:55+02:00",
+      "transport": "url"
+    },
+    "rockclimbermoments/598423": {
+      "account": "rockclimbermoments",
+      "message": 598423,
+      "status": "processing",
+      "quota": 11,
+      "container_id": "17972992998236381",
+      "created_cairo": "2026-12-12T04:35:55+02:00",
+      "transport": "url"
+    },
+    "rocksfalls/598423": {
+      "account": "rocksfalls",
+      "message": 598423,
+      "status": "processing",
+      "quota": 9,
+      "container_id": "17955967203344963",
+      "created_cairo": "2026-12-12T04:35:55+02:00",
+      "transport": "url"
+    },
+    "womandrivings/598423": {
+      "account": "womandrivings",
+      "message": 598423,
+      "status": "processing",
+      "quota": 8,
+      "container_id": "17957939184341771",
+      "created_cairo": "2026-12-12T04:35:55+02:00",
+      "transport": "url"
+    },
+    "wrestlingmomentsus/598423": {
+      "account": "wrestlingmomentsus",
+      "message": 598423,
+      "status": "processing",
+      "quota": 11,
+      "container_id": "17974668312194454",
+      "created_cairo": "2026-12-12T04:35:56+02:00",
+      "transport": "url"
     }
   },
   "wave_attempts": {
@@ -431,75 +557,75 @@
     "598421": "2026-12-12T02:36:46+02:00",
     "598423": "2026-12-12T04:35:43+02:00"
   },
-  "updated_cairo": "2026-12-12T04:35:43+02:00",
+  "updated_cairo": "2026-12-12T04:35:56+02:00",
   "identities": {
     "americanfootballfights": {
-      "at": "2026-12-12T02:36:48+02:00",
+      "at": "2026-12-12T04:35:46+02:00",
       "id": "17841473395733989",
       "quota_left": 91
     },
     "anesthesiareactiontopeople": {
-      "at": "2026-12-12T02:36:48+02:00",
+      "at": "2026-12-12T04:35:46+02:00",
       "id": "17841474966080221",
       "quota_left": 90
     },
     "basketballmomentsus": {
-      "at": "2026-12-12T02:36:49+02:00",
+      "at": "2026-12-12T04:35:46+02:00",
       "id": "17841466223781469",
       "quota_left": 91
     },
     "cookskillchief": {
-      "at": "2026-12-12T02:36:50+02:00",
+      "at": "2026-12-12T04:35:47+02:00",
       "id": "17841475434778017",
       "quota_left": 91
     },
     "coverededit": {
-      "at": "2026-12-12T02:36:49+02:00",
+      "at": "2026-12-12T04:35:47+02:00",
       "id": "17841406824605519",
       "quota_left": 89
     },
     "dangerconstruction": {
-      "at": "2026-12-12T02:36:50+02:00",
+      "at": "2026-12-12T04:35:47+02:00",
       "id": "17841467075123333",
       "quota_left": 90
     },
     "foodservicecrash": {
-      "at": "2026-12-12T02:36:51+02:00",
+      "at": "2026-12-12T04:35:48+02:00",
       "id": "17841470926811680",
       "quota_left": 90
     },
     "djtransitionsworlds": {
-      "at": "2026-12-12T02:36:51+02:00",
+      "at": "2026-12-12T04:35:48+02:00",
       "id": "17841472232283282",
       "quota_left": 89
     },
     "privatehoroscope": {
-      "at": "2026-12-12T02:36:52+02:00",
+      "at": "2026-12-12T04:35:49+02:00",
       "id": "17841403423897764",
       "quota_left": 92
     },
     "monstrousmovies": {
-      "at": "2026-12-12T02:36:52+02:00",
+      "at": "2026-12-12T04:35:48+02:00",
       "id": "17841465792366621",
       "quota_left": 90
     },
     "rockclimbermoments": {
-      "at": "2026-12-12T02:36:52+02:00",
+      "at": "2026-12-12T04:35:50+02:00",
       "id": "17841467091406351",
-      "quota_left": 90
+      "quota_left": 89
     },
     "womandrivings": {
-      "at": "2026-12-12T02:36:53+02:00",
+      "at": "2026-12-12T04:35:50+02:00",
       "id": "17841470253119824",
       "quota_left": 92
     },
     "rocksfalls": {
-      "at": "2026-12-12T02:36:53+02:00",
+      "at": "2026-12-12T04:35:50+02:00",
       "id": "17841470348874856",
       "quota_left": 91
     },
     "wrestlingmomentsus": {
-      "at": "2026-12-12T02:36:54+02:00",
+      "at": "2026-12-12T04:35:51+02:00",
       "id": "17841465833617199",
       "quota_left": 89
     }
