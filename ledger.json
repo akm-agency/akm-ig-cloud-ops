@@ -623,13 +623,17 @@
     "wrestlingmomentsus/598423": {
       "account": "wrestlingmomentsus",
       "message": 598423,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 11,
       "container_id": "17974668312194454",
       "created_cairo": "2026-12-12T04:35:56+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-12T04:38:29+02:00"
+      "intent_cairo": "2026-12-12T04:38:29+02:00",
+      "media_id": "18073409990510077",
+      "permalink": "https://www.instagram.com/reel/Dg1PwODR7eq/",
+      "published_at": "2026-12-12T02:38:33+0000",
+      "verified_cairo": "2026-12-12T04:38:38+02:00"
     }
   },
   "wave_attempts": {
@@ -637,7 +641,7 @@
     "598421": "2026-12-12T02:36:46+02:00",
     "598423": "2026-12-12T04:35:43+02:00"
   },
-  "updated_cairo": "2026-12-12T04:38:29+02:00",
+  "updated_cairo": "2026-12-12T04:38:38+02:00",
   "identities": {
     "americanfootballfights": {
       "at": "2026-12-12T04:35:46+02:00",
