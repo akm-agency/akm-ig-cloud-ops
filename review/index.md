@@ -356,6 +356,20 @@
 
     nightcreepyvideo__cloud-stock-aa68b40cd7a0840c03c4@97781a020640500161ef147d04d63ca9d00437b4cceb7c1c6df6f3e547286e79.fbd18da162c0b97623ca962a
 
+### @privatehoroscope · To any Scorpio or Sagittarius who panicked over Ophiuchus: your sign never actually changed.
+
+Исходный балл критика **8.8** · балл очереди **8.8** · API
+
+[Обложка](../cloud_state/posts/privatehoroscope/cloud-20261212-d5953877326f/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/privatehoroscope/cloud-20261212-d5953877326f/slides/01.jpg) · [2](../cloud_state/posts/privatehoroscope/cloud-20261212-d5953877326f/slides/02.jpg) · [3](../cloud_state/posts/privatehoroscope/cloud-20261212-d5953877326f/slides/03.jpg) · [4](../cloud_state/posts/privatehoroscope/cloud-20261212-d5953877326f/slides/04.jpg) · [5](../cloud_state/posts/privatehoroscope/cloud-20261212-d5953877326f/slides/05.jpg) · [6](../cloud_state/posts/privatehoroscope/cloud-20261212-d5953877326f/slides/06.jpg) · [7](../cloud_state/posts/privatehoroscope/cloud-20261212-d5953877326f/slides/07.jpg) · [8](../cloud_state/posts/privatehoroscope/cloud-20261212-d5953877326f/slides/08.jpg)
+
+**Подпись**
+
+    In January 2011, news stories went viral claiming astronomer Parke Kunkle had introduced a 13th zodiac sign, Ophiuchus, due to Earth's axial precession. The shift allegedly shrank Scorpio to just seven days and reassigned millions of Sagittarians, causing widespread panic over astrological charts and tattoos. However, Western tropical astrology is based on the solar cycle and seasonal equinoxes rather than modern astronomical boundaries, leaving your original sign completely unchanged.
+
+**Код версии для формы решения**
+
+    privatehoroscope__cloud-20261212-d5953877326f@8b085cc6a5f0c0d9dc6c2646192bd8cf8fe2d04a4c3de69df6ec1910f42d109a.04ca5f6df825d796e9021b8f
+
 ### @rockclimbermoments · The summit camera changed hands.
 
 Исходный балл критика **7.4** · балл очереди **7.4** · API
@@ -528,4 +542,4 @@
 
     wrestlingmomentsus__cloud-stock-08d1ff32331b35649e6a@9544daef1e98172735a41fd04c87fe58e27c1bc4baf7d030631a5c245f95fcda.8dad25476b3775e60c0e41f5
 
-<!-- posts-tree 60c7708ee1a165ffa7e9cdc309140ecc512d13dc -->
+<!-- posts-tree f5ee775446ee79739dcaf707d336b5a0f9d9067b -->
