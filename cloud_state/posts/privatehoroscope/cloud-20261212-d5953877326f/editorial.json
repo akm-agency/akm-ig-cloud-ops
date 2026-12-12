@@ -1,0 +1,596 @@
+{
+  "spec": {
+    "research_id": 0,
+    "title": "The 2010 Ophiuchus Zodiac Panic",
+    "topic": "Minnesota Planetarium Society Ophiuchus news frenzy 2010",
+    "caption": "In January 2011, news stories went viral claiming astronomer Parke Kunkle had introduced a 13th zodiac sign, Ophiuchus, due to Earth's axial precession. The shift allegedly shrank Scorpio to just seven days and reassigned millions of Sagittarians, causing widespread panic over astrological charts and tattoos. However, Western tropical astrology is based on the solar cycle and seasonal equinoxes rather than modern astronomical boundaries, leaving your original sign completely unchanged.",
+    "editorial_test": {
+      "reference_id": 1,
+      "primary_metric": "shares_per_1000",
+      "recipient": "a Scorpio or Sagittarius friend who panicked about their birth sign shifting",
+      "payoff": "reassurance that Western tropical astrology locks your sign to seasonal equinoxes so your chart never changes",
+      "reference_url": "https://www.instagram.com/p/Df7SgwckSU9/"
+    },
+    "cards": [
+      {
+        "text": "To any Scorpio or Sagittarius who panicked over Ophiuchus: your sign never actually changed.",
+        "fact_query": "Minnesota Planetarium Society Parke Kunkle Ophiuchus 2010",
+        "image_queries": [
+          "Ophiuchus constellation astronomical atlas star chart illustration",
+          "Parke Kunkle Minnesota Planetarium star map 2010"
+        ],
+        "seed_photos": [
+          {
+            "title": "Zodiac - Wikiwand",
+            "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Zodiac_%28PSF%29.png/500px-Zodiac_%28PSF%29.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+            "link": "https://www.wikiwand.com/en/Zodiac"
+          },
+          {
+            "title": "Alumni Review 2013 Issue 1 by VMI Alumni Agencies - Issuu",
+            "imageUrl": "https://image.isu.pub/140506015332-fb4037118429c613b6c6811ed9fba8a5/jpg/page_1_social_preview.jpg",
+            "link": "https://issuu.com/vmi_alumni_agencies/docs/2013-1"
+          },
+          {
+            "title": "C-VILLE Weekly | November 25 - December 1, 2026 by C-VILLE Weekly - Issuu",
+            "imageUrl": "https://image.isu.pub/261124184409-f59f504276243f80bb78d91b7b9e28cf/jpg/page_1_social_preview.jpg",
+            "link": "https://issuu.com/cvilleweekly/docs/c-ville_weekly_november_25_-_december_1_2026"
+          },
+          {
+            "title": "About | Parke Kunkle Retirement Blog",
+            "imageUrl": "https://parkekunkle.wordpress.com/wp-content/uploads/2016/04/kunkle_0005.jpg",
+            "link": "https://parkekunkle.wordpress.com/about/"
+          },
+          {
+            "title": "Zodiac | Encyclopedia MDPI",
+            "imageUrl": "https://encyclopedia.pub/media/common/202210/mceclip8-635bc0d55d6b1.png",
+            "link": "https://encyclopedia.pub/entry/31827"
+          },
+          {
+            "title": "Space Shuttle Challenger disaster - Wikipedia",
+            "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Challenger_explosion.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+            "link": "https://en.wikipedia.org/wiki/Space_Shuttle_Challenger_disaster"
+          },
+          {
+            "title": "Plan. 32-1",
+            "imageUrl": "x-raw-image:///592e444be2e208d799363026c5e3fd46eebfcf094f8119dedbf354b45d785664",
+            "link": "https://cdn.ymaws.com/www.ips-planetarium.org/resource/resmgr/planetarian/v32n1-March2003.pdf"
+          },
+          {
+            "title": "Plan. 32-1",
+            "imageUrl": "x-raw-image:///d439dcaf6805a1ab7102ff567af4a4f7377a707a01655642e9f7c1f460c0d212",
+            "link": "https://cdn.ymaws.com/www.ips-planetarium.org/resource/resmgr/planetarian/v32n1-March2003.pdf"
+          }
+        ]
+      },
+      {
+        "text": "In January 2011, astronomer Parke Kunkle explained that Earth's axial precession altered which constellations align with the sun.",
+        "fact_query": "Parke Kunkle Minnesota Planetarium Society 2010 interview",
+        "image_queries": [
+          "Parke Kunkle Minneapolis planetarium astronomer portrait",
+          "Minneapolis planetarium star projector dome 2010"
+        ]
+      },
+      {
+        "text": "Viral news reports claimed a 13th constellation named Ophiuchus forced a complete overhaul of traditional zodiac dates.",
+        "fact_query": "Ophiuchus 13th zodiac sign media frenzy 2010 headlines",
+        "image_queries": [
+          "Ophiuchus serpent bearer constellation antique celestial map print",
+          "newspaper headline zodiac sign shift Ophiuchus 2010"
+        ]
+      },
+      {
+        "text": "Headlines warned that Scorpio was reduced to just seven days, sparking widespread identity panic among astrology fans.",
+        "fact_query": "Scorpio Ophiuchus date change frenzy 2010",
+        "image_queries": [
+          "Scorpio constellation zodiac chart detail vintage",
+          "zodiac sign identity crisis newspaper article 2010"
+        ]
+      },
+      {
+        "text": "Many Sagittarians faced reassignment to Ophiuchus, leaving believers distraught over newly inaccurate zodiac tattoos.",
+        "fact_query": "Sagittarius Ophiuchus horoscope controversy 2010",
+        "image_queries": [
+          "Sagittarius constellation historical star chart",
+          "Ophiuchus zodiac symbol illustration"
+        ]
+      },
+      {
+        "text": "Astrologers quickly clarified that Western tropical astrology is anchored to seasonal equinoxes, not shifting stellar boundaries.",
+        "fact_query": "tropical astrology seasonal equinox vs sidereal constellations",
+        "image_queries": [
+          "tropical zodiac wheel four seasons equinox diagram",
+          "celestial sphere Earth equator zodiac wheel diagram"
+        ]
+      },
+      {
+        "text": "Because Western astrology measures Earth's solar cycle rather than physical stars, your birth chart remains completely intact.",
+        "fact_query": "zodiac solar cycle tropical astrology confirmation",
+        "image_queries": [
+          "zodiac wheel twelve constellation symbols classic chart",
+          "astronomical armillary sphere brass vintage photo"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "slide": 0,
+      "results": [
+        {
+          "url": "https://www.parkrecord.com/2011/01/21/more-dogs-on-main-33/",
+          "title": "More Dogs on Main",
+          "snippet": "Parke Kunkle works at the Minnesota Planetarium Society in Minneapolis, which somehow has jurisdiction over such matters. I've never thought ...\nParke Kunkle works at the Minnesota Planetarium Society in Minneapolis, which somehow has jurisdiction over such matters. I’ve never thought of Minneapolis as the center of the astrological world, but I guess they got a good deal on the office space or something. It remains to be seen whether the greater astrological community adopts Kunkle’s revised calendar. I saw several online postings from people who thought Ophiuchus was a cool sign and were going to try to have an Ophiuchus baby. Others said they weren’t going to try to change their personality to reflect their new astrological assignme\nAn astronomer in Minnesota has turned the world of astrology upside down. Parke Kunkle (astronomers are never named Jim Smith), who comes from the scientific side of the stars, reports that the astrological signs of the zodiac are all out of whack. Apparently the astrology people, who come from the faith-based side of the stars, neglected to install a leap year into their calculations. Over time, in this case about 3,000 years, the earth has tipped or wiggled or done something that knocked things out of sync, and now the zodiac signs aren’t where they are supposed to be."
+        },
+        {
+          "url": "https://www.mprnews.org/story/2011/01/14/mctc-professor-sees-new-zodiac-sign",
+          "title": "MCTC professor sees new zodiac sign",
+          "snippet": "The paper explains the new sign: Due to the differences between the axis of Earth's orbit in the past 5,000 years, Kunkle and the Minnesota ...\nDue to the differences between the axis of Earth’s orbit in the past 5,000 years, Kunkle and the Minnesota Planetarium Society say the current Zodiac system needs changing. The sign, Ophiuchus is between Scorpio and Sagittarius near the end of the calendar.\nBut City College News reports that Minneapolis Community and Technical College astronomy professor Parke Kunkle has discovered (?) a new astrological sign -- Ophiuchus (Nov. 29 - Dec. 17) and has caused a bit of a ruckus in the blogosphere."
+        },
+        {
+          "url": "https://www.koreaherald.com/article/10334248",
+          "title": "New zodiac sign not yet official",
+          "snippet": "Astronomer Parke Kunkle of the Minnesota Planetarium Society has promoted the new sign, named Ophiuchus."
+        },
+        {
+          "url": "https://www.upi.com/Odd_News/2011/01/15/Professor-adds-new-zodiac-sign/26251295080200/",
+          "title": "Professor adds new zodiac sign - UPI.com",
+          "snippet": "Parke Kunkle of the Minneapolis Community and Technical College said an exact reading of the Earth's orbit around the sun indicates many zodiac ..."
+        },
+        {
+          "url": "https://www.eastbaytimes.com/2011/01/14/minnesota-prof-surprised-by-attention-for-suggestion-zodiac-calendar-is-wrong/",
+          "title": "Minnesota prof surprised by attention for suggestion zodiac calendar is ...",
+          "snippet": "Parke Kunkle, who teaches astronomy at Minneapolis Community and Technical... ... 17, you're actually a strange new zodiac sign: Ophiuchus, the ..."
+        },
+        {
+          "url": "https://time.com/archive/6595208/zodiac-switcheroo/",
+          "title": "Zodiac Switcheroo",
+          "snippet": "All the hubbub was set off inadvertently by Parke Kunkle of the Minnesota Planetarium Society. ... Ophiuchus, which never made it into the zodiac ..."
+        }
+      ]
+    },
+    {
+      "slide": 1,
+      "results": [
+        {
+          "url": "https://www.mprnews.org/story/2011/01/14/zodiac-change",
+          "title": "What's your sign? Minn. prof suggests it's off",
+          "snippet": "Parke Kunkle told a newspaper interviewer that the Earth's wobbly orbit means it's no longer aligned to the stars in the same way as when the ...\nParke Kunkle told a newspaper interviewer that the Earth's wobbly orbit means it's no longer aligned to the stars in the same way as when the signs of the zodiac were first conceived.\nThat means when astrologers say the sun is in Pisces, it's really in Aquarius, and so on, Kunkle said."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=nstzT905T0s",
+          "title": "Parke Kunkle, retired MCTC Astronomy Professor \"The James ...",
+          "snippet": "Parke Kunkle ushered more than 6000 students to the former Minneapolis planetarium in a teaching career that spanned 48 years.\n"
+        },
+        {
+          "url": "https://x.com/mplspiv/status/2029937943964488153",
+          "title": "Post",
+          "snippet": "On the #BookOfPivTour I had the honor of celebrating the 80th birthday of my friend Parke Kunkle at the Bell Museum & Planetarium."
+        },
+        {
+          "url": "https://mctcnews.wordpress.com/2011/06/09/kunkle/",
+          "title": "Professor's Astrology Comment gets Astronomical Attention - MCTC News",
+          "snippet": "I served on the Minnesota Planetarium Society with Parke, and he brings a passion and zeal for the teaching of Astronomy to all encounters."
+        },
+        {
+          "url": "https://news.lockheedmartin.com/2004-04-22-Stars-Planets-and-Astronauts-Oh-My",
+          "title": "Stars, Planets and Astronauts ... Oh My!",
+          "snippet": "The Minnesota Planetarium Society (MnPS) is a non-profit organization dedicated to help build and operate a new state-of-the-art Minnesota Planetarium."
+        },
+        {
+          "url": "https://www.ips-planetarium.org/?page=a_menke1987",
+          "title": "Article by David Menke - 1987 - International Planetarium Society, Inc.",
+          "snippet": "I gained invaluable experience that would help me as a future planetarium professional, and the time there was a very special and seemingly \"magical\" period."
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "results": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ophiuchus",
+          "title": "Ophiuchus",
+          "snippet": "Ophiuchus is depicted as a man grasping a serpent; the interposition of his body divides the snake constellation Serpens into two parts, Serpens Caput and ...\nOphiuchus is one of the 13 constellations that cross the ecliptic.[64] It has sometimes been suggested as the \"13th sign of the zodiac\". However, this confuses zodiac or astrological signs with constellations.[65] The signs of the zodiac are a 12-fold division of the ecliptic, so that each sign spans 30° of celestial longitude, approximately the distance the Sun travels in a month, and (in the Western tradition) are aligned with the seasons so that the March equinox always falls on the boundary between Pisces and Aries.[66][67] Constellations, on the other hand, are unequal in size and are bas\nIn April 2007, astronomers announced that the Swedish-built Odin satellite had made the first detection of clouds of molecular oxygen in space, following observations in the constellation Ophiuchus.[28] The supernova of 1604 was first observed on 9 October 1604, near θ Ophiuchi. Johannes Kepler saw it first on 16 October and studied it so extensively that the supernova was subsequently called Kepler's Supernova. He published his findings in a book titled De stella nova in pede Serpentarii (On the New Star in Ophiuchus's Foot). Galileo used its brief appearance to counter the Aristotelian dogma"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=KvS0WMEsMwo",
+          "title": "Is There Really a 13th Zodiac Sign?  Meet Ophiuchus!",
+          "snippet": "Is there really a 13th zodiac sign? ✨ We've all heard of the 12 ... Ophiuchus really changes the traditional zodiac signs we know today.\n"
+        },
+        {
+          "url": "https://www.facebook.com/lowellobservatory/posts/-meet-ophiuchus-the-13th-zodiac-sign-ophiuchus-is-now-rising-in-the-eastern-even/1097381402424812/",
+          "title": "Ophiuchus, the 13th zodiac sign, rises in the evening sky",
+          "snippet": "The 13th Zodiac Constellation Ophiuchus is a large constellation on the celestial equator, between the constellation Scorpius and Sagittarius."
+        },
+        {
+          "url": "https://cosmoquest.org/x/365daysofastronomy/2010/04/24/april-24th-ophiuchus-the-13th-sign-of-the-zodiac/",
+          "title": "April 24th: Ophiuchus- the 13th Sign of the Zodiac - 365 Days of Astronomy",
+          "snippet": "Date: April 24, 2010 · Title: Ophiuchus- the 13th Sign of the Zodiac · Podcaster: Mike Simonsen · Organization: Simostronomy blog – http:// ..."
+        },
+        {
+          "url": "https://www.cnn.com/2020/07/17/us/nasa-13th-zodiac-trnd",
+          "title": "No, NASA didn't create a 13th zodiac sign",
+          "snippet": "NASA didn't “create” this zodiac sign. Ophiuchus is one of the 13 major constellations in the zodiac, according to ancient Babylonians. The ..."
+        },
+        {
+          "url": "https://news.lee.net/on-a-new-zodiac-sign/article_601734ca-cded-11ea-b796-57bf7aab5654.html",
+          "title": "On a new zodiac sign",
+          "snippet": "CLAIM: NASA has officially announced a 13th zodiac sign, Ophiuchus, after discovering a new constellation, meaning your zodiac star has ..."
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "results": [
+        {
+          "url": "https://time.com/5867647/nasa-zodiac-star/",
+          "title": "NASA Elegantly Shuts Down Those New Zodiac Star Theories",
+          "snippet": "Anyone born between November 29 and December 17 would no longer be a Scorpio or a Sagittarius, but an Ophiuchus. Scorpio's window would be cut ..."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ophiuchus_(astrology)",
+          "title": "Ophiuchus (astrology)",
+          "snippet": "Ophiuchus has been proposed as a 13th sign of the sidereal and tropical zodiac. The idea appears to have originated in 1970 with Steven Schmidt's suggestion ...\nIn 1970, Steven Schmidt in his Astrology 14 advocated a 14-sign, equal-length zodiac, introducing Ophiuchus (December 6 to 31) and Cetus (May 12 to June 6) as new signs.[8] Schmidt's book attracted the attention of the news magazine Time, where mainstream astrologers criticized his proposals (such as dropping the usage of classical elements in his system). This led Schmidt to publish The Astrology 14 Horoscope: How to Cast and Interpret It in 1974, with Pluto as the ruler of Ophiuchus (instead of Scorpio) and Jupiter as the ruler of Cetus.[9][10] Within 20th-century sidereal astrology, the ide\nOphiuchus (/ˌɒfiˈjuːkəs/ o-fee-YOO-kəs; Ancient Greek: Ὀφιοῦχος, lit. 'Serpent-bearer'; astrological symbol ⛎︎) has been proposed as a 13th sign of the sidereal and tropical zodiac. The idea appears to have originated in 1970 with Steven Schmidt's suggestion of a 14-sign zodiac, also including Cetus as a sign. A 13-sign zodiac has been promulgated by Walter Berg and by Mark Yazaki in 1995, a suggestion that achieved some popularity in Japan. Both Schmidt and Berg suggested Pluto to be the ruler of Ophiuchus."
+        },
+        {
+          "url": "https://www.reddit.com/r/Sagittarians/comments/1f4p810/anyone_else_fck_with_the_13th_zodiac_ophiuchus/",
+          "title": "Anyone else fck with the 13th zodiac, Ophiuchus? : r/Sagittarians",
+          "snippet": "Scorpio/ Ophiuchus season. Back in the late 2000's or early 2010's, sense to add Ophiuchus back to the zodiacs. It was one of the original 13 ..."
+        },
+        {
+          "url": "https://olhscurrent.org/858/ae/a-13-zodiac-sign-changes-horoscopes/",
+          "title": "A 13 zodiac sign changes horoscopes - The Current",
+          "snippet": "there is a thirteenth zodiac sign between Scorpius and Sagittarius, known as Ophiuchus, Scorpio 3 period. only leaves Scorpio with a 6 or 7 day window. ..."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=FCmH-AfUrjU",
+          "title": "The 13th Zodiac Constellation | May 20 - May 26 | Star Gazers",
+          "snippet": "Represented as a man holding a snake, with a foot near Scorpius, Ophiuchus is a sight to behold. a scorpion? That's metal! Discover why this ..."
+        },
+        {
+          "url": "https://www.facebook.com/lifeofmumD/posts/did-you-know-that-horoscope-dates-have-changed-i-used-to-be-a-scorpio-%EF%B8%8F-what-the/472448370201992/",
+          "title": "Did you know that Horoscope dates have changed??? ...",
+          "snippet": "Did you know that Horoscope dates have changed??? 😐😐😐😦😦😦I used to be a Scorpio ♏️ !!! What the hell happened?? 💔\n\nThis news ..."
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "results": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ophiuchus",
+          "title": "Ophiuchus",
+          "snippet": "It has sometimes been suggested as the \"13th sign of the zodiac\". However, this confuses zodiac or astrological signs with constellations. the sign of ...\nOphiuchus lies between Aquila, Serpens, Scorpius, Sagittarius, and Hercules, northwest of the center of the Milky Way. The southern part lies between Scorpius to the west and Sagittarius to the east.[3] In the Northern Hemisphere, it is best visible in summer.[4] It is opposite of Orion. Ophiuchus is depicted as a man grasping a serpent; the interposition of his body divides the snake constellation Serpens into two parts, Serpens Caput and Serpens Cauda. Ophiuchus straddles the equator with the majority of its area lying in the southern celestial hemisphere. Rasalhague, its brightest star, lie\nIn April 2007, astronomers announced that the Swedish-built Odin satellite had made the first detection of clouds of molecular oxygen in space, following observations in the constellation Ophiuchus.[28] The supernova of 1604 was first observed on 9 October 1604, near θ Ophiuchi. Johannes Kepler saw it first on 16 October and studied it so extensively that the supernova was subsequently called Kepler's Supernova. He published his findings in a book titled De stella nova in pede Serpentarii (On the New Star in Ophiuchus's Foot). Galileo used its brief appearance to counter the Aristotelian dogma"
+        },
+        {
+          "url": "https://www.reddit.com/r/Sagittarians/comments/1hprwo4/nerdy_astrology_alert_sags_born_nov_29_dec_18/",
+          "title": "Nerdy astrology alert!* Sag's born Nov 29 - Dec 18, your true sky sign is the ...",
+          "snippet": "Fun Fact: Ophiuchus is the only zodiac sign that is not believed to be real in the United States. (The flair is Sagittarius 'cause the 2nd ..."
+        },
+        {
+          "url": "https://www.facebook.com/groups/1327361574823885/posts/2044374446455924/",
+          "title": "Who else is a supposed Sagittarius but you're actually, an Ophiuchus? ⛎",
+          "snippet": "Who else is a supposed Sagittarius but you’re actually, an Ophiuchus? ⛎"
+        },
+        {
+          "url": "https://www.instyle.com/ophiuchus-zodiac-sign-5358982",
+          "title": "13th Zodiac Sign: The Truth Behind Ophiuchus - InStyle",
+          "snippet": "The '13th Zodiac Sign' Is Controversial — this is a myth that requires debunking time and time again. chatter, drama, and skepticism about ..."
+        },
+        {
+          "url": "https://time.com/5867647/nasa-zodiac-star/",
+          "title": "NASA Elegantly Shuts Down Those New Zodiac Star Theories",
+          "snippet": "Anyone born between November 29 and December 17 would no longer be a Scorpio or a Sagittarius, but an Ophiuchus. NASA gently waded into the ..."
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "results": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sidereal_and_tropical_astrology",
+          "title": "Sidereal and tropical astrology",
+          "snippet": "Sidereal astrology does not divide the astrological signs equally along the ecliptic, unlike tropical astrology. But defines the signs based on the actual width ...\nSidereal astrology accounts for the Earth's axial precession and maintains the alignment between signs and constellations via corrective systems known as ayanamsas (from Sanskrit ayana 'movement' and aṃśa 'component'), whereas tropical astrology, to reiterate, is based upon the seasonal cycle of the Northern hemisphere and does not take axial precession into consideration. Though tropical astrology typically considers the zodiac of the Northern Hemisphere to be applicable without change to the Southern hemisphere, a small number of tropical astrologers modify the zodiac to reflect seasons in t\nSidereal systems of astrology calculate twelve zodiac signs based on the observable sky and thus account for the apparent backwards movement of fixed stars of about 1 degree every 72 years from the perspective of the Earth due to the Earth's axial precession. In contrast, tropical systems consider 0 degrees of Aries as always coinciding with the March equinox (known as the spring equinox in the Northern Hemisphere) and define twelve zodiac signs from this starting point, basing their definitions upon the seasons and not upon the observable sky wherein the March equinox currently falls in Pisce"
+        },
+        {
+          "url": "https://www.astrokarak.com/articles/tropical-vs-sidereal-astrology",
+          "title": "Tropical vs Sidereal Astrology: Why Your Signs Differ",
+          "snippet": "Tropical astrology anchors the zodiac to the seasons, with Aries beginning at the March equinox. Sidereal astrology anchors it to the fixed ..."
+        },
+        {
+          "url": "https://bonniesorsby.com/tropical-vs-sidereal-astrology/?srsltid=AY6E962rZ7A8LUaUcd4QafKnFXaKNT9fivYJw00DmNI4T2lXgdy2mONG",
+          "title": "The Wisdom of Earth-Centered Tropical vs. Sidereal Astrology",
+          "snippet": "Tropical astrology anchors the zodiac to the seasons, placing 0° Aries at the spring equinox every year. Sidereal astrology anchors the zodiac to the visible ..."
+        },
+        {
+          "url": "https://themoonismycalendar.substack.com/p/visual-learners-who-want-to-understand",
+          "title": "Hey visual learners Is astrology about the seasons or the stars?",
+          "snippet": "In a nutshell: Sidereal calculations are about 24 degrees “behind” tropical astrology due to the precession of the equinoxes. This image is a ..."
+        }
+      ]
+    },
+    {
+      "slide": 6,
+      "results": [
+        {
+          "url": "https://www.reddit.com/r/Advancedastrology/comments/109j7mr/for_those_of_you_who_have_switch_between_tropical/",
+          "title": "For those of you who have switch between tropical and sidereal ...",
+          "snippet": "Also, with that in mind, doesn’t this make you question whether or not either, or perhaps even both systems really correspond to confirmation biases?"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sidereal_and_tropical_astrology",
+          "title": "Sidereal and tropical astrology",
+          "snippet": "In astrology, sidereal and tropical are terms that refer to two different systems of ecliptic coordinates used to divide the ecliptic into twelve \"zodiac ...\nIn astrology, sidereal and tropical are terms that refer to two different systems of ecliptic coordinates used to divide the ecliptic into twelve \"zodiac signs\". Each sign is divided into 30 degrees, making a total of 360 degrees.[1] The terms sidereal and tropical may also refer to two different definitions of a year, applied in sidereal solar calendars or tropical solar calendars.\nSidereal astrology accounts for the Earth's axial precession and maintains the alignment between signs and constellations via corrective systems known as ayanamsas (from Sanskrit ayana 'movement' and aṃśa 'component'), whereas tropical astrology, to reiterate, is based upon the seasonal cycle of the Northern hemisphere and does not take axial precession into consideration. Though tropical astrology typically considers the zodiac of the Northern Hemisphere to be applicable without change to the Southern hemisphere, a small number of tropical astrologers modify the zodiac to reflect seasons in t"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=mLpnXgzJwrk",
+          "title": "Why Tropical Zodiac is Superior (Astrology Explained) | Episode 3",
+          "snippet": "Understand how each sign of the Tropical Zodiac corresponds to a phase in the yearly solar cycle."
+        },
+        {
+          "url": "https://www.quora.com/How-do-astrologers-handle-the-fact-that-the-Sun-doesnt-change-signs-at-the-same-exact-time-every-year",
+          "title": "How do astrologers handle the fact that the Sun doesn't change signs at ...",
+          "snippet": "The Tropical zodiac is based on the equinoxes. Vedic astrology works with the Sidereal zodiac, and the planetary bodies travel through the ..."
+        },
+        {
+          "url": "https://www.facebook.com/collectiveworld.tc/posts/the-relationship-between-your-birthday-and-your-zodiac-sign-begins-with-the-suns/1196293086714897/",
+          "title": "The relationship between your birthday and your zodiac sign begins ...",
+          "snippet": "In the tropical zodiac used by Western astrology, your Sun sign is determined by which thirty-degree section of the ecliptic the Sun occupies ..."
+        },
+        {
+          "url": "https://mauricefernandez.com/tropical_sidereal_constellational_zodiacs/",
+          "title": "The Three Zodiacs in Astrology",
+          "snippet": "The Tropical Zodiac begins with the sign of ARIES on the March Equinox (around March 20). reflecting astrological cycles of development."
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "slide": 0,
+      "results": [
+        {
+          "url": "https://time.com/5867647/nasa-zodiac-star/",
+          "title": "NASA Elegantly Shuts Down Those New Zodiac Star Theories",
+          "snippet": "Anyone born between November 29 and December 17 would no longer be a Scorpio or a Sagittarius, but an Ophiuchus. Scorpio's window would be cut ..."
+        },
+        {
+          "url": "https://www.facebook.com/UWMPlanetarium/videos/the-story-of-ophiuchus-the-13th-zodiac-constellation-learn-more-about-the-astron/617544187653853/",
+          "title": "The story of Ophiuchus, the 13th zodiac constellation. ✨🐍⛎ - Learn more ...",
+          "snippet": "This video from the UWM Planetarium tells the story of Ophiuchus, the 13th zodiac constellation. Ophiuchus represents healing, transformation, ...\n"
+        },
+        {
+          "url": "https://cosmoquest.org/x/365daysofastronomy/2010/04/24/april-24th-ophiuchus-the-13th-sign-of-the-zodiac/",
+          "title": "April 24th: Ophiuchus- the 13th Sign of the Zodiac - 365 Days of Astronomy",
+          "snippet": "April 24th: Ophiuchus- the 13th Sign of the Zodiac · Date: April 24, 2010 · Title: Ophiuchus- the 13th Sign of the Zodiac · Podcaster: Mike ..."
+        },
+        {
+          "url": "https://firstthings.com/13th-zodiac-sign-discovered-jokesonyouicus/",
+          "title": "13th Zodiac Sign Discovered: Jokesonyouicus",
+          "snippet": "Minnesota Planetarium Society's Parke] Kunkle, there really should be a 13th sign, Ophiuchus. Capricorn: Jan. 20-Feb. Aries: April 18-May 13 ..."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=0x_UZ6f022M",
+          "title": "The New, 13th Zodiac Sign: Ophiuchus!",
+          "snippet": "Jon discusses Minnesota Planetarium Society's announcement that there's a new, 13th sign of the Zodiac calendar, Ophiuchus."
+        },
+        {
+          "url": "https://www.walb.com/story/13846168/horoscope-change-causing-identity-crisis-for-some/",
+          "title": "Horoscope change causes identity crisis for some",
+          "snippet": "The Minnesota Planetarium Society is adding a 13th sign in the Zodiac called 'Ophiuchus.' Astronomers say because of the moon's gravitational ..."
+        }
+      ],
+      "pitch": {
+        "query": "2010 Minnesota Planetarium Society Ophiuchus zodiac dates media frenzy",
+        "image_query": "Parke Kunkle Minnesota Planetarium Society star map 2010 photo archive",
+        "tension": "November Scorpios and December Sagittarians panicking that a viral star chart update stripped them of their zodiac identity overnight.",
+        "payoff": "Western tropical astrology locks the twelve signs to seasonal equinoxes rather than modern stellar boundaries, leaving every reader's sun sign completely unchanged.",
+        "cover_photo": "A detailed high-contrast astronomical atlas illustration showing the serpent bearer Ophiuchus stepping between Scorpio and Sagittarius."
+      },
+      "available_photo_subjects": [
+        {
+          "title": "Zodiac - Wikiwand",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Zodiac_%28PSF%29.png/500px-Zodiac_%28PSF%29.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+          "link": "https://www.wikiwand.com/en/Zodiac"
+        },
+        {
+          "title": "Alumni Review 2013 Issue 1 by VMI Alumni Agencies - Issuu",
+          "imageUrl": "https://image.isu.pub/140506015332-fb4037118429c613b6c6811ed9fba8a5/jpg/page_1_social_preview.jpg",
+          "link": "https://issuu.com/vmi_alumni_agencies/docs/2013-1"
+        },
+        {
+          "title": "C-VILLE Weekly | November 25 - December 1, 2026 by C-VILLE Weekly - Issuu",
+          "imageUrl": "https://image.isu.pub/261124184409-f59f504276243f80bb78d91b7b9e28cf/jpg/page_1_social_preview.jpg",
+          "link": "https://issuu.com/cvilleweekly/docs/c-ville_weekly_november_25_-_december_1_2026"
+        },
+        {
+          "title": "About | Parke Kunkle Retirement Blog",
+          "imageUrl": "https://parkekunkle.wordpress.com/wp-content/uploads/2016/04/kunkle_0005.jpg",
+          "link": "https://parkekunkle.wordpress.com/about/"
+        },
+        {
+          "title": "Zodiac | Encyclopedia MDPI",
+          "imageUrl": "https://encyclopedia.pub/media/common/202210/mceclip8-635bc0d55d6b1.png",
+          "link": "https://encyclopedia.pub/entry/31827"
+        },
+        {
+          "title": "Space Shuttle Challenger disaster - Wikipedia",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Challenger_explosion.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+          "link": "https://en.wikipedia.org/wiki/Space_Shuttle_Challenger_disaster"
+        },
+        {
+          "title": "Plan. 32-1",
+          "imageUrl": "x-raw-image:///592e444be2e208d799363026c5e3fd46eebfcf094f8119dedbf354b45d785664",
+          "link": "https://cdn.ymaws.com/www.ips-planetarium.org/resource/resmgr/planetarian/v32n1-March2003.pdf"
+        },
+        {
+          "title": "Plan. 32-1",
+          "imageUrl": "x-raw-image:///d439dcaf6805a1ab7102ff567af4a4f7377a707a01655642e9f7c1f460c0d212",
+          "link": "https://cdn.ymaws.com/www.ips-planetarium.org/resource/resmgr/planetarian/v32n1-March2003.pdf"
+        }
+      ]
+    },
+    {
+      "slide": 1,
+      "results": [
+        {
+          "url": "https://www.facebook.com/NASAWebb/posts/its-nationalselfiedayheres-a-selfie-webb-took-of-its-primary-mirror-back-in-febr/855620206596186/",
+          "title": "It's #NationalSelfieDay! Here's a \"selfie\" Webb took of its primary mirror ...",
+          "snippet": "Here's a \"selfie\" Webb took of its primary mirror back in February 2022. This image was taken by a special lens within its NIRCam instrument\n"
+        },
+        {
+          "url": "https://esawebb.org/images/potm2203a/",
+          "title": "Webb's First Image of Focused Star",
+          "snippet": "At this stage of Webb's mirror alignment, each of the primary mirror segments has been adjusted to produce one unified image of the same star ...\nOn 11 March 2022, the NASA/ESA/CSA James Webb Space Telescope (Webb) team completed the stage of mirror alignment known as \"fine phasing\". Although there are months to go before Webb ultimately delivers its new view of the cosmos, achieving this milestone means the team is confident that Webb’s first-of-its-kind optical system is working as well as possible.\nAt this key stage in the commissioning of Webb’s Optical Telescope Element, every optical parameter that has been checked and tested is performing at, or above, expectations. The team also found no critical issues and no measurable contamination or blockages to Webb’s optical path: the observatory is able to successfully gather light from distant objects and deliver it to its instruments without issue. At this stage of Webb’s mirror alignment, each of the primary mirror segments has been adjusted to produce one unified image of the same star using only Webb’s primary imager, the Near-Infrared "
+        },
+        {
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3166781/nasas-giant-james-webb-telescope-spots-its-first",
+          "title": "Nasa's giant James Webb telescope spots its first star – and takes a selfie",
+          "snippet": "A key image showing 18 views of the same star will now help scientists align the 18 segments of the telescope's golden mirror."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=QlwatKpla8s",
+          "title": "Photons Received: Webb Sees Its First Star – 18 Times",
+          "snippet": "The James Webb Space Telescope is nearing … aligning the observatory's primary mirror using the Near Infrared Camera (NIRCam) each of the 18 ..."
+        },
+        {
+          "url": "https://www.reddit.com/r/nasa/comments/sqtl8l/the_james_webb_space_telescope_took_a_selfie_with/",
+          "title": "The James Webb Space Telescope took a selfie with its Near Infrared ...",
+          "snippet": "The James Webb Space Telescope took a selfie with its Near Infrared Camera as Webb continues to align its 18 hexagonal mirror segments."
+        },
+        {
+          "url": "https://spacepolicyonline.com/news/stunning-image-marks-another-milestone-for-jwst/",
+          "title": "Stunning Image Marks Another Milestone for JWST",
+          "snippet": "Today NASA released the first crisp image of a star demonstrating that the 18 segments of the telescope's primary mirror are now correctly ..."
+        }
+      ],
+      "pitch": {
+        "query": "James Webb Space Telescope golden mirror alignment star selfie NIRCam 2022",
+        "image_query": "NASA JWST golden primary mirror alignment selfie photograph 2022",
+        "tension": "August Leos and September Virgos obsessing over whether their relentless perfectionism is backed by cosmic mechanics.",
+        "payoff": "Engineers adjusted eighteen gold-plated mirror segments down to nanometer precision to capture one flawless focal point, mirroring the exact hyper-focused energy Virgos bring to group chats.",
+        "cover_photo": "The glowing golden eighteen-segment primary mirror selfie of the James Webb Space Telescope floating against black deep space."
+      },
+      "available_photo_subjects": [
+        {
+          "title": "James Webb Telescope just took a selfie of its giant golden mirrors?",
+          "imageUrl": "https://images.interestingengineering.com/img/iea/XD6KkP0z6v/selfie.png",
+          "link": "https://interestingengineering.com/science/james-webb-telescope-selfie"
+        },
+        {
+          "title": "Wow, we look golden! It's #NationalSelfieDay! We're celebrating with this  pre-launch picture in front of the NASA's James Webb Space Telescope  telescope at Goddard! The telescope's primary mirror has",
+          "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1533825815050470",
+          "link": "https://www.facebook.com/NASAGoddard/posts/wow-we-look-goldenits-nationalselfieday-were-celebrating-with-this-pre-launch-pi/403027851868185/"
+        },
+        {
+          "title": "NASA completes alignment of JWST mirrors - SpaceNews",
+          "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2022/03/jwst-mirroralignment.jpg?fit=780%2C430&ssl=1",
+          "link": "https://spacenews.com/nasa-completes-alignment-of-jwst-mirrors/"
+        },
+        {
+          "title": "Webb Telescope Snaps Stunning Selfie as Primary Mirror Alignment Progresses  Well – Space UpClose",
+          "imageUrl": "https://i2.wp.com/www.spaceupclose.com/wp-content/uploads/2019/09/IMG_1410_7a_JWST_KenKremer.jpg?ssl=1",
+          "link": "https://www.spaceupclose.com/2022/02/webb-telescope-snaps-stunning-selfie-as-primary-mirror-alignment-progress-well/"
+        },
+        {
+          "title": "ESA - Webb reaches alignment milestone (selfie)",
+          "imageUrl": "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2022/03/webb_reaches_alignment_milestone_selfie/23999475-1-eng-GB/Webb_reaches_alignment_milestone_selfie_pillars.png",
+          "link": "https://www.esa.int/ESA_Multimedia/Images/2022/03/Webb_reaches_alignment_milestone_selfie"
+        },
+        {
+          "title": "Before the James Webb Space Telescope ever reached deep space, its  engineers captured one unforgettable moment. Back in 2017, the team  gathered in front of Webb's massive 21-foot primary mirror and s",
+          "imageUrl": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3932372695773767455",
+          "link": "https://www.instagram.com/p/DaTB1RrHfmT/"
+        },
+        {
+          "title": "The James Webb Space Telescope Just Released Its First Image",
+          "imageUrl": "https://futurism.com/wp-content/uploads/2022/02/james-webb-space-selfie.jpg?quality=85",
+          "link": "https://futurism.com/the-byte/james-webb-space-selfie"
+        },
+        {
+          "title": "NASA's James Webb Space Telescope is beginning to come to life in deep space",
+          "imageUrl": "https://www.teslarati.com/wp-content/uploads/2022/02/JWST-2017-vs-2022-NASA-mirror-selfie-2-c.jpg",
+          "link": "https://www.teslarati.com/nasa-webb-space-telescope-commissioning-progress/"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "00-40",
+      "title": "Zodiac - Wikiwand",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Zodiac_%28PSF%29.png/500px-Zodiac_%28PSF%29.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "page": "https://www.wikiwand.com/en/Zodiac"
+    },
+    {
+      "id": "01-00",
+      "title": "Professor's Astrology Comment gets Astronomical Attention – MCTC News",
+      "url": "https://mctcnews.wordpress.com/wp-content/uploads/2011/06/parke_kunkle_dsc7260.jpg",
+      "page": "https://mctcnews.wordpress.com/2011/06/09/kunkle/"
+    },
+    {
+      "id": "02-01",
+      "title": "SOLD Astronomy Constellations Serpent Ophiuchus, Antique Print 1911, Matted",
+      "url": "https://www.intaglioantiqueprintsmaps.com/uploads/8/0/5/2/80526200/s891856895887847490_p8187_i1_w2729.jpeg?width=2560",
+      "page": "https://www.intaglioantiqueprintsmaps.com/store/p8187/SOLD_Astronomy_Constellations_Serpent_Ophiuchus,_Antique_Print_1911,_Matted.html"
+    },
+    {
+      "id": "03-00",
+      "title": "Antique Libra Scorpio Constellation Print: Celestial Zodiac Art",
+      "url": "https://i.etsystatic.com/8677019/r/il/e70133/6358788867/il_570xN.6358788867_gnme.jpg",
+      "page": "https://www.etsy.com/listing/210264854/constellation-print-libra-scorpio-zodiac"
+    },
+    {
+      "id": "04-00",
+      "title": "Sagittarius zodiac map print - Antique Star Map - Professional Reproduction  of the Constellation Sagittarius- Zodiac wall decor- Celestial Map",
+      "url": "https://exiarts.com/cdn/shop/products/5_33df48de-9a25-4e46-b3ee-7663c6269ddb_540x.png?v=1622814981",
+      "page": "https://exiarts.com/products/sagittarius-zodiac-map-print-antique-star-map-professional-reproduction-of-the-constellation-sagittarius-wall-zodiac-celestial-map?srsltid=AY6E9601M_C9WAiwdsn_rgdGSt4HzFV9T46NX7BhzqUQUXseg8jGz-hi"
+    },
+    {
+      "id": "05-02",
+      "title": "Visual learners who want to understand the \"correct\" astrology 🌟 Is it  about the seasons or the stars?",
+      "url": "https://substackcdn.com/image/fetch/$s_!Detv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4013862d-5e2f-41a2-b2c4-728d9adf9c8a_1476x994.jpeg",
+      "page": "https://themoonismycalendar.substack.com/p/visual-learners-who-want-to-understand"
+    },
+    {
+      "id": "06-00",
+      "title": "Amazon.com: FixeLLD Zodiac Wheel Rustic Round Metal Tin Sign Constellations  Chart,Astral Chart Sign,12 Astrology Zodiac Signs, Horoscope Gift,Wreath  Signs for Home Kitchen Wall Decor 12x12 Inch : Home & Kitchen",
+      "url": "https://m.media-amazon.com/images/I/61Q7gcnqvBL.jpg",
+      "page": "https://us.amazon.com/FixeLLD-Constellations-Astrology-Horoscope-Kitchen/dp/B0CSNGY8NR"
+    }
+  ],
+  "models": [
+    {
+      "stage": "research_editor",
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "stage": "writer",
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "stage": "picture_editor",
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "stage": "critic",
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "pilot_id": null,
+  "pilot_reference": null,
+  "slide_sha256": [
+    "938ecdafc09bd24e0cde07fed901be6b7c5e261f92ba564316c3ef1d86c3d7ac",
+    "1b3c02388e00936bbd35e1192e1982f4f8fe1d017f5d6818f8e11ba8056fb5b2",
+    "0185ed8f9b9fc883827509934bbe6aa731aaf9134c2a1113679863cd3b00d571",
+    "056c4475674d3a25bf29ff007d49e65a36e71d6d28eb691723a13338a63efc31",
+    "88fa76ba64c1c73f45b98e937be4d336bd56ed8ede55cb36602895f27ecdd9d0",
+    "9d5450f3485f5d36ef1281729d283bc7e9c77500ac286310768af392c6a8c13d",
+    "311f89a2db2ebdd6f049ad84c9b5eb28995db25bd7b130054485aa98e558d58c",
+    "d527291537239e8bab2b5ff4cc45237e31cd9d54d722c5bc23ac61edeee1bacd"
+  ],
+  "prepared_at": "2026-12-12T07:38:25.525404+00:00"
+}

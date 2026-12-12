@@ -1,0 +1,83 @@
+{
+  "parts": {
+    "stop": 9,
+    "spread": 9,
+    "follow": 8,
+    "fit": 10
+  },
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true,
+    "safe": true
+  },
+  "blocking": [],
+  "best": "Slide 1 with the real archival photo of astronomer Parke Kunkle holding a solar system model, perfectly anchoring the hook about the 2011 Ophiuchus news event.",
+  "worst": "Slide 6 as it repeats a similar zodiac wheel visual style already introduced on the cover card, offering less visual variety than the antique star maps.",
+  "proofs": [
+    {
+      "slide": 0,
+      "status": "supported",
+      "evidence_id": "0.1.3",
+      "reason": "Establishes Parke Kunkle's 2011 announcement regarding Ophiuchus and the traditional zodiac alignment.",
+      "url": "https://www.mprnews.org/story/2011/01/14/mctc-professor-sees-new-zodiac-sign",
+      "quote": "But City College News reports that Minneapolis Community and Technical College astronomy professor Parke Kunkle has discovered (?) a new astrological sign -- Ophiuchus (Nov."
+    },
+    {
+      "slide": 1,
+      "status": "supported",
+      "evidence_id": "1.0.1",
+      "reason": "Verifies that Earth's wobbly orbit causes misalignment with original zodiac star constellations.",
+      "url": "https://www.mprnews.org/story/2011/01/14/zodiac-change",
+      "quote": "Parke Kunkle told a newspaper interviewer that the Earth's wobbly orbit means it's no longer aligned to the stars in the same way as when the signs of the zodiac were first conceived."
+    },
+    {
+      "slide": 2,
+      "status": "supported",
+      "evidence_id": "2.0.1",
+      "reason": "Confirms Ophiuchus is recognized as the 13th constellation crossing the ecliptic and suggested as a zodiac sign.",
+      "url": "https://en.wikipedia.org/wiki/Ophiuchus",
+      "quote": "Ophiuchus is one of the 13 constellations that cross the ecliptic.[64] It has sometimes been suggested as the \"13th sign of the zodiac\"."
+    },
+    {
+      "slide": 3,
+      "status": "supported",
+      "evidence_id": "3.0.0",
+      "reason": "Validates the specific date ranges and impact on Scorpio and Sagittarius windows reported during the viral panic.",
+      "url": "https://time.com/5867647/nasa-zodiac-star/",
+      "quote": "Anyone born between November 29 and December 17 would no longer be a Scorpio or a Sagittarius, but an Ophiuchus."
+    },
+    {
+      "slide": 4,
+      "status": "supported",
+      "evidence_id": "4.0.3",
+      "reason": "Establishes the positioning and astronomical nature of Ophiuchus relative to neighboring constellations like Scorpius and Sagittarius.",
+      "url": "https://en.wikipedia.org/wiki/Ophiuchus",
+      "quote": "The southern part lies between Scorpius to the west and Sagittarius to the east.[3] In the Northern Hemisphere, it is best visible in summer.[4] It is opposite of Orion."
+    },
+    {
+      "slide": 5,
+      "status": "supported",
+      "evidence_id": "5.0.5",
+      "reason": "Verifies the distinction of tropical astrology anchoring to the seasonal equinox rather than observable stellar boundaries.",
+      "url": "https://en.wikipedia.org/wiki/Sidereal_and_tropical_astrology",
+      "quote": "In contrast, tropical systems consider 0 degrees of Aries as always coinciding with the March equinox (known as the spring equinox in the Northern Hemisphere) and define twelve zodiac signs from this starting point, basing their definitions upon the seasons and not upon the observable sky wherein the March equinox currently falls in Pisce"
+    },
+    {
+      "slide": 6,
+      "status": "supported",
+      "evidence_id": "6.4.0",
+      "reason": "Confirms that Western tropical astrology determines the Sun sign based on the ecliptic sections tied to seasonal cycles.",
+      "url": "https://www.facebook.com/collectiveworld.tc/posts/the-relationship-between-your-birthday-and-your-zodiac-sign-begins-with-the-suns/1196293086714897/",
+      "quote": "In the tropical zodiac used by Western astrology, your Sun sign is determined by which thirty-degree section of the ecliptic the Sun occupies ..."
+    }
+  ],
+  "score": 8.8,
+  "raw_score": 8.8,
+  "review_stage": "finished_carousel",
+  "verdict": "ready",
+  "model": "gemini-3.5-flash-lite",
+  "content_sha256": "194b843a77ca0a82a564ac7e3d7df768bde25fe434b9ac2149d70079fdf650a7"
+}

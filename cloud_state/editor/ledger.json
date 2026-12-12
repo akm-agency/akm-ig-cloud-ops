@@ -1236,6 +1236,38 @@
           "model": "gemini-3-flash-preview"
         }
       ]
+    },
+    {
+      "at": "2026-12-12T07:37:19+00:00",
+      "account": "privatehoroscope",
+      "result": "ready",
+      "title": "The 2010 Ophiuchus Zodiac Panic",
+      "topic": "Minnesota Planetarium Society Ophiuchus news frenzy 2010",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "slug": "cloud-20261212-d5953877326f",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -1247,7 +1279,7 @@
     "dangerconstruction": 1796425015.68752,
     "djtransitionsworlds": 1797055606.3843718,
     "monstrousmovies": 1796422964.461147,
-    "privatehoroscope": 1796885197.3366826,
+    "privatehoroscope": 1797061039.0513742,
     "rockclimbermoments": 1796423263.1948805,
     "rocksfalls": 1796442454.2862446,
     "womandrivings": 1796945091.4536335

@@ -1,0 +1,40 @@
+{
+  "id": "cloud-20261212-d5953877326f",
+  "account": "privatehoroscope",
+  "title": "To any Scorpio or Sagittarius who panicked over Ophiuchus: your sign never actually changed.",
+  "cover": "To any Scorpio or Sagittarius who panicked over Ophiuchus: your sign never actually changed.",
+  "topic": "Minnesota Planetarium Society Ophiuchus news frenzy 2010",
+  "created_at": "2026-12-12T07:38:29+00:00",
+  "caption": "In January 2011, news stories went viral claiming astronomer Parke Kunkle had introduced a 13th zodiac sign, Ophiuchus, due to Earth's axial precession. The shift allegedly shrank Scorpio to just seven days and reassigned millions of Sagittarians, causing widespread panic over astrological charts and tattoos. However, Western tropical astrology is based on the solar cycle and seasonal equinoxes rather than modern astronomical boundaries, leaving your original sign completely unchanged.",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg",
+    "slides/08.jpg"
+  ],
+  "slide_sha256": [
+    "938ecdafc09bd24e0cde07fed901be6b7c5e261f92ba564316c3ef1d86c3d7ac",
+    "1b3c02388e00936bbd35e1192e1982f4f8fe1d017f5d6818f8e11ba8056fb5b2",
+    "0185ed8f9b9fc883827509934bbe6aa731aaf9134c2a1113679863cd3b00d571",
+    "056c4475674d3a25bf29ff007d49e65a36e71d6d28eb691723a13338a63efc31",
+    "88fa76ba64c1c73f45b98e937be4d336bd56ed8ede55cb36602895f27ecdd9d0",
+    "9d5450f3485f5d36ef1281729d283bc7e9c77500ac286310768af392c6a8c13d",
+    "311f89a2db2ebdd6f049ad84c9b5eb28995db25bd7b130054485aa98e558d58c",
+    "d527291537239e8bab2b5ff4cc45237e31cd9d54d722c5bc23ac61edeee1bacd"
+  ],
+  "score": 8.8,
+  "status": "ready",
+  "requires_approval": true,
+  "sources": [
+    "https://www.mprnews.org/story/2011/01/14/mctc-professor-sees-new-zodiac-sign",
+    "https://www.mprnews.org/story/2011/01/14/zodiac-change",
+    "https://en.wikipedia.org/wiki/Ophiuchus",
+    "https://time.com/5867647/nasa-zodiac-star/",
+    "https://en.wikipedia.org/wiki/Sidereal_and_tropical_astrology",
+    "https://www.facebook.com/collectiveworld.tc/posts/the-relationship-between-your-birthday-and-your-zodiac-sign-begins-with-the-suns/1196293086714897/"
+  ]
+}
