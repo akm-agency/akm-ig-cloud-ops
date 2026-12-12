@@ -1118,13 +1118,17 @@
     "coverededit/598429": {
       "account": "coverededit",
       "message": 598429,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 11,
       "container_id": "18399171376227487",
       "created_cairo": "2026-12-12T10:36:08+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-12T10:38:51+02:00"
+      "intent_cairo": "2026-12-12T10:38:51+02:00",
+      "media_id": "17949695829363356",
+      "permalink": "https://www.instagram.com/reel/Dg149zqCyzq/",
+      "published_at": "2026-12-12T08:38:56+0000",
+      "verified_cairo": "2026-12-12T10:39:02+02:00"
     },
     "dangerconstruction/598429": {
       "account": "dangerconstruction",
@@ -1270,7 +1274,7 @@
     "598428": "2026-12-12T08:36:25+02:00",
     "598429": "2026-12-12T10:35:47+02:00"
   },
-  "updated_cairo": "2026-12-12T10:38:51+02:00",
+  "updated_cairo": "2026-12-12T10:39:02+02:00",
   "identities": {
     "americanfootballfights": {
       "at": "2026-12-12T10:35:52+02:00",
