@@ -698,13 +698,17 @@
     "coverededit/598425": {
       "account": "coverededit",
       "message": 598425,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 11,
       "container_id": "18399144742227487",
       "created_cairo": "2026-12-12T06:37:17+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-12T06:39:50+02:00"
+      "intent_cairo": "2026-12-12T06:39:50+02:00",
+      "media_id": "17947877910381190",
+      "permalink": "https://www.instagram.com/reel/Dg1dntsBzUs/",
+      "published_at": "2026-12-12T04:39:54+0000",
+      "verified_cairo": "2026-12-12T06:40:00+02:00"
     },
     "dangerconstruction/598425": {
       "account": "dangerconstruction",
@@ -724,13 +728,17 @@
     "djtransitionsworlds/598425": {
       "account": "djtransitionsworlds",
       "message": 598425,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 11,
       "container_id": "17942655474407743",
       "created_cairo": "2026-12-12T06:37:18+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-12T06:39:50+02:00"
+      "intent_cairo": "2026-12-12T06:39:50+02:00",
+      "media_id": "18420756382083583",
+      "permalink": "https://www.instagram.com/reel/Dg1dp5TB-oI/",
+      "published_at": "2026-12-12T04:39:55+0000",
+      "verified_cairo": "2026-12-12T06:40:03+02:00"
     },
     "foodservicecrash/598425": {
       "account": "foodservicecrash",
@@ -810,13 +818,17 @@
     "womandrivings/598425": {
       "account": "womandrivings",
       "message": 598425,
-      "status": "publishing",
+      "status": "confirmed",
       "quota": 8,
       "container_id": "17957951784341771",
       "created_cairo": "2026-12-12T06:37:20+02:00",
       "transport": "url",
       "container_status": "FINISHED",
-      "intent_cairo": "2026-12-12T06:39:50+02:00"
+      "intent_cairo": "2026-12-12T06:39:50+02:00",
+      "media_id": "18300365377289001",
+      "permalink": "https://www.instagram.com/reel/Dg1doU_uN-V/",
+      "published_at": "2026-12-12T04:39:55+0000",
+      "verified_cairo": "2026-12-12T06:40:02+02:00"
     },
     "wrestlingmomentsus/598425": {
       "account": "wrestlingmomentsus",
@@ -840,7 +852,7 @@
     "598423": "2026-12-12T04:35:43+02:00",
     "598425": "2026-12-12T06:37:03+02:00"
   },
-  "updated_cairo": "2026-12-12T06:39:50+02:00",
+  "updated_cairo": "2026-12-12T06:40:03+02:00",
   "identities": {
     "americanfootballfights": {
       "at": "2026-12-12T06:37:06+02:00",
