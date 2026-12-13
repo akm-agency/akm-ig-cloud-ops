@@ -1337,13 +1337,39 @@
           "model": "gemini-3.6-flash"
         }
       ]
+    },
+    {
+      "at": "2026-12-13T10:15:04+00:00",
+      "account": "cookskillchief",
+      "result": "quality_rejected",
+      "title": "The Great Parmesan Wood Pulp Scandal",
+      "topic": "FDA investigation into Castle Cheese grated parmesan wood cellulose in 2016",
+      "reason": "Copy desk did not preserve verified text in standard sentence case",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
     "americanfootballfights": 1797119988.8942375,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
-    "cookskillchief": 1797000791.8190186,
+    "cookskillchief": 1797156904.3866444,
     "coverededit": 1796422444.14185,
     "dangerconstruction": 1796425015.68752,
     "djtransitionsworlds": 1797055606.3843718,
