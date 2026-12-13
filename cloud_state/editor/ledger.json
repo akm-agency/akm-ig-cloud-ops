@@ -1363,6 +1363,28 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-13T13:10:15+00:00",
+      "account": "djtransitionsworlds",
+      "result": "quality_rejected",
+      "title": "When John Digweed and Sasha Tried a Risky Multi-Deck Transition Live in LA",
+      "topic": "John Digweed and Sasha Global Underground 019 album launch party at the Mayan Theater in Los Angeles on Halloween 2001",
+      "reason": "Duplicate card or editorial CTA",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3-flash-preview"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -1372,7 +1394,7 @@
     "cookskillchief": 1797156904.3866444,
     "coverededit": 1796422444.14185,
     "dangerconstruction": 1796425015.68752,
-    "djtransitionsworlds": 1797055606.3843718,
+    "djtransitionsworlds": 1797167415.5165277,
     "monstrousmovies": 1796422964.461147,
     "privatehoroscope": 1797061039.0513742,
     "rockclimbermoments": 1796423263.1948805,
