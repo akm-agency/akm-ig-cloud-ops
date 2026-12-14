@@ -1563,6 +1563,28 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-14T22:17:20+00:00",
+      "account": "djtransitionsworlds",
+      "result": "quality_rejected",
+      "title": "Jeff Mills Live at the Liquid Room",
+      "topic": "Jeff Mills 1995 Liquid Room Tokyo techno set",
+      "reason": "Fact edit changed the card count",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -1572,7 +1594,7 @@
     "cookskillchief": 1797270991.7719657,
     "coverededit": 1796422444.14185,
     "dangerconstruction": 1796425015.68752,
-    "djtransitionsworlds": 1797167415.5165277,
+    "djtransitionsworlds": 1797286640.206975,
     "monstrousmovies": 1796422964.461147,
     "privatehoroscope": 1797061039.0513742,
     "rockclimbermoments": 1796423263.1948805,
