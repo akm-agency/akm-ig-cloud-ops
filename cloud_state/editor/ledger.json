@@ -1461,10 +1461,59 @@
           "model": "gemini-3.6-flash"
         }
       ]
+    },
+    {
+      "at": "2026-12-14T05:03:17+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "The Myles Garrett Helmet Strike of 2019",
+      "topic": "Myles Garrett and Mason Rudolph fight on November 14, 2019",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 6.40, spread 6, follow 3; Slide 6 featuring team fine statistics without a specific engagement hook for non-followers.",
+        "parts": {
+          "stop": 9,
+          "spread": 6,
+          "follow": 3,
+          "fit": 10
+        },
+        "worst": "Slide 6 featuring team fine statistics without a specific engagement hook for non-followers.",
+        "blocking": [],
+        "cover": "With eight seconds left in a 21-7 game, a late hit erupted into a brawl that led to 33 penalized players.",
+        "payoff": "In total, the league fined 33 players from both teams and levied $250,000 fines against each franchise."
+      },
+      "reason": "Copy revision repeated every previously rejected card",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1797119988.8942375,
+    "americanfootballfights": 1797224597.2740428,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797156904.3866444,
