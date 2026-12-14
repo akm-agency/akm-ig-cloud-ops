@@ -82,6 +82,20 @@
 
     chiefchefskills__cloud-stock-1d1d1a97544132cbdb7f@8fdbecaa948f253a6609b383cf38f32857de85c323f3284f16f171162a6d4f33.c1847c72693e442038e4f874
 
+### @cookskillchief · The myth that a documentary forced McDonald's to kill the super-size meal is a masterclass in corporate timing.
+
+Исходный балл критика **8.1** · балл очереди **8.1** · API
+
+[Обложка](../cloud_state/posts/cookskillchief/cloud-20261214-b413c64b3bfc/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/cookskillchief/cloud-20261214-b413c64b3bfc/slides/01.jpg) · [2](../cloud_state/posts/cookskillchief/cloud-20261214-b413c64b3bfc/slides/02.jpg) · [3](../cloud_state/posts/cookskillchief/cloud-20261214-b413c64b3bfc/slides/03.jpg) · [4](../cloud_state/posts/cookskillchief/cloud-20261214-b413c64b3bfc/slides/04.jpg) · [5](../cloud_state/posts/cookskillchief/cloud-20261214-b413c64b3bfc/slides/05.jpg) · [6](../cloud_state/posts/cookskillchief/cloud-20261214-b413c64b3bfc/slides/06.jpg) · [7](../cloud_state/posts/cookskillchief/cloud-20261214-b413c64b3bfc/slides/07.jpg) · [8](../cloud_state/posts/cookskillchief/cloud-20261214-b413c64b3bfc/slides/08.jpg)
+
+**Подпись**
+
+    We love to believe that one documentary can force a corporate giant to change its ways overnight. But internal audits tell a much more calculated story about profit margins and menu fatigue. Send this to the friend who thinks their favorite fast food chain is listening to their health concerns.
+
+**Код версии для формы решения**
+
+    cookskillchief__cloud-20261214-b413c64b3bfc@1b0d8140b9a2a9801217ca15d6f0f22281c3623f89344c04723a04a0fcb65e9e.1869bd612a7f393c492f3b76
+
 ### @coverededit · 6 ORDINARY ITEMS BANNED IN ENTIRE COUNTRIES
 
 Исходный балл критика **8.7** · балл очереди **8.7** · API
@@ -542,4 +556,4 @@
 
     wrestlingmomentsus__cloud-stock-08d1ff32331b35649e6a@9544daef1e98172735a41fd04c87fe58e27c1bc4baf7d030631a5c245f95fcda.8dad25476b3775e60c0e41f5
 
-<!-- posts-tree 671b4070534d69f51cea4fce8818416f551a341a -->
+<!-- posts-tree 0b2c9977921df4ca6ea6b14377016055cca2a249 -->
