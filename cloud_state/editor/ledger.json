@@ -1385,6 +1385,82 @@
           "model": "gemini-3-flash-preview"
         }
       ]
+    },
+    {
+      "at": "2026-12-14T02:12:36+00:00",
+      "account": "womandrivings",
+      "result": "quality_rejected",
+      "title": "The 183 MPH Bicycle Draft",
+      "topic": "Denise Mueller-Korenek and Shea Holbrook 2018 land speed record",
+      "resumed_qa": false,
+      "copy_revised": true,
+      "first_review": {
+        "reason": "Visual QA declined: score 7.10, spread 7, follow 6; Slide 1: Slightly generic bridge card detailing air resistance physics compared to the high-stakes human driving story.",
+        "parts": {
+          "stop": 8,
+          "spread": 7,
+          "follow": 6,
+          "fit": 8
+        },
+        "worst": "Slide 1: Slightly generic bridge card detailing air resistance physics compared to the high-stakes human driving story.",
+        "blocking": [],
+        "cover": "A woman pedaled a bicycle at 183 mph, but only because a race car driver steered inches ahead of her.",
+        "payoff": "The run broke the overall land speed record for a bicycle, proving the power of extreme drafting."
+      },
+      "revised_review": {
+        "reason": "Visual QA declined: score 7.20, spread 7, follow 6; Factual claims on slides 1, 2, 3, 4, and 6 are not fully supported by their assigned source extracts.",
+        "parts": {
+          "stop": 8,
+          "spread": 7,
+          "follow": 6,
+          "fit": 9
+        },
+        "worst": "Slide 1 claims the gears were too massive to pedal without a high-speed tow, which is not verified by its assigned text passages.",
+        "blocking": [
+          "Factual claims on slides 1, 2, 3, 4, and 6 are not fully supported by their assigned source extracts."
+        ],
+        "cover": "A woman pedaled a bicycle at 183 mph, but only because a race car driver steered inches ahead of her.",
+        "payoff": "By driving with steady precision at extreme speed, Holbrook delivered the wake that set the world record."
+      },
+      "reason": "Visual QA declined: score 7.20, spread 7, follow 6; Factual claims on slides 1, 2, 3, 4, and 6 are not fully supported by their assigned source extracts.",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "photo_search",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "revision",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.6-flash"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -1399,7 +1475,7 @@
     "privatehoroscope": 1797061039.0513742,
     "rockclimbermoments": 1796423263.1948805,
     "rocksfalls": 1796442454.2862446,
-    "womandrivings": 1797115307.275256
+    "womandrivings": 1797214356.7524402
   },
   "directed_attempts": {
     "hatteras-lighthouse-choice-20261205": "2026-12-04T22:50:16+00:00"
