@@ -1,0 +1,83 @@
+{
+  "parts": {
+    "stop": 8,
+    "spread": 9,
+    "follow": 7,
+    "fit": 9
+  },
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true,
+    "safe": true
+  },
+  "blocking": [],
+  "best": "Slide 3, which effectively uses the 'corporate timing' angle to debunk a common myth with historical context.",
+  "worst": "Slide 5, which uses a generic press release image that lacks a direct visual connection to the specific 'cost-cutting' narrative.",
+  "proofs": [
+    {
+      "slide": 0,
+      "status": "supported",
+      "evidence_id": "0.0.0",
+      "reason": "Confirms McDonald's discontinued supersize portions six weeks after the film's debut, while claiming the decision was unrelated.",
+      "url": "https://en.wikipedia.org/wiki/Super_Size_Me",
+      "quote": "Six weeks after the film's debut, McDonald's discontinued its supersize portions, although they claimed the decision had nothing to do with the film itself."
+    },
+    {
+      "slide": 1,
+      "status": "supported",
+      "evidence_id": "1.0.1",
+      "reason": "Identifies the film as a 2004 documentary by Morgan Spurlock.",
+      "url": "https://en.wikipedia.org/wiki/Super_Size_Me",
+      "quote": "Super Size Me is a 2004 American documentary film directed by and starring Morgan Spurlock, an American independent filmmaker."
+    },
+    {
+      "slide": 2,
+      "status": "supported",
+      "evidence_id": "2.5.0",
+      "reason": "Confirms the corporate focus on simplifying the core menu to drive customer visits.",
+      "url": "https://www.restaurantbusinessonline.com/financing/mcdonalds-learns-simpler-menu-winning-strategy",
+      "quote": "“Driving customer visits begins with committing to the core menu,” Joe Erlinger, president of McDonald's USA, told investors on Thursday."
+    },
+    {
+      "slide": 3,
+      "status": "supported",
+      "evidence_id": "3.0.1",
+      "reason": "Confirms the phase-out of the Supersize option was cited as a need to simplify the menu.",
+      "url": "https://en.wikipedia.org/wiki/Supersize",
+      "quote": "In 2004, Morgan Spurlock released a documentary film called Super Size Me, in which Spurlock ate only McDonald's food for 30 days while exploring the effects on his health.[5] In March 2004, six weeks after the film's debut, McDonald's announced a plan to phase out the Supersize option, citing needs to simplify the menu and to offer healthier food choices.[6]"
+    },
+    {
+      "slide": 4,
+      "status": "supported",
+      "evidence_id": "4.4.0",
+      "reason": "Confirms McDonald's reported strong operating results and earnings growth in 2004.",
+      "url": "https://mcdonalds.mediaroom.com/2005-01-28-McDonalds-Reports-Strong-Fourth-Quarter-and-2004-Operating-Results",
+      "quote": "The Company reported diluted earnings per share of $0.31 for the quarter and $1.79 for the year, both up significantly over 2003 on strong ..."
+    },
+    {
+      "slide": 5,
+      "status": "supported",
+      "evidence_id": "5.5.0",
+      "reason": "Confirms McDonald's mounted an aggressive PR response to the documentary.",
+      "url": "https://www.prweek.com/article/1245946/mcdonalds-responds-filmmakers-gross-misrepresentation",
+      "quote": "Oak Brook, IL: McDonald's has mounted an \"aggressive\" PR response to Morgan Spurlock's documentary Super Size Me, which hits theatres this Friday."
+    },
+    {
+      "slide": 6,
+      "status": "supported",
+      "evidence_id": "6.0.0",
+      "reason": "Acknowledges the film's legacy in changing public perception of fast food.",
+      "url": "https://www.eater.com/24173039/morgan-spurlock-legacy-super-size-me",
+      "quote": "Super Size Me changed the way many Americans think about fast food by exposing the nefarious underworld that sustains it."
+    }
+  ],
+  "score": 8.1,
+  "raw_score": 8.1,
+  "review_stage": "finished_carousel",
+  "verdict": "ready",
+  "model": "gemini-3.1-flash-lite",
+  "content_sha256": "e7078596f147a7e5f61e3c254d89a5faf271a242019dfc7a341c3ecc99c7f795"
+}

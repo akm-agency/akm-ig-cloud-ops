@@ -1510,13 +1510,66 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-14T17:56:31+00:00",
+      "account": "cookskillchief",
+      "result": "ready",
+      "title": "The Supersize Myth",
+      "topic": "The 2004 McDonald's menu changes and the Super Size Me documentary",
+      "resumed_qa": false,
+      "copy_revised": true,
+      "first_review": {
+        "reason": "Unverified exact quotation for slide 5",
+        "parts": {
+          "stop": 8,
+          "spread": 9,
+          "follow": 7,
+          "fit": 9
+        },
+        "worst": "Slide 5, which uses a 2013 scholarship press release that is irrelevant to the 2004 corporate decision-making process discussed in the narrative.",
+        "blocking": [],
+        "cover": "The myth that a documentary forced McDonald's to kill the super-size meal is a masterclass in corporate timing.",
+        "payoff": "The menu changed because the math changed, not because of the movie. Follow for the next case."
+      },
+      "slug": "cloud-20261214-b413c64b3bfc",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
     "americanfootballfights": 1797224597.2740428,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
-    "cookskillchief": 1797156904.3866444,
+    "cookskillchief": 1797270991.7719657,
     "coverededit": 1796422444.14185,
     "dangerconstruction": 1796425015.68752,
     "djtransitionsworlds": 1797167415.5165277,

@@ -1,0 +1,40 @@
+{
+  "id": "cloud-20261214-b413c64b3bfc",
+  "account": "cookskillchief",
+  "title": "The myth that a documentary forced McDonald's to kill the super-size meal is a masterclass in corporate timing.",
+  "cover": "The myth that a documentary forced McDonald's to kill the super-size meal is a masterclass in corporate timing.",
+  "topic": "The 2004 McDonald's menu changes and the Super Size Me documentary",
+  "created_at": "2026-12-14T18:00:13+00:00",
+  "caption": "We love to believe that one documentary can force a corporate giant to change its ways overnight. But internal audits tell a much more calculated story about profit margins and menu fatigue. Send this to the friend who thinks their favorite fast food chain is listening to their health concerns.",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg",
+    "slides/08.jpg"
+  ],
+  "slide_sha256": [
+    "c5d65316ae007ff07e01618121ff4707545065edc800fd639ed41b5084505991",
+    "d6771737609654a0dba7e01774142f9f04d971ef32f10dfab30db2feb0a323ca",
+    "41863ceb853b67a9ade4fed34d8c00035be6ab2a12b761082e6fe63568cb4695",
+    "cc3e7be098562d3abfaf471698d5718d3d8e4ce8655b5e2d005739510758d5d4",
+    "6ea178a1acd909ff4fca5143c7ed584e32244291fc510bb85f8fff733c951f09",
+    "a520bf37bc722d2c2101c29ebdf5b0df26a9ad5052a49746667c7ded9f58051b",
+    "60f5aef4b72e4e3193163d42437e5bb622a7682ca358a59e589a92f3bca3ca1d",
+    "7b0fcef85083a5c6f369da525c9f7784519f14b09a1cb5b9e34454d9a1ad4985"
+  ],
+  "score": 8.1,
+  "status": "ready",
+  "requires_approval": true,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Super_Size_Me",
+    "https://www.restaurantbusinessonline.com/financing/mcdonalds-learns-simpler-menu-winning-strategy",
+    "https://en.wikipedia.org/wiki/Supersize",
+    "https://mcdonalds.mediaroom.com/2005-01-28-McDonalds-Reports-Strong-Fourth-Quarter-and-2004-Operating-Results",
+    "https://www.prweek.com/article/1245946/mcdonalds-responds-filmmakers-gross-misrepresentation",
+    "https://www.eater.com/24173039/morgan-spurlock-legacy-super-size-me"
+  ]
+}

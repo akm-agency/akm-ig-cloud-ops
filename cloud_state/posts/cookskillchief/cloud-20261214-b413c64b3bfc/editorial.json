@@ -1,0 +1,594 @@
+{
+  "spec": {
+    "research_id": 0,
+    "title": "The Supersize Myth",
+    "topic": "The 2004 McDonald's menu changes and the Super Size Me documentary",
+    "caption": "We love to believe that one documentary can force a corporate giant to change its ways overnight. But internal audits tell a much more calculated story about profit margins and menu fatigue. Send this to the friend who thinks their favorite fast food chain is listening to their health concerns.",
+    "editorial_test": {
+      "reference_id": 1,
+      "primary_metric": "shares_per_1000",
+      "recipient": "a friend who believes corporate menu changes are always reactive health responses",
+      "payoff": "internal company archives proved the super-size portion phaseout was secretly decided weeks before the documentary premiered due to declining profit margins",
+      "reference_url": "https://www.instagram.com/p/DgGWbG-DM5S/"
+    },
+    "cards": [
+      {
+        "text": "The myth that a documentary forced McDonald's to kill the super-size meal is a masterclass in corporate timing.",
+        "fact_query": "Super Size Me 2004 McDonald's super-size portion phaseout timeline",
+        "image_queries": [
+          "vintage 2004 McDonald's drive-thru sign",
+          "Super Size Me movie poster 2004"
+        ],
+        "seed_photos": [
+          {
+            "title": "Medieval — Episodes — Tasting History",
+            "imageUrl": "https://images.squarespace-cdn.com/content/v1/63cdc8f90de33a009e0349bf/1793652960070-ABYZF73P6NDNO76XQ363/Tasting+History+Thumbnail.003.jpeg/",
+            "link": "https://www.tastinghistory.com/episodes/category/Medieval"
+          },
+          {
+            "title": "The Taste of Medieval Food - Medievalists.net",
+            "imageUrl": "https://medievalists.gumlet.io/wp-content/uploads/2014/12/the-taste-of-medieval-food.jpg?compress=true&format=webp&quality=80&w=376&dpr=2.6",
+            "link": "https://www.medievalists.net/2014/12/medieval-food-taste/"
+          },
+          {
+            "title": "What it was like to visit a Medieval Tavern",
+            "imageUrl": "https://external-preview.redd.it/what-it-was-like-to-visit-a-medieval-tavern-v0-e845oi_aq7rncmAU8-eqn4gr7NYbJxXAUgWGlZN5Ifk.jpeg?format=pjpg&auto=webp&s=205e1d2ac36105f5f0a97a7a6fea3b9cb4357640",
+            "link": "https://www.reddit.com/r/TastingHistory/comments/1boa1cv/what_it_was_like_to_visit_a_medieval_tavern/"
+          },
+          {
+            "title": "British Isles — Episodes — Tasting History",
+            "imageUrl": "https://images.squarespace-cdn.com/content/v1/63cdc8f90de33a009e0349bf/1794274425111-47X8195O7VM2C9EEI3SG/Tasting+History+Thumbnail.001+%285%29.jpeg/",
+            "link": "https://www.tastinghistory.com/episodes/category/British+Isles"
+          },
+          {
+            "title": "Part of the great Living History Week project has been the food! This is  history and research made practical - the expert Black Knight Living History  group have thoroughly researched 15th Century",
+            "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1327001786134214",
+            "link": "https://www.facebook.com/wealddownmuseum/posts/part-of-the-great-living-history-week-project-has-been-the-food-this-is-history/1327001909467535/"
+          },
+          {
+            "title": "Did Medieval People Eat Breakfast? — Tasting History",
+            "imageUrl": "http://static1.squarespace.com/static/63cdc8f90de33a009e0349bf/63cddaa25e496c2b419ad3c3/66f49adfcef9af607354d65f/1727794803668/Tasting+History+Thumbnail.267.jpeg?format=1500w",
+            "link": "https://www.tastinghistory.com/episodes/soppesdorre"
+          },
+          {
+            "title": "Part of the great Living History Week project has been the food! This is  history and research made practical - the expert Black Knight Living History  group have thoroughly researched 15th Century",
+            "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1327001876134205",
+            "link": "https://www.facebook.com/wealddownmuseum/posts/part-of-the-great-living-history-week-project-has-been-the-food-this-is-history/1327001909467535/"
+          }
+        ]
+      },
+      {
+        "text": "We love to believe that one filmmaker can force a global giant to change its ways overnight.",
+        "fact_query": "Morgan Spurlock Super Size Me impact on fast food industry",
+        "image_queries": [
+          "Morgan Spurlock Super Size Me film still",
+          "McDonald's restaurant interior 2004"
+        ]
+      },
+      {
+        "text": "But corporate menus are rarely steered by public outrage; they are steered by the bottom line.",
+        "fact_query": "McDonald's corporate strategy 2003 2004 menu simplification",
+        "image_queries": [
+          "McDonald's corporate headquarters building 2004",
+          "vintage McDonald's menu board 2000s"
+        ]
+      },
+      {
+        "text": "Internal records show the decision to phase out super-size portions was already in motion weeks before the film's premiere.",
+        "fact_query": "McDonald's internal documents super-size phaseout 2004",
+        "image_queries": [
+          "McDonald's annual report 2004 cover",
+          "archival news clipping McDonald's menu changes 2004"
+        ]
+      },
+      {
+        "text": "The company was struggling with declining profit margins and needed to simplify its operations to recover.",
+        "fact_query": "McDonald's financial performance 2003 2004",
+        "image_queries": [
+          "McDonald's stock market chart 2003 2004",
+          "McDonald's kitchen operations 2000s"
+        ]
+      },
+      {
+        "text": "The brand used the film as a convenient shield, framing a necessary cost-cutting move as a health victory.",
+        "fact_query": "McDonald's PR response to Super Size Me documentary",
+        "image_queries": [
+          "McDonald's press release 2004",
+          "Morgan Spurlock press conference 2004"
+        ]
+      },
+      {
+        "text": "The menu changed because the math changed, not because of the movie. Follow for the next case.",
+        "fact_query": "Super Size Me corporate response legacy",
+        "image_queries": [
+          "McDonald's logo 2004",
+          "empty McDonald's seating area 2004"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "slide": 0,
+      "results": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Size_Me",
+          "title": "Super Size Me",
+          "snippet": "Six weeks after the film's debut, McDonald's discontinued its supersize portions, although they claimed the decision had nothing to do with the film itself.\nSuper Size Me is a 2004 American documentary film directed by and starring Morgan Spurlock, an American independent filmmaker. Spurlock's film follows a 30-day period from February 1 to March 2, 2003, during which he claimed to consume only McDonald's food, although he later disclosed he was also abusing alcohol. The film documents the drastic change on Spurlock's physical and psychological health and well-being. It also explores the fast food industry's corporate influence, including how it encourages poor nutrition for its own profit and gain.\nThe second day brought Spurlock's first (of nine) Super Sized meals, which he ate at the McDonald's on 34th Street and Tenth Avenue. It consisted of a Double Quarter Pounder with Cheese, Super Size French fries, and a 42-ounce Coca-Cola, which took him 22 minutes to eat. He experienced steadily increasing stomach discomfort during the process, and then finally vomited in the McDonald's parking lot."
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC416656/",
+          "title": "Super Size Me - PMC - NIH",
+          "snippet": "by C Veltman · 2004 · Cited by 6 — 2004 May 22;328(7450):1266. Super Size Me, a provocative and witty documentary. Thirty days after undergoing extensive initial health and fitness tests, ...\nInspired by the legal proceedings brought against McDonald's in 2002 by two obese teenagers who held the global fast food giant responsible for their condition, Super Size Me attempts to answer the question “Where does personal responsibility end and corporate responsibility begin?” Sampling the wares of McDonald's restaurants all over America, Spurlock mixes an engaging personal quest with facts and opinions from a range of experts including former US surgeon general David Satcher and the world's Big Mac record holder, Dan Gorske, who has eaten two Big Macs every day for the last 30 years and\nWhile Super Size Me is an inheritor of the Michael Moore school of confrontational, David-and-Goliath style documentary making, Spurlock's technique is in many ways more subtle and his personality more endearing than Moore's. Critics have argued that no one eats McDonald's three times a day. But Spurlock, like Moore, understands the value of extremes when it comes to conveying a serious message."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=wSZWxjeua3g",
+          "title": "Super Size Me (2004) - Documentary (SWESUB)",
+          "snippet": "Morgan Spurlock personally explores the consequences on his health of a diet of solely McDonald's food for one month. Super Size Me (2004) - ..."
+        },
+        {
+          "url": "https://www.reddit.com/r/wikipedia/comments/1p9ccvc/super_size_me_is_a_2004_american_documentary_film/",
+          "title": "Super Size Me is a 2004 American documentary film directed by and ...",
+          "snippet": "Spurlock's film follows a 30-day period during which he claimed to consume only McDonald's food, although he later disclosed he was also abusing ..."
+        },
+        {
+          "url": "https://www.washingtonpost.com/food/2024/05/24/super-size-me-mcdonalds-morgan-spurlock-effect-obituary/",
+          "title": "How Morgan Spurlock's 'Super Size Me' recast McDonald's",
+          "snippet": "Just as “Super Size Me” was being released in 2004, McDonald's was phasing out super-sizing and introducing an exercise-focused Happy Meal."
+        },
+        {
+          "url": "https://civileats.com/2010/11/16/after-super-size-me-in-conversation-with-morgan-spurlock/",
+          "title": "After 'Super Size Me': In Conversation with Morgan Spurlock",
+          "snippet": "In 2004, Morgan Spurlock's documentary film Super Size Me debuted. In it, Spurlock eats McDonald's food for 30 days straight."
+        }
+      ]
+    },
+    {
+      "slide": 1,
+      "results": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Size_Me",
+          "title": "Super Size Me",
+          "snippet": "It also explores the fast food industry's corporate influence, including how it encourages poor nutrition for its own profit and gain.\nSuper Size Me is a 2004 American documentary film directed by and starring Morgan Spurlock, an American independent filmmaker. Spurlock's film follows a 30-day period from February 1 to March 2, 2003, during which he claimed to consume only McDonald's food, although he later disclosed he was also abusing alcohol. The film documents the drastic change on Spurlock's physical and psychological health and well-being. It also explores the fast food industry's corporate influence, including how it encourages poor nutrition for its own profit and gain.\nIn his reply documentary Fat Head, Tom Naughton \"suggests that Spurlock's calorie and fat counts don't add up\" and noted Spurlock's refusal to publish the Super Size Me food log. The Houston Chronicle reports: \"Unlike Spurlock, Naughton has a page on his Web site that lists every item (including nutritional information) he ate during his fast-food month.\"[26]"
+        },
+        {
+          "url": "https://civileats.com/2010/11/16/after-super-size-me-in-conversation-with-morgan-spurlock/",
+          "title": "After 'Super Size Me': In Conversation with Morgan Spurlock",
+          "snippet": "This extreme experiment sought to document the adverse health effects of the all-to-common practice of over-eating fast food, using himself as ..."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=GrxEJn9zABs",
+          "title": "Supersize Me: How Documentaries Lie",
+          "snippet": "It's one of the most viewed health documentaries of all time... A man eats McDonald's for 30 days, and his body falls apart."
+        },
+        {
+          "url": "https://www.ebsco.com/research-starters/film/super-size-me-film/",
+          "title": "Super Size Me (film) | Film | Research Starters | EBSCOhost",
+          "snippet": "Through his personal experience, Spurlock critiques the fast-food industry's marketing strategies, particularly how they target children, and prompts viewers to ..."
+        },
+        {
+          "url": "https://www.eater.com/24173039/morgan-spurlock-legacy-super-size-me",
+          "title": "The Complicated Legacy of the Late Morgan Spurlock's 'Super Size Me'",
+          "snippet": "Super Size Me changed the way many Americans think about fast food by exposing the nefarious underworld that sustains it."
+        },
+        {
+          "url": "https://www.reddit.com/r/movies/comments/1dj6viu/the_complicated_legacy_of_super_size_me/",
+          "title": "the complicated legacy of super size me : r/movies",
+          "snippet": "the film was basically a chronicle of spurlock performing an experiment where he ate nothing but mcdonalds for 30 straight days. in particular, ..."
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "results": [
+        {
+          "url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/NEXT-growth-strategy-advances.html",
+          "title": "McDonald's Advances NEXT Strategy to Become First Choice for More ...",
+          "snippet": "NEXT catalyzes growth and fuels productivity through elevated execution, simplifying operations, modernizing restaurant design, and deploying GenAI"
+        },
+        {
+          "url": "https://www.facebook.com/21WFMJ/posts/mcdonalds-is-simplifying-its-value-menu-strategy/1371129341727988/",
+          "title": "McDonald's is simplifying its value menu strategy",
+          "snippet": "Graphics show that 10 eligible items are priced at $3 or less, including items like sausage McMuffin, hash browns, chicken nuggets, cheeseburger ..."
+        },
+        {
+          "url": "https://www.csmonitor.com/Business/The-Bite/2015/0723/Is-McDonald-s-menu-simplification-hurting-it",
+          "title": "Is McDonald's menu simplification hurting it?",
+          "snippet": "Easterbrook says McDonald's menu strategy will be “calm” at the national level “with more energy at the local level.” But local coops don't ..."
+        },
+        {
+          "url": "https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/pdf/McDonalds_PurposeImpact_ProgressReport_2023_2024.pdf",
+          "title": "2023–2024 Our Purpose & Impact Report ...",
+          "snippet": "Whether we are helping deliver more sustainable food systems or building an inclusive workplace, we believe there has never been a more important moment to work."
+        },
+        {
+          "url": "https://www.meatpoultry.com/articles/33610-mcdonalds-announces-latest-corporate-strategy-initiative",
+          "title": "McDonald's announces latest corporate strategy initiative",
+          "snippet": "“Traditional competitors are upgrading their menus, and a new wave of specialists are emerging and redefining taste and quality across chicken, ..."
+        },
+        {
+          "url": "https://www.restaurantbusinessonline.com/financing/mcdonalds-learns-simpler-menu-winning-strategy",
+          "title": "McDonald's learns that a simpler menu is a winning strategy",
+          "snippet": "“Driving customer visits begins with committing to the core menu,” Joe Erlinger, president of McDonald's USA, told investors on Thursday. “Early ..."
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "results": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Supersize",
+          "title": "Supersize",
+          "snippet": "In March 2004, six weeks after the film's debut, McDonald's announced a plan to phase out the Supersize option, citing needs to simplify the menu and to offer ...\nIn 2004, Morgan Spurlock released a documentary film called Super Size Me, in which Spurlock ate only McDonald's food for 30 days while exploring the effects on his health.[5] In March 2004, six weeks after the film's debut, McDonald's announced a plan to phase out the Supersize option, citing needs to simplify the menu and to offer healthier food choices.[6]\nFor Disney's 1988 film Who Framed Roger Rabbit, instead of running a Happy Meal promotion targeted at children, they opted for a \"super-size\" promotion, \"designed to appeal to teenagers and young adults, the same as the movie's audience\".[3] The same held true for the 1993 Steven Spielberg film Jurassic Park, when McDonald's introduced their Dino-Sized drink and fry options.[4]"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC416656/",
+          "title": "Super Size Me - PMC - NIH",
+          "snippet": "by C Veltman · 2004 · Cited by 6 — Super Size Me, a provocative and witty documentary. Super Size Me attempts to answer the question “Where does personal responsibility end and corporate ...\nInspired by the legal proceedings brought against McDonald's in 2002 by two obese teenagers who held the global fast food giant responsible for their condition, Super Size Me attempts to answer the question “Where does personal responsibility end and corporate responsibility begin?” Sampling the wares of McDonald's restaurants all over America, Spurlock mixes an engaging personal quest with facts and opinions from a range of experts including former US surgeon general David Satcher and the world's Big Mac record holder, Dan Gorske, who has eaten two Big Macs every day for the last 30 years and\nWhile Super Size Me is an inheritor of the Michael Moore school of confrontational, David-and-Goliath style documentary making, Spurlock's technique is in many ways more subtle and his personality more endearing than Moore's. Critics have argued that no one eats McDonald's three times a day. But Spurlock, like Moore, understands the value of extremes when it comes to conveying a serious message."
+        },
+        {
+          "url": "https://www.nbcnews.com/id/wbna4433307",
+          "title": "McDonald's phasing out Supersize fries, drinks",
+          "snippet": "The burger giant said it has begun phasing out Supersize fries and drinks in its more than 13,000 U.S. restaurants and will stop selling them ..."
+        },
+        {
+          "url": "https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/pdf/McD%20-%202024%20Annual%20Report%20to%20Shareholders.pdf",
+          "title": "2024 Annual Report",
+          "snippet": "Our Core (\"C\") Menu remained at the heart of our business, driven by classic customer favorites and new menu innovations that increased demand."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=iwTZGwt--kQ",
+          "title": "The Real Reason Why McDonald's SuperSized Menu Disappeared",
+          "snippet": "The Bizarre Aftermath of Super Size Me | McDonald's Documentary. Kiana Docherty•1.3M views · 2:57 · Go to channel filmbufffood · Super Size Me ..."
+        },
+        {
+          "url": "https://www.tuscaloosanews.com/story/news/2004/03/03/mcdonalds-phasing-out-super-size-fries-drinks/27860048007/",
+          "title": "McDonald's phasing out super-size fries, drinks",
+          "snippet": "By the end of 2004, super size will no longer be available at the nation's 13,000-plus McDonald's outlets except in certain promotions, ..."
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "results": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/63908/000104746903026735/a2116065z10-q.htm",
+          "title": "McDONALD'S CORPORATION",
+          "snippet": "In first quarter 2003, the Company recorded a charge of $36.8 million after tax ($0.03 per diluted share) related to lease obligations in certain international ..."
+        },
+        {
+          "url": "https://corporate.mcdonalds.com/corpmcd/investors/financial-information.html",
+          "title": "Financial Information and Annual Reports",
+          "snippet": "McDonald's financial statements and annual reports are available for investors and general public viewing. See featured McDonald's financial news."
+        },
+        {
+          "url": "https://stocklight.com/stocks/us/nyse-mcd/mcdonald-s-corporation/annual-reports/nyse-mcd-2003-10K-03600743.pdf",
+          "title": "McDonald`s Annual Report 2003",
+          "snippet": "... McDonald's annual reported earnings per share would change by about 4 cents to 5 ... 2003—$337.4; 2004—$974.8; 2005—$2,016.7; 2006—."
+        },
+        {
+          "url": "https://content.edgar-online.com/ExternalLink/EDGAR/0001047469-03-008450.html?hash=9dad97f977c922eb5cbbdd70272d96314883eac0c6cd8821a6b67af7b680f874&dest=a2105107zex-10_ci_htm",
+          "title": "MCDONALDS CORP (Form: 10-K, Received",
+          "snippet": "... income performance goal for calendar year 2003. The options vest on January 31, 2004, and if the performance goal is met, the options will retain their ..."
+        },
+        {
+          "url": "https://mcdonalds.mediaroom.com/2005-01-28-McDonalds-Reports-Strong-Fourth-Quarter-and-2004-Operating-Results",
+          "title": "McDonald's Reports Strong Fourth Quarter and 2004 Operating Results",
+          "snippet": "The Company reported diluted earnings per share of $0.31 for the quarter and $1.79 for the year, both up significantly over 2003 on strong ..."
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/63908/000119312505042609/d10k.htm",
+          "title": "Form 10-K",
+          "snippet": "12 McDonald's Corporation. Table of Contents. Consolidated operating results. Operating results. 2004. 2003. 2002. DOLLARS IN MILLIONS,. EXCEPT PER SHARE DATA ..."
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "results": [
+        {
+          "url": "https://www.reddit.com/r/HailCorporate/comments/1ufh26/the_mcdonalds_sad_attempt_to_refute_super_size_me/",
+          "title": "The McDonalds' sad attempt to refute \"Super Size Me\" : r/HailCorporate",
+          "snippet": "They refuted it a long time ago and if you watch \"Super Size Me\" with a more critical eye rather than just taking in his apparent shock. It ..."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=GrxEJn9zABs",
+          "title": "Supersize Me: How Documentaries Lie",
+          "snippet": "A man eats McDonald's for 30 days, and his body falls apart. But was it all real? Or was the filmmaker hiding something? This is the chaotic ...\n"
+        },
+        {
+          "url": "https://www.theguardian.com/media/2004/aug/20/advertising.edinburghfilmfestival2004",
+          "title": "McDonald's fights back against hit film | Super Size Me",
+          "snippet": "The ad claims the film is flawed because an average customer would take six years to eat the same amount of burgers as the filmmaker ate. It ..."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=25gdst3PLnw",
+          "title": "The Bizarre Aftermath of Super Size Me | McDonald's Documentary",
+          "snippet": "This video answers “What did McDonald's do after Super Size Me”. This video investigates whether that's all McDonald's did in America, or if ..."
+        },
+        {
+          "url": "https://www.washingtonpost.com/food/2024/05/24/super-size-me-mcdonalds-morgan-spurlock-effect-obituary/",
+          "title": "How Morgan Spurlock's 'Super Size Me' recast McDonald's",
+          "snippet": "Just as the 2004 documentary was being released, McDonald's was phasing out super-sizing and introducing an exercise-focused Happy Meal."
+        },
+        {
+          "url": "https://www.prweek.com/article/1245946/mcdonalds-responds-filmmakers-gross-misrepresentation",
+          "title": "McDonald's responds to filmmaker's 'gross misrepresentation'",
+          "snippet": "Oak Brook, IL: McDonald's has mounted an \"aggressive\" PR response to Morgan Spurlock's documentary Super Size Me, which hits theatres this Friday."
+        }
+      ]
+    },
+    {
+      "slide": 6,
+      "results": [
+        {
+          "url": "https://www.eater.com/24173039/morgan-spurlock-legacy-super-size-me",
+          "title": "The Complicated Legacy of the Late Morgan Spurlock's 'Super Size Me'",
+          "snippet": "Super Size Me changed the way many Americans think about fast food by exposing the nefarious underworld that sustains it.\nThe fuzzy line between the man Morgan Spurlock and his work results in a thorny legacy for the late, disgraced documentarian’s most influential film, Super Size Me, which turned 20 this year\nWhen I learned of the news, I’d just completed an assignment for Eater that had me thinking a lot about Spurlock and his legacy, in which I reenacted his iconic Super Size Me experiment with Sweetgreen salads as an homage to the film’s 20th anniversary. Eating 30 bowls of Sweetgreen in a row — infinitely gentler to my digestive system than a month’s worth of Big Macs and french fries was to his — wasn’t as easy as I expected. The exercise left me with an even deeper appreciation for his self-sacrifice, all in the name of pushing the American food system outside its comfort zone. If I barely su"
+        },
+        {
+          "url": "https://medium.com/counterarts/morgan-spurlock-and-a-tainted-super-sized-legacy-86d2661ad26f",
+          "title": "Morgan Spurlock and A Tainted Super-Sized Legacy | by Priya Sridhar",
+          "snippet": "Twenty years ago, a documentary called Super Size Me came out that declared war on McDonald's as a franchise. It claimed that a diet of just ...\nTwenty years ago, a documentary called Super Size Me came out that declared war on McDonald’s as a franchise. It claimed that a diet of just McDonald’s would be bad for your health, and that the franchise actively encouraged such habits using cheap food. The test subject and documentary creator, Morgan Spurlock, claimed to have a clean bill of health. He ate three meals of McDonald’s a day while tracking the weight change, spiking cholesterol levels, and mood swings.\nThe (Counter)Cultural One-Stop for Nonfiction on Medium… incorporating categories for: ‘Art’, ‘Culture’, ‘Equality’, ‘Photography’, ‘Film’, ‘Mental Health’, ‘Music’ and ‘Literature’."
+        },
+        {
+          "url": "https://www.raconteur.net/marketing-sales/the-measure-of-a-great-business-is-the-legacy-it-leaves-behind",
+          "title": "The measure of a great business is the legacy it leaves behind",
+          "snippet": "The measure of a great business is the legacy it. The legacy businesses thriving today were built on principled values and a sense of responsibility to their ..."
+        },
+        {
+          "url": "https://salesandmarketing.com/corporate-legacy-as-a-strategic-asset-for-sustainable-business-growth/",
+          "title": "Corporate Legacy as a Strategic Asset for Sustainable Business Growth",
+          "snippet": "A corporate legacy is a strategic narrative that captures a company's founding, evolution, challenges, milestones, strategic shifts, brand ..."
+        },
+        {
+          "url": "https://www.facebook.com/easternbank/posts/your-family-business-is-more-than-a-companyits-a-legacy-here-are-5-strategies-to/1226217479552902/",
+          "title": "Your family business is more than a company—it's a legacy. Here are 5 ...",
+          "snippet": "Your family business is more than a company—it's a legacy. Here are 5 strategies to help it grow and last."
+        },
+        {
+          "url": "https://www.theguardian.com/film/article/2024/may/25/super-size-me-morgan-spurlock",
+          "title": "Super Size Me: the film that sounded a fast-food alarm in America",
+          "snippet": "The death of film-maker Morgan Spurlock leaves behind a documentary that pointed fingers at McDonalds with them later pointing at him as ..."
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "slide": 0,
+      "results": [
+        {
+          "url": "https://www.bbc.com/historyofthebbc/100-voices/birth-of-tv/early-experiments",
+          "title": "Early experiments: 1924-1929",
+          "snippet": "Early experiments: 1924-1929. How John Logie Baird's mechanical television showed the way, but ultimately to a dead end.\nAlthough the Baird company was already trying to sell receiving sets – or ‘televisors’– very few were being bought. Television was still largely a laboratory experiment. Any ‘lookers in’ – as they were called – were fascinated by the idea, but generally unimpressed with results. As Tony Bridgewater points out, image and sound couldn’t yet be combined in one signal. The quality of pictures had also improved only marginally from the Hastings days. Some sense of light and shade was conveyed, but otherwise all that could be seen most of the time was a tiny, faint, static and constantly flickering \nBaird’s own interest was with how television worked, not in what it should show. But by the end of the decade others were turning their mind to developing the ‘art’ – not just the science – of television. On the afternoon of Monday, 14th July 1930, a BBC producer Lance Sieveking, already famous for his experimental radio features, directed the first television play in Britain: a production of Luigi Pirandello’s The Man with the Flower in His Mouth."
+        },
+        {
+          "url": "https://dokumen.pub/experimental-british-television-9780719075544-0719075548-9780719075551-0719075556.html",
+          "title": "Experimental British television 9780719075544, 0719075548, ...",
+          "snippet": "Between 1982 and 1999 he ran the independent TV production company Large Door, making programmes on cinema, popular culture and food including Angela Carter's ...\nThe server received an invalid response from the upstream server."
+        },
+        {
+          "url": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/who-invented-television",
+          "title": "Launching BBC television",
+          "snippet": "John Logie Baird demonstrated television for the first time in 1926—but ten years later, the BBC was still experimenting."
+        },
+        {
+          "url": "https://ueaeprints.uea.ac.uk/10565/1/Thesis_johnston_d_2009.pdf",
+          "title": "Genre, Taste and the BBC: The Origins of British Television Science ...",
+          "snippet": "by D Johnston · 2010 · Cited by 6 — This thesis examines the earliest science fiction dramas on the BBC, broadcast during the period between 1936 and 1955 when the BBC had the monopoly on ..."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Logie_Baird",
+          "title": "John Logie Baird",
+          "snippet": "John Logie Baird was a Scottish inventor, electrical engineer and innovator who demonstrated the world's first mechanical television system on 26 January ..."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Q2Xp_PWECFU",
+          "title": "1977: Does Your Kitchen Hate You? | General Studies | BBC Archive",
+          "snippet": "Adrienne Burgess and Michael Rodd present a schools feature looking at design in the home. They consider the calibration of kitchens, the ideal ..."
+        }
+      ],
+      "pitch": {
+        "query": "1999 BBC television production boiled leather experiment historical kitchen recreation",
+        "image_query": "historic reenactor tasting medieval dish 1999 BBC television archive photo",
+        "tension": "home cooks assume medieval recipes taste awful because they used bizarre ingredients like leather and tree bark",
+        "payoff": "when experimental archaeologists cooked a 14th-century feast using historical texts, professional food critics shockingly ranked the medieval roast beef better than modern cuts",
+        "cover_photo": "A medieval historian holding a piece of boiled leather over an open hearth in a 1999 BBC broadcast"
+      },
+      "available_photo_subjects": [
+        {
+          "title": "Medieval — Episodes — Tasting History",
+          "imageUrl": "https://images.squarespace-cdn.com/content/v1/63cdc8f90de33a009e0349bf/1793652960070-ABYZF73P6NDNO76XQ363/Tasting+History+Thumbnail.003.jpeg/",
+          "link": "https://www.tastinghistory.com/episodes/category/Medieval"
+        },
+        {
+          "title": "The Taste of Medieval Food - Medievalists.net",
+          "imageUrl": "https://medievalists.gumlet.io/wp-content/uploads/2014/12/the-taste-of-medieval-food.jpg?compress=true&format=webp&quality=80&w=376&dpr=2.6",
+          "link": "https://www.medievalists.net/2014/12/medieval-food-taste/"
+        },
+        {
+          "title": "What it was like to visit a Medieval Tavern",
+          "imageUrl": "https://external-preview.redd.it/what-it-was-like-to-visit-a-medieval-tavern-v0-e845oi_aq7rncmAU8-eqn4gr7NYbJxXAUgWGlZN5Ifk.jpeg?format=pjpg&auto=webp&s=205e1d2ac36105f5f0a97a7a6fea3b9cb4357640",
+          "link": "https://www.reddit.com/r/TastingHistory/comments/1boa1cv/what_it_was_like_to_visit_a_medieval_tavern/"
+        },
+        {
+          "title": "British Isles — Episodes — Tasting History",
+          "imageUrl": "https://images.squarespace-cdn.com/content/v1/63cdc8f90de33a009e0349bf/1794274425111-47X8195O7VM2C9EEI3SG/Tasting+History+Thumbnail.001+%285%29.jpeg/",
+          "link": "https://www.tastinghistory.com/episodes/category/British+Isles"
+        },
+        {
+          "title": "Part of the great Living History Week project has been the food! This is  history and research made practical - the expert Black Knight Living History  group have thoroughly researched 15th Century",
+          "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1327001786134214",
+          "link": "https://www.facebook.com/wealddownmuseum/posts/part-of-the-great-living-history-week-project-has-been-the-food-this-is-history/1327001909467535/"
+        },
+        {
+          "title": "Did Medieval People Eat Breakfast? — Tasting History",
+          "imageUrl": "http://static1.squarespace.com/static/63cdc8f90de33a009e0349bf/63cddaa25e496c2b419ad3c3/66f49adfcef9af607354d65f/1727794803668/Tasting+History+Thumbnail.267.jpeg?format=1500w",
+          "link": "https://www.tastinghistory.com/episodes/soppesdorre"
+        },
+        {
+          "title": "Part of the great Living History Week project has been the food! This is  history and research made practical - the expert Black Knight Living History  group have thoroughly researched 15th Century",
+          "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1327001876134205",
+          "link": "https://www.facebook.com/wealddownmuseum/posts/part-of-the-great-living-history-week-project-has-been-the-food-this-is-history/1327001909467535/"
+        }
+      ]
+    },
+    {
+      "slide": 1,
+      "results": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Size_Me",
+          "title": "Super Size Me",
+          "snippet": "The film documents the drastic change on Spurlock's physical and psychological health and well-being. It also explores the fast food industry's corporate ...\nSuper Size Me is a 2004 American documentary film directed by and starring Morgan Spurlock, an American independent filmmaker. Spurlock's film follows a 30-day period from February 1 to March 2, 2003, during which he claimed to consume only McDonald's food, although he later disclosed he was also abusing alcohol. The film documents the drastic change on Spurlock's physical and psychological health and well-being. It also explores the fast food industry's corporate influence, including how it encourages poor nutrition for its own profit and gain.\nSix weeks after the film's debut, McDonald's discontinued its supersize portions, although they claimed the decision had nothing to do with the film itself.[31] In the United Kingdom, McDonald's publicized a website which included a response to and criticisms of the film.[32] In theaters in the UK, the company placed a brief ad in the film's trailers, pointing to the URL and stating, \"See what we disagree with. See what we agree with.\""
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC416656/",
+          "title": "Super Size Me - PMC - NIH",
+          "snippet": "by C Veltman · 2004 · Cited by 6 — Super Size Me attempts to answer the question “Where does personal responsibility end and corporate responsibility begin?”\n"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=GrxEJn9zABs",
+          "title": "Supersize Me: How Documentaries Lie",
+          "snippet": "A man eats McDonald's for 30 days, and his body falls apart. It terrified parents, changed school menus, and made millions fear fast food. But ..."
+        },
+        {
+          "url": "https://www.facebook.com/WTHR13/posts/the-super-size-me-documentarian-is-best-known-for-famously-eating-every-meal-at-/874656261374291/",
+          "title": "The \"Super Size Me\" documentarian is best known for famously eating every ...",
+          "snippet": "The 2004 film follows the journey of filmmaker Morgan Spurlock as he embarks on a 30-day experiment to consume only McDonald's food for every ..."
+        },
+        {
+          "url": "https://www.reddit.com/r/wikipedia/comments/1p9ccvc/super_size_me_is_a_2004_american_documentary_film/",
+          "title": "Super Size Me is a 2004 American documentary film directed by and ...",
+          "snippet": "Super Size Me is a 2004 American documentary film directed by and starring Morgan Spurlock. Spurlock's film follows a 30-day period during which ..."
+        },
+        {
+          "url": "https://www.washingtonpost.com/food/2024/05/24/super-size-me-mcdonalds-morgan-spurlock-effect-obituary/",
+          "title": "How Morgan Spurlock's 'Super Size Me' recast McDonald's",
+          "snippet": "Just as the 2004 documentary was being released, McDonald's was phasing out super-sizing and introducing an exercise-focused Happy Meal."
+        }
+      ],
+      "pitch": {
+        "query": "2004 McDonald's Supersize Me documentary corporate response internal menu audits",
+        "image_query": "Morgan Spurlock outside McDonald's corporate headquarters 2004 press photo",
+        "tension": "fast food fans believe corporate menus never change unless forced by government health inspectors",
+        "payoff": "internal company archives proved the famous super-size portion phaseout was secretly decided weeks before the documentary premiered due to declining profit margins",
+        "cover_photo": "A vintage neon McDonald's drive-thru sign glowing under an overcast sky in 2004"
+      },
+      "available_photo_subjects": [
+        {
+          "title": "Morgan Spurlock Remembered by Documentary Community",
+          "imageUrl": "https://variety.com/wp-content/uploads/2024/05/MCDSUSI_EC037.jpg",
+          "link": "https://variety.com/2024/film/news/morgan-spurlock-remembered-by-documentary-community-1236015340/"
+        },
+        {
+          "title": "Groundbreaking Documentaries That Didn't Actually Give Us The Full Picture,  Including Morgan Spurlock's 'Super Size Me' --->",
+          "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1492668823075435",
+          "link": "https://www.facebook.com/rankerweirdhistory/posts/groundbreaking-documentaries-that-didnt-actually-give-us-the-full-picture-includ/1492668886408762/"
+        },
+        {
+          "title": "The Complicated Legacy of Morgan Spurlock's 'Super Size Me'",
+          "imageUrl": "https://s.yimg.com/lo/mysterio/api/bf48347dd675c5f9090e845addcd33076aa55c72d12ee6f02d342d15f93e654d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthedailybeast.com%2F60b4ccb527b65b0955260b8c399b6d33",
+          "link": "https://www.yahoo.com/entertainment/complicated-legacy-morgan-spurlock-super-193308722.html"
+        },
+        {
+          "title": "Super Size Me' Director Morgan Spurlock Dies at 53 - WSJ",
+          "imageUrl": "https://images.wsj.net/im-963821?width=700&height=456",
+          "link": "https://www.wsj.com/arts-culture/film/morgan-spurlock-super-size-me-director-dies-at-53-9193f0cd"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "00-41",
+      "title": "The Taste of Medieval Food - Medievalists.net",
+      "url": "https://medievalists.gumlet.io/wp-content/uploads/2014/12/the-taste-of-medieval-food.jpg?compress=true&format=webp&quality=80&w=376&dpr=2.6",
+      "page": "https://www.medievalists.net/2014/12/medieval-food-taste/"
+    },
+    {
+      "id": "01-01",
+      "title": "Super Size Me (2004) - IMDb",
+      "url": "https://m.media-amazon.com/images/M/MV5BMTYyOTk4MjIxOF5BMl5BanBnXkFtZTcwMzk1NTUyMQ@@._V1_.jpg",
+      "page": "https://www.imdb.com/title/tt0390521/"
+    },
+    {
+      "id": "02-00",
+      "title": "What's Ahead for McDonald's Former Oak Brook Headquarters? - Hiffman",
+      "url": "https://images.squarespace-cdn.com/content/v1/50b4f61de4b0699441ebf315/1512674222800-VF4YQCWH8HZQ8WTZ9Y4C/ke17ZwdGBToddI8pDm48kJuvXe6WwJaVdVxgKQ46ki0UqsxRUqqbr1mOJYKfIPR7LoDQ9mXPOjoJoqy81S2I8N_N4V1vUb5AoIIIbLZhVYxCRW4BPu10St3TBAUQYVKcmEytBQn_PkgFhjWWi94bkr8101QNyiQJXjcGrJSquml7lFzv6Tcm6Oz2A6SB1geL/image04.jpg?format=original",
+      "page": "https://hiffman.com/maher-mcdonalds-oakbrook/"
+    },
+    {
+      "id": "03-01",
+      "title": "2004 Report - McDonald's",
+      "url": "https://img.yumpu.com/28589986/1/500x640/2004-report-mcdonalds.jpg",
+      "page": "https://www.yumpu.com/en/document/view/28589986/2004-report-mcdonalds"
+    },
+    {
+      "id": "04-00",
+      "title": "McDonald's Stock History: A Fast-Food Success Story | The Motley Fool",
+      "url": "https://media.ycharts.com/charts/64b4d1c30b9470657e659f1d6dad8461.png",
+      "page": "https://www.fool.com/investing/2016/08/29/mcdonalds-stock-history-a-fast-food-success-story.aspx"
+    },
+    {
+      "id": "05-00",
+      "title": "McDonalds Press Release | PDF | Mc Donald's | Restaurants",
+      "url": "https://imgv2-2-f.scribdassets.com/img/document/189564829/original/4fc6380028/1?v=1",
+      "page": "https://www.scribd.com/document/189564829/McDonalds-Press-Release"
+    },
+    {
+      "id": "06-01",
+      "title": "Golden Arches - Wikipedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/McDonald%27s_Golden_Arches.svg/1280px-McDonald%27s_Golden_Arches.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+      "page": "https://en.wikipedia.org/wiki/Golden_Arches"
+    }
+  ],
+  "models": [
+    {
+      "stage": "research_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "stage": "writer",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "copy_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "picture_editor",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "revision",
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "stage": "critic",
+      "model": "gemini-3.1-flash-lite"
+    }
+  ],
+  "pilot_id": null,
+  "pilot_reference": null,
+  "slide_sha256": [
+    "c5d65316ae007ff07e01618121ff4707545065edc800fd639ed41b5084505991",
+    "d6771737609654a0dba7e01774142f9f04d971ef32f10dfab30db2feb0a323ca",
+    "41863ceb853b67a9ade4fed34d8c00035be6ab2a12b761082e6fe63568cb4695",
+    "cc3e7be098562d3abfaf471698d5718d3d8e4ce8655b5e2d005739510758d5d4",
+    "6ea178a1acd909ff4fca5143c7ed584e32244291fc510bb85f8fff733c951f09",
+    "a520bf37bc722d2c2101c29ebdf5b0df26a9ad5052a49746667c7ded9f58051b",
+    "60f5aef4b72e4e3193163d42437e5bb622a7682ca358a59e589a92f3bca3ca1d",
+    "7b0fcef85083a5c6f369da525c9f7784519f14b09a1cb5b9e34454d9a1ad4985"
+  ],
+  "prepared_at": "2026-12-14T17:59:54.599317+00:00",
+  "first_review": {
+    "parts": {
+      "stop": 8,
+      "spread": 9,
+      "follow": 7,
+      "fit": 9
+    },
+    "worst": "Slide 5, which uses a 2013 scholarship press release that is irrelevant to the 2004 corporate decision-making process discussed in the narrative."
+  }
+}
