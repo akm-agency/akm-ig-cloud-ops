@@ -1,3 +1,5 @@
 {
-  "recovered_at": 1796781882.3052542
+  "unavailable_since": 1797353254.0935457,
+  "last_probe": 1797353254.0935457,
+  "reason": "gemini-3.1-flash-lite HTTP 503, gemini-3.6-flash ReadTimeout, gemini-3.5-flash HTTP 429, gemini-3.5-flash-lite HTTP 429, gemini-3-flash-preview ReadTimeout"
 }
