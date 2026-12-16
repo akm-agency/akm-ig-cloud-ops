@@ -1659,6 +1659,55 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-16T18:17:25+00:00",
+      "account": "womandrivings",
+      "result": "quality_rejected",
+      "title": "The mirror that started as a makeup compact",
+      "topic": "Dorothy Levitt and the invention of the rearview mirror, 1909",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 6.80, spread 6, follow 6; Slide 2, as the claim of 91 mph in 1906 is technically supported but lacks the nuance of the specific record-breaking context provided in the source.",
+        "parts": {
+          "stop": 8,
+          "spread": 6,
+          "follow": 6,
+          "fit": 8
+        },
+        "worst": "Slide 2, as the claim of 91 mph in 1906 is technically supported but lacks the nuance of the specific record-breaking context provided in the source.",
+        "blocking": [],
+        "cover": "The rearview mirror began as a vanity compact in the hands of a record-breaking racer.",
+        "payoff": "Next time you check your blind spot, you are using a tool once dismissed as vanity."
+      },
+      "reason": "Copy revision repeated every previously rejected card",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "revision",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -1673,7 +1722,7 @@
     "privatehoroscope": 1797061039.0513742,
     "rockclimbermoments": 1796423263.1948805,
     "rocksfalls": 1796442454.2862446,
-    "womandrivings": 1797344556.6294305
+    "womandrivings": 1797445045.8257058
   },
   "directed_attempts": {
     "hatteras-lighthouse-choice-20261205": "2026-12-04T22:50:16+00:00"
