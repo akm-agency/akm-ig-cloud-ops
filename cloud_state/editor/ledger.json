@@ -1708,10 +1708,57 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-17T00:34:06+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "When Bottlegate Stopped Cleveland",
+      "topic": "1995 Cleveland Browns Municipal Stadium riot and bottle rain",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 3.50, spread 3, follow 3; Fact/Event Mismatch: The post conflates the 1995 final home game / seat-ripping incident at Cleveland Municipal Stadium with 'Bottlegate' from December 16, 2001 (a completely different game against the Jacksonville Jaguars where plastic bottles were thrown). Slide 4 shows the CBS score bug from the ",
+        "parts": {
+          "stop": 4,
+          "spread": 3,
+          "follow": 3,
+          "fit": 5
+        },
+        "worst": "Slide 5 uses a generic stock photo pile of green glass bottles that completely misrepresents the scale and nature of the actual stadium incident.",
+        "blocking": [
+          "Fact/Event Mismatch: The post conflates the 1995 final home game / seat-ripping incident at Cleveland Municipal Stadium with 'Bottlegate' from December 16, 2001 (a completely different game against the Jacksonville Jaguars where plastic bottles were thrown). Slide 4 shows the CBS score bug from the 2001 Jaguars game, and Slide 5 shows a generic stock pile of green glass bottles rather than the actual 1995/2001 event footage."
+        ],
+        "cover": "Cleveland Municipal Stadium opened in 1931 on the shores of Lake Erie with zero protection from freezing winds.",
+        "payoff": "Players sprinted straight down the dark concrete tunnel for cover while the stadium chaos peaked."
+      },
+      "reason": "Visual QA declined: score 3.50, spread 3, follow 3; Fact/Event Mismatch: The post conflates the 1995 final home game / seat-ripping incident at Cleveland Municipal Stadium with 'Bottlegate' from December 16, 2001 (a completely different game against the Jacksonville Jaguars where plastic bottles were thrown). Slide 4 shows the CBS score bug from the ",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1797353001.7714083,
+    "americanfootballfights": 1797467646.6338358,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
