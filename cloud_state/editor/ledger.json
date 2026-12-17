@@ -1833,10 +1833,32 @@
           "model": "gemini-3-flash-preview"
         }
       ]
+    },
+    {
+      "at": "2026-12-17T13:44:19+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "The Oilers Sideline Punch",
+      "topic": "Buddy Ryan punches Kevin Gilbride, January 2, 1994",
+      "reason": "Fact edit changed the card count",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3-flash-preview"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1797467646.6338358,
+    "americanfootballfights": 1797515059.97117,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
