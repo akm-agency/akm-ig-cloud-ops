@@ -1907,10 +1907,67 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-17T23:02:35+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "The Bare-Knuckle Brawl That Cost $25,000",
+      "topic": "Andre Johnson vs Cortland Finnegan 2010 fight",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 5.00, spread 5, follow 3; Slide 5 shows officials intervening, but the narrative payoff is weak regarding specific follow-worthy hooks.",
+        "parts": {
+          "stop": 6,
+          "spread": 5,
+          "follow": 3,
+          "fit": 8
+        },
+        "worst": "Slide 5 shows officials intervening, but the narrative payoff is weak regarding specific follow-worthy hooks.",
+        "blocking": [],
+        "cover": "How two NFL stars threw bare-knuckle punches on live TV without facing a suspension.",
+        "payoff": "The NFL fined each player $25,000 the following day but decided against issuing any suspensions."
+      },
+      "reason": "Copy revision repeated every previously rejected card",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "photo_search",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1797515059.97117,
+    "americanfootballfights": 1797548555.5258195,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
