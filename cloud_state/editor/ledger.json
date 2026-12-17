@@ -1803,6 +1803,36 @@
           "model": "gemini-3-flash-preview"
         }
       ]
+    },
+    {
+      "at": "2026-12-17T07:05:17+00:00",
+      "account": "womandrivings",
+      "result": "quality_rejected",
+      "title": "The $149 Karaoke Fine",
+      "topic": "Taoufik Moalla's 2017 Montreal singing fine",
+      "reason": "No distinct real photo candidates for slide 3",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "photo_search",
+          "model": "gemini-3-flash-preview"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -1817,7 +1847,7 @@
     "privatehoroscope": 1797061039.0513742,
     "rockclimbermoments": 1796423263.1948805,
     "rocksfalls": 1796442454.2862446,
-    "womandrivings": 1797445045.8257058
+    "womandrivings": 1797491117.8418434
   },
   "directed_attempts": {
     "hatteras-lighthouse-choice-20261205": "2026-12-04T22:50:16+00:00"
