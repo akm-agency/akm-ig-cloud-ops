@@ -1964,6 +1964,28 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-18T02:39:33+00:00",
+      "account": "djtransitionsworlds",
+      "result": "quality_rejected",
+      "title": "The DJ Ritual Driven by Jet Engines",
+      "topic": "Space Ibiza open-air terrace plane drop tradition",
+      "reason": "Fact edit changed the card count",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -1973,7 +1995,7 @@
     "cookskillchief": 1797270991.7719657,
     "coverededit": 1796422444.14185,
     "dangerconstruction": 1796425015.68752,
-    "djtransitionsworlds": 1797516917.7338445,
+    "djtransitionsworlds": 1797561573.7214234,
     "monstrousmovies": 1796422964.461147,
     "privatehoroscope": 1797061039.0513742,
     "rockclimbermoments": 1796423263.1948805,
