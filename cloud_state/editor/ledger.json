@@ -2095,10 +2095,67 @@
           "model": "gemini-3-flash-preview"
         }
       ]
+    },
+    {
+      "at": "2026-12-18T17:40:13+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "Albert Haynesworth Stomp",
+      "topic": "Albert Haynesworth stomping Andre Gurode on October 1 2006",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 5.30, spread 5, follow 4; Slide 4 shows Andre Gurode holding a football instead of depicting the facial wounds or the stomp incident directly.",
+        "parts": {
+          "stop": 6,
+          "spread": 5,
+          "follow": 4,
+          "fit": 8
+        },
+        "worst": "Slide 4 shows Andre Gurode holding a football instead of depicting the facial wounds or the stomp incident directly.",
+        "blocking": [],
+        "cover": "Linemen assumed post-whistle extra contact would result in a standard 15-yard personal foul penalty.",
+        "payoff": "The severe punishment stripped $190,000 from Haynesworth's salary and shocked the entire league."
+      },
+      "reason": "Copy revision repeated every previously rejected card",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "photo_search",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1797588062.96524,
+    "americanfootballfights": 1797615613.3610644,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
