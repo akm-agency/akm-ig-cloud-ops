@@ -2035,10 +2035,32 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-18T10:01:02+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "The 1995 Thanksgiving Melee",
+      "topic": "Michael Irvin sideline altercation 1995",
+      "reason": "Fact edit changed the card count",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3-flash-preview"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1797548555.5258195,
+    "americanfootballfights": 1797588062.96524,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
