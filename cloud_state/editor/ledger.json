@@ -2287,10 +2287,26 @@
           "model": "gemini-3-flash-preview"
         }
       ]
+    },
+    {
+      "at": "2026-12-19T07:44:24+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "reason": "Duplicate card or editorial CTA",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1797641568.2434347,
+    "americanfootballfights": 1797666264.6336334,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
