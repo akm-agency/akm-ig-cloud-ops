@@ -1,0 +1,83 @@
+{
+  "parts": {
+    "stop": 9,
+    "spread": 9,
+    "follow": 8,
+    "fit": 9
+  },
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true,
+    "safe": true
+  },
+  "blocking": [],
+  "best": "Slide 1 with its striking hook and archival photo of Carl Cox setting up the millennium feat.",
+  "worst": "Slide 5 with slightly fuzzy background filtering on the portrait.",
+  "proofs": [
+    {
+      "slide": 0,
+      "status": "supported",
+      "evidence_id": "0.0.0",
+      "reason": "The independent source explicitly confirms Carl Cox played in Sydney on New Year's Eve 1999 and flew back over the International Date Line to play midnight again in Hawaii.",
+      "url": "https://www.instagram.com/p/DervrjLFbaT/",
+      "quote": "On New Year's Eve 1999 he played in Sydney, Australia, then flew back over the International Date Line and played midnight again in Hawaii."
+    },
+    {
+      "slide": 1,
+      "status": "supported",
+      "evidence_id": "1.1.0",
+      "reason": "The source confirms his notable millennium performance on New Year's Eve 1999 playing in Sydney and then again.",
+      "url": "https://mn2s.com/booking-agency/live-roster/carl-cox/",
+      "quote": "A notable milestone was his performance during the Millennium celebrations on New Year's Eve 1999, where he played in Sydney, Australia, and then again in ..."
+    },
+    {
+      "slide": 2,
+      "status": "supported",
+      "evidence_id": "2.0.0",
+      "reason": "The source verifies his afternoon set at Bondi Beach in Sydney for 15,000 people before flying west.",
+      "url": "https://www.facebook.com/theelectriccult/videos/one-of-the-most-legendary-moments-in-the-history-of-dance-music-carlcoxofficial-/1406267044438953/",
+      "quote": "Cox played an afternoon set at Bondi Beach in Sydney for 15,000 people with 140 BPM techno, then flew west across the International Date Line."
+    },
+    {
+      "slide": 3,
+      "status": "supported",
+      "evidence_id": "3.0.0",
+      "reason": "The source establishes that he played midnight on Bondi Beach and then flew back across the date line to Honolulu.",
+      "url": "https://www.facebook.com/61592295245015/videos/new-years-eve-1999-carl-cox-played-midnight-on-bondi-beach-in-sydney-then-flew-b/4597137053948700/",
+      "quote": "Carl Cox played midnight on Bondi Beach in Sydney, then flew back across the date line and played midnight again in Honolulu."
+    },
+    {
+      "slide": 4,
+      "status": "supported",
+      "evidence_id": "4.4.0",
+      "reason": "The source confirms that flying west-to-east across the International Date Line effectively gains time/a day.",
+      "url": "https://www.facebook.com/fb-answers/do-you-gain-a-day-flying-from-australia-to-usa/",
+      "quote": "when you fly from Australia to the USA you cross the International Date Line west-to-east, so you effectively “gain” a day and land on the same or..."
+    },
+    {
+      "slide": 5,
+      "status": "supported",
+      "evidence_id": "5.0.3",
+      "reason": "The source confirms Carl Cox's amazing 1999-2000 New Year's Eve experience in Hawaii.",
+      "url": "https://djmag.com/news/carl-cox-playing-new-years-eve-rave-hawaii",
+      "quote": "“Hawaii in 1999-2000 was absolutely amazing for me and I cannot wait to be back for New Year’s Eve!"
+    },
+    {
+      "slide": 6,
+      "status": "supported",
+      "evidence_id": "6.3.0",
+      "reason": "The source confirms he made history at the turn of the millennium as the only DJ to play two New Year's Eve sets.",
+      "url": "https://www.instagram.com/p/DOgaQ_KFWsY/",
+      "quote": "The night Carl Cox made history At the turn of the millennium, he became the only DJ in the world to play two New Year's Eve sets."
+    }
+  ],
+  "score": 8.7,
+  "raw_score": 8.7,
+  "review_stage": "finished_carousel",
+  "verdict": "ready",
+  "model": "gemini-3.5-flash-lite",
+  "content_sha256": "bd734dd5d3770a2631f3501ab387cf4635667242aeefee254e054e80bef7c85e"
+}

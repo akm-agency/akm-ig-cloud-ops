@@ -2563,6 +2563,38 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-20T17:11:17+00:00",
+      "account": "djtransitionsworlds",
+      "result": "ready",
+      "title": "The DJ Who Played Midnight Twice",
+      "topic": "Carl Cox NYE 1999 Millennium double midnight performance",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "slug": "cloud-20261220-83092f61c493",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -2572,7 +2604,7 @@
     "cookskillchief": 1797270991.7719657,
     "coverededit": 1796422444.14185,
     "dangerconstruction": 1796425015.68752,
-    "djtransitionsworlds": 1797746647.3319998,
+    "djtransitionsworlds": 1797786677.4195383,
     "monstrousmovies": 1796422964.461147,
     "privatehoroscope": 1797061039.0513742,
     "rockclimbermoments": 1796423263.1948805,

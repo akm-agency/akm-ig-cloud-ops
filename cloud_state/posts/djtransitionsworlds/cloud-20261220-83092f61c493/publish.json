@@ -1,0 +1,41 @@
+{
+  "id": "cloud-20261220-83092f61c493",
+  "account": "djtransitionsworlds",
+  "title": "On New Year's Eve 1999, Carl Cox pulled off a feat no other DJ has ever matched.",
+  "cover": "On New Year's Eve 1999, Carl Cox pulled off a feat no other DJ has ever matched.",
+  "topic": "Carl Cox NYE 1999 Millennium double midnight performance",
+  "created_at": "2026-12-20T17:13:08+00:00",
+  "caption": "Carl Cox pulled off the ultimate nightlife feat on New Year's Eve 1999 by playing two midnight countdowns in two different countries.",
+  "slides": [
+    "slides/01.jpg",
+    "slides/02.jpg",
+    "slides/03.jpg",
+    "slides/04.jpg",
+    "slides/05.jpg",
+    "slides/06.jpg",
+    "slides/07.jpg",
+    "slides/08.jpg"
+  ],
+  "slide_sha256": [
+    "499c083b234764287c05d24c91625f5a828fb70cf782ec99ec5329254dfb9e98",
+    "bf363aa994396c64248078def7b8f1dc5ca3cb9eb9e5f08f78b1b5982738ccff",
+    "3869ab2e72101d4cd7ed921e80ba2ee6111c8e698ceb2d94e403989a931fcd59",
+    "31d954e988ed96b4a406799abb2b4e829be831623f2887b82c5802c5f1792285",
+    "d323a10255f1f230eafb4627a16af962138db531d2c5309a266e37d0936039d4",
+    "675c81d0ab93c4b778127305490e0e5e949e620bc6837e606dd93e32d881f9a9",
+    "812bf93adb2cd9babe921b6c719b878dc53d893b043263d9d5e5ee60bdabdea2",
+    "8c543cded1d63cc791b6833958ef9ca39562558eb77a30255af7fd181baa4b51"
+  ],
+  "score": 8.7,
+  "status": "ready",
+  "requires_approval": true,
+  "sources": [
+    "https://www.instagram.com/p/DervrjLFbaT/",
+    "https://mn2s.com/booking-agency/live-roster/carl-cox/",
+    "https://www.facebook.com/theelectriccult/videos/one-of-the-most-legendary-moments-in-the-history-of-dance-music-carlcoxofficial-/1406267044438953/",
+    "https://www.facebook.com/61592295245015/videos/new-years-eve-1999-carl-cox-played-midnight-on-bondi-beach-in-sydney-then-flew-b/4597137053948700/",
+    "https://www.facebook.com/fb-answers/do-you-gain-a-day-flying-from-australia-to-usa/",
+    "https://djmag.com/news/carl-cox-playing-new-years-eve-rave-hawaii",
+    "https://www.instagram.com/p/DOgaQ_KFWsY/"
+  ]
+}
