@@ -2651,6 +2651,57 @@
           "model": "gemini-3.6-flash"
         }
       ]
+    },
+    {
+      "at": "2026-12-20T22:42:43+00:00",
+      "account": "womandrivings",
+      "result": "quality_rejected",
+      "title": "the deaf speed queen of the alvord desert",
+      "topic": "Kitty O'Neil's 1976 land-speed record",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 7.20, spread 7, follow 6; Slide 1 uses an image of the Budweiser Rocket Car, which is a different vehicle than the SMI Motivator driven by Kitty O'Neil, creating a mismatch between text and visual evidence.",
+        "parts": {
+          "stop": 8,
+          "spread": 7,
+          "follow": 6,
+          "fit": 9
+        },
+        "worst": "Slide 1, because the image of the Budweiser Rocket Car is historically inaccurate for the specific vehicle Kitty O'Neil piloted, violating the requirement for images to match the text.",
+        "blocking": [
+          "Slide 1 uses an image of the Budweiser Rocket Car, which is a different vehicle than the SMI Motivator driven by Kitty O'Neil, creating a mismatch between text and visual evidence."
+        ],
+        "cover": "In 1976, the world's fastest driver was a deaf stuntwoman who could not hear the roar of her own rocket engine.",
+        "payoff": "What happens when you remove the need for sound from the equation of speed? Follow for more stories of record-breaking women."
+      },
+      "reason": "Visual QA declined: score 7.20, spread 7, follow 6; Slide 1 uses an image of the Budweiser Rocket Car, which is a different vehicle than the SMI Motivator driven by Kitty O'Neil, creating a mismatch between text and visual evidence.",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -2665,7 +2716,7 @@
     "privatehoroscope": 1797061039.0513742,
     "rockclimbermoments": 1796423263.1948805,
     "rocksfalls": 1796442454.2862446,
-    "womandrivings": 1797792404.1878967
+    "womandrivings": 1797806563.1667147
   },
   "directed_attempts": {
     "hatteras-lighthouse-choice-20261205": "2026-12-04T22:50:16+00:00"
