@@ -2482,6 +2482,55 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-20T06:04:07+00:00",
+      "account": "djtransitionsworlds",
+      "result": "quality_rejected",
+      "title": "The Club with the Membrane Wall",
+      "topic": "Cocoon Club Frankfurt 2004",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 6.20, spread 6, follow 5; Slide 0 and 6 use USD ($) while sources 0.0.1 and 0.0.6 specify Euros (€), which were not equivalent in 2004; Slide 0 claims $10 million was spent on a 'wall' while source 0.0.1 clarifies this was the cost for the entire interior design; Slide 3 uses image 03-05 which is from a different project (St",
+        "parts": {
+          "stop": 7,
+          "spread": 6,
+          "follow": 5,
+          "fit": 8
+        },
+        "worst": "Slide 3 for using a mismatched image from a stainless steel shopfitting company instead of the actual Cocoon Club membrane",
+        "blocking": [
+          "Slide 0 and 6 use USD ($) while sources 0.0.1 and 0.0.6 specify Euros (€), which were not equivalent in 2004",
+          "Slide 0 claims $10 million was spent on a 'wall' while source 0.0.1 clarifies this was the cost for the entire interior design",
+          "Slide 3 uses image 03-05 which is from a different project (Steelworks) and not the Cocoon Club"
+        ],
+        "cover": "Sven Väth spent $10 million on a club wall designed to absorb acoustic echoes.",
+        "payoff": "A $700,000 sound system worked with the architecture to ensure the acoustics remained precise."
+      },
+      "reason": "Visual QA declined: score 6.20, spread 6, follow 5; Slide 0 and 6 use USD ($) while sources 0.0.1 and 0.0.6 specify Euros (€), which were not equivalent in 2004; Slide 0 claims $10 million was spent on a 'wall' while source 0.0.1 clarifies this was the cost for the entire interior design; Slide 3 uses image 03-05 which is from a different project (St",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3-flash-preview"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -2491,7 +2540,7 @@
     "cookskillchief": 1797270991.7719657,
     "coverededit": 1796422444.14185,
     "dangerconstruction": 1796425015.68752,
-    "djtransitionsworlds": 1797716292.3584995,
+    "djtransitionsworlds": 1797746647.3319998,
     "monstrousmovies": 1796422964.461147,
     "privatehoroscope": 1797061039.0513742,
     "rockclimbermoments": 1796423263.1948805,
