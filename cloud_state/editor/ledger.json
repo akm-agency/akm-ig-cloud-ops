@@ -2617,10 +2617,44 @@
           "model": "gemini-3-flash-preview"
         }
       ]
+    },
+    {
+      "at": "2026-12-20T21:27:50+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "The 2004 Pregame Ejection Melee",
+      "topic": "Joey Porter and William Green pregame fight on November 7, 2004",
+      "reason": "Duplicate photo or missing documentary frame",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "photo_search",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.6-flash"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1797774152.266403,
+    "americanfootballfights": 1797802070.4380002,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
