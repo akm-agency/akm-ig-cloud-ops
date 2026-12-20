@@ -196,6 +196,20 @@
 
     dangerworksplanet__cloud-stock-466bf8b631832ca861c8@bfc611130a75f0c405e4ff5c2c6843111f3f98c6e1e8358979e74d4bfbe93a89.8fedec977df8c896bd50fdc0
 
+### @djtransitionsworlds · On New Year's Eve 1999, Carl Cox pulled off a feat no other DJ has ever matched.
+
+Исходный балл критика **8.7** · балл очереди **8.7** · API
+
+[Обложка](../cloud_state/posts/djtransitionsworlds/cloud-20261220-83092f61c493/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/djtransitionsworlds/cloud-20261220-83092f61c493/slides/01.jpg) · [2](../cloud_state/posts/djtransitionsworlds/cloud-20261220-83092f61c493/slides/02.jpg) · [3](../cloud_state/posts/djtransitionsworlds/cloud-20261220-83092f61c493/slides/03.jpg) · [4](../cloud_state/posts/djtransitionsworlds/cloud-20261220-83092f61c493/slides/04.jpg) · [5](../cloud_state/posts/djtransitionsworlds/cloud-20261220-83092f61c493/slides/05.jpg) · [6](../cloud_state/posts/djtransitionsworlds/cloud-20261220-83092f61c493/slides/06.jpg) · [7](../cloud_state/posts/djtransitionsworlds/cloud-20261220-83092f61c493/slides/07.jpg) · [8](../cloud_state/posts/djtransitionsworlds/cloud-20261220-83092f61c493/slides/08.jpg)
+
+**Подпись**
+
+    Carl Cox pulled off the ultimate nightlife feat on New Year's Eve 1999 by playing two midnight countdowns in two different countries.
+
+**Код версии для формы решения**
+
+    djtransitionsworlds__cloud-20261220-83092f61c493@6a518768330c48c7a37200d3d27c21b4adedaf04fbaad03a0b954e5eba081fee.ff0389de6ea1cc99bfa0bff9
+
 ### @fempulseofficial · 6 HOSPITAL RULES THAT WOULD NEVER FLY TODAY
 
 Исходный балл критика **9.1** · балл очереди **9.1** · ручная публикация
@@ -556,4 +570,4 @@
 
     wrestlingmomentsus__cloud-stock-08d1ff32331b35649e6a@9544daef1e98172735a41fd04c87fe58e27c1bc4baf7d030631a5c245f95fcda.8dad25476b3775e60c0e41f5
 
-<!-- posts-tree 38cfcf6e8bfb50149df76e95a29e35ec39ced6dc -->
+<!-- posts-tree 076638f3570428056ed0e8bab4951a54853c7294 -->
