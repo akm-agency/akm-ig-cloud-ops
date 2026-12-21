@@ -2734,10 +2734,32 @@
           "model": "gemini-3.5-flash"
         }
       ]
+    },
+    {
+      "at": "2026-12-21T07:11:49+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "The 2006 Miami-FIU Brawl",
+      "topic": "Miami Hurricanes vs FIU Golden Panthers, October 14, 2006",
+      "reason": "Fact edit changed the card count",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3-flash-preview"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1797815191.15464,
+    "americanfootballfights": 1797837109.712774,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
