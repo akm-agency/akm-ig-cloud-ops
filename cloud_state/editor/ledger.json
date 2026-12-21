@@ -2756,6 +2756,40 @@
           "model": "gemini-3-flash-preview"
         }
       ]
+    },
+    {
+      "at": "2026-12-21T09:33:16+00:00",
+      "account": "womandrivings",
+      "result": "quality_rejected",
+      "title": "the mirror that started in a purse",
+      "topic": "Dorothy Levitt and the invention of the rearview mirror, 1906",
+      "reason": "Duplicate photo or missing documentary frame",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "photo_search",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -2770,7 +2804,7 @@
     "privatehoroscope": 1797061039.0513742,
     "rockclimbermoments": 1796423263.1948805,
     "rocksfalls": 1796442454.2862446,
-    "womandrivings": 1797820312.6713214
+    "womandrivings": 1797845596.1215696
   },
   "directed_attempts": {
     "hatteras-lighthouse-choice-20261205": "2026-12-04T22:50:16+00:00"
