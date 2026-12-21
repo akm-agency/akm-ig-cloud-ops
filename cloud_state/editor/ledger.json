@@ -2790,10 +2790,32 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-21T17:49:42+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "Mike Tomlin's $100,000 Sideline Step",
+      "topic": "Mike Tomlin sideline interference against Jacoby Jones on Thanksgiving 2013",
+      "reason": "Fact edit changed the card count",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1797837109.712774,
+    "americanfootballfights": 1797875382.6543903,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
