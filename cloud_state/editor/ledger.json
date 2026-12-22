@@ -2893,10 +2893,67 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-22T07:29:07+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "The hit that changed NFL history",
+      "topic": "Jack Tatum hit on Darryl Stingley August 12 1978 preseason game",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 6.30, spread 6, follow 5; Slide 3 for presenting rule review claims that lack direct explicit backing in the primary text snippet.",
+        "parts": {
+          "stop": 7,
+          "spread": 6,
+          "follow": 5,
+          "fit": 9
+        },
+        "worst": "Slide 3 for presenting rule review claims that lack direct explicit backing in the primary text snippet.",
+        "blocking": [],
+        "cover": "On August 12, 1978, a routine preseason game between the Oakland Raiders and New England Patriots forever altered professional football.",
+        "payoff": "Decades later, the controversial play remains a haunting reminder of where football draws its hardest physical line."
+      },
+      "reason": "Copy revision repeated every previously rejected card",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "photo_search",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1797899031.179921,
+    "americanfootballfights": 1797924547.8767524,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
