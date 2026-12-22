@@ -3010,10 +3010,32 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-22T21:25:41+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "The Helmet Toss That Cost the Browns",
+      "topic": "Dwayne Rudd helmet toss September 8 2002 Browns vs Chiefs",
+      "reason": "Fact edit changed the card count",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1797954402.6256669,
+    "americanfootballfights": 1797974741.2133787,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
