@@ -3167,10 +3167,62 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-23T18:08:35+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "The Fight That Changed NFL Ejection Rules",
+      "topic": "Odell Beckham Jr. vs. Josh Norman (December 20, 2015)",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 7.30, spread 7, follow 6; Slide 3 contains a visible 'The New York Times' logo/watermark in the top right corner.; Slide 4 contains a visible 'The New York Times' logo/watermark in the top right corner.",
+        "parts": {
+          "stop": 8,
+          "spread": 7,
+          "follow": 6,
+          "fit": 10
+        },
+        "worst": "Slide 4: Redundant narrative beat that repeats the 'no ejection' claim from the cover and contains a prominent source watermark.",
+        "blocking": [
+          "Slide 3 contains a visible 'The New York Times' logo/watermark in the top right corner.",
+          "Slide 4 contains a visible 'The New York Times' logo/watermark in the top right corner."
+        ],
+        "cover": "When Odell Beckham Jr. launched helmet-first into Josh Norman in 2015, referees never ejected him—exposing a flaw that changed NFL rules.",
+        "payoff": "The failure to eject Beckham led NFL owners to pass a 2016 rule automatically ejecting any player penalized twice for unsportsmanlike conduct."
+      },
+      "reason": "Invalid text",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "revision",
+          "model": "gemini-3-flash-preview"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1798022731.8774133,
+    "americanfootballfights": 1798049315.2375636,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
