@@ -3064,6 +3064,77 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-23T09:48:42+00:00",
+      "account": "womandrivings",
+      "result": "quality_rejected",
+      "title": "The 150 MPH Lawnmower Record",
+      "topic": "Jessica Hawkins Honda Mean Mower V2 2019",
+      "resumed_qa": false,
+      "copy_revised": true,
+      "first_review": {
+        "reason": "Visual QA declined: score 6.20, spread 6, follow 5; Slide 0 claim 'faster than a supercar' is not established by Slide 0 source extracts.; Slide 3 location 'Germany's Lausitzring circuit' is not established by any Slide 3 source extract.",
+        "parts": {
+          "stop": 7,
+          "spread": 6,
+          "follow": 5,
+          "fit": 8
+        },
+        "worst": "Slide 3 includes location details (Lausitzring circuit) that fail verification against its assigned source extracts.",
+        "blocking": [
+          "Slide 0 claim 'faster than a supercar' is not established by Slide 0 source extracts.",
+          "Slide 3 location 'Germany's Lausitzring circuit' is not established by any Slide 3 source extract."
+        ],
+        "cover": "A driver in full racing gear once sat on a lawnmower and went zero to 100 mph faster than a supercar.",
+        "payoff": "The run set a Guinness World Record for the fastest accelerating lawnmower on the planet."
+      },
+      "revised_review": {
+        "reason": "Visual QA declined: score 6.80, spread 6, follow 6; Slide 1 claims Honda built the Mean Mower V2 in 2019, which is unverified by source extracts (it was developed in 2018).",
+        "parts": {
+          "stop": 8,
+          "spread": 6,
+          "follow": 6,
+          "fit": 8
+        },
+        "worst": "Slide 1 introduces an inaccurate build date ('In 2019') unsupported by its source extracts.",
+        "blocking": [
+          "Slide 1 claims Honda built the Mean Mower V2 in 2019, which is unverified by source extracts (it was developed in 2018)."
+        ],
+        "cover": "A riding lawnmower once accelerated from zero to 100 mph in just 6.29 seconds.",
+        "payoff": "The achievement officially set the Guinness World Record for the fastest-accelerating lawnmower."
+      },
+      "reason": "Visual QA declined: score 6.80, spread 6, follow 6; Slide 1 claims Honda built the Mean Mower V2 in 2019, which is unverified by source extracts (it was developed in 2018).",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "revision",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.6-flash"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -3078,7 +3149,7 @@
     "privatehoroscope": 1797061039.0513742,
     "rockclimbermoments": 1796423263.1948805,
     "rocksfalls": 1796442454.2862446,
-    "womandrivings": 1797978122.904118
+    "womandrivings": 1798019322.1918132
   },
   "directed_attempts": {
     "hatteras-lighthouse-choice-20261205": "2026-12-04T22:50:16+00:00"
