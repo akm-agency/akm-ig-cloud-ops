@@ -3268,10 +3268,32 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-23T23:27:25+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "The 2011 Head Coach Postgame Brawl",
+      "topic": "Harbaugh vs Schwartz postgame confrontation on October 16, 2011",
+      "reason": "Fact edit changed the card count",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1798049315.2375636,
+    "americanfootballfights": 1798068445.7797208,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
