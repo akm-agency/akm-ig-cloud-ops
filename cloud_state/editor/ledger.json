@@ -3320,10 +3320,59 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-24T11:22:30+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "When NFL's Quietest Receiver Snapped",
+      "topic": "A.J. Green and Jalen Ramsey fight on November 5, 2017",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 5.70, spread 5, follow 4; Slide 6 uses a generic player photo unrelated to the fine amount or A.J. Green's post-game quote.",
+        "parts": {
+          "stop": 7,
+          "spread": 5,
+          "follow": 4,
+          "fit": 9
+        },
+        "worst": "Slide 6 uses a generic player photo unrelated to the fine amount or A.J. Green's post-game quote.",
+        "blocking": [],
+        "cover": "On November 5, 2017, the NFL's quietest star lost his cool on live television.",
+        "payoff": "The league fined Green $42,541 for the brawl, while Green admitted Ramsey got under his skin."
+      },
+      "reason": "Copy revision repeated every previously rejected card",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1798068445.7797208,
+    "americanfootballfights": 1798111350.9376657,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
