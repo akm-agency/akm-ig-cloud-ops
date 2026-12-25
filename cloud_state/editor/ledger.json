@@ -3658,10 +3658,40 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-25T19:43:10+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "the thanksgiving brawl that proved george allen would pay for blood",
+      "topic": "1971 Dallas Cowboys at Washington Redskins Thanksgiving game",
+      "reason": "Too few suitable documentary frames",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3-flash-preview"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1798205545.6785913,
+    "americanfootballfights": 1798227790.5062308,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
