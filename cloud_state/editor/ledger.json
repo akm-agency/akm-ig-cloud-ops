@@ -3704,10 +3704,32 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-25T23:52:14+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "The Coin Toss That Broke the Rules",
+      "topic": "Phil Luckett and Jerome Bettis 1998 Thanksgiving coin toss",
+      "reason": "Fact edit changed the card count",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3-flash-preview"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1798227790.5062308,
+    "americanfootballfights": 1798242734.6097198,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
