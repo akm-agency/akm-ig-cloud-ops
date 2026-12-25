@@ -3531,10 +3531,76 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-25T13:32:25+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "The 2008 Panthers Teammate Punch",
+      "topic": "Steve Smith Sr. and Ken Lucas Training Camp Fight (2008)",
+      "resumed_qa": false,
+      "copy_revised": true,
+      "first_review": {
+        "reason": "Visual QA declined: score 6.00, spread 5, follow 4; Slide 6 uses a standard team photo which lacks the high-impact visual appeal needed for a strong finish.",
+        "parts": {
+          "stop": 8,
+          "spread": 5,
+          "follow": 4,
+          "fit": 9
+        },
+        "worst": "Slide 6 uses a standard team photo which lacks the high-impact visual appeal needed for a strong finish.",
+        "blocking": [],
+        "cover": "In 2008, an NFL receiver broke his teammate's nose at practice—and they still won the division.",
+        "payoff": "The Panthers finished 12–4, winning the NFC South title after overcoming a fight that could have broken them."
+      },
+      "revised_review": {
+        "reason": "Visual QA declined: score 6.00, spread 5, follow 4; Slide 4 image depicts a generic sideline/locker room scene that feels slightly ambiguous compared to explicit news stills.",
+        "parts": {
+          "stop": 8,
+          "spread": 5,
+          "follow": 4,
+          "fit": 9
+        },
+        "worst": "Slide 4 image depicts a generic sideline/locker room scene that feels slightly ambiguous compared to explicit news stills.",
+        "blocking": [],
+        "cover": "In 2008, an NFL receiver broke his teammate's nose at practice—and they still won the division.",
+        "payoff": "The Panthers finished 12-4, winning the NFC South title after overcoming a fight that could have broken them."
+      },
+      "reason": "Visual QA declined: score 6.00, spread 5, follow 4; Slide 4 image depicts a generic sideline/locker room scene that feels slightly ambiguous compared to explicit news stills.",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1798177399.4419436,
+    "americanfootballfights": 1798205545.6785913,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
