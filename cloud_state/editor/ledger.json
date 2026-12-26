@@ -3817,10 +3817,32 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-26T12:51:32+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "Texas vs Arkansas 1973 Brawl",
+      "topic": "1973 college football bench clearing brawl Texas vs Arkansas",
+      "reason": "Invalid text",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1798263590.0702121,
+    "americanfootballfights": 1798289492.7658489,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
