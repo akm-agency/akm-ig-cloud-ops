@@ -3839,6 +3839,53 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-26T15:11:46+00:00",
+      "account": "womandrivings",
+      "result": "quality_rejected",
+      "title": "the pink ferrari that conquered spa",
+      "topic": "Iron Dames 2022 24 Hours of Spa victory",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 6.30, spread 5, follow 5; Slide 4 uses a toy model car instead of the real racing car.",
+        "parts": {
+          "stop": 8,
+          "spread": 5,
+          "follow": 5,
+          "fit": 9
+        },
+        "worst": "Slide 4 uses a toy model photo for a real-world racing narrative.",
+        "blocking": [
+          "Slide 4 uses a toy model car instead of the real racing car."
+        ],
+        "cover": "The pink Ferrari that conquered Spa",
+        "payoff": "With the win, the Iron Dames became the first all-female crew to capture a class victory at the 24 Hours of Spa."
+      },
+      "reason": "Visual QA declined: score 6.30, spread 5, follow 5; Slide 4 uses a toy model car instead of the real racing car.",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -3853,7 +3900,7 @@
     "privatehoroscope": 1797061039.0513742,
     "rockclimbermoments": 1796423263.1948805,
     "rocksfalls": 1796442454.2862446,
-    "womandrivings": 1798271317.146866
+    "womandrivings": 1798297906.3533087
   },
   "directed_attempts": {
     "hatteras-lighthouse-choice-20261205": "2026-12-04T22:50:16+00:00"
