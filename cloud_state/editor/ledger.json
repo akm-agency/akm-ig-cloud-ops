@@ -4172,10 +4172,57 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-27T20:33:09+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "The Day Kevin Greene Attacked His Coach",
+      "topic": "Kevin Greene sideline attack on Kevin Steele, December 13, 1998",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 7.90, spread 8, follow 6; Slide 1 image mismatch: The photo shows Kevin Greene in a Pittsburgh Steelers jersey (black and yellow) while the text describes the Carolina Panthers; the image must match the team and text.",
+        "parts": {
+          "stop": 9,
+          "spread": 8,
+          "follow": 6,
+          "fit": 10
+        },
+        "worst": "Slide 1: Visual inconsistency; displaying the player in a rival team's uniform (Steelers) while discussing a specific Panthers game undermines the editorial authority.",
+        "blocking": [
+          "Slide 1 image mismatch: The photo shows Kevin Greene in a Pittsburgh Steelers jersey (black and yellow) while the text describes the Carolina Panthers; the image must match the team and text."
+        ],
+        "cover": "On December 13, 1998, a Pro Bowl linebacker lost control and grabbed his own coach on the sideline.",
+        "payoff": "Greene served his one-game suspension, returned to finish the season with 15 sacks, and earned a Pro Bowl selection."
+      },
+      "reason": "Visual QA declined: score 7.90, spread 8, follow 6; Slide 1 image mismatch: The photo shows Kevin Greene in a Pittsburgh Steelers jersey (black and yellow) while the text describes the Carolina Panthers; the image must match the team and text.",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3-flash-preview"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1798387376.1997235,
+    "americanfootballfights": 1798403589.3450541,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
