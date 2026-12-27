@@ -63,7 +63,16 @@ class Meta:
             raise StateError("Meta request failed without a verified response") from None
         if not r.ok or "error" in d:
             err=d.get("error",{})
-            raise StateError(f"Meta HTTP {r.status_code} code {err.get('code')} subcode {err.get('error_subcode')}")
+            # Log only exact requested collaborator handles mentioned in a tag error; never raw messages, URLs or tokens.
+            hint=""
+            if err.get("code")==210 and "collaborators" in params:
+                try:
+                    wanted=json.loads(params["collaborators"])
+                    message=" ".join(str(err.get(k,"")) for k in ("message","error_user_title","error_user_msg")).lower()
+                    matched=[h for h in wanted if isinstance(h,str) and HANDLE.fullmatch(h) and h.lower() in message]
+                    if matched: hint=" affected requested handles="+",".join(matched)
+                except (ValueError,TypeError): pass
+            raise StateError(f"Meta HTTP {r.status_code} code {err.get('code')} subcode {err.get('error_subcode')}"+hint)
         return d
     def verify_host(self,expected):
         a=self.request("GET",self.host_id,fields="id,username")
