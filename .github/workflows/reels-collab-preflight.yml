@@ -1,0 +1,48 @@
+name: Reels collab isolated preflight
+on:
+  push:
+    branches:
+      - feature/reels-collab-publisher
+    paths:
+      - 'reels_collab/**'
+      - '.github/workflows/reels-collab-preflight.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python -m pip -q install requests
+      - name: Offline unit tests
+        working-directory: reels_collab
+        run: python -m unittest -v
+      - name: Verify configured host connections (read-only)
+        working-directory: reels_collab
+        env:
+          META_ACCOUNTS_JSON: ${{ secrets.META_ACCOUNTS_JSON }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from collab_worker import Meta, StateError
+          raw=os.environ.get('META_ACCOUNTS_JSON')
+          if not raw:
+              print('Hosted account connection unavailable'); raise SystemExit(1)
+          accounts={a['username'].lower():a for a in json.loads(raw)}
+          required=('wrestlingmomentsus','womandrivings')
+          verified=0
+          for name in required:
+              if name not in accounts:
+                  print('Missing required host connection'); continue
+              try:
+                  Meta(accounts[name],'v27.0').verify_host(name)
+                  verified+=1
+              except (StateError, ValueError, KeyError):
+                  print('Host connection verification did not pass')
+          print(f'Verified host connections: {verified}/2')
+          if verified!=2: raise SystemExit(1)
+          PY
