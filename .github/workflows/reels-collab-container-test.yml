@@ -1,0 +1,46 @@
+name: Reels collab nonpublic container test
+on:
+  push:
+    branches:
+      - feature/reels-collab-publisher
+    paths:
+      - '.github/workflows/reels-collab-container-test.yml'
+permissions:
+  contents: read
+jobs:
+  unpublished:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python -m pip -q install requests
+      - name: Create silent neutral test video
+        run: ffmpeg -hide_banner -loglevel error -f lavfi -i color=c=black:s=720x1280:r=30 -f lavfi -i anullsrc=r=44100:cl=stereo -t 5 -c:v libx264 -pix_fmt yuv420p -c:a aac -movflags +faststart /tmp/neutral-test.mp4
+      - name: Test two real coauthor upload routes, without publishing
+        working-directory: reels_collab
+        env:
+          META_ACCOUNTS_JSON: ${{ secrets.META_ACCOUNTS_JSON }}
+        run: |
+          python - <<'PY'
+          import json, os, time
+          from pathlib import Path
+          from collab_worker import Meta
+          accounts={a['username'].lower():a for a in json.loads(os.environ['META_ACCOUNTS_JSON'])}
+          groups={'wrestlingmomentsus':['coverededit','privatehoroscope','foodservicecrash'],'womandrivings':['cookskillchief','rockclimbermoments','djtransitionsworlds']}
+          results=[]
+          for host,co in groups.items():
+              m=Meta(accounts[host],'v27.0'); m.verify_host(host)
+              cid,uri=m.create({'collaborators':co,'caption':'Unpublished technical test','classification':'unbranded'})
+              m.upload(uri,cid,Path('/tmp/neutral-test.mp4'))
+              status='IN_PROGRESS'
+              for _ in range(24):
+                  status=m.status(cid)
+                  if status in ('FINISHED','ERROR','EXPIRED','PUBLISHED'): break
+                  time.sleep(5)
+              print(f'{host}: nonpublic container {status}; collaborators requested: {len(co)}')
+              results.append(status)
+          if results!=['FINISHED','FINISHED']: raise SystemExit(1)
+          print('Two unpublished containers processed; no media_publish request.')
+          PY
