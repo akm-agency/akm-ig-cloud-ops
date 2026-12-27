@@ -28,9 +28,9 @@ jobs:
           import json,os,time
           from collab_worker import Meta,StateError
           accounts={a['username'].lower():a for a in json.loads(os.environ['META_ACCOUNTS_JSON'])}
-          host='wrestlingmomentsus'
-          mid='18146486374714716'
-          expected={'coverededit','privatehoroscope','foodservicecrash'}
+          host='womandrivings'
+          mid='18106562687544649'
+          expected={'cookskillchief','rockclimbermoments','djtransitionsworlds'}
           caption='Broooo💀😂\n\n@betonline_ag'
           owner=Meta(accounts[host],'v27.0');owner.verify_host(host)
           rec=owner.request('GET',mid,fields='id,username,caption,permalink,media_product_type,collaborators')
