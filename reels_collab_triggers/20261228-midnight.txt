@@ -1,0 +1,1 @@
+Authorized scheduled midnight release: not before 2026-12-28T00:00:00+03:00. Batch uses only verified ready containers.
