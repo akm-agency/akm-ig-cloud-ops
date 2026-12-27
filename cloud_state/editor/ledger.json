@@ -4107,10 +4107,59 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-27T16:02:56+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "The 2014 Miami Beach Bowl Brawl",
+      "topic": "2014 Miami Beach Bowl postgame brawl between BYU and Memphis",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 5.70, spread 4, follow 4; Slide 6 uses an irrelevant image showing a player pushing against opposing staff rather than cleanly illustrating the team-wide disciplinary player suspensions.",
+        "parts": {
+          "stop": 8,
+          "spread": 4,
+          "follow": 4,
+          "fit": 9
+        },
+        "worst": "Slide 6 uses an irrelevant image showing a player pushing against opposing staff rather than cleanly illustrating the team-wide disciplinary player suspensions.",
+        "blocking": [],
+        "cover": "The 2014 bowl game that ended in a bloody bench-clearing brawl on live TV.",
+        "payoff": "Following a review of the incident, Memphis suspended 12 players for their roles in the fight."
+      },
+      "reason": "Copy revision repeated every previously rejected card",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1798360763.1562657,
+    "americanfootballfights": 1798387376.1997235,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
