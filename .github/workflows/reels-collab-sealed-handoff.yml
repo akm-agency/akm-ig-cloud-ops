@@ -86,3 +86,5 @@ jobs:
           print('Original video container status:',status,'; coauthors:',len(job['collaborators']),'; no publish request')
           if status!='FINISHED':raise RuntimeError('Original container failed')
           PY
+
+# second authorized media transfer 2026-12-27 22:05 MSK
