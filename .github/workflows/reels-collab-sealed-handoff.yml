@@ -1,0 +1,88 @@
+name: Reels collab sealed private handoff
+on:
+  push:
+    branches:
+      - feature/reels-collab-publisher
+    paths:
+      - '.github/workflows/reels-collab-sealed-handoff.yml'
+permissions:
+  contents: write
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python -m pip -q install requests cryptography
+      - name: Receive one encrypted job and prepare unpublished media
+        working-directory: reels_collab
+        env:
+          GH_TOKEN: ${{ github.token }}
+          META_ACCOUNTS_JSON: ${{ secrets.META_ACCOUNTS_JSON }}
+        run: |
+          python - <<'PY'
+          import base64, hashlib, json, os, time
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          import requests
+          from cryptography.hazmat.primitives import hashes,serialization
+          from cryptography.hazmat.primitives.asymmetric import padding,rsa
+          from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+          from collab_worker import Meta, validate_job, protect_upload
+          api='https://api.github.com/repos/'+os.environ['GITHUB_REPOSITORY']+'/contents/reels_collab_relay/'+os.environ['GITHUB_RUN_ID']+'/'
+          branch='feature/reels-collab-publisher'
+          gh=requests.Session();gh.headers.update(Authorization='Bearer '+os.environ['GH_TOKEN'],Accept='application/vnd.github+json')
+          def put(name,data):
+              r=gh.put(api+name,json={'branch':branch,'message':'Sealed relay metadata: '+name,'content':base64.b64encode(data).decode()},timeout=30)
+              if not r.ok: raise RuntimeError('Relay metadata write failed')
+          def get(name):
+              r=gh.get(api+name,params={'ref':branch},timeout=30)
+              if r.status_code==404:return None
+              if not r.ok:raise RuntimeError('Relay read failed')
+              return base64.b64decode(r.json()['content'])
+          key=rsa.generate_private_key(public_exponent=65537,key_size=2048)
+          pem=key.public_key().public_bytes(serialization.Encoding.PEM,serialization.PublicFormat.SubjectPublicKeyInfo)
+          put('public.pem',pem)
+          print('Relay public key ready; waiting for sealed one-job envelope',flush=True)
+          envelope=None
+          for _ in range(90):
+              envelope=get('envelope.json')
+              if envelope:break
+              time.sleep(5)
+          if not envelope:raise RuntimeError('Sealed envelope not received')
+          obj=json.loads(envelope)
+          cek=key.decrypt(base64.b64decode(obj['key']),padding.OAEP(mgf=padding.MGF1(hashes.SHA256()),algorithm=hashes.SHA256(),label=None))
+          job=json.loads(AESGCM(cek).decrypt(base64.b64decode(obj['nonce']),base64.b64decode(obj['ciphertext']),None))
+          signed=job.pop('download_url'); u=urlsplit(signed)
+          if u.scheme!='https' or not u.hostname or u.username or u.password:raise RuntimeError('Invalid source')
+          asset=Path('/tmp')/Path(job['source_video']).name
+          job['source_video']=asset.name
+          try:
+              with requests.get(signed,stream=True,timeout=60) as res:
+                  if not res.ok:raise RuntimeError('Source fetch failed')
+                  with asset.open('wb') as f:
+                      count=0
+                      for chunk in res.iter_content(1024*1024):
+                          count+=len(chunk)
+                          if count>int(job['expected_bytes']):raise RuntimeError('Source length exceeded')
+                          f.write(chunk)
+              if count!=int(job['expected_bytes']):raise RuntimeError('Source length mismatch')
+          except requests.RequestException:raise RuntimeError('Private source transfer failed') from None
+          validate_job(job,Path('/tmp'),prepare=True)
+          print('Exact original video hash and bytes verified',flush=True)
+          acc={a['username'].lower():a for a in json.loads(os.environ['META_ACCOUNTS_JSON'])}
+          m=Meta(acc[job['host'].lower()],'v27.0');m.verify_host(job['host'])
+          cid,uri=m.create(job);protect_upload(uri,cid);m.upload(uri,cid,asset)
+          status='IN_PROGRESS'
+          for _ in range(48):
+              status=m.status(cid)
+              if status in ('FINISHED','ERROR','EXPIRED','PUBLISHED'):break
+              time.sleep(5)
+          result=json.dumps({'host':job['host'],'status':status,'container_id':cid,'collaborators':job['collaborators'],'caption':job['caption'],'sha256':job['sha256']}).encode()
+          nonce=os.urandom(12)
+          put('receipt.json',json.dumps({'nonce':base64.b64encode(nonce).decode(),'ciphertext':base64.b64encode(AESGCM(cek).encrypt(nonce,result,None)).decode()}).encode())
+          print('Original video container status:',status,'; coauthors:',len(job['collaborators']),'; no publish request')
+          if status!='FINISHED':raise RuntimeError('Original container failed')
+          PY
