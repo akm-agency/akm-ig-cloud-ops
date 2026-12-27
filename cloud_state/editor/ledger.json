@@ -3979,10 +3979,57 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-27T01:22:43+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "When the 1978 Preseason Turned Tragic",
+      "topic": "1978 Jack Tatum hit on Darryl Stingley",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 4.00, spread 4, follow 3; Slide 0 and the closing page use a baseball stadium (Oakland Coliseum configured for baseball with a baseball diamond visible) instead of a football setting/gridiron view.",
+        "parts": {
+          "stop": 4,
+          "spread": 4,
+          "follow": 3,
+          "fit": 7
+        },
+        "worst": "Slide 0 uses a prominent baseball field image for an American football post.",
+        "blocking": [
+          "Slide 0 and the closing page use a baseball stadium (Oakland Coliseum configured for baseball with a baseball diamond visible) instead of a football setting/gridiron view."
+        ],
+        "cover": "August 12, 1978, brought a routine preseason matchup between the New England Patriots and Oakland Raiders to the Oakland Coliseum.",
+        "payoff": "The tragic injury immediately ignited intense debates among coaches and executives regarding the limits of violence in professional football."
+      },
+      "reason": "Visual QA declined: score 4.00, spread 4, follow 3; Slide 0 and the closing page use a baseball stadium (Oakland Coliseum configured for baseball with a baseball diamond visible) instead of a football setting/gridiron view.",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1798321235.4789023,
+    "americanfootballfights": 1798334563.0239532,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
