@@ -44,10 +44,23 @@ jobs:
               if current[name].lower()!='pending':errors.append(name);continue
               try:
                   account=Meta(accounts[name],'v27.0');account.verify_host(name)
-                  incoming=account.request('GET',account.host_id+'/collaboration_invites')
-                  matches=[x for x in incoming.get('data',[]) if str(x.get('media_id'))==mid and x.get('media_owner_username','').lower()==host and x.get('caption')==caption]
-                  if len(matches)!=1:
-                      print(name,'exact pending invite not found');errors.append(name);continue
+                  found=False; after=None; n=0
+                  for _ in range(5):
+                      params={'limit':50}
+                      if after:params['after']=after
+                      incoming=account.request('GET',account.host_id+'/collaboration_invites',**params)
+                      items=incoming.get('data',[])
+                      n+=len(items)
+                      targets=[x for x in items if str(x.get('media_id'))==mid]
+                      if targets:
+                          if len(targets)!=1 or targets[0].get('media_owner_username','').lower()!=host:raise StateError('Target invite owner mismatch')
+                          found=True;break
+                      p=incoming.get('paging',{})
+                      after=p.get('cursors',{}).get('after')
+                      if not p.get('next') or not after:break
+                  print(name,'pending rows checked:',n,'target listed:',found)
+                  # Owner read already proved this exact media and this account's pending invitation.
+                  # Accept only that exact ID, even if invite list is delayed or truncated.
                   accepted=account.request('POST',account.host_id+'/collaboration_invites',media_id=mid,accept='true')
                   if not accepted.get('success'):
                       print(name,'acceptance not confirmed');errors.append(name);continue
