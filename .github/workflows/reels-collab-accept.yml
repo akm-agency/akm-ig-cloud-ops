@@ -1,0 +1,65 @@
+name: Reels collab accept three exact invitations
+on:
+  push:
+    branches:
+      - feature/reels-collab-publisher
+    paths:
+      - '.github/workflows/reels-collab-accept.yml'
+permissions:
+  contents: read
+concurrency:
+  group: reels-collab-accept-exact
+  cancel-in-progress: false
+jobs:
+  accept:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python -m pip -q install requests
+      - name: Verify and accept only authorized exact public media
+        working-directory: reels_collab
+        env:
+          META_ACCOUNTS_JSON: ${{ secrets.META_ACCOUNTS_JSON }}
+        run: |
+          python - <<'PY'
+          import json,os,time
+          from collab_worker import Meta,StateError
+          accounts={a['username'].lower():a for a in json.loads(os.environ['META_ACCOUNTS_JSON'])}
+          host='wrestlingmomentsus'
+          mid='18146486374714716'
+          expected={'coverededit','privatehoroscope','foodservicecrash'}
+          caption='Broooo💀😂\n\n@betonline_ag'
+          owner=Meta(accounts[host],'v27.0');owner.verify_host(host)
+          rec=owner.request('GET',mid,fields='id,username,caption,permalink,media_product_type,collaborators')
+          if rec.get('id')!=mid or rec.get('username')!=host or rec.get('caption')!=caption or rec.get('media_product_type')!='REELS':
+              raise RuntimeError('Exact published reel not verified')
+          current={x['username']:x['invite_status'] for x in rec.get('collaborators',{}).get('data',[])}
+          if set(current)!=expected:raise RuntimeError('Unexpected collaborators, no acceptance')
+          errors=[]
+          for name in sorted(expected):
+              if current[name].lower()=='accepted':print(name,'already accepted');continue
+              if current[name].lower()!='pending':errors.append(name);continue
+              try:
+                  account=Meta(accounts[name],'v27.0');account.verify_host(name)
+                  incoming=account.request('GET',account.host_id+'/collaboration_invites')
+                  matches=[x for x in incoming.get('data',[]) if str(x.get('media_id'))==mid and x.get('media_owner_username','').lower()==host and x.get('caption')==caption]
+                  if len(matches)!=1:
+                      print(name,'exact pending invite not found');errors.append(name);continue
+                  accepted=account.request('POST',account.host_id+'/collaboration_invites',media_id=mid,accept='true')
+                  if not accepted.get('success'):
+                      print(name,'acceptance not confirmed');errors.append(name);continue
+                  print(name,'acceptance request successful')
+              except (StateError,KeyError,ValueError) as e:
+                  print(name,'not accepted:',str(e) if isinstance(e,StateError) else type(e).__name__);errors.append(name)
+          for _ in range(6):
+              check=owner.request('GET',mid,fields='collaborators')
+              final={x['username']:x['invite_status'] for x in check.get('collaborators',{}).get('data',[])}
+              if set(final)==expected and all(v.lower()=='accepted' for v in final.values()):break
+              time.sleep(3)
+          print('VERIFIED_COLLABORATORS',json.dumps(final,sort_keys=True))
+          if set(final)!=expected or any(v.lower()!='accepted' for v in final.values()):raise SystemExit(1)
+          print('All three coauthors accepted; same published media ID')
+          PY
