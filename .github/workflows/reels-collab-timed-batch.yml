@@ -61,7 +61,7 @@ jobs:
           if due.tzinfo is None or (due-dt.datetime.now(dt.timezone.utc)).total_seconds()>600:raise RuntimeError('Invalid or excessively early release time')
           expected={'wrestlingmomentsus':['coverededit','privatehoroscope','foodservicecrash'],'womandrivings':['cookskillchief','rockclimbermoments','djtransitionsworlds']}
           jobs=batch['jobs']
-          if len(jobs)!=2 or {j['host'] for j in jobs}!=set(expected):raise RuntimeError('Wrong batch')
+          if not 1<=len(jobs)<=2 or len({j['host'] for j in jobs})!=len(jobs) or not {j['host'] for j in jobs}<=set(expected):raise RuntimeError('Wrong batch')
           acc={a['username'].lower():a for a in json.loads(os.environ['META_ACCOUNTS_JSON'])}
           def get_meta(name):
               m=Meta(acc[name],'v27.0');m.verify_host(name);return m
@@ -117,5 +117,5 @@ jobs:
               print(host,'VERIFIED_COLLABORATORS',json.dumps(final,sort_keys=True),flush=True)
           nonce=os.urandom(12)
           put(run+'receipt.json',json.dumps({'nonce':base64.b64encode(nonce).decode(),'ciphertext':base64.b64encode(AESGCM(cek).encrypt(nonce,json.dumps(results).encode(),None)).decode()}).encode())
-          if len(results)!=2 or any('receipt' not in r or len(r.get('collaborator_status',{}))!=3 or any(v.lower()!='accepted' for v in r['collaborator_status'].values()) for r in results):raise SystemExit(1)
+          if len(results)!=len(jobs) or any('receipt' not in r or len(r.get('collaborator_status',{}))!=3 or any(v.lower()!='accepted' for v in r['collaborator_status'].values()) for r in results):raise SystemExit(1)
           PY
