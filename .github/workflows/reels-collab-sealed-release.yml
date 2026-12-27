@@ -92,3 +92,5 @@ jobs:
           print('Host published and exact caption verified:',rec['permalink'],flush=True)
           print('Requested real collaborators:',len(co),'; acceptance separately verified only if available.')
           PY
+
+# second authorized release 2026-12-27 22:05 MSK
