@@ -1,0 +1,121 @@
+name: Reels collab sealed timed batch
+on:
+  push:
+    branches:
+      - feature/reels-collab-publisher
+    paths:
+      - 'reels_collab_triggers/20261228-midnight.txt'
+permissions:
+  contents: write
+concurrency:
+  group: reels-collab-midnight-20261228
+  cancel-in-progress: false
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python -m pip -q install requests cryptography
+      - name: Receive authorized timed batch, publish and accept exact invites
+        working-directory: reels_collab
+        env:
+          GH_TOKEN: ${{ github.token }}
+          META_ACCOUNTS_JSON: ${{ secrets.META_ACCOUNTS_JSON }}
+        run: |
+          python - <<'PY'
+          import base64, datetime as dt, hashlib, json, os, time
+          from urllib.parse import urlsplit
+          import requests
+          from cryptography.hazmat.primitives import hashes,serialization
+          from cryptography.hazmat.primitives.asymmetric import padding,rsa
+          from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+          from collab_worker import Meta,StateError
+          root='https://api.github.com/repos/'+os.environ['GITHUB_REPOSITORY']+'/contents/reels_collab_relay/'
+          run=os.environ['GITHUB_RUN_ID']+'/'
+          branch='feature/reels-collab-publisher'
+          gh=requests.Session();gh.headers.update(Authorization='Bearer '+os.environ['GH_TOKEN'],Accept='application/vnd.github+json')
+          def put(name,data):
+              r=gh.put(root+name,json={'branch':branch,'message':'Collab relay metadata: '+name,'content':base64.b64encode(data).decode()},timeout=30)
+              if not r.ok:raise RuntimeError('Receipt metadata write not verified')
+          def get(name):
+              r=gh.get(root+name,params={'ref':branch},timeout=30)
+              if r.status_code==404:return None
+              if not r.ok:raise RuntimeError('Relay read failed')
+              return base64.b64decode(r.json()['content'])
+          key=rsa.generate_private_key(public_exponent=65537,key_size=2048)
+          put(run+'public.pem',key.public_key().public_bytes(serialization.Encoding.PEM,serialization.PublicFormat.SubjectPublicKeyInfo))
+          print('Timed batch key ready',flush=True)
+          enc=None
+          for _ in range(90):
+              enc=get(run+'envelope.json')
+              if enc:break
+              time.sleep(5)
+          if not enc:raise RuntimeError('Sealed batch approval missing')
+          obj=json.loads(enc)
+          cek=key.decrypt(base64.b64decode(obj['key']),padding.OAEP(mgf=padding.MGF1(hashes.SHA256()),algorithm=hashes.SHA256(),label=None))
+          batch=json.loads(AESGCM(cek).decrypt(base64.b64decode(obj['nonce']),base64.b64decode(obj['ciphertext']),None))
+          due=dt.datetime.fromisoformat(batch['not_before'])
+          if due.tzinfo is None or (due-dt.datetime.now(dt.timezone.utc)).total_seconds()>600:raise RuntimeError('Invalid or excessively early release time')
+          expected={'wrestlingmomentsus':['coverededit','privatehoroscope','foodservicecrash'],'womandrivings':['cookskillchief','rockclimbermoments','djtransitionsworlds']}
+          jobs=batch['jobs']
+          if len(jobs)!=2 or {j['host'] for j in jobs}!=set(expected):raise RuntimeError('Wrong batch')
+          acc={a['username'].lower():a for a in json.loads(os.environ['META_ACCOUNTS_JSON'])}
+          def get_meta(name):
+              m=Meta(acc[name],'v27.0');m.verify_host(name);return m
+          prepared=[]
+          for job in jobs:
+              co=job['collaborators'];host=job['host'];cid=str(job['container_id'])
+              if co!=expected[host] or not cid.isdecimal() or not job.get('user_authorized') or job.get('classification')!='restricted_organic' or not job.get('audience_verified') or job.get('minimum_age',0)<18 or not job.get('compliance_evidence'):
+                  raise RuntimeError('Batch eligibility not confirmed')
+              m=get_meta(host)
+              guard='intent-'+hashlib.sha256(cid.encode()).hexdigest()+'.json'
+              if get(guard) or m.status(cid)!='FINISHED':raise RuntimeError('Container not ready or previous intent exists; no duplicate')
+              prepared.append((job,m,cid,guard))
+          while dt.datetime.now(dt.timezone.utc)<due:
+              time.sleep(min(2,max(0.1,(due-dt.datetime.now(dt.timezone.utc)).total_seconds())))
+          if dt.datetime.now(dt.timezone.utc)-due>dt.timedelta(minutes=15):raise RuntimeError('Release window missed')
+          results=[]
+          for job,m,cid,guard in prepared:
+              try:
+                  now=dt.datetime.now(dt.timezone.utc)
+                  feed=m.request('GET',m.host_id+'/media',limit=30,fields='id,caption,timestamp,media_product_type')['data']
+                  if any(x.get('media_product_type')=='REELS' and x.get('caption')==job['caption'] and now-dt.datetime.fromisoformat(x['timestamp'])<dt.timedelta(minutes=15) for x in feed):raise StateError('Recent identical caption; stop for duplicate reconciliation')
+                  if m.status(cid)!='FINISHED' or get(guard):raise StateError('Container not ready or duplicate intent')
+                  put(guard,json.dumps({'status':'intent','run_id':os.environ['GITHUB_RUN_ID'],'asset_sha256':job['sha256']}).encode())
+                  mid=m.publish(cid)
+                  rec=m.request('GET',mid,fields='id,username,timestamp,permalink,media_product_type,caption,collaborators')
+                  if str(rec.get('id'))!=mid or rec.get('username')!=job['host'] or rec.get('caption')!=job['caption'] or rec.get('media_product_type')!='REELS' or not rec.get('permalink') or not rec.get('timestamp'):raise StateError('Publication receipt requires reconciliation')
+                  status={x['username']:x['invite_status'] for x in rec.get('collaborators',{}).get('data',[])}
+                  if set(status)!=set(job['collaborators']):raise StateError('Unexpected collaborators, no acceptance')
+                  results.append({'receipt':rec,'asset_sha256':job['sha256'],'collaborator_status':status})
+                  print('Published',job['host'],rec['permalink'],flush=True)
+              except StateError as e:
+                  results.append({'host':job['host'],'error':str(e)})
+          for result in results:
+              if 'receipt' not in result:continue
+              rec=result['receipt']; host=rec['username'];mid=rec['id']; owner=get_meta(host)
+              for name,status in result['collaborator_status'].items():
+                  if status.lower()!='pending':continue
+                  try:
+                      inviter=get_meta(name)
+                      # Verify exact owner's requested pending record, use official accepting edge.
+                      invites=inviter.request('GET',inviter.host_id+'/collaboration_invites',limit=50)
+                      targets=[x for x in invites.get('data',[]) if str(x.get('media_id'))==mid]
+                      if targets and any(x.get('media_owner_username','').lower()!=host for x in targets):raise StateError('Unexpected invitation owner')
+                      answer=inviter.request('POST',inviter.host_id+'/collaboration_invites',media_id=mid,accept='true')
+                      print(name,'accept request success',bool(answer.get('success')),flush=True)
+                  except StateError as e: print(name,'acceptance not verified',str(e),flush=True)
+              for _ in range(6):
+                  c=owner.request('GET',mid,fields='collaborators')
+                  final={x['username']:x['invite_status'] for x in c.get('collaborators',{}).get('data',[])}
+                  if set(final)==set(expected[host]) and all(v.lower()=='accepted' for v in final.values()):break
+                  time.sleep(3)
+              result['collaborator_status']=final
+              print(host,'VERIFIED_COLLABORATORS',json.dumps(final,sort_keys=True),flush=True)
+          nonce=os.urandom(12)
+          put(run+'receipt.json',json.dumps({'nonce':base64.b64encode(nonce).decode(),'ciphertext':base64.b64encode(AESGCM(cek).encrypt(nonce,json.dumps(results).encode(),None)).decode()}).encode())
+          if len(results)!=2 or any('receipt' not in r or len(r.get('collaborator_status',{}))!=3 or any(v.lower()!='accepted' for v in r['collaborator_status'].values()) for r in results):raise SystemExit(1)
+          PY
