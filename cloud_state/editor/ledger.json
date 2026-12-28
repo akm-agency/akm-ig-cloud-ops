@@ -4314,10 +4314,62 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-28T07:57:44+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "When 1987 Replacement Players Turned the NFL Into a Street Fight",
+      "topic": "1987 NFL replacement players strike games and bench-clearing brawls",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 3.40, spread 3, follow 2; Slide 6 concludes with an unsupported speculation written in present tense about future sports impact rather than historical fact.; No specific prompt/question or Part 2 teaser on the closing frame.",
+        "parts": {
+          "stop": 4,
+          "spread": 3,
+          "follow": 2,
+          "fit": 7
+        },
+        "worst": "Slide 6 uses vague speculative phrasing about the future of professional team sports without clear verification.",
+        "blocking": [
+          "Slide 6 concludes with an unsupported speculation written in present tense about future sports impact rather than historical fact.",
+          "No specific prompt/question or Part 2 teaser on the closing frame."
+        ],
+        "cover": "In October 1987, the NFL player strike forced owners to field emergency replacement rosters overnight.",
+        "payoff": "The strike may have a significant impact on the future of not only football but other professional team sports."
+      },
+      "reason": "Copy revision repeated every previously rejected card",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1798419270.7951956,
+    "americanfootballfights": 1798444664.060627,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
