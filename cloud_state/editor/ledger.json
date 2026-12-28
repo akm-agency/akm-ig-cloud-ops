@@ -4241,10 +4241,67 @@
           "model": "gemini-3-flash-preview"
         }
       ]
+    },
+    {
+      "at": "2026-12-28T00:54:30+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "Florida vs Florida State 1997 Sugar Bowl",
+      "topic": "Florida Gators 52-20 win over Florida State in the 1997 Sugar Bowl",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 6.00, spread 5, follow 4; Slide 1 uses an unfiltered full team roster photo which lacks a powerful focal face and proper framing.",
+        "parts": {
+          "stop": 8,
+          "spread": 5,
+          "follow": 4,
+          "fit": 9
+        },
+        "worst": "Slide 1 uses an unfiltered full team roster photo which lacks a powerful focal face and proper framing.",
+        "blocking": [],
+        "cover": "Florida State beat Florida in late 1996, but the Sugar Bowl rematch turned into an absolute beatdown.",
+        "payoff": "The 32-point blowout sealed Florida's first-ever consensus national championship."
+      },
+      "reason": "Copy revision repeated every previously rejected card",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "photo_search",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1798403589.3450541,
+    "americanfootballfights": 1798419270.7951956,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
