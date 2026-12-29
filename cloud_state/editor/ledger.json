@@ -4511,10 +4511,32 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-29T18:43:21+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "The Unflagged Hit That Cost $21,000",
+      "topic": "Golden Tate blindside block on Sean Lee in September 2012",
+      "reason": "Fact edit changed the card count",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1798541088.379778,
+    "americanfootballfights": 1798569801.3140092,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
