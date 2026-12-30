@@ -4582,10 +4582,59 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-30T00:22:20+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "When The Bengals And Steelers Brought The Brawl To The Bench",
+      "topic": "Cincinnati Bengals versus Pittsburgh Steelers 2007 sideline clash",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 3.10, spread 2, follow 1; Fabricated rule/league office action: claiming the NFL ordered permanent high-definition security monitors inside every stadium tunnel as a direct response to this incident is entirely unsubstantiated by the provided evidence.; Major image mismatch on slide 4: depicts an unrelated game featuring Aar",
+        "parts": {
+          "stop": 5,
+          "spread": 2,
+          "follow": 1,
+          "fit": 7
+        },
+        "worst": "Slide 4 displays a completely unrelated player (Aaron Rodgers) and team colors, failing basic visual fact-checking.",
+        "blocking": [
+          "Fabricated rule/league office action: claiming the NFL ordered permanent high-definition security monitors inside every stadium tunnel as a direct response to this incident is entirely unsubstantiated by the provided evidence.",
+          "Major image mismatch on slide 4: depicts an unrelated game featuring Aaron Rodgers (#8) instead of the mentioned Bengals-Steelers matchup.",
+          "Slide 2 features an unrelated graphic/broadcast screen from a Chiefs game rather than the cited Steelers-Bengals rivalry context."
+        ],
+        "cover": "Division games in the AFC North always carried extra heat under the stadium lights.",
+        "payoff": "The league office responded by ordering permanent high-definition security monitors inside every stadium tunnel."
+      },
+      "reason": "Visual QA declined: score 3.10, spread 2, follow 1; Fabricated rule/league office action: claiming the NFL ordered permanent high-definition security monitors inside every stadium tunnel as a direct response to this incident is entirely unsubstantiated by the provided evidence.; Major image mismatch on slide 4: depicts an unrelated game featuring Aar",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1798569801.3140092,
+    "americanfootballfights": 1798590140.38624,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
