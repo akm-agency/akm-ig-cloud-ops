@@ -4753,10 +4753,48 @@
           "model": "gemini-3.1-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-30T15:58:56+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "When the Lambeau Tunnel Turned Into a War Zone",
+      "topic": "1994 Chicago Bears vs Green Bay Packers Halloween tunnel brawl",
+      "reason": "Duplicate photo or missing documentary frame",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "photo_search",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1798616934.9757657,
+    "americanfootballfights": 1798646336.1986856,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
