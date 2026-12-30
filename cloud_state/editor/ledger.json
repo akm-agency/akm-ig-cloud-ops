@@ -4807,10 +4807,59 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-30T21:58:35+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "The Flea Kicker Miracle",
+      "topic": "Nebraska vs Missouri November 8 1997",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 5.70, spread 5, follow 4; Duplicate photos: Slides 3, 4, and 5 use the exact same image.; Image mismatch: Slide 3 describes Shevin Wiggins on his back, but the image shows Matt Davison (#3) diving.; Generic image violation: Slide 0 uses a modern photograph (featuring modern 'ZOU' branding) to represent a specific 1997 event.",
+        "parts": {
+          "stop": 7,
+          "spread": 5,
+          "follow": 4,
+          "fit": 9
+        },
+        "worst": "Slide 4: Repeated use of the same image from Slide 3 and Slide 5, creating a stagnant visual experience.",
+        "blocking": [
+          "Duplicate photos: Slides 3, 4, and 5 use the exact same image.",
+          "Image mismatch: Slide 3 describes Shevin Wiggins on his back, but the image shows Matt Davison (#3) diving.",
+          "Generic image violation: Slide 0 uses a modern photograph (featuring modern 'ZOU' branding) to represent a specific 1997 event."
+        ],
+        "cover": "Missouri fans rushed the field in 1997 believing they had just upset top-ranked Nebraska.",
+        "payoff": "Referees ruled the foot deflection unintentional, validating the touchdown that forced overtime."
+      },
+      "reason": "Visual QA declined: score 5.70, spread 5, follow 4; Duplicate photos: Slides 3, 4, and 5 use the exact same image.; Image mismatch: Slide 3 describes Shevin Wiggins on his back, but the image shows Matt Davison (#3) diving.; Generic image violation: Slide 0 uses a modern photograph (featuring modern 'ZOU' branding) to represent a specific 1997 event.",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3-flash-preview"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1798646336.1986856,
+    "americanfootballfights": 1798667915.8721752,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
