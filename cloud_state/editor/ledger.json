@@ -4700,6 +4700,59 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-30T09:46:40+00:00",
+      "account": "womandrivings",
+      "result": "quality_rejected",
+      "title": "the mirror that hides the road",
+      "topic": "The 2022 Los Angeles wet cement incident and the science of specular reflection",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 4.20, spread 4, follow 3; Slide 1 uses a stock photo of a Mazda CX-5 that does not match the incident described (Waymo in wet cement).; Slide 5 uses a generic stock photo of a car on a wet road that does not illustrate the specific 'wet cement' trap described.; Slide 6 uses a generic road construction sign instead of a narra",
+        "parts": {
+          "stop": 5,
+          "spread": 4,
+          "follow": 3,
+          "fit": 6
+        },
+        "worst": "Slide 1, as it uses an irrelevant stock photo of a clean, parked car that contradicts the 'mishap' narrative of the post.",
+        "blocking": [
+          "Slide 1 uses a stock photo of a Mazda CX-5 that does not match the incident described (Waymo in wet cement).",
+          "Slide 5 uses a generic stock photo of a car on a wet road that does not illustrate the specific 'wet cement' trap described.",
+          "Slide 6 uses a generic road construction sign instead of a narrative payoff or mystery."
+        ],
+        "cover": "The visual trick that turns wet cement into a perfect mirror",
+        "payoff": "Next time you see a road that looks too shiny, remember it might not be water"
+      },
+      "reason": "Visual QA declined: score 4.20, spread 4, follow 3; Slide 1 uses a stock photo of a Mazda CX-5 that does not match the incident described (Waymo in wet cement).; Slide 5 uses a generic stock photo of a car on a wet road that does not illustrate the specific 'wet cement' trap described.; Slide 6 uses a generic road construction sign instead of a narra",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.1-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.1-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -4714,7 +4767,7 @@
     "privatehoroscope": 1797061039.0513742,
     "rockclimbermoments": 1796423263.1948805,
     "rocksfalls": 1796442454.2862446,
-    "womandrivings": 1798596497.6708257
+    "womandrivings": 1798624000.038575
   },
   "directed_attempts": {
     "hatteras-lighthouse-choice-20261205": "2026-12-04T22:50:16+00:00"
