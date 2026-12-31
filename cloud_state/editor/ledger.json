@@ -4999,10 +4999,59 @@
           "model": "gemini-3-flash-preview"
         }
       ]
+    },
+    {
+      "at": "2026-12-31T18:36:39+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "The First Ejection in Super Bowl History",
+      "topic": "Super Bowl XLIX end-zone brawl and Bruce Irvin ejection on February 1, 2015",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 5.40, spread 4, follow 3; Slide 3 is a bit generic as a single story post instead of a tier list or ranked list as recommended by playbook v0048.",
+        "parts": {
+          "stop": 8,
+          "spread": 4,
+          "follow": 3,
+          "fit": 9
+        },
+        "worst": "Slide 3 is a bit generic as a single story post instead of a tier list or ranked list as recommended by playbook v0048.",
+        "blocking": [],
+        "cover": "With 18 seconds left in Super Bowl XLIX, a goal-line brawl produced the first player ejection in Super Bowl history.",
+        "payoff": "The NFL later fined Irvin $10,000, along with fines for three other players involved in the brawl."
+      },
+      "reason": "Copy revision repeated every previously rejected card",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1798713117.2265236,
+    "americanfootballfights": 1798742199.1275065,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
