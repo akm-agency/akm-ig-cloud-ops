@@ -4934,10 +4934,26 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2026-12-31T10:31:57+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "reason": "Repeated story or headline",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.6-flash"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1798683991.430719,
+    "americanfootballfights": 1798713117.2265236,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
