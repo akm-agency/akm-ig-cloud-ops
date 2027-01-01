@@ -5139,10 +5139,32 @@
           "model": "gemini-3-flash-preview"
         }
       ]
+    },
+    {
+      "at": "2027-01-01T08:03:52+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "When a Military Rivalry Errupted Into a Bench-Clearing Brawl",
+      "topic": "The 1990 Citadel vs Navy football bench-clearing brawl",
+      "reason": "Fact edit changed the card count",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1798762613.854969,
+    "americanfootballfights": 1798790632.2027996,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
