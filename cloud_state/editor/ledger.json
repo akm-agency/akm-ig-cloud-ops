@@ -5161,6 +5161,55 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2027-01-01T11:44:34+00:00",
+      "account": "womandrivings",
+      "result": "quality_rejected",
+      "title": "Sabine Moreau's 900-Mile GPS Detour",
+      "topic": "Sabine Moreau 2013 GPS navigation error to Croatia",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 5.70, spread 5, follow 4; Slide 6 uses a generic stock photo of a driver's hand on a steering wheel rather than referencing Sabine Moreau or the specific call made home.",
+        "parts": {
+          "stop": 7,
+          "spread": 5,
+          "follow": 4,
+          "fit": 9
+        },
+        "worst": "Slide 6 uses a generic stock photo of a driver's hand on a steering wheel rather than referencing Sabine Moreau or the specific call made home.",
+        "blocking": [],
+        "cover": "A 38-mile drive to pick up a friend turned into a two-day road trip across Europe.",
+        "payoff": "When she finally called home, she admitted she was simply distracted and kept stepping on the gas."
+      },
+      "reason": "Copy revision repeated every previously rejected card",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
@@ -5175,7 +5224,7 @@
     "privatehoroscope": 1797061039.0513742,
     "rockclimbermoments": 1796423263.1948805,
     "rocksfalls": 1796442454.2862446,
-    "womandrivings": 1798772787.1301079
+    "womandrivings": 1798803874.3796678
   },
   "directed_attempts": {
     "hatteras-lighthouse-choice-20261205": "2026-12-04T22:50:16+00:00"
