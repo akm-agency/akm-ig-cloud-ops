@@ -5210,10 +5210,59 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2027-01-01T16:34:59+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "The Brawl That Created the NFL's Ejection Rule",
+      "topic": "Odell Beckham Jr. vs Josh Norman fight, December 20, 2015",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 5.10, spread 4, follow 3; Slide 6 featuring a generic stock image of NFL owners instead of a specific player conflict payoff.",
+        "parts": {
+          "stop": 7,
+          "spread": 4,
+          "follow": 3,
+          "fit": 9
+        },
+        "worst": "Slide 6 featuring a generic stock image of NFL owners instead of a specific player conflict payoff.",
+        "blocking": [],
+        "cover": "In 2015, one receiver's unpunished mid-game fight forced the NFL to rewrite its ejection rules.",
+        "payoff": "In 2016, NFL owners passed a new rule: two unsportsmanlike conduct penalties in a single game mean an automatic ejection."
+      },
+      "reason": "Copy revision repeated every previously rejected card",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1798790632.2027996,
+    "americanfootballfights": 1798821299.1324341,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
