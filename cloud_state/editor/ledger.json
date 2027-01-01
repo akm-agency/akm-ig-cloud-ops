@@ -5308,10 +5308,59 @@
           "model": "gemini-3.5-flash-lite"
         }
       ]
+    },
+    {
+      "at": "2027-01-01T22:40:11+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "When Jim McMahon Crossed the Line",
+      "topic": "Jim McMahon joining the Green Bay Packers and wearing his 1985 Chicago Bears jersey to the White House in 1997",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 6.90, spread 6, follow 5; Slide 3 uses a random photo of McMahon on the Eagles instead of a Green Bay Packers backup era photo.",
+        "parts": {
+          "stop": 9,
+          "spread": 6,
+          "follow": 5,
+          "fit": 9
+        },
+        "worst": "Slide 3 uses a random photo of McMahon on the Eagles instead of a Green Bay Packers backup era photo.",
+        "blocking": [],
+        "cover": "When Jim McMahon won a Super Bowl ring with the Green Bay Packers in 1996, he pulled off the ultimate act of divisional treason.",
+        "payoff": "He wore his authentic 1985 Chicago Bears jersey to the White House because his original Bears team never got to make the trip."
+      },
+      "reason": "Copy revision repeated every previously rejected card",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "revision",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1798821299.1324341,
+    "americanfootballfights": 1798843211.1498086,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
