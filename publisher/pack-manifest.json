@@ -1,6 +1,8 @@
 {
   "private_runtime": [
     "runner.py",
+    "quality_gate.py",
+    "feed_reviews.json",
     "meta.py",
     "pult.py",
     "transport.py",

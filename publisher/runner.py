@@ -8,6 +8,7 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+import quality_gate as qa
 from meta import Failure, Meta, signed_slides
 from pult import install_ui, serialized, supplement
 from transport import Radar, checkpoint, get_key
@@ -158,6 +159,19 @@ def reconcile(job, meta):
     return status if not rows else None
 
 
+def review_ok(job, caption):
+    try:
+        hashes = qa.frame_hashes(job.slides)
+        if hashes != job.hashes:
+            raise qa.Rejected("QC: карточки изменились после загрузки задания")
+        qa.require(job.doc["account"],caption,hashes,identity=["panel",job.key])
+        return True
+    except (qa.Rejected,OSError) as exc:
+        notice = str(exc) if isinstance(exc, qa.Rejected) else "QC: слайд недоступен"
+        job.save({**job.state, "notice":notice, **({} if job.state.get("attempt") else {"status":"rework"})})
+        return False
+
+
 def tick_job(job, radar, accounts, at, peer_jobs=(), maps=None):
     old = job.state
     name = job.doc["account"]
@@ -176,10 +190,14 @@ def tick_job(job, radar, accounts, at, peer_jobs=(), maps=None):
                     and attempt["version"] == job.version
                     and decision(job, fresh)["decision_at"] == attempt["decision_at"]
                     and decision(job, fresh)["caption"] == attempt["caption"]):
+                if not review_ok(job, attempt["caption"]):
+                    return
                 job.save({**job.state, "attempt":{**attempt, "retried_at":now().isoformat(),
                                                    "retries":attempt.get("retries", 0) + 1}})
                 fresh = radar.inbox()
                 if eligible(job, fresh, now()) and decision(job, fresh)["decision_at"] == attempt["decision_at"]:
+                    if decision(job, fresh)["caption"] != attempt["caption"] or not review_ok(job,attempt["caption"]):
+                        return
                     mid = meta.publish(attempt["container"])
                     job.save({**job.state, "status":"published", "media_id":mid,
                               "published_at":now().isoformat(), "notice":None})
@@ -223,6 +241,8 @@ def tick_job(job, radar, accounts, at, peer_jobs=(), maps=None):
     if publications >= limit:
         job.save({**job.state, "notice":"Достигнут суточный лимит публикаций аккаунта"})
         return
+    if not review_ok(job,state["caption"]):
+        return
     meta = Meta(accounts[name])
     meta.verify_account()
     if matches(meta.recent(), state["caption"]):
@@ -243,6 +263,8 @@ def tick_job(job, radar, accounts, at, peer_jobs=(), maps=None):
         rest.pop("attempt")
         rest.pop("notice", None)
         job.save({**rest, **decision(job, fresh)})
+        return
+    if not review_ok(job,state["caption"]):
         return
     mid = meta.publish(cid)
     job.save({**job.state, "status": "published", "media_id": mid,

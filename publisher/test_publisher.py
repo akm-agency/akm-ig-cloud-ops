@@ -28,6 +28,8 @@ class PublisherTests(unittest.TestCase):
         self.path = self.folder / "publish.json"
         self.path.write_text(json.dumps(self.doc))
         self.job = r.Job(self.root, self.path)
+        self.stamp = r.qa.fingerprint("acct",self.doc['caption'],self.job.hashes,identity=['panel',self.job.key])
+        self.reg = self.start(patch.object(r.qa,'registry',return_value={self.stamp:self.job.hashes}))
         self.dec = {"decision":"approved", "at":"2026-12-06T11:05:00+03:00",
                     "slot":"2026-12-06 12:05", "by":"editor", "cloud_version":self.job.version}
         self.maps = {"decisions":{self.job.key:self.dec},"edits":{}}
@@ -60,6 +62,21 @@ class PublisherTests(unittest.TestCase):
 
     def tick(self, at=None):
         r.tick_job(self.job,self.radar,self.accounts,at or self.at)
+
+    def test_missing_quality_review_blocks_before_prepare(self):
+        self.reg.return_value = {}
+        self.tick()
+        self.meta.prepare.assert_not_called()
+        self.meta.publish.assert_not_called()
+        self.assertIn("QC:", self.job.state["notice"])
+
+    def test_slide_change_before_publish(self):
+        def changed(*args):
+            self.job.slides[0].write_bytes(b"changed")
+            return "c1"
+        self.meta.prepare.side_effect=changed
+        self.tick()
+        self.meta.publish.assert_not_called()
 
     def test_publish_after_checkpoint_and_only_once(self):
         self.tick()
