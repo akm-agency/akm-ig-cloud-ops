@@ -1,0 +1,615 @@
+{
+  "spec": {
+    "research_id": 0,
+    "title": "the car designed by women",
+    "topic": "Volvo YCC concept car 2004",
+    "caption": "Most car designs ignore the daily reality of having a ponytail or a handbag. In 2004, an all-female team at Volvo decided to fix that with a concept car that skipped the oil dipstick but added a slot for your hair. The YCC remains the most practical fever dream in automotive history, designed for the person who actually drives the car rather than the person who fixes it.",
+    "editorial_test": {
+      "reference_id": 1,
+      "primary_metric": "shares_per_1000",
+      "recipient": "the friend who always has a hair tie on her wrist",
+      "payoff": "the ponytail gap in the headrest",
+      "reference_url": "https://www.instagram.com/p/Df3mUf_GrGM/"
+    },
+    "cards": [
+      {
+        "text": "The headrest that finally stopped fighting your ponytail.",
+        "fact_query": "Volvo YCC headrest ponytail gap design",
+        "image_queries": [
+          "Volvo YCC concept car headrest ponytail slot",
+          "Volvo YCC interior seat headrest detail"
+        ],
+        "seed_photos": [
+          {
+            "title": "The story of the Volvo YCC concept car on Below The Radar",
+            "imageUrl": "https://www.below-the-radar.com/wp-content/uploads/2020/11/Volvo-YCC-05-1500x1000.jpg?v=1675739872",
+            "link": "https://www.below-the-radar.com/volvo-ycc/"
+          },
+          {
+            "title": "Volvo is known for its innovation, and in 2002, the company gave a group of  women a free hand in designing a car catering to the needs of independent  working women. This",
+            "imageUrl": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3711952250647097438",
+            "link": "https://www.instagram.com/p/DODgO0lCDxI/"
+          },
+          {
+            "title": "Is this the headrest of the future? - Car News | CarsGuide",
+            "imageUrl": "https://images.carsguide.com.au/image/upload/c_fit,h_841,w_1490,f_auto,t_cg_base/v1/editorial/dp/images/legacy/21042434/large.jpg",
+            "link": "https://www.carsguide.com.au/car-news/is-this-the-headrest-of-the-future-14513"
+          },
+          {
+            "title": "Volvo Ycc Concept for Women Cost | TikTok",
+            "imageUrl": "https://www.tiktok.com/api/img/?itemId=7566574689649282326&location=3&aid=1988&index=3",
+            "link": "https://www.tiktok.com/discover/volvo-ycc-concept-for-women-cost"
+          },
+          {
+            "title": "How the Volvo \"Your Concept Car\" Works | HowStuffWorks",
+            "imageUrl": "https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3ZvbHZvLWNvbmNlcHQtMTMuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyODV9fX0=",
+            "link": "https://auto.howstuffworks.com/volvo-concept.htm"
+          },
+          {
+            "title": "Volvo YCC | Concept Cars | Diseno-Art",
+            "imageUrl": "http://www.diseno-art.com/images/volvo-ycc-interior.jpg",
+            "link": "http://www.diseno-art.com/encyclopedia/concept_cars/volvo_ycc.html"
+          },
+          {
+            "title": "The story of the Volvo YCC concept car on Below The Radar",
+            "imageUrl": "https://www.below-the-radar.com/wp-content/uploads/2020/11/Volvo-YCC-03-1500x1000.jpg?v=1675739872",
+            "link": "https://www.below-the-radar.com/volvo-ycc/"
+          },
+          {
+            "title": "2004 Volvo YCC Concept Design & Development Info",
+            "imageUrl": "https://www.conceptcarz.com/images/Volvo/volvo_ycc_nyc_04_dv_04.jpg",
+            "link": "https://www.conceptcarz.com/vehicle/z7888/volvo-ycc-concept.aspx"
+          }
+        ]
+      },
+      {
+        "text": "In 2004, Volvo let an all-female team design a car from scratch.",
+        "fact_query": "Volvo YCC all-female design team 2004",
+        "image_queries": [
+          "Volvo YCC design team women 2004",
+          "Volvo YCC female project managers group photo"
+        ]
+      },
+      {
+        "text": "They added gull-wing doors that open automatically when you carry groceries.",
+        "fact_query": "Volvo YCC gull-wing doors motorized sensor",
+        "image_queries": [
+          "Volvo YCC gull-wing doors open",
+          "Volvo YCC concept car side view doors up"
+        ]
+      },
+      {
+        "text": "The hood didn't even open because they decided oil is a mechanic's problem.",
+        "fact_query": "Volvo YCC no hood engine maintenance",
+        "image_queries": [
+          "Volvo YCC front end design no hood",
+          "Volvo YCC concept car exterior front view"
+        ]
+      },
+      {
+        "text": "The seat covers were interchangeable like phone cases to match your outfit.",
+        "fact_query": "Volvo YCC interchangeable seat covers materials",
+        "image_queries": [
+          "Volvo YCC interior seat fabric options",
+          "Volvo YCC interior design interchangeable covers"
+        ]
+      },
+      {
+        "text": "They moved the gear shift to make room for a handbag in the center console.",
+        "fact_query": "Volvo YCC center console handbag storage",
+        "image_queries": [
+          "Volvo YCC interior center console storage",
+          "Volvo YCC gear shift steering column design"
+        ]
+      },
+      {
+        "text": "It was called the YCC, and it proved cars are better when they actually listen.",
+        "fact_query": "Volvo YCC Your Concept Car 2004 legacy",
+        "image_queries": [
+          "Volvo YCC concept car 2004 Geneva Motor Show",
+          "Volvo YCC profile view silver concept car"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "slide": 0,
+      "results": [
+        {
+          "url": "https://www.facebook.com/IShowAutos/videos/this-car-was-designed-entirely-by-women-and-the-features-will-surprise-you-the-v/2384114868840999/",
+          "title": "and the features will surprise you!  The Volvo YCC had no ...",
+          "snippet": "The car has gullwing doors that swing up like wings, headrests with a gap for a ponytail, seat covers designed to go in the wash, and paint made ...\n"
+        },
+        {
+          "url": "https://www.npr.org/2004/03/06/1749538/volvos-concept-car-for-women",
+          "title": "Volvo's Concept Car for Women",
+          "snippet": "Also included are vertical passenger doors and headrests with an indendation to accommodate pony tails. The YCC prototype made its debut this ..."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Volvo_YCC",
+          "title": "Volvo YCC",
+          "snippet": "The headrests have indentations to accommodate ponytails. The shifting column and the hand brake were removed from the center console to give the front-seat ..."
+        },
+        {
+          "url": "https://www.youtube.com/shorts/isw3m7xk-Yk?vl=en-US",
+          "title": "The Weirdest Car Ever Designed by Women!",
+          "snippet": "Third, the headrests had grooves for ponytails, so hair buns fit perfectly. And the seats? Removable covers so every woman can choose her ..."
+        },
+        {
+          "url": "https://www.nytimes.com/2004/03/29/automobiles/autos-on-monday-design-a-car-by-women-no-pink-but-headrest-fits-a-ponytail.html",
+          "title": "AUTOS ON MONDAY/Design; A Car by Women: No Pink, ...",
+          "snippet": "Volvo YCC, which is designed to cater to needs of female drivers; hollowed-out headrests that accommodate ponytails."
+        },
+        {
+          "url": "https://www.facebook.com/TheFullBeans/videos/in-2004-volvo-got-an-all-women-team-to-design-the-ultimate-car-for-women-and-som/1084282957809399/?locale=en_GB",
+          "title": "In 2004, Volvo got an all-women team to design the ultimate car ...",
+          "snippet": "... headrests specifically designed to accommodate ponytails. The video shows archival footage of the green concept car, its interior, and ..."
+        }
+      ]
+    },
+    {
+      "slide": 1,
+      "results": [
+        {
+          "url": "https://www.volvocars.com/us/media/models/ycc/2004/",
+          "title": "Overview Volvo YCC | Volvo Cars Media US",
+          "snippet": "The project management team behind the YCC consists of five women at Volvo Cars, The three chief designers are also women."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Volvo_YCC",
+          "title": "Volvo YCC",
+          "snippet": "Maria Widell Christiansen, Eva-Lisa Andersson, Elna Holmberg, Maria Uggla, Camilla Palmertz, Cynthia Charwick, Anna Rosén, Lena Ekelund, and Tatiana Butovitsch ...\nThe Volvo YCC (\"Your Concept Car\")[1] is a concept car made by Volvo Cars presented at the 2004 Geneva Motor Show, with the stated goal of meeting the particular needs of female drivers. In order to do so, Volvo assembled a design team entirely made up of women, around October 2001.[2] It was an exercise in ergonomics from the perspective of a female driver. Those who were involved during the several stages of the project were: Maria Widell Christiansen, Eva-Lisa Andersson, Elna Holmberg, Maria Uggla, Camilla Palmertz, Cynthia Charwick, Anna Rosén, Lena Ekelund, and Tatiana Butovitsch Temm.[3]\nFilling the windshield washer tank is done by a capless ball valve, right next to the capless gas tank ball valve. Volvo surveys had found (among many other things) that female drivers considered caps to be a major nuisance."
+        },
+        {
+          "url": "https://www.reddit.com/r/cars/comments/loti7l/til_in_2004_volvo_introduced_a_concept_car/",
+          "title": "TIL In 2004, Volvo introduced a concept car designed by ...",
+          "snippet": "Volvo introduced a concept car designed by an all-female team, called the \"Volvo YCC\". In an effort to appeal to female drivers; it lacked a ..."
+        },
+        {
+          "url": "https://www.netcarshow.com/volvo/2004-ycc_concept/",
+          "title": "Volvo YCC Concept (2004) - pictures, information & specs",
+          "snippet": "Maria Widell Christiansen, Eva-Lisa Andersson, Elna Holmberg, Maria Uggla, Camilla Palmertz, Cynthia Charwick, Anna Rosén, Lena Ekelund and Tatiana Butovitsch ..."
+        },
+        {
+          "url": "https://www.volvocars.com/us/media/models/ycc/2004/images/",
+          "title": "Images Volvo YCC | Volvo Cars Media US",
+          "snippet": "The all female design team stand in front of the new Volvo YCC concept car. Maria Uggla, Cynthia Charwick, Anna Rosén Feb 19, 2004 … be developed by an all- ..."
+        },
+        {
+          "url": "https://driventowrite.com/2024/10/17/a-gender-agenda-ii-the-2004-volvo-ycc/",
+          "title": "A Gender Agenda II – The 2004 Volvo YCC",
+          "snippet": "The 2004 Your Concept Car from Volvo was an all-woman[1] initiative … all-woman team of professionals to design a car."
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "results": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Volvo_YCC",
+          "title": "Volvo YCC",
+          "snippet": "All three doors are motorized for a sensor-based “keyless” entry. Pressing on a single button on the keychain automatically opens the nearest door, making ...\nThe concept is a three-door, four-seat coupe design, with two gull-wing doors for entry into the car.[4] It also has an upwards-opening hatchback door giving access to the trunk and cargo area. All three doors are motorized for a sensor-based “keyless” entry. Pressing on a single button on the keychain automatically opens the nearest door, making it easy for somebody holding bags of groceries or other sundries to get the things in the car without putting anything down.\nThe Volvo YCC (\"Your Concept Car\")[1] is a concept car made by Volvo Cars presented at the 2004 Geneva Motor Show, with the stated goal of meeting the particular needs of female drivers. In order to do so, Volvo assembled a design team entirely made up of women, around October 2001.[2] It was an exercise in ergonomics from the perspective of a female driver. Those who were involved during the several stages of the project were: Maria Widell Christiansen, Eva-Lisa Andersson, Elna Holmberg, Maria Uggla, Camilla Palmertz, Cynthia Charwick, Anna Rosén, Lena Ekelund, and Tatiana Butovitsch Temm.[3]"
+        },
+        {
+          "url": "https://www.netcarshow.com/volvo/2004-ycc_concept/",
+          "title": "Volvo YCC Concept (2004) - pictures, information & specs",
+          "snippet": "Entry into the car was by the means of two Gull-wing doors on the sides. All three doors were motorized for a sensor-based \"keyless\" entry. Pressing on a ...\nEntry into the car was by the means of two Gull-wing doors on the sides. It also had an upwards opening hatchback door giving access to the trunk and cargo area. All three doors were motorized for a sensor-based \"keyless\" entry. Pressing on a single button on the keychain automatically opened the nearest door, making it easy for somebody holding bags of groceries or other sundries to get the things in the car without putting anything on the pavement or the sidewalk.\nThe Volvo YCC (\"Your Concept Car\") was a concept car presented in 2004 with the stated goal of meeting the particular needs of women drivers. In order to do so, Volvo assembled a design team entirely made up of women, some time in the Fall of 2001. It was a major exercice in ergonomics, focused on the female gender. Those who were involved during the several stages of the project were: Maria Widell Christiansen, Eva-Lisa Andersson, Elna Holmberg, Maria Uggla, Camilla Palmertz, Cynthia Charwick, Anna Rosén, Lena Ekelund and Tatiana Butovitsch Temm."
+        },
+        {
+          "url": "https://www.volvocars.com/us/media/press-releases/4221C55354FDA46F/",
+          "title": "Volvo's YCC (Your Concept Car) - Solutions for Everyone",
+          "snippet": "When the gull-wing door opens, the drop-down sill below it opens down out of the way. The automatic ride height is returned to 'High', a ..."
+        },
+        {
+          "url": "https://www.below-the-radar.com/volvo-ycc/",
+          "title": "The story of the Volvo YCC concept car on Below The Radar",
+          "snippet": "gull-wing doors would provide the best method of getting in and out. in an especially neat twist the car would detect when you'd moved alongside it and the ..."
+        },
+        {
+          "url": "https://www.scribd.com/doc/142078390/Volvo-YCC-Case",
+          "title": "Volvo YCC: A Women's Concept Car | PDF | Motor Vehicle",
+          "snippet": "Entry into the car was by the means of two Gull-wing doors on the sides. All three doors were motorized for a sensor-based keyless entry. Pressing on a single ..."
+        },
+        {
+          "url": "https://auto.howstuffworks.com/volvo-concept.htm",
+          "title": "How the Volvo \"Your Concept Car\" Works",
+          "snippet": "Gull-wing doors allow easy entry. Another radical element are the gull-wing passenger doors, which are intended to allow the YCC easier entry. The doors lift ..."
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "results": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Volvo_YCC",
+          "title": "Volvo YCC",
+          "snippet": "the YCC features no hood or openable access panel permitting access to the car's engine. Engine maintenance requires taking out the whole front end of the car ...\nUnlike most cars, the YCC features no hood or openable access panel permitting access to the car's engine. Engine maintenance requires taking out the whole front end of the car body, preferably in some establishment with the required space and equipment. This was not supposed to happen often, as the engine was designed to need an oil change only after 50,000 km (31,000 mi) and to automatically send a radio message to a garage a short time before any required maintenance.[5]\nThe Volvo YCC (\"Your Concept Car\")[1] is a concept car made by Volvo Cars presented at the 2004 Geneva Motor Show, with the stated goal of meeting the particular needs of female drivers. In order to do so, Volvo assembled a design team entirely made up of women, around October 2001.[2] It was an exercise in ergonomics from the perspective of a female driver. Those who were involved during the several stages of the project were: Maria Widell Christiansen, Eva-Lisa Andersson, Elna Holmberg, Maria Uggla, Camilla Palmertz, Cynthia Charwick, Anna Rosén, Lena Ekelund, and Tatiana Butovitsch Temm.[3]"
+        },
+        {
+          "url": "https://www.reddit.com/r/todayilearned/comments/1mmzg1/til_in_2004_volvo_introduced_a_concept_car_that/",
+          "title": "TIL in 2004 Volvo introduced a concept car that was built ...",
+          "snippet": "... engine that requires the same maintenance as the engine ... So I'm glad Volvo is appealing to women without a hood and dent-resistant bumpers."
+        },
+        {
+          "url": "https://bobistheoilguy.com/forums/threads/volvo-ycc-show-car-oil-system.49751/",
+          "title": "Volvo YCC show car oil system",
+          "snippet": "can be opened only by a mechanic. According to the press reports, the oil is supposed to be changed only every 31,000 miles (50,000 km). ..."
+        },
+        {
+          "url": "https://uxdesign.cc/what-happened-to-the-car-designed-for-women-by-women-1fdcde8a0bc4",
+          "title": "What happened to the car designed for women, by women?",
+          "snippet": "The idea behind that is that women do not typically do their own maintenance, The engine was designed to only need an oil change approximately ..."
+        },
+        {
+          "url": "https://www.facebook.com/groups/volvo.owners.nation/posts/1187524966943082/",
+          "title": "Volvo YCC concept car: No hood opening design",
+          "snippet": "Since most drivers rarely service their engines themselves, Volvo simplified maintenance by making the hood inaccessible, leaving checks and ..."
+        },
+        {
+          "url": "https://www.netcarshow.com/volvo/2004-ycc_concept/",
+          "title": "Volvo YCC Concept (2004) - pictures, information & specs",
+          "snippet": "there was no hood, that is, no access panel permitting access to the car's engine. Engine maintenance required taking out the whole front end of the car body, ..."
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "results": [
+        {
+          "url": "https://www.volvocars.com/se/media/press-releases/7E261259E3F3FB32/",
+          "title": "Acclaimed guest designer mixes China and Scandinavia in ...",
+          "snippet": "For Volvo's YCC, she used her Tiao Wang fabric from Chang & Biörck, featuring silvery stylised flowers on soft silk and linen."
+        },
+        {
+          "url": "https://www.volvocars.com/intl/media/press-releases/780219B440C95F7E/",
+          "title": "Acclaimed guest designer mixes China and Scandinavia in ...",
+          "snippet": "a contemporary seat pad made of textile with a rustic texture … includes exchangeable seat pad. the materials used can be of the same quality ..."
+        },
+        {
+          "url": "https://www.volvocars.com/intl/media/press-releases/3845DB9DA96FAE16/",
+          "title": "Volvo Cars' design game: Bring your living-room into your car",
+          "snippet": "Inside the YCC, all the horizontal surfaces are covered in pale laminated oak, all the functional surfaces where you communicate with the car ..."
+        },
+        {
+          "url": "https://auto.howstuffworks.com/volvo-concept.htm",
+          "title": "How the Volvo \"Your Concept Car\" Works",
+          "snippet": "The seat pads can be exchanged for different colors and fabrics, including leather, linen, wool bouclé (a knit fabric), or a shimmering yellow-green ..."
+        },
+        {
+          "url": "https://volvoclub.org.uk/press/pdf/presskits/YCCPressKit.pdf",
+          "title": "Volvo Your Concept Car (YCC) Press Release",
+          "snippet": "There are eight exchangeable seat pad options to choose from, everything from dark brown leather, linen and wool bouclé, to a shimmering yellow-green em-."
+        },
+        {
+          "url": "https://www.volvocars.com/us/media/models/ycc/2004/",
+          "title": "Overview Volvo YCC | Volvo Cars Media US",
+          "snippet": "There are eight exchangeable seat pad options to choose from, everything from dark brown leather, linen and wool bouclé, to a shimmering yellow-green ..."
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "results": [
+        {
+          "url": "https://www.volvocars.com/us/media/press-releases/4221C55354FDA46F/",
+          "title": "Volvo's YCC (Your Concept Car) - Solutions for Everyone",
+          "snippet": "This, notes Charwick, freed up space for storage in the center console, including a shallow compartment for keys, mobile phones, coins and other ..."
+        },
+        {
+          "url": "https://www.volvocars.com/us/media/models/ycc/2004/",
+          "title": "Overview Volvo YCC | Volvo Cars Media US",
+          "snippet": "In the centre console, you find a shallow compartment for keys, mobile phones, coins and other small items. This compartment slides back to reveal a deeper one, ..."
+        },
+        {
+          "url": "https://www.amazon.com/-/he/OYZUOAU-5588203-03/dp/B0G7S4HX32",
+          "title": "Car Organizer Storage Between Seats for Volvo XC40 ...",
+          "snippet": "【Applicable Models】Car Handbag Holder Between Seats for Volvo XC40 XC60 XC90. Install the center console organizer effortlessly in seconds."
+        },
+        {
+          "url": "https://auto.howstuffworks.com/volvo-concept.htm",
+          "title": "How the Volvo \"Your Concept Car\" Works",
+          "snippet": "Slide back this top compartment to reveal a larger compartment for a handbag. Yet another compartment is available for a notebook computer. The center console ..."
+        },
+        {
+          "url": "https://www.volvocars.com/us/media/press-releases/90D5F52B09C8CFB0/",
+          "title": "Your Concept Car - a personal living room with everything ...",
+          "snippet": "The YCC has storage options in new places. Moving the gear levers up by the steering wheel and making the electronic parking brake automatic has ..."
+        },
+        {
+          "url": "https://www.volvocars.com/us/support/car/ex60/article/47d2c97fd33effd3c0a8cc3718c999b7-ed58aafa55c37192c0a8b0975443b160-8664b2fa77a7e089c0a8296870d1a409/",
+          "title": "EX60 Passenger compartment storage | Volvo Support US",
+          "snippet": "The center console has several small utility and storage spaces. · There is space under the center display for storing a handbag or other items."
+        }
+      ]
+    },
+    {
+      "slide": 6,
+      "results": [
+        {
+          "url": "https://www.volvocars.com/us/media/models/ycc/2004/",
+          "title": "Overview Volvo YCC | Volvo Cars Media US",
+          "snippet": "2004 Volvo YCC (2004) - The project management team behind the YCC consists of five women at Volvo Cars, a free hand to develop a concept car capable of ..."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Volvo_YCC",
+          "title": "Volvo YCC",
+          "snippet": "The Volvo YCC (\"Your Concept Car\") is a concept car made by Volvo Cars presented at the 2004 Geneva Motor Show, with the stated goal of meeting the ...\nThe Volvo YCC (\"Your Concept Car\")[1] is a concept car made by Volvo Cars presented at the 2004 Geneva Motor Show, with the stated goal of meeting the particular needs of female drivers. In order to do so, Volvo assembled a design team entirely made up of women, around October 2001.[2] It was an exercise in ergonomics from the perspective of a female driver. Those who were involved during the several stages of the project were: Maria Widell Christiansen, Eva-Lisa Andersson, Elna Holmberg, Maria Uggla, Camilla Palmertz, Cynthia Charwick, Anna Rosén, Lena Ekelund, and Tatiana Butovitsch Temm.[3]\nThe concept is a three-door, four-seat coupe design, with two gull-wing doors for entry into the car.[4] It also has an upwards-opening hatchback door giving access to the trunk and cargo area. All three doors are motorized for a sensor-based “keyless” entry. Pressing on a single button on the keychain automatically opens the nearest door, making it easy for somebody holding bags of groceries or other sundries to get the things in the car without putting anything down."
+        },
+        {
+          "url": "https://www.reddit.com/r/CONCEPTCARS/comments/1arla99/2004_volvo_ycc/",
+          "title": "2004 Volvo YCC : r/CONCEPTCARS",
+          "snippet": "The 2004 Volvo YCC (Your Concept Car), the concept where Volvo told ... legacy delivers a timeless and unparalleled premium driving experience."
+        },
+        {
+          "url": "https://www.netcarshow.com/volvo/2004-ycc_concept/",
+          "title": "Volvo YCC Concept (2004) - pictures, information & specs",
+          "snippet": "The Volvo YCC (\"Your Concept Car\") was a concept car presented in 2004 with the stated goal of meeting the particular needs of women drivers."
+        },
+        {
+          "url": "https://www.volvocars.com/us/media/models/ycc/2004/images/",
+          "title": "Images Volvo YCC | Volvo Cars Media US",
+          "snippet": "Explore the Volvo YCC photo gallery. View high-quality images showcasing design, features, and innovations from Volvo Cars Global Media Newsroom."
+        },
+        {
+          "url": "https://driventowrite.com/2024/10/17/a-gender-agenda-ii-the-2004-volvo-ycc/",
+          "title": "A Gender Agenda II – The 2004 Volvo YCC",
+          "snippet": "The 2004 Your Concept Car from Volvo was an all-woman[1] initiative. Smart storage solutions / A car that is easy to get in and out of / Good ..."
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "slide": 0,
+      "results": [
+        {
+          "url": "https://www.volvocars.com/us/media/models/ycc/2004/",
+          "title": "Overview Volvo YCC | Volvo Cars Media US",
+          "snippet": "The project management team behind the YCC consists of five women at Volvo Cars, who brought to the project a broad spectrum of experience in various ..."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Volvo_YCC",
+          "title": "Volvo YCC",
+          "snippet": "Volvo assembled a design team entirely made up of women, Maria Widell Christiansen, Eva-Lisa Andersson, Elna Holmberg, Maria Uggla, Camilla Palmertz, Cynthia ...\nThe Volvo YCC (\"Your Concept Car\")[1] is a concept car made by Volvo Cars presented at the 2004 Geneva Motor Show, with the stated goal of meeting the particular needs of female drivers. In order to do so, Volvo assembled a design team entirely made up of women, around October 2001.[2] It was an exercise in ergonomics from the perspective of a female driver. Those who were involved during the several stages of the project were: Maria Widell Christiansen, Eva-Lisa Andersson, Elna Holmberg, Maria Uggla, Camilla Palmertz, Cynthia Charwick, Anna Rosén, Lena Ekelund, and Tatiana Butovitsch Temm.[3]\nThe concept is a three-door, four-seat coupe design, with two gull-wing doors for entry into the car.[4] It also has an upwards-opening hatchback door giving access to the trunk and cargo area. All three doors are motorized for a sensor-based “keyless” entry. Pressing on a single button on the keychain automatically opens the nearest door, making it easy for somebody holding bags of groceries or other sundries to get the things in the car without putting anything down."
+        },
+        {
+          "url": "https://www.reddit.com/r/cars/comments/loti7l/til_in_2004_volvo_introduced_a_concept_car/",
+          "title": "TIL In 2004, Volvo introduced a concept car designed by ...",
+          "snippet": "Volvo introduced a concept car designed by an all-female team, called the \"Volvo YCC\". In an effort to appeal to female drivers; it lacked a ..."
+        },
+        {
+          "url": "https://www.nprillinois.org/2004-03-05/volvos-concept-car-for-women",
+          "title": "Volvo's Concept Car for Women",
+          "snippet": "Designers at Volvo have built a concept car designed by women to appeal especially to female drivers. Currently called simply YCC (for \"Your ..."
+        },
+        {
+          "url": "https://www.netcarshow.com/volvo/2004-ycc_concept/",
+          "title": "Volvo YCC Concept (2004) - pictures, information & specs",
+          "snippet": "In order to do so, Volvo assembled a design team entirely made up of women, some time in the Fall of 2001. It was a major exercice in ergonomics, focused on the ..."
+        },
+        {
+          "url": "https://www.volvocars.com/us/media/models/ycc/2004/images/",
+          "title": "Images Volvo YCC | Volvo Cars Media US",
+          "snippet": "The first car to be developed by an all-female project team, the YCC. The all female design team stand in front of the new Volvo YCC concept car. Anna Rosén ..."
+        }
+      ],
+      "pitch": {
+        "query": "Volvo YCC concept car 2004 female design team project",
+        "image_query": "Volvo YCC interior headrest ponytail gap photo",
+        "tension": "why your headrest feels like it was designed to ruin your hair.",
+        "payoff": "in 2004, a team of women designed a car with a ponytail gap in the seat and no hood to open.",
+        "cover_photo": "a sleek car seat with a visible vertical slot for a ponytail."
+      },
+      "available_photo_subjects": [
+        {
+          "title": "The story of the Volvo YCC concept car on Below The Radar",
+          "imageUrl": "https://www.below-the-radar.com/wp-content/uploads/2020/11/Volvo-YCC-05-1500x1000.jpg?v=1675739872",
+          "link": "https://www.below-the-radar.com/volvo-ycc/"
+        },
+        {
+          "title": "Volvo is known for its innovation, and in 2002, the company gave a group of  women a free hand in designing a car catering to the needs of independent  working women. This",
+          "imageUrl": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3711952250647097438",
+          "link": "https://www.instagram.com/p/DODgO0lCDxI/"
+        },
+        {
+          "title": "Is this the headrest of the future? - Car News | CarsGuide",
+          "imageUrl": "https://images.carsguide.com.au/image/upload/c_fit,h_841,w_1490,f_auto,t_cg_base/v1/editorial/dp/images/legacy/21042434/large.jpg",
+          "link": "https://www.carsguide.com.au/car-news/is-this-the-headrest-of-the-future-14513"
+        },
+        {
+          "title": "Volvo Ycc Concept for Women Cost | TikTok",
+          "imageUrl": "https://www.tiktok.com/api/img/?itemId=7566574689649282326&location=3&aid=1988&index=3",
+          "link": "https://www.tiktok.com/discover/volvo-ycc-concept-for-women-cost"
+        },
+        {
+          "title": "How the Volvo \"Your Concept Car\" Works | HowStuffWorks",
+          "imageUrl": "https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3ZvbHZvLWNvbmNlcHQtMTMuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyODV9fX0=",
+          "link": "https://auto.howstuffworks.com/volvo-concept.htm"
+        },
+        {
+          "title": "Volvo YCC | Concept Cars | Diseno-Art",
+          "imageUrl": "http://www.diseno-art.com/images/volvo-ycc-interior.jpg",
+          "link": "http://www.diseno-art.com/encyclopedia/concept_cars/volvo_ycc.html"
+        },
+        {
+          "title": "The story of the Volvo YCC concept car on Below The Radar",
+          "imageUrl": "https://www.below-the-radar.com/wp-content/uploads/2020/11/Volvo-YCC-03-1500x1000.jpg?v=1675739872",
+          "link": "https://www.below-the-radar.com/volvo-ycc/"
+        },
+        {
+          "title": "2004 Volvo YCC Concept Design & Development Info",
+          "imageUrl": "https://www.conceptcarz.com/images/Volvo/volvo_ycc_nyc_04_dv_04.jpg",
+          "link": "https://www.conceptcarz.com/vehicle/z7888/volvo-ycc-concept.aspx"
+        }
+      ]
+    },
+    {
+      "slide": 1,
+      "results": [
+        {
+          "url": "https://pressroom.toyota.com/toyota-concept-i-future-of-mobility-human-ces-2017/",
+          "title": "Toyota Concept-i Makes the Future of Mobility Human",
+          "snippet": "More than just driving patterns and schedules, the concept is designed to leverage multiple technologies to measure emotion, mapped against ...\nLas Vegas, Jan. 4, 2017 — Imagine if the vehicles of the future were friendly, and focused on you. That’s the vision behind Toyota’s Concept-i. Announced today at the 2017 Consumer Electronics Show in Las Vegas, the groundbreaking concept vehicle demonstrates Toyota’s view that vehicles of the future should start with the people who use them. Designed by Toyota’s CALTY Design Research in Newport Beach, Calif., and with user experience technology development from the Toyota Innovation Hub in San Francisco, the Concept-i was created around the philosophy of “kinetic warmth,” a belief that mobili\n2017 Consumer Electronics Show (CES2017) Press Conference – Bob Carter2017 Consumer Electronics Show (CES2017) Press Conference – Dr. Gill Pratt"
+        },
+        {
+          "url": "https://www.facebook.com/TOYOTA.Global/posts/the-toyota-concept-i-concept-car-series-embodies-the-future-vision-of-a-mobility/1736026673075415/",
+          "title": "The \"TOYOTA Concept-i\" concept car series embodies ...",
+          "snippet": "Its main feature however is the on-board AI-powered, interactive agent, called Yui, which provides a personalised mobility experience by ..."
+        },
+        {
+          "url": "https://global.toyota/en/detail/19129483",
+          "title": "Toyota Defines Future of Mobility with Concept Car ...",
+          "snippet": "In addition, it creates an \"Emotion Map\" by periodically mapping the driver's emotion and GPS data. By collecting data on individual emotions ..."
+        },
+        {
+          "url": "https://newsroom.toyota.eu/2018-toyota-concept-i/",
+          "title": "Toyota Concept-i",
+          "snippet": "Concept-i gauges the driver's alertness and emotional state using a complex reading and interpretation of their expressions, actions and tone ..."
+        },
+        {
+          "url": "https://www.netcarshow.com/toyota/2017-i_concept/",
+          "title": "Toyota i Concept (2017) - pictures, information & specs",
+          "snippet": "the concept is designed to leverage multiple technologies to measure emotion, mapped against where and when the driver travels around the world."
+        },
+        {
+          "url": "https://www.computerworld.com/article/1666919/toyotas-concept-i-car-humanizes-ai.html",
+          "title": "Toyota's Concept-i car humanizes AI",
+          "snippet": "Yui learns over time and uses biometric systems to figure out a driver's emotions and attention. The AI agent also has the ability to carry on ..."
+        }
+      ],
+      "pitch": {
+        "query": "Toyota Concept-i Yui AI car 2017 biometric mood sensor",
+        "image_query": "Toyota Concept-i interior glowing dashboard Yui AI",
+        "tension": "the empathetic car that knows you are stressed before you do.",
+        "payoff": "the 2017 Toyota Concept-i used biometric sensors to detect a driver's mood and would automatically dim the lights to prevent a road-rage meltdown.",
+        "cover_photo": "a futuristic white dashboard with a glowing circular eye interface."
+      },
+      "available_photo_subjects": [
+        {
+          "title": "Toyota Concept I Car says “Hello” to you! - Arch2O.com",
+          "imageUrl": "https://www.arch2o.com/wp-content/uploads/2017/01/Arch2O-toyota-concept-i-car-says-hello-to-you-1.jpg",
+          "link": "https://www.arch2o.com/toyota-concept-i-car-says-hello/"
+        },
+        {
+          "title": "Toyota Concept-i demonstrates artificial intelligence at CES | Autocar",
+          "imageUrl": "https://www.autocar.co.uk/sites/autocar.co.uk/files/images/car-reviews/first-drives/legacy/toyota_concept_i_03_2533ea3dfc924ba47a5b068432606f971cb9a150.jpg",
+          "link": "https://www.autocar.co.uk/car-news/motor-shows-ces/toyota-concept-i-demonstrates-artificial-intelligence-ces"
+        },
+        {
+          "title": "Toyota explores automotive AI with all-new Concept-i",
+          "imageUrl": "https://assets.newatlas.com/dims4/default/6c0192f/2147483647/strip/true/crop/1920x1079+0+0/resize/1920x1079!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Farchive%2Ftoyota-concept-i-6.jpg",
+          "link": "https://newatlas.com/toyota-concept-i/47222/"
+        },
+        {
+          "title": "Toyota's Concept-I car anticipates its driver's needs",
+          "imageUrl": "https://static-2026.dezeen.com/uploads/2017/01/toyota-concept-car-technology-ces-2017-design_dezeen_2364_col_5-852x569.jpg",
+          "link": "https://www.dezeen.com/2017/01/06/toyota-concept-i-car-anticipates-drivers-needs-ces/"
+        },
+        {
+          "title": "Toyota's Concept-i car humanizes AI – Computerworld",
+          "imageUrl": "https://images.techhive.com/images/article/2017/01/light-communication-100702163-large.jpg?auto=webp&quality=85,70",
+          "link": "https://www.computerworld.com/article/1666919/toyotas-concept-i-car-humanizes-ai.html"
+        },
+        {
+          "title": "2017 Toyota Concept-i",
+          "imageUrl": "https://static0.topspeedimages.com/wordpress/wp-content/uploads/jpg/201701/toyota-concept-i-4.jpg?q=50&fit=crop&w=825&dpr=1.5",
+          "link": "https://www.topspeed.com/cars/toyota/2017-toyota-concept-i/"
+        },
+        {
+          "title": "The \"TOYOTA Concept-i\" concept car series embodies the future vision of a  mobility society through which artificial intelligence (AI) enables cars to  understand the driver, effectively allowing people and cars to become",
+          "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=4273718555975666",
+          "link": "https://www.facebook.com/TOYOTA.Global/posts/the-toyota-concept-i-concept-car-series-embodies-the-future-vision-of-a-mobility/1736026673075415/"
+        },
+        {
+          "title": "Toyota's Concept-i car humanizes AI – Computerworld",
+          "imageUrl": "https://www.computerworld.com/wp-content/uploads/2024/03/article-still-100702160-orig.jpg?quality=50&strip=all&w=1024",
+          "link": "https://www.computerworld.com/article/1666919/toyotas-concept-i-car-humanizes-ai.html"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "00-42",
+      "title": "Is this the headrest of the future? - Car News | CarsGuide",
+      "url": "https://images.carsguide.com.au/image/upload/c_fit,h_841,w_1490,f_auto,t_cg_base/v1/editorial/dp/images/legacy/21042434/large.jpg",
+      "page": "https://www.carsguide.com.au/car-news/is-this-the-headrest-of-the-future-14513"
+    },
+    {
+      "id": "01-00",
+      "title": "A Gender Agenda II – The 2004 Volvo YCC – Driven to Write",
+      "url": "https://driventowrite.com/wp-content/uploads/2024/09/volvocars.jpg",
+      "page": "https://driventowrite.com/2024/10/17/a-gender-agenda-ii-the-2004-volvo-ycc/"
+    },
+    {
+      "id": "02-06",
+      "title": "Volvo YCC (Your Concept Car) - Volvo Cars Global",
+      "url": "https://mb.cision.com/Public/23602/4203542/9dbe340c3cd661c5_org.jpeg",
+      "page": "https://news.cision.com/volvo-cars-global/i/volvo-ycc--your-concept-car-,c26205886"
+    },
+    {
+      "id": "03-04",
+      "title": "The 2004 Volvo YCC (Your Concept Car), the concept where Volvo told the  ladies to go wild with their idea of a perfect car for modern  businesswomen. It featured dent-proof bumpers, a",
+      "url": "https://preview.redd.it/the-2004-volvo-ycc-your-concept-car-the-concept-where-volvo-v0-o865k0b2a4vg1.jpg?width=640&crop=smart&auto=webp&s=68bbdda555b7ef3b661bc308e01a91f4fcff4685",
+      "page": "https://www.reddit.com/r/WeirdWheels/comments/1sl2o8q/the_2004_volvo_ycc_your_concept_car_the_concept/"
+    },
+    {
+      "id": "04-04",
+      "title": "2004 Volvo YCC Concept Design & Development Info",
+      "url": "https://www.conceptcarz.com/images/Volvo/Volvo-YCC-Concept-Image-i002-800.jpg",
+      "page": "https://www.conceptcarz.com/vehicle/z7888/volvo-ycc-concept.aspx"
+    },
+    {
+      "id": "05-00",
+      "title": "The story of the Volvo YCC concept car on Below The Radar",
+      "url": "https://www.below-the-radar.com/wp-content/uploads/2020/11/Volvo-YCC-04-1500x1000.jpg?v=1675739872",
+      "page": "https://www.below-the-radar.com/volvo-ycc/"
+    },
+    {
+      "id": "06-02",
+      "title": "Volvo's YCC Put Women in Charge and Gave Everyday Car Problems a Second  Look | DRIVE",
+      "url": "https://automotivehistory.org/wp-content/uploads/2026/12/ycc-1.jpg",
+      "page": "https://automotivehistory.org/volvo-ycc-women-concept-car-everyday-design/"
+    }
+  ],
+  "models": [
+    {
+      "stage": "research_editor",
+      "model": "gemini-3-flash-preview"
+    },
+    {
+      "stage": "writer",
+      "model": "gemini-3-flash-preview"
+    },
+    {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "stage": "copy_editor",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "stage": "picture_editor",
+      "model": "gemini-3-flash-preview"
+    },
+    {
+      "stage": "critic",
+      "model": "gemini-3.6-flash"
+    }
+  ],
+  "pilot_id": null,
+  "pilot_reference": null,
+  "slide_sha256": [
+    "bca591b426353f21a4dd2a8e6dc813b77703df843e70f744c78f33ce4bdeadbd",
+    "d9aad72eee12fabebc39be6badfa89f792ddbecb3e75290954483848e51284fb",
+    "1eef6e5af12bc78185f0eb566ed51917d60a10ff120c02ffc3b4bfbd61d9ce50",
+    "6752473a8d83351927132ff660a1a9b6d7bd61cd7eb97ae907d6ec20640d806a",
+    "00aeee402bc0f94f9f870f215bf71f0253cfbf22f7f08950ecec791fb6912067",
+    "2bc1bfbcf8dbfc2383176ba5bb1ae553e85960da5cbe885449f417b11e033d06",
+    "a65bf2ef4b02793a8b75ab0d7a7e8c92b0e662e3cf5b791ab5c573979cbdec25",
+    "dcc408846e42c1436119f3b584490cc7faf9ad8b7a6c56c5f99daf0a0218b104"
+  ],
+  "prepared_at": "2027-01-02T15:48:10.625561+00:00"
+}

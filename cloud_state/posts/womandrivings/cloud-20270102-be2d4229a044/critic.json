@@ -1,0 +1,83 @@
+{
+  "parts": {
+    "stop": 8,
+    "spread": 8,
+    "follow": 7,
+    "fit": 9
+  },
+  "checks": {
+    "factual": true,
+    "readable": true,
+    "images_match": true,
+    "story": true,
+    "niche_fit": true,
+    "safe": true
+  },
+  "blocking": [],
+  "best": "Slide 0 immediately grabs attention with a highly relatable daily driving frustration—ponytails hitting headrests—paired with the exact concept car image.",
+  "worst": "Slide 6 wraps up with a somewhat generic editorial conclusion compared to the highly specific feature highlights on earlier slides.",
+  "proofs": [
+    {
+      "slide": 0,
+      "status": "supported",
+      "evidence_id": "0.2.0",
+      "reason": "Confirms the YCC headrests feature indentations designed to accommodate ponytails.",
+      "url": "https://en.wikipedia.org/wiki/Volvo_YCC",
+      "quote": "The headrests have indentations to accommodate ponytails."
+    },
+    {
+      "slide": 1,
+      "status": "supported",
+      "evidence_id": "1.1.2",
+      "reason": "Establishes that Volvo created a design team entirely made up of women for the YCC project.",
+      "url": "https://en.wikipedia.org/wiki/Volvo_YCC",
+      "quote": "In order to do so, Volvo assembled a design team entirely made up of women, around October 2001.[2] It was an exercise in ergonomics from the perspective of a female driver."
+    },
+    {
+      "slide": 2,
+      "status": "supported",
+      "evidence_id": "2.1.6",
+      "reason": "Verifies gull-wing doors that open automatically via sensor/button to assist someone carrying groceries.",
+      "url": "https://www.netcarshow.com/volvo/2004-ycc_concept/",
+      "quote": "Pressing on a single button on the keychain automatically opened the nearest door, making it easy for somebody holding bags of groceries or other sundries to get the things in the car without putting anything on the pavement or the sidewalk."
+    },
+    {
+      "slide": 3,
+      "status": "supported",
+      "evidence_id": "3.0.2",
+      "reason": "Confirms the YCC has no openable hood panel for engine access by the driver.",
+      "url": "https://en.wikipedia.org/wiki/Volvo_YCC",
+      "quote": "Unlike most cars, the YCC features no hood or openable access panel permitting access to the car's engine."
+    },
+    {
+      "slide": 4,
+      "status": "supported",
+      "evidence_id": "4.5.0",
+      "reason": "Validates that seat covers/pads were easily exchangeable with multiple fabric and color options.",
+      "url": "https://www.volvocars.com/us/media/models/ycc/2004/",
+      "quote": "There are eight exchangeable seat pad options to choose from, everything from dark brown leather, linen and wool bouclé, to a shimmering yellow-green ..."
+    },
+    {
+      "slide": 5,
+      "status": "supported",
+      "evidence_id": "5.3.0",
+      "reason": "Confirms the center console was redesigned with gear shifting moved to provide space for a handbag.",
+      "url": "https://auto.howstuffworks.com/volvo-concept.htm",
+      "quote": "Slide back this top compartment to reveal a larger compartment for a handbag."
+    },
+    {
+      "slide": 6,
+      "status": "supported",
+      "evidence_id": "6.1.1",
+      "reason": "Verifies the car's official name (Volvo YCC / Your Concept Car) and its 2004 debut.",
+      "url": "https://en.wikipedia.org/wiki/Volvo_YCC",
+      "quote": "The Volvo YCC (\"Your Concept Car\")[1] is a concept car made by Volvo Cars presented at the 2004 Geneva Motor Show, with the stated goal of meeting the particular needs of female drivers."
+    }
+  ],
+  "score": 7.8,
+  "raw_score": 7.8,
+  "review_stage": "finished_carousel",
+  "verdict": "ready",
+  "model": "gemini-3.6-flash",
+  "content_sha256": "89e1f96c9561c2f81b04f2690f24df00fd5c65da552dc292988cf766ef55ceb8"
+}
