@@ -5513,10 +5513,59 @@
           "model": "gemini-3.6-flash"
         }
       ]
+    },
+    {
+      "at": "2027-01-02T18:12:19+00:00",
+      "account": "americanfootballfights",
+      "result": "quality_rejected",
+      "title": "The 2009 Postgame Knockout Punch",
+      "topic": "LeGarrette Blount punch on Byron Hout in 2009 Oregon vs Boise State opener",
+      "resumed_qa": false,
+      "copy_revised": false,
+      "first_review": {
+        "reason": "Visual QA declined: score 6.40, spread 6, follow 3; Slide 6 ends on a standard career recap without an explicit, compelling call-to-action like 'Send this to...' or a part 2 teaser.",
+        "parts": {
+          "stop": 9,
+          "spread": 6,
+          "follow": 3,
+          "fit": 10
+        },
+        "worst": "Slide 6 ends on a standard career recap without an explicit, compelling call-to-action like 'Send this to...' or a part 2 teaser.",
+        "blocking": [],
+        "cover": "In 2009, a postgame taunt turned a college football opener between Oregon and Boise State into national chaos.",
+        "payoff": "Blount rebounded from the suspension to reach the NFL, eventually winning three Super Bowl rings."
+      },
+      "reason": "Duplicate card or editorial CTA",
+      "models": [
+        {
+          "stage": "research_editor",
+          "model": "gemini-3.6-flash"
+        },
+        {
+          "stage": "writer",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "copy_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "picture_editor",
+          "model": "gemini-3.5-flash"
+        },
+        {
+          "stage": "critic",
+          "model": "gemini-3.5-flash-lite"
+        },
+        {
+          "stage": "revision",
+          "model": "gemini-3-flash-preview"
+        }
+      ]
     }
   ],
   "last_attempt": {
-    "americanfootballfights": 1798888678.555919,
+    "americanfootballfights": 1798913539.8678555,
     "anesthesiareactiontopeople": 1796829802.8045647,
     "basketballmomentsus": 1796422157.3847315,
     "cookskillchief": 1797270991.7719657,
