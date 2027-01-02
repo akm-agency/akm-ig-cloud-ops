@@ -528,6 +528,20 @@
 
     spottedhollywood__cloud-dec05-verified-3963@20d660e0ba42c9ed8bf60f6c533c1778cb7aa04abdaccfd177a8df9630c94f03.6819c4fbf7e116db7da42754
 
+### @womandrivings · The headrest that finally stopped fighting your ponytail.
+
+Исходный балл критика **7.8** · балл очереди **7.8** · API
+
+[Обложка](../cloud_state/posts/womandrivings/cloud-20270102-be2d4229a044/slides/01.jpg) · Кадры в порядке публикации [1](../cloud_state/posts/womandrivings/cloud-20270102-be2d4229a044/slides/01.jpg) · [2](../cloud_state/posts/womandrivings/cloud-20270102-be2d4229a044/slides/02.jpg) · [3](../cloud_state/posts/womandrivings/cloud-20270102-be2d4229a044/slides/03.jpg) · [4](../cloud_state/posts/womandrivings/cloud-20270102-be2d4229a044/slides/04.jpg) · [5](../cloud_state/posts/womandrivings/cloud-20270102-be2d4229a044/slides/05.jpg) · [6](../cloud_state/posts/womandrivings/cloud-20270102-be2d4229a044/slides/06.jpg) · [7](../cloud_state/posts/womandrivings/cloud-20270102-be2d4229a044/slides/07.jpg) · [8](../cloud_state/posts/womandrivings/cloud-20270102-be2d4229a044/slides/08.jpg)
+
+**Подпись**
+
+    Most car designs ignore the daily reality of having a ponytail or a handbag. In 2004, an all-female team at Volvo decided to fix that with a concept car that skipped the oil dipstick but added a slot for your hair. The YCC remains the most practical fever dream in automotive history, designed for the person who actually drives the car rather than the person who fixes it.
+
+**Код версии для формы решения**
+
+    womandrivings__cloud-20270102-be2d4229a044@9c29448c3b65de6b18ce30afe4404bf85bbe7fccdffabaeb4044b854f14614f3.f1b07383b3308847991d8957
+
 ## Одобрены
 
 ### @dangerconstruction · 6 DEADLY FLAWS THAT DOOMED ST. FRANCIS DAM
@@ -570,4 +584,4 @@
 
     wrestlingmomentsus__cloud-stock-08d1ff32331b35649e6a@9544daef1e98172735a41fd04c87fe58e27c1bc4baf7d030631a5c245f95fcda.8dad25476b3775e60c0e41f5
 
-<!-- posts-tree e488709f99893cd0d8b59a3147d05e4b265b300e -->
+<!-- posts-tree b503d49bd6b1281ec664d16dc7a448d58f84b19e -->
